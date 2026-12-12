@@ -1,0 +1,437 @@
+{
+  "date_client": "2026-12-12",
+  "status": "Diagnostic prototype only; published alpha24 unchanged",
+  "checks": [
+    "Extended font begins immediately after unchanged source0 compressed stream",
+    "Original source0 compressed bytes and pointer remain exact",
+    "Repacked stream does not enter the following resource",
+    "Shared original conversion routine remains intact",
+    "Upload descriptor sends8192 bytes from7E2000 toVRAME000",
+    "Private conversion call processes512 sixteen-byte tiles",
+    "Completed identified prototype alpha25_all_inventory_fr_probe",
+    "All8192 font bytes match native transformed VRAM alpha25_all_inventory_fr_probe",
+    "Completed identified prototype alpha25_potion_fr_probe",
+    "All8192 font bytes match native transformed VRAM alpha25_potion_fr_probe",
+    "Completed identified prototype alpha25_boots_fr_probe",
+    "All8192 font bytes match native transformed VRAM alpha25_boots_fr_probe",
+    "Completed identified prototype alpha25_frog_fr_probe",
+    "All8192 font bytes match native transformed VRAM alpha25_frog_fr_probe",
+    "Only matching verb pointer groups retargeted 0x16a63",
+    "Only matching verb pointer groups retargeted 0x16a65",
+    "Only matching verb pointer groups retargeted 0x16a67",
+    "Only matching verb pointer groups retargeted 0x16a69",
+    "Only matching verb pointer groups retargeted 0x16a6b",
+    "Only matching verb pointer groups retargeted 0x16a6d",
+    "Only matching verb pointer groups retargeted 0x16a6f",
+    "Only matching verb pointer groups retargeted 0x16a71",
+    "Only matching verb pointer groups retargeted 0x16a73",
+    "Only matching verb pointer groups retargeted 0x16a75",
+    "Only matching verb pointer groups retargeted 0x16a77",
+    "Only matching verb pointer groups retargeted 0x16a79",
+    "Only matching verb pointer groups retargeted 0x16a7b",
+    "Only matching verb pointer groups retargeted 0x16a7d",
+    "Only matching verb pointer groups retargeted 0x16a7f",
+    "Only matching verb pointer groups retargeted 0x16a81",
+    "Only matching verb pointer groups retargeted 0x16a83",
+    "Only matching verb pointer groups retargeted 0x16a85",
+    "Only matching verb pointer groups retargeted 0x16a87",
+    "Only matching verb pointer groups retargeted 0x16a89",
+    "Only matching verb pointer groups retargeted 0x16a8b",
+    "Only matching verb pointer groups retargeted 0x16a8d",
+    "Only matching verb pointer groups retargeted 0x16a8f",
+    "Only matching verb pointer groups retargeted 0x16a91",
+    "Only matching verb pointer groups retargeted 0x16a93",
+    "Disabled marker and discard terminator remain intact"
+  ],
+  "prototype_sha256": "024da08fedd482524af7718d22276e50d4cd9925ad1078a18b8c82f94ec82d1b",
+  "font": {
+    "resource_pc": 3114726,
+    "bytes": 8192,
+    "compressed": 2821,
+    "capacity": 3384,
+    "columns": [
+      [
+        256,
+        257,
+        258,
+        259
+      ],
+      [
+        260,
+        261,
+        262,
+        263
+      ],
+      [
+        264,
+        265,
+        266,
+        267
+      ],
+      [
+        268,
+        269,
+        270,
+        271
+      ],
+      [
+        288,
+        289,
+        290,
+        291
+      ],
+      [
+        292,
+        293,
+        294,
+        295
+      ],
+      [
+        296,
+        297,
+        298,
+        299
+      ],
+      [
+        300,
+        301,
+        302,
+        303
+      ],
+      [
+        320,
+        321,
+        322,
+        323
+      ],
+      [
+        324,
+        325,
+        326,
+        327
+      ],
+      [
+        328,
+        329,
+        330,
+        331
+      ],
+      [
+        332,
+        333,
+        334,
+        335
+      ],
+      [
+        352,
+        353,
+        354,
+        355
+      ]
+    ]
+  },
+  "japanese_label_chart": "work/inventory_jp_labels25.png; rendered from native originalJP VRAM",
+  "labels": [
+    {
+      "source_pc": 92821,
+      "source_hex": "818211ff",
+      "japanese": "そうび",
+      "jp_hex": "201459ff",
+      "french": "ÉQUIPER",
+      "columns": [
+        256,
+        257,
+        258,
+        259
+      ]
+    },
+    {
+      "source_pc": 92825,
+      "source_hex": "818211ff",
+      "japanese": "はずす",
+      "jp_hex": "2b501eff",
+      "french": "RETIRER",
+      "columns": [
+        260,
+        261,
+        262,
+        263
+      ]
+    },
+    {
+      "source_pc": 92829,
+      "source_hex": "818211ff",
+      "japanese": "はく",
+      "jp_hex": "2b1911ff",
+      "french": "ENFILER",
+      "columns": [
+        264,
+        265,
+        266,
+        267
+      ]
+    },
+    {
+      "source_pc": 92833,
+      "source_hex": "818211ff",
+      "japanese": "ぬぐ",
+      "jp_hex": "284b11ff",
+      "french": "ENLEVER",
+      "columns": [
+        268,
+        269,
+        270,
+        271
+      ]
+    },
+    {
+      "source_pc": 92837,
+      "source_hex": "183a11ff",
+      "japanese": "きる",
+      "jp_hex": "183a11ff",
+      "french": "REVÊTIR",
+      "columns": [
+        288,
+        289,
+        290,
+        291
+      ]
+    },
+    {
+      "source_pc": 92841,
+      "source_hex": "818211ff",
+      "japanese": "のむ",
+      "jp_hex": "2a3211ff",
+      "french": "BOIRE",
+      "columns": [
+        292,
+        293,
+        294,
+        295
+      ]
+    },
+    {
+      "source_pc": 92845,
+      "source_hex": "818211ff",
+      "japanese": "つかう",
+      "jp_hex": "231714ff",
+      "french": "UTILISER",
+      "columns": [
+        296,
+        297,
+        298,
+        299
+      ]
+    },
+    {
+      "source_pc": 92849,
+      "source_hex": "818211ff",
+      "japanese": "たべる",
+      "jp_hex": "215b3aff",
+      "french": "MANGER",
+      "columns": [
+        300,
+        301,
+        302,
+        303
+      ]
+    },
+    {
+      "source_pc": 92853,
+      "source_hex": "818211ff",
+      "japanese": "はなつ",
+      "jp_hex": "2b2623ff",
+      "french": "RELÂCHER",
+      "columns": [
+        320,
+        321,
+        322,
+        323
+      ]
+    },
+    {
+      "source_pc": 92857,
+      "source_hex": "121a3aff",
+      "japanese": "あける",
+      "jp_hex": "121a3aff",
+      "french": "OUVRIR",
+      "columns": [
+        324,
+        325,
+        326,
+        327
+      ]
+    }
+  ],
+  "other_labels": [
+    {
+      "japanese": "わたす",
+      "french": "DONNER"
+    },
+    {
+      "japanese": "なげる",
+      "french": "LANCER"
+    },
+    {
+      "japanese": "すてる",
+      "french": "JETER"
+    }
+  ],
+  "native_runs": [
+    {
+      "run": "alpha25_all_inventory_fr_probe",
+      "item": 2,
+      "visible_verb": "ÉQUIPER",
+      "mode": 2,
+      "flags": 110,
+      "manifest": {
+        "rom_sha256": "024da08fedd482524af7718d22276e50d4cd9925ad1078a18b8c82f94ec82d1b",
+        "script_sha256": "296ed7522d1a739db35286aecc0fb4273e0c64a97df89d02f37903b78cb28fa9",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "screenshot_sha256": "9f2f0e9148813b3bd3fa7ee6d3b64dd7fa20ef6e3f75aa3e4de5329c3fea302d"
+    },
+    {
+      "run": "alpha25_potion_fr_probe",
+      "item": 82,
+      "visible_verb": "BOIRE",
+      "mode": 12,
+      "flags": 0,
+      "manifest": {
+        "rom_sha256": "024da08fedd482524af7718d22276e50d4cd9925ad1078a18b8c82f94ec82d1b",
+        "script_sha256": "68b8393ac4dd60081bb29c3632365229c04a45c695e595c3ff4c228aafcfed7e",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "screenshot_sha256": "f240ad66a6703255ca61d0b0a6a8c47980f8e29fc388e439a37b8a912253b813"
+    },
+    {
+      "run": "alpha25_boots_fr_probe",
+      "item": 76,
+      "visible_verb": "ENFILER",
+      "mode": 6,
+      "flags": 104,
+      "manifest": {
+        "rom_sha256": "024da08fedd482524af7718d22276e50d4cd9925ad1078a18b8c82f94ec82d1b",
+        "script_sha256": "62d35c282ca6e825a133c00caf524e00e12aa064d814dc9923417abfaaab0e1a",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "screenshot_sha256": "7bda36382e68b95a472ce4e90264799a2392841ba6841682b1950261cde335de"
+    },
+    {
+      "run": "alpha25_frog_fr_probe",
+      "item": 120,
+      "visible_verb": "---",
+      "mode": 22,
+      "flags": 224,
+      "manifest": {
+        "rom_sha256": "024da08fedd482524af7718d22276e50d4cd9925ad1078a18b8c82f94ec82d1b",
+        "script_sha256": "f15b1eeb078a576bc34cdb803a5845059eaf95b1429679d7d93cf47996142e1a",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "screenshot_sha256": "d21b83abf8fe5d9b39344a97ceb8b61103e44c81feb56ee085ab1fcee1ad7fde"
+    }
+  ],
+  "limitations": [
+    "Editor/build integration not yet implemented for inventory verbs.",
+    "Prototype hardcodes verified free ROM addresses; production must use shared allocators.",
+    "Upper VRAM page F000 ownership across other menus and battle paths still needs wider validation.",
+    "Only dagger/potion/boots verbs observed enabled here; frog command is disabled outside battle.",
+    "No complete playthrough or exhaustive text extraction certification."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "tests": [
+    {
+      "kind": "en",
+      "manifest": {
+        "rom_sha256": "4375aa9b3562a9e3a7e6b824531b5ff0d90492f55310c5c23e52d18cbc7a4a6f",
+        "script_sha256": "81c19fed2f966475608e0ba8d7e3d8c027f9fb6561a24ee0f4657f94a473202c",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "fe_probe",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "before": {
+        "frame": "3037",
+        "stage": "before_FE",
+        "flags": "03",
+        "address": "9EB5D4"
+      },
+      "after": {
+        "frame": "3037",
+        "stage": "common_end",
+        "flags": "01",
+        "address": "9EB5D4"
+      },
+      "trace_sha256": "fd8e4369a89c4e3371919b0a08110005c6f3a408e804a72b5edda2c7d0f6f030",
+      "frame3030_sha256": "4fc1afc6739b8d671678cf2e5881fd6db6732e4e9b0ed37df67d1eea2d1ddb57"
+    },
+    {
+      "kind": "fr",
+      "manifest": {
+        "rom_sha256": "fd06bb649403a386b2b50bc1ca9176608010af1f26b7c5fa53af9f45bb8dc028",
+        "script_sha256": "06c70cdffbb74850ee96393dac76d3c3407691934e1d653839cb69db0d877ba0",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "fe_probe",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "before": {
+        "frame": "3036",
+        "stage": "before_FE",
+        "flags": "03",
+        "address": "9EB5D4"
+      },
+      "after": {
+        "frame": "3036",
+        "stage": "common_end",
+        "flags": "01",
+        "address": "9EB5D4"
+      },
+      "trace_sha256": "48db033ba97c669d8065485b54c88a1ad77dc747c4fdd7c58ae787ad9e6d074d",
+      "frame3030_sha256": "a5f8f498fc6794062bd3f0e2a4da14150aceb1d3082f2d31709f2e82f533369b"
+    }
+  ],
+  "checks": [
+    "Original FE at PC0F35D4 reached in both native English and relocated French",
+    "Native18C0 flags03 to01 in both builds",
+    "Original following choice-script bytes unchanged by independent build check"
+  ],
+  "limitations": "Initial-scene diagnostic redirection, not natural casino selection. Casino choice acceptance/refusal paths not exercised. Only one curated FE root added;86 FE candidates await review."
+}

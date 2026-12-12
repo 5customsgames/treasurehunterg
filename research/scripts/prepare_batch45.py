@@ -1,0 +1,45 @@
+from pathlib import Path
+base=Path('work/translate_dialogues44.py').read_text(encoding='utf-8');a=base.index('rows={');b=base.index("f=r/'projet_fr.json'",a)
+rows='''rows={
+'D1A700C':"Bonne nuiiit !",
+'D1A7019':"Fais de beaux rêves.",
+'D1A7028':"Frérot, quel beau parleur !",
+'D1A703B':"Idiot. Si tu fais des cauchemars et pleures comme une fontaine, je ne pourrai pas dormir.",
+'D1A7073':"On vivait dans cette ville.",
+'D1A708B':"Quelle belle ville, avec toute cette verdure !",
+'D1A70A3':"La maison de Papa est au nord-ouest. Allons-y demain.",
+'D1A70CA':"Allons chez Papa demain.",
+'D1A70E6':"Oui, faisons ça.",
+'D1A70F6':"<F8:0C03>, tu veux dormir avec moi dans le lit ?",
+'D1A710B':"Oukikiii !",
+'D1A7116':"Il dit qu'il a du mal à dormir sur quelque chose de mou.",
+'D1A713B':"C'est quoi, un démon ? Il fait peur ? Il ne va pas nous mordre, hein ?",
+'D1A716B':"Te mordre ? Tu aurais mauvais goût !",
+'D1A7185':"Quoi !? Je n'ai pas mauvais goût !",
+'D1A71A6':"(Ma main... Elle brille encore !)",
+'D1A71BE':"<F8:0C02>, pourquoi t'agites-tu ? Tu as mal au ventre ?",
+'D1A71DE':"N-non. Tout va bien.",
+'D1A7208':"Sort appris : <F8:18>.",
+'D1A723D':"Le carnet d'aventure de Papa... Des cartes, un journal, des énigmes... Mais quelle écriture !",
+'D1A727E':"Moi aussi, j'écris mal !",
+'D1A728E':"Demain, lisons-le attentivement.",
+'D1A72A7':"Comment va madame Mora ?",
+'D1A72BC':"Mail va mieux, tu crois ?",
+'D1A72CE':"Oukikikiii !",
+'D1A72D8':"Il dit qu'elle va sûrement mieux.",
+'D1A72F2':"Quand je ferme les yeux, tout est noir.",
+'D1A7303':"Mon coeur fait boum-boum.",
+'D1A732D':"Je crois que nous sommes nés pour ressentir tant de choses différentes.",
+'D1A7355':"Oukikiii.",
+}
+'''
+base=base[:a]+rows+base[b:];a=base.index('notes={');b=base.index('for ident,note in notes.items()',a);base=base[:a]+'''notes={
+'D1A7028':'キザ : beau parleur/poseur, taquinerie et non simple compliment de gentillesse.',
+'D1A703B':'Nom dynamique de Blue en JP remplacé par deuxième personne en EN ; adresse directe tu conservée sans nom en dur.',
+'D1A7073':'JP ville où ils vivaient, passé conservé.',
+'D1A716B':'Nom de Blue JP remplacé par adresse directe en EN ; aucun nom en dur ajouté.',
+'D1A71BE':'JP remue discrètement, pas murmure nécessairement.',
+'D1A7208':'Formule courte pour laisser la place au nom de sort natif F8:18 ; apprentissage réel et largeur du nom encore à valider en scène.',
+'D1A72BC':'JP Mail remise sur pied, pas seulement état général.',
+'D1A732D':'JP ressentir diverses choses, pas maximiser le nombre d’expériences vécues.'}
+'''+base[b:];base=base.replace('batch44','batch45').replace('dialogue_batch_bifrost_ooparts','dialogue_batch_nuit_souvenirs');Path('work/translate_dialogues45.py').write_text(base,encoding='utf-8')

@@ -1,0 +1,20 @@
+{
+  "source_pc": 3115454,
+  "source_compressed_bytes": 1979,
+  "decoded_bytes": 4096,
+  "optimal_original_bytes": 1965,
+  "exit_map_refs": [
+    [
+      3,
+      "0x2f9bb2",
+      4080,
+      [
+        [
+          "0x5c4",
+          "0x222c",
+          "0x222d"
+        ]
+      ]
+    ]
+  ]
+}

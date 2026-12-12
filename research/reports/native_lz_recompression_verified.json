@@ -1,0 +1,44 @@
+[
+  {
+    "source": "0xacafd9",
+    "original_bytes": 634,
+    "repacked_bytes": 634,
+    "decoded_bytes": 8276
+  },
+  {
+    "source": "0xacb63e",
+    "original_bytes": 449,
+    "repacked_bytes": 449,
+    "decoded_bytes": 1025
+  },
+  {
+    "source": "0xc8ac7d",
+    "original_bytes": 1073,
+    "repacked_bytes": 1073,
+    "decoded_bytes": 2048
+  },
+  {
+    "source": "0xcbe449",
+    "original_bytes": 2015,
+    "repacked_bytes": 2015,
+    "decoded_bytes": 4096
+  },
+  {
+    "source": "0xcbec28",
+    "original_bytes": 1490,
+    "repacked_bytes": 1490,
+    "decoded_bytes": 7314
+  },
+  {
+    "source": "0xdf8020",
+    "original_bytes": 1734,
+    "repacked_bytes": 1734,
+    "decoded_bytes": 4096
+  },
+  {
+    "source": "0xdf89be",
+    "original_bytes": 1979,
+    "repacked_bytes": 1979,
+    "decoded_bytes": 4096
+  }
+]

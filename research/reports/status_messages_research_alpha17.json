@@ -1,0 +1,1021 @@
+{
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "table_offset": 193893,
+  "count": 66,
+  "evidence": "66 consecutive little-endian 16-bit pointers, same fixed bank85 in EN/JP; every EN target decodes without opaque bytes through FF. Not an event dialogue table. Consumer not yet proven.",
+  "entries": [
+    {
+      "index": 0,
+      "pointer_offset": 193893,
+      "offset": 194025,
+      "length": 22,
+      "english": "<F8:0E> is absorbed in delusion.",
+      "raw_hex": "f80e11343e112c2d3e3a3d2d302f11343911f99847ff",
+      "japanese_offset": 194025,
+      "japanese": "<F8:0E>は妄想にふけっている",
+      "jp_raw_hex": "f80e2bf9a7f9a8272d1a4824133aff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 1,
+      "pointer_offset": 193895,
+      "offset": 194047,
+      "length": 20,
+      "english": "<F8:0E> fell into a deep sleep.",
+      "raw_hex": "f80e11fdeb11fd80112c112f30303b11fb3d47ff",
+      "japanese_offset": 194040,
+      "japanese": "<F8:0E>は深い眠りにおちている",
+      "jp_raw_hex": "f80e2bf9a513f9d43927162224133aff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 2,
+      "pointer_offset": 193897,
+      "offset": 194067,
+      "length": 19,
+      "english": "<F8:0E> is dreaming of delusion.",
+      "raw_hex": "f80e11343e11fb0f343932113a3111f99847ff",
+      "japanese_offset": 194056,
+      "japanese": "<F8:0E>は夢で妄想を見ている",
+      "jp_raw_hex": "f80e2bf91056f9a7f9a83ece24133aff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 3,
+      "pointer_offset": 193899,
+      "offset": 194086,
+      "length": 23,
+      "english": "<F8:0E> is confused and deluded.",
+      "raw_hex": "f80e11343e11fa7a2f112c392f112f3037402f302f47ff",
+      "japanese_offset": 194072,
+      "japanese": "<F8:0E>は混乱した妄想を見ている",
+      "jp_raw_hex": "f80e2bf9d2f9d31d21f9a7f9a83ece24133aff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 4,
+      "pointer_offset": 193901,
+      "offset": 194109,
+      "length": 19,
+      "english": "<F8:0E> is confused and asleep.",
+      "raw_hex": "f80e11343e11fa7a2f112c392f112cfb3d47ff",
+      "japanese_offset": 194091,
+      "japanese": "<F8:0E>は混乱しているが　ねむっている",
+      "jp_raw_hex": "f80e2bf9d2f9d31d24133a491129324824133aff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 5,
+      "pointer_offset": 193903,
+      "offset": 194128,
+      "length": 20,
+      "english": "<F8:0E> dreams of chaos, delusion.",
+      "raw_hex": "f80e11fdc5113a31112e332c3a3e4811f99847ff",
+      "japanese_offset": 194111,
+      "japanese": "<F8:0E>は混乱と妄想の夢を見ている",
+      "jp_raw_hex": "f80e2bf9d2f9d325f9a7f9a82af9103ece24133aff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 6,
+      "pointer_offset": 193905,
+      "offset": 194148,
+      "length": 24,
+      "english": "My boots stimulate my feet!",
+      "raw_hex": "1e44112d3a3a3f3e113e3f343840fbe211384411f92b0cff",
+      "japanese_offset": 194132,
+      "japanese": "ブーツが足のツボをシゲキ！　きくーっ！",
+      "jp_raw_hex": "aa0e7349f9782a73ac3e6d9c680c1118190e480cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 7,
+      "pointer_offset": 193907,
+      "offset": 194172,
+      "length": 21,
+      "english": "My feet are feeling good! Yeah!",
+      "raw_hex": "1e4411f92b112c3d3011fda011fd390c11fd410cff",
+      "japanese_offset": 194153,
+      "japanese": "ブーツのイボがきもちいいー　うにゅー！",
+      "jp_raw_hex": "aa0e732a63ac4918342213130e111427460e0cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 8,
+      "pointer_offset": 193909,
+      "offset": 194193,
+      "length": 24,
+      "english": "These boots stimulate my feet!",
+      "raw_hex": "fb93112d3a3a3f3e113e3f343840fbe211384411f92b0cff",
+      "japanese_offset": 194173,
+      "japanese": "ブーツが足のツボを！　気<J:0D7>ちいいわ。",
+      "jp_raw_hex": "aa0e7349f9782a73ac3e0c11c8d72213133dc5ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 9,
+      "pointer_offset": 193911,
+      "offset": 194217,
+      "length": 23,
+      "english": "Ugi! (These boots feel nice!)",
+      "raw_hex": "2632340c1159fb93112d3a3a3f3e11fd4711fd9d0c5aff",
+      "japanese_offset": 194193,
+      "japanese": "うぎっ<J:2D5>ブーツが足のツボをシゲキ！<J:2D6>",
+      "jp_raw_hex": "144a48fad5aa0e7349f9782a73ac3e6d9c680cfad6ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 10,
+      "pointer_offset": 193913,
+      "offset": 194240,
+      "length": 25,
+      "english": "Your boots' smell confused you!",
+      "raw_hex": "fd88112d3a3a3f3e46113e3830373711fa7a2f11443a400cff",
+      "japanese_offset": 194215,
+      "japanese": "ブーツのにおいがツンときて混乱した。",
+      "jp_raw_hex": "aa0e732a27161349738f251824f9d2f9d31d21c5ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 11,
+      "pointer_offset": 193915,
+      "offset": 194265,
+      "length": 13,
+      "english": "Ewww! This stinks!",
+      "raw_hex": "164242420c11fd0c11fa940cff",
+      "japanese_offset": 194236,
+      "japanese": "うげぇー　くさいぜ！",
+      "jp_raw_hex": "144c430e11191c13510cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 12,
+      "pointer_offset": 193917,
+      "offset": 194278,
+      "length": 14,
+      "english": "This stinks, this stinks!",
+      "raw_hex": "fd0c11fa944811fd0111fa940cff",
+      "japanese_offset": 194247,
+      "japanese": "くしゃい　くしゃい",
+      "jp_raw_hex": "191d451311191d4513ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 13,
+      "pointer_offset": 193919,
+      "offset": 194292,
+      "length": 10,
+      "english": "This... stinks...",
+      "raw_hex": "fd0cf96111fa94f961ff",
+      "japanese_offset": 194257,
+      "japanese": "く…さ…い",
+      "jp_raw_hex": "19ca1cca13ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 14,
+      "pointer_offset": 193921,
+      "offset": 194302,
+      "length": 15,
+      "english": "Ugee! (This stinks.)",
+      "raw_hex": "263230300c1159fd0c11fa94475aff",
+      "japanese_offset": 194263,
+      "japanese": "うぎー<J:2D5>くさいッ<J:2D6>。",
+      "jp_raw_hex": "144a0efad5191c1398fad6c5ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 15,
+      "pointer_offset": 193923,
+      "offset": 194317,
+      "length": 10,
+      "english": "Level up!",
+      "raw_hex": "1d3041303711403b0cff",
+      "japanese_offset": 194276,
+      "japanese": "レベルアップしたぜっ！",
+      "jp_raw_hex": "8bab8a6298af1d2151480cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 16,
+      "pointer_offset": 193925,
+      "offset": 194327,
+      "length": 15,
+      "english": "Yay! Level up!",
+      "raw_hex": "2a2c440c111d3041303711403b0cff",
+      "japanese_offset": 194288,
+      "japanese": "やほー！　レベルアップだよー",
+      "jp_raw_hex": "352f0e0c118bab8a6298af53370eff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 17,
+      "pointer_offset": 193927,
+      "offset": 194342,
+      "length": 16,
+      "english": "Gained a level!",
+      "raw_hex": "182c3439302f112c1137304130370cff",
+      "japanese_offset": 194303,
+      "japanese": "レベルアップしましたー。",
+      "jp_raw_hex": "8bab8a6298af1d301d210ec5ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 18,
+      "pointer_offset": 193929,
+      "offset": 194358,
+      "length": 23,
+      "english": "Ukiki uki! (Level up) ",
+      "raw_hex": "2636343634114036340c11591d3041303711403b5a11ff",
+      "japanese_offset": 194316,
+      "japanese": "うききーうきー！<J:2D5>レベルアップ<J:2D6>",
+      "jp_raw_hex": "1418180e14180e0cfad58bab8a6298affad6ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 19,
+      "pointer_offset": 193931,
+      "offset": 194381,
+      "length": 16,
+      "english": "All right, we won!",
+      "raw_hex": "12373711fd284811423011423a390cff",
+      "japanese_offset": 194335,
+      "japanese": "よしっ！　勝ったぜ！",
+      "jp_raw_hex": "371d480c11f90b4821510cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 20,
+      "pointer_offset": 193933,
+      "offset": 194397,
+      "length": 13,
+      "english": "Yay! We won!",
+      "raw_hex": "2a2c440c11283011423a390cff",
+      "japanese_offset": 194347,
+      "japanese": "やほほーい　かったよー！",
+      "jp_raw_hex": "352f2f0e1311174821370e0cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 21,
+      "pointer_offset": 193935,
+      "offset": 194410,
+      "length": 16,
+      "english": "Yes, we did it!",
+      "raw_hex": "2a303e48114230112f342f11343f0cff",
+      "japanese_offset": 194360,
+      "japanese": "はいッ！　やりました！",
+      "jp_raw_hex": "2b13980c113539301d210cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 22,
+      "pointer_offset": 193937,
+      "offset": 194426,
+      "length": 16,
+      "english": "Uki uki ukikii!",
+      "raw_hex": "26363411403634114036343634340cff",
+      "japanese_offset": 194372,
+      "japanese": "うきうきうきっきぃー！",
+      "jp_raw_hex": "1418141814184818410e0cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 23,
+      "pointer_offset": 193939,
+      "offset": 194442,
+      "length": 20,
+      "english": "Gained  <F8:04022C1900> EXP!",
+      "raw_hex": "182c3439302f1111f804022c1900111629210cff",
+      "japanese_offset": 194384,
+      "japanese": "EXP<F8:04022C1900>いただきっ！",
+      "jp_raw_hex": "fb30f9c9f97ef804022c190013215318480cff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 24,
+      "pointer_offset": 193941,
+      "offset": 194462,
+      "length": 19,
+      "english": "<F8:04022C1900> HP recovered!",
+      "raw_hex": "f804022c1900111921113d302efd2c302f0cff",
+      "japanese_offset": 194403,
+      "japanese": "HP<F8:04022C1900>よみがえった！",
+      "jp_raw_hex": "f97df97ef804022c19003731491548210cff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 25,
+      "pointer_offset": 193943,
+      "offset": 194481,
+      "length": 29,
+      "english": "Cool! I've gained  <F8:04022C1900> EXP!",
+      "raw_hex": "143a3a370c111a46413011fac4302f1111f804022c1900111629210cff",
+      "japanese_offset": 194421,
+      "japanese": "EXP<F8:04022C1900>をもらったよー",
+      "jp_raw_hex": "fb30f9c9f97ef804022c19003e34384821370eff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 26,
+      "pointer_offset": 193945,
+      "offset": 194510,
+      "length": 27,
+      "english": "Great!  <F8:04022C1900> HP recovered!",
+      "raw_hex": "183d302c3f0c1111f804022c1900111921113d302efd2c302f0cff",
+      "japanese_offset": 194441,
+      "japanese": "HP<F8:04022C1900>かいふく　げんきもりもりだよー",
+      "jp_raw_hex": "f97df97ef804022c190017132d19114c3f183439343953370eff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 27,
+      "pointer_offset": 193947,
+      "offset": 194537,
+      "length": 22,
+      "english": "Received  <F8:04022C1900> EXP.",
+      "raw_hex": "23302e303441302f1111f804022c19001116292147ff",
+      "japanese_offset": 194467,
+      "japanese": "EXP<F8:04022C1900>アップです。",
+      "jp_raw_hex": "fb30f9c9f97ef804022c19006298af561ec5ff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 28,
+      "pointer_offset": 193949,
+      "offset": 194559,
+      "length": 24,
+      "english": "<F8:04022C1900> HP recovered! Yay!",
+      "raw_hex": "f804022c1900111921113d302efd2c302f0c112a2c440cff",
+      "japanese_offset": 194486,
+      "japanese": "HP<F8:04022C1900>回復、うれしい！",
+      "jp_raw_hex": "f97df97ef804022c1900f97ff980c4143b1d130cff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 29,
+      "pointer_offset": 193951,
+      "offset": 194583,
+      "length": 28,
+      "english": "Uki! (Received  <F8:04022C1900> EXP)",
+      "raw_hex": "2636340c115923302e303441302f1111f804022c1900111629215aff",
+      "japanese_offset": 194507,
+      "japanese": "うきっ<J:2D5>EXP<F8:04022C1900>アップ<J:2D6>",
+      "jp_raw_hex": "141848fad5fb30f9c9f97ef804022c19006298affad6ff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 30,
+      "pointer_offset": 193953,
+      "offset": 194611,
+      "length": 25,
+      "english": "Uki ( <F8:04022C1900> HP recovered)",
+      "raw_hex": "263634115911f804022c1900111921113d302efd2c302f5aff",
+      "japanese_offset": 194530,
+      "japanese": "うきぃ<J:2D5>HP<F8:04022C1900>回復<J:2D6>",
+      "jp_raw_hex": "141841fad5f97df97ef804022c1900f97ff980fad6ff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 31,
+      "pointer_offset": 193955,
+      "offset": 194636,
+      "length": 28,
+      "english": "All right,  <F8:04022C1900> 4P recovered!",
+      "raw_hex": "12373711fd28481111f804022c1900110521113d302efd2c302f0cff",
+      "japanese_offset": 194552,
+      "japanese": "よいしょ！　復活HP<F8:04022C1900>！",
+      "jp_raw_hex": "37131d470c11f980fad9f97df97ef804022c19000cff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 32,
+      "pointer_offset": 193957,
+      "offset": 194664,
+      "length": 29,
+      "english": "Amazing!  <F8:04022C1900> HP recovered!",
+      "raw_hex": "12382c453439320c1111f804022c1900111921113d302efd2c302f0cff",
+      "japanese_offset": 194574,
+      "japanese": "うにゅー！　もりもりっとHP<F8:04022C1900>！",
+      "jp_raw_hex": "1427460e0c11343934394825f97df97ef804022c19000cff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 33,
+      "pointer_offset": 193959,
+      "offset": 194693,
+      "length": 28,
+      "english": "As I thought!  <F8:04022C1900> HP restored!",
+      "raw_hex": "123e111a11fd870c1111f804022c190011192111fb1f3a3d302f0cff",
+      "japanese_offset": 194598,
+      "japanese": "気を<J:0E9>ってました！　HP<F8:04022C1900>回復です！",
+      "jp_raw_hex": "c83ee94824301d210c11f97df97ef804022c1900f97ff980561e0cff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 34,
+      "pointer_offset": 193961,
+      "offset": 194721,
+      "length": 29,
+      "english": "Uki uki!( <F8:04022C1900> HP restored!)",
+      "raw_hex": "263634114036340c5911f804022c190011192111fb1f3a3d302f0c5aff",
+      "japanese_offset": 194626,
+      "japanese": "うきぃきぃー<J:2D5>回復HP<F8:04022C1900>！<J:2D6>",
+      "jp_raw_hex": "14184118410efad5f97ff980f97df97ef804022c19000cfad6ff",
+      "controls": [
+        "<F8:04022C1900>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 35,
+      "pointer_offset": 193963,
+      "offset": 194750,
+      "length": 13,
+      "english": "Received <F8:18> ",
+      "raw_hex": "23302e303441302f11f81811ff",
+      "japanese_offset": 194652,
+      "japanese": "<F8:18>、いただきっ！",
+      "jp_raw_hex": "f818c413215318480cff",
+      "controls": [
+        "<F8:18>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 36,
+      "pointer_offset": 193965,
+      "offset": 194763,
+      "length": 17,
+      "english": "Yes! I've found <F8:18> ",
+      "raw_hex": "2a303e0c111a46413011fb2f11f81811ff",
+      "japanese_offset": 194662,
+      "japanese": "<F8:18>をひろったよー",
+      "jp_raw_hex": "f8183e2c3c4821370eff",
+      "controls": [
+        "<F8:18>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 37,
+      "pointer_offset": 193967,
+      "offset": 194780,
+      "length": 13,
+      "english": "Obtained <F8:18> ",
+      "raw_hex": "202d3f2c3439302f11f81811ff",
+      "japanese_offset": 194672,
+      "japanese": "<F8:18>を手に<J:0E5>れました。",
+      "jp_raw_hex": "f8183ed227e53b301d21c5ff",
+      "controls": [
+        "<F8:18>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 38,
+      "pointer_offset": 193969,
+      "offset": 194793,
+      "length": 21,
+      "english": "Ukiki! (Obtained <F8:18>)",
+      "raw_hex": "26363436340c1159202d3f2c3439302f11f8185aff",
+      "japanese_offset": 194684,
+      "japanese": "うききっ！<J:2D5><F8:18>を<J:0E5>手<J:2D6>",
+      "jp_raw_hex": "141818480cfad5f8183ee5d2fad6ff",
+      "controls": [
+        "<F8:18>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 39,
+      "pointer_offset": 193971,
+      "offset": 194814,
+      "length": 7,
+      "english": "Found <F8:18> ",
+      "raw_hex": "f96811f81811ff",
+      "japanese_offset": 194699,
+      "japanese": "<F8:18>をみつけた。",
+      "jp_raw_hex": "f8183e31231a21c5ff",
+      "controls": [
+        "<F8:18>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 40,
+      "pointer_offset": 193973,
+      "offset": 194821,
+      "length": 24,
+      "english": "I can't pick this up anymore.",
+      "raw_hex": "1a112e2c39463f11f91d11fd0111403b112c3944fd1b47ff",
+      "japanese_offset": 194708,
+      "japanese": "っと思ったが、ものがいっぱいだ。",
+      "jp_raw_hex": "4825e0482149c4342a4913485d1353c5ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 41,
+      "pointer_offset": 193975,
+      "offset": 194845,
+      "length": 22,
+      "english": "I can't store any more items!",
+      "raw_hex": "1a112e2c39463f11fa74112c394411fd1b11fbc60cff",
+      "japanese_offset": 194725,
+      "japanese": "ってのはウソー　もうもてないよー",
+      "jp_raw_hex": "48242a2b64700e11341434242613370eff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 42,
+      "pointer_offset": 193977,
+      "offset": 194867,
+      "length": 23,
+      "english": "Actually, I've got enough.",
+      "raw_hex": "122e3f402c37374448111a46413011323a3f11fbf047ff",
+      "japanese_offset": 194742,
+      "japanese": "と思ったら　もちものがいっぱいです。",
+      "jp_raw_hex": "25e0482138113422342a4913485d13561ec5ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 43,
+      "pointer_offset": 193979,
+      "offset": 194890,
+      "length": 19,
+      "english": "Uki! (I couldn't store this.)",
+      "raw_hex": "2636340c11591a11fb9011fa7411fd01475aff",
+      "japanese_offset": 194761,
+      "japanese": "うきっ！<J:2D5>もちものいっぱいで取れず<J:2D6>",
+      "jp_raw_hex": "1418480cfad53422342a13485d1356f91e3b50fad6ff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 44,
+      "pointer_offset": 193981,
+      "offset": 194909,
+      "length": 7,
+      "english": "<F8:0E> has learned Small Fire",
+      "raw_hex": "f80ef99af9d5ff",
+      "japanese_offset": 194783,
+      "japanese": "<F8:0E>はプチファイヤーを<J:132>につけた。",
+      "jp_raw_hex": "f80e2baf727d9063850e3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 45,
+      "pointer_offset": 193983,
+      "offset": 194921,
+      "length": 7,
+      "english": "<F8:0E> has learned Fire",
+      "raw_hex": "f80ef99af9d6ff",
+      "japanese_offset": 194802,
+      "japanese": "<F8:0E>はベリファイヤーを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab897d9063850e3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 46,
+      "pointer_offset": 193985,
+      "offset": 194933,
+      "length": 7,
+      "english": "<F8:0E> has learned Great Fire",
+      "raw_hex": "f80ef99af9d7ff",
+      "japanese_offset": 194821,
+      "japanese": "<F8:0E>はグランファイヤーを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f7d9063850e3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 47,
+      "pointer_offset": 193987,
+      "offset": 194945,
+      "length": 8,
+      "english": "<F8:0E> has learned Heal.",
+      "raw_hex": "f80ef99af96d47ff",
+      "japanese_offset": 194841,
+      "japanese": "<F8:0E>はベリヒーリングを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab897c0e898f9b3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 48,
+      "pointer_offset": 193989,
+      "offset": 194953,
+      "length": 8,
+      "english": "<F8:0E> has learned Great Heal.",
+      "raw_hex": "f80ef99af96f47ff",
+      "japanese_offset": 194860,
+      "japanese": "<F8:0E>はグランヒーリングを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f7c0e898f9b3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 49,
+      "pointer_offset": 193991,
+      "offset": 194961,
+      "length": 8,
+      "english": "<F8:0E> has learned Small Cure.",
+      "raw_hex": "f80ef99af97147ff",
+      "japanese_offset": 194880,
+      "japanese": "<F8:0E>はプチキュアを<J:132>につけた。",
+      "jp_raw_hex": "f80e2baf726896623ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 50,
+      "pointer_offset": 193993,
+      "offset": 194969,
+      "length": 8,
+      "english": "<F8:0E> has learned Cure.",
+      "raw_hex": "f80ef99af97347ff",
+      "japanese_offset": 194897,
+      "japanese": "<F8:0E>はベリキュアを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab896896623ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 51,
+      "pointer_offset": 193995,
+      "offset": 194977,
+      "length": 8,
+      "english": "<F8:0E> has learned Great Cure.",
+      "raw_hex": "f80ef99af97547ff",
+      "japanese_offset": 194914,
+      "japanese": "<F8:0E>はグランキュアを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f6896623ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 52,
+      "pointer_offset": 193997,
+      "offset": 194985,
+      "length": 8,
+      "english": "<F8:0E> has learned Boost.",
+      "raw_hex": "f80ef99af97947ff",
+      "japanese_offset": 194932,
+      "japanese": "<F8:0E>はベリアクトを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab896269753ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 53,
+      "pointer_offset": 193999,
+      "offset": 194993,
+      "length": 8,
+      "english": "<F8:0E> has learned Great Boost.",
+      "raw_hex": "f80ef99af97b47ff",
+      "japanese_offset": 194949,
+      "japanese": "<F8:0E>はグランアクトを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f6269753ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 54,
+      "pointer_offset": 194001,
+      "offset": 195001,
+      "length": 8,
+      "english": "<F8:0E> has learned Drain.",
+      "raw_hex": "f80ef99af97f47ff",
+      "japanese_offset": 194967,
+      "japanese": "<F8:0E>はベリアブサムを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab8962aa6c823ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 55,
+      "pointer_offset": 194003,
+      "offset": 195009,
+      "length": 8,
+      "english": "<F8:0E> has learned Great Drain.",
+      "raw_hex": "f80ef99af98147ff",
+      "japanese_offset": 194985,
+      "japanese": "<F8:0E>はグランアブサムを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f62aa6c823ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 56,
+      "pointer_offset": 194005,
+      "offset": 195017,
+      "length": 8,
+      "english": "<F8:0E> has learned Small Ice.",
+      "raw_hex": "f80ef99af98347ff",
+      "japanese_offset": 195004,
+      "japanese": "<F8:0E>はプチクールを<J:132>につけた。",
+      "jp_raw_hex": "f80e2baf72690e8a3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 57,
+      "pointer_offset": 194007,
+      "offset": 195025,
+      "length": 8,
+      "english": "<F8:0E> has learned Ice.",
+      "raw_hex": "f80ef99af98547ff",
+      "japanese_offset": 195021,
+      "japanese": "<F8:0E>はベリクールを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab89690e8a3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 58,
+      "pointer_offset": 194009,
+      "offset": 195033,
+      "length": 8,
+      "english": "<F8:0E> has learned Great Ice.",
+      "raw_hex": "f80ef99af98747ff",
+      "japanese_offset": 195038,
+      "japanese": "<F8:0E>はグランクールを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f690e8a3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 59,
+      "pointer_offset": 194011,
+      "offset": 195041,
+      "length": 8,
+      "english": "<F8:0E> has learned Small Bolt.",
+      "raw_hex": "f80ef99af98947ff",
+      "japanese_offset": 195056,
+      "japanese": "<F8:0E>はプチサンダーを<J:132>につけた。",
+      "jp_raw_hex": "f80e2baf726c8fa30e3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 60,
+      "pointer_offset": 194013,
+      "offset": 195049,
+      "length": 8,
+      "english": "<F8:0E> has learned Bolt.",
+      "raw_hex": "f80ef99af98b47ff",
+      "japanese_offset": 195074,
+      "japanese": "<F8:0E>はベリサンダーを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab896c8fa30e3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 61,
+      "pointer_offset": 194015,
+      "offset": 195057,
+      "length": 8,
+      "english": "<F8:0E> has learned Great Bolt.",
+      "raw_hex": "f80ef99af98d47ff",
+      "japanese_offset": 195092,
+      "japanese": "<F8:0E>はグランサンダーを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f6c8fa30e3ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 62,
+      "pointer_offset": 194017,
+      "offset": 195065,
+      "length": 8,
+      "english": "<F8:0E> has learned Small Meteo.",
+      "raw_hex": "f80ef99af98f47ff",
+      "japanese_offset": 195111,
+      "japanese": "<F8:0E>はプチメテオを<J:132>につけた。",
+      "jp_raw_hex": "f80e2baf728374663ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 63,
+      "pointer_offset": 194019,
+      "offset": 195073,
+      "length": 8,
+      "english": "<F8:0E> has learned Meteo.",
+      "raw_hex": "f80ef99af99147ff",
+      "japanese_offset": 195128,
+      "japanese": "<F8:0E>はベリメテオを<J:132>につけた。",
+      "jp_raw_hex": "f80e2bab898374663ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 64,
+      "pointer_offset": 194021,
+      "offset": 195081,
+      "length": 8,
+      "english": "<F8:0E> has learned Great Meteo.",
+      "raw_hex": "f80ef99af99347ff",
+      "japanese_offset": 195145,
+      "japanese": "<F8:0E>はグランメテオを<J:132>につけた。",
+      "jp_raw_hex": "f80e2b9b888f8374663ef93227231a21c5ff",
+      "controls": [
+        "<F8:0E>"
+      ],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    },
+    {
+      "index": 65,
+      "pointer_offset": 194023,
+      "offset": 195089,
+      "length": 29,
+      "english": "The Protect Ring is shining.",
+      "raw_hex": "25333011213d3a3f302e3f112334393211343e113e33343934393247ff",
+      "japanese_offset": 195163,
+      "japanese": "プロテクトリングが光った！",
+      "jp_raw_hex": "af8c746975898f9b49faaf48210cff",
+      "controls": [],
+      "build_support": "research_only",
+      "note": "Pointer table structure verified; consumer and actual display constraints still unresolved."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "offset": 3113614,
+    "reason": "Candidate lies inside a native compressed graphics stream, not an event script.",
+    "resource_start": 3112992,
+    "compressed_bytes": 1734,
+    "decoded_bytes": 4096,
+    "native_source": "DF8020",
+    "decoded_sha256": "b2745787560401b0bf85f64abf4cd620f94d2becead929645c2cb618b8f5ff28",
+    "native_run": "alpha19_native_codec",
+    "french_was_empty": true
+  },
+  {
+    "offset": 3114380,
+    "reason": "Candidate lies inside a native compressed graphics stream, not an event script.",
+    "resource_start": 3112992,
+    "compressed_bytes": 1734,
+    "decoded_bytes": 4096,
+    "native_source": "DF8020",
+    "decoded_sha256": "b2745787560401b0bf85f64abf4cd620f94d2becead929645c2cb618b8f5ff28",
+    "native_run": "alpha19_native_codec",
+    "french_was_empty": true
+  },
+  {
+    "offset": 3116190,
+    "reason": "Candidate lies inside a native compressed graphics stream, not an event script.",
+    "resource_start": 3115454,
+    "compressed_bytes": 1979,
+    "decoded_bytes": 4096,
+    "native_source": "DF89BE",
+    "decoded_sha256": "dad2a48a9aea9c9a820ffca0fe4f11ddfe1227a6d0c8a27beb8a3bcf1d6b13c4",
+    "native_run": "alpha19_native_codec",
+    "french_was_empty": true
+  }
+]

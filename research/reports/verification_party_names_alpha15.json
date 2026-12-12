@@ -1,0 +1,44 @@
+{
+  "base_rom_sha256": "f8551eba5a506ba124bb7e56ce5f7b5b1872b5fe3fad28a67a143c9bac17ae17",
+  "tests": [
+    {
+      "kind": "default",
+      "manifest": {
+        "rom_sha256": "034c9f123b5eb9ac13fe88c1a26a1ccf6b4ced019c82c3f04de6c282da8f1946",
+        "script_sha256": "1e1e8dee2b04e53c52d48ffe409219b7fb7c273a6b3af774440e3c4f5944b52f",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "first_dialog",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frame3100_sha256": "d89ee951fa7b914700271284a245e5f6882d19a28ebf49f099b48bf29c87734e",
+      "observation": "Retrouvons Rain et Ponga ! fits one line."
+    },
+    {
+      "kind": "renamed",
+      "manifest": {
+        "rom_sha256": "034c9f123b5eb9ac13fe88c1a26a1ccf6b4ced019c82c3f04de6c282da8f1946",
+        "script_sha256": "58de8b859029d1345610c126587fd965cd0a56e398b5464847688ba41b12d58c",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "party_names",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frame3100_sha256": "fcd36af0c094065c588df3371c754c534338956f330cb500bc7f467399e2777d",
+      "observation": "Retrouvons ALICE et BORIS ! fits one line."
+    }
+  ],
+  "fixture": {
+    "frame": 2900,
+    "names": {
+      "7E:1B71": "ALICE",
+      "7E:1B7A": "BORIS"
+    },
+    "purpose": "WRAM-only five-glyph name fixture"
+  },
+  "limitations": "Diagnostic initial-scene redirection to190EA2 only; original scene and character-name entry not validated."
+}

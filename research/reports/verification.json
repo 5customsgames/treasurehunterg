@@ -1,0 +1,17 @@
+{
+  "roundtrip_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "entries": 3757,
+  "counts": {
+    "dictionary": 982,
+    "fragment": 2775
+  },
+  "checks": [
+    "all entries codec roundtrip",
+    "whole ROM roundtrip",
+    "bounded edit",
+    "overflow rejected",
+    "accents rejected",
+    "metadata tampering rejected",
+    "duplicate IDs rejected"
+  ]
+}

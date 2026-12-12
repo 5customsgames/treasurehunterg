@@ -1,0 +1,9 @@
+from pathlib import Path
+p=Path('outputs/treasure_hunter_fr/thg_project.py');s=p.read_text(encoding='utf-8');needle="source_spans=[(e['offset'],e['offset']+e['length']) for e in asset_source]+[(thg_places.FONT_RESOURCE,thg_places.FONT_RESOURCE+634)]";assert needle in s;s=s.replace(needle,needle+"+[(thg_interface.CONFIG_SOURCE,0x1D475)]");p.write_text(s,encoding='utf-8')
+p=Path('outputs/treasure_hunter_fr/thg_interface.py');s=p.read_text(encoding='utf-8').replace('Main-menu bitmap labels and their shared inventory-header references.','Menu bitmap labels, settings stream and shared controller references.');needle="note=f'Commande graphique : maximum{len(columns)*8} pixels, lettres françaises et espaces. Affichage en capitales. Les deux en-têtes connus des objets sont retouchés ensemble ; les autres libellés système restent indépendants.'";replacement="note=f'Commande graphique : maximum {len(columns)*8} pixels, lettres françaises et espaces. Affichage en capitales. '+('Les 24 premiers pixels sont aussi affichés au singulier dans la personnalisation ; TOUCHES y donne TOUCHE.' if identifier=='U009.message' else 'Libellé partagé entre les deux lignes du curseur.' if identifier in ('U004.message','U007.message','U008.message') else 'Les deux en-têtes connus des objets sont retouchés ensemble.' if identifier=='U000.message' else 'Les autres libellés système se retouchent séparément.')";assert needle in s;s=s.replace(needle,replacement);p.write_text(s,encoding='utf-8')
+import json,sys
+sys.path.insert(0,str(Path('outputs/treasure_hunter_fr').resolve()));import thg_interface as u
+p=Path('outputs/treasure_hunter_fr/projet_fr.json');d=json.loads(p.read_text(encoding='utf-8'));meta={x['id']:x for x in u.entries(Path('work/roms/en.sfc').read_bytes())}
+for row in d['assets']:
+ if row['id'] in meta:row['note']=meta[row['id']]['note']
+p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

@@ -1,0 +1,6 @@
+# Garder les octets exacts : les manifests et IPS doivent être reproductibles.
+* -text
+*.py diff=python
+*.png binary
+*.zip binary
+*.ips binary

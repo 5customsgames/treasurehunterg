@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('work/check_project.py');s=p.read_text(encoding='utf-8').replace("if row.get('family')=='menu_graphics':continue", "if row.get('family') in ('menu_graphics','place_labels'):continue").replace("sum(e.get('family')!='menu_graphics' for e in project['assets'])", "sum(e.get('family') not in ('menu_graphics','place_labels') for e in project['assets'])");p.write_text(s,encoding='utf-8')
+p=Path('work/check_editor.py');s=p.read_text(encoding='utf-8').replace("('combat_messages',66)]", "('combat_messages',66),('places',28)]")
+s=s.replace("check(not app.tree.get_children() and app.current is None and app.fr.cget('state')=='disabled','Pending category clears the previous editable record')", """check(len(app.tree.get_children())==28,'Save locations have their own category, separate from menu messages')
+app.tree.selection_set('P000.name');app.select();app.check()
+check(app.fr.get('1.0','end-1c')==\"Grotte\\nd'Iraato\" and 'Deux lignes de 64 px' in app.validation.get() and app.canonical_name.get()=='Grotte d’Iraato','Locations expose the two-line label, its own limit and an unrestricted glossary name')
+app.set_text(app.fr,'A'*9);app.check()
+check('huit caractères' in app.validation.get(),'Location width violations are reported while editing')
+app.set_text(app.fr,\"Grotte\\nd'Iraato\");app.stash()""")
+s=s.replace("'thg_graphics.py','thg_lz.py'", "'thg_graphics.py','thg_places.py','thg_lz.py'");p.write_text(s,encoding='utf-8')

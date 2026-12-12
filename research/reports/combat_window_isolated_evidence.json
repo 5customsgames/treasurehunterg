@@ -1,0 +1,20 @@
+{
+  "manifest": {
+    "rom_sha256": "bd39a228a1486dce08c0009180ae85fd946dcd7e3b912bfc843616d77d58063f",
+    "script_sha256": "a49abbd5f5e352284b00da3fd9a43f8a329fc1e9914848c18cf554aab9ac1d3e",
+    "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+    "expected_frames": 24000,
+    "mode": "combat_window",
+    "timeout_seconds": 50,
+    "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+    "load_state_frame": 22000,
+    "simulated_frames": 2000,
+    "exit_code": 0,
+    "completed_frames": "24000"
+  },
+  "text": "Oukiii ! (PV : +65535)",
+  "entry": "C030.message via full82C7E5 A31",
+  "observed": "Single complete text including all five digits and closing parenthesis in top native combat message window.",
+  "screenshot_sha256": "9b8624a65194cd98414275fbd0fadfce34c5d1378a3b23171f21adbbb38f95a4",
+  "limitations": "Diagnostic disables original menu text reader after native call to prevent shared bitmap overwrite. Menu and palette disturbed, bottom menu area reuses same bitmap. Not natural combat, no whole-menu or gameplay validation."
+}

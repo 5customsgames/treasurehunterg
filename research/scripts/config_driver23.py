@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/run_mesen.py');s=p.read_text(encoding='utf-8');s=s.replace("('menu','skills_scan'", "('config','menu','skills_scan'",1);s=s.replace("('items','skills_scan'", "('config','items','skills_scan'",1);needle=" if sys.argv[4] in ('skills_scan','skills_traps','skills_magic1','skills_magic2','skills_magic3'):";s=s.replace(needle," if sys.argv[4]=='config':\n  item_input+='\\nif menu_sent_at then local t=frame-menu_sent_at; buttons.down=(t>=60 and t<64) or (t>=90 and t<94) end'\n"+needle);p.write_text(s,encoding='utf-8')

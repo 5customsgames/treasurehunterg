@@ -1,0 +1,137 @@
+{
+  "version": "alpha24",
+  "base_build_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+  "native_runs": [
+    {
+      "run": "alpha24_main_menu",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "4dd8c1cbaaa5f9cfa3e6a63abbe75eabe3c0a3c3393210c9e88a77004cddb4df",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "menu",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      }
+    },
+    {
+      "run": "alpha24_inventory",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "de2f658005c1d6a7d8baf39340eef8ba126e46debde7066d0741641d3b1e3aa0",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      }
+    },
+    {
+      "run": "alpha24_credit_text_final",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "df1edc1ad0f147184f4f184a7967a47ab248a4f499a62f6bfa9b04a9e4b7470f",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 2420,
+        "mode": "caption",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "2420"
+      }
+    },
+    {
+      "run": "alpha24_credit_text_up",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "383c2626b1fb6ebf2e344bf310a19f9610bd45d26d98f73ddbbb7b8b6c445e8e",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 2420,
+        "mode": "caption",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "2420"
+      }
+    },
+    {
+      "run": "alpha24_config_integrated",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "f13ac863545f3dadda288cce92c01a1a8c8a45df277ed20763d10ce2dd420035",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "config",
+        "timeout_seconds": 178,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      }
+    },
+    {
+      "run": "alpha24_custom_integrated",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "fb32a0507a86796926fcd71d238f923a87b01d982875ce495d5409fe20057ca6",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "config",
+        "timeout_seconds": 178,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      }
+    },
+    {
+      "run": "alpha24_toggle_integrated",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "5ca9920d1d32dfe1c8dce617ab9c83486a2d9b92db516bf352224020ab045860",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "config",
+        "timeout_seconds": 178,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      }
+    },
+    {
+      "run": "alpha24_custom_rebind",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "b6b3ebecc55cbfd462cc127737c67227af617f17a5783f8d34e03d601525f9bb",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "config",
+        "timeout_seconds": 178,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      }
+    }
+  ],
+  "limitations": [
+    "Targeted title, menu, settings, binding swap/exit and seeded-inventory checks only.",
+    "Earlier play/save evidence retains its original version scope. Full game remains incomplete.",
+    "Binding persistence across restart and all gameplay effects remain unverified."
+  ]
+}

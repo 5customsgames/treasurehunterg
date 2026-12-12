@@ -1,0 +1,17 @@
+import json,shutil,sys
+from pathlib import Path
+r=Path('outputs/treasure_hunter_fr')
+for name in ['thg_project.py','projet_fr.json','dialog_source_roots.json']:shutil.copyfile(r/name,Path('work')/('before_fe_'+name))
+f=r/'thg_project.py';s=f.read_text(encoding='utf-8').replace("if decoded['terminator']!=255:continue","if decoded['terminator'] not in (254,255):continue").replace('assert rom[end]==0xff','assert rom[end] in (0xfe,0xff)').replace('# CF03 also scans the original inline slot to find the next event. Fill','# The event scanner also reads the original inline slot up to FE or FF. Fill').replace('# cannot accidentally consume FF. The actual renderer jumps over this pad.','# cannot accidentally consume its terminator. The renderer jumps over this pad.');f.write_text(s,encoding='utf-8')
+f=r/'dialog_source_roots.json';d=json.loads(f.read_text(encoding='utf-8'));assert 0xf35d1 not in d['offsets'];d['offsets']=sorted(d['offsets']+[0xf35d1]);d['fe_evidence']={'0F35D1':'Casino question continuation after 0F, FE terminator. Native reader 84:E3C8 compares FE, 84:E3DB clears bit02 of18C0 before common return. Original FE is preserved; original following event remains at0F35D5.'};f.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+sys.path.insert(0,str(r.resolve()));import thg_codec as c,thg_project as p
+rom=c.load_rom('work/roms/en.sfc')[1];row=next(x for x in p.candidates(rom) if x['id']=='D0F35D1');row['note']='Suite de F35B7 ; FE termine le texte sans la même attente que FF. Choix de participation au casino ; source JP commune au premier segment.';row['french']='vous tentez votre chance ?';row['status']='draft';f=r/'projet_fr.json';project=json.loads(f.read_text(encoding='utf-8'));project['entries'].append(row);project['entries'].sort(key=lambda x:x['offset']);first=next(x for x in project['entries'] if x['id']=='D0F35B7');assert not first['french'];first.update(french=p.wrap_dialogue('Repartez les poches pleines de Giv ! Alors,',rom,c.french_font(rom)),status='draft');first['note']+=' Phrase répartie avec F35D1, suite terminée par FE ; question de participation au casino.';f.write_text(json.dumps(project,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+f=Path('work/check_project.py');s=f.read_text(encoding='utf-8').replace('assert result[original_end]==255 and inline_event_end(result,row[\'offset\'])==original_end,row[\'id\']','assert result[original_end]==base[original_end] and inline_event_end(result,row[\'offset\'])==original_end,row[\'id\']').replace("record('Every translated inline slot preserves FF and the original next-event boundary')","record('Every translated inline slot preserves FE/FF and the original next-event boundary')");needle="record('A five-byte original slot uses a two-byte relay and keeps its terminator')";s=s.replace(needle,needle+'''
+fe=copy.deepcopy(empty);fixture=next(row for row in fe['entries'] if row['id']=='D0F35D1')
+assert fixture['length']==4 and base[fixture['offset']+3]==254
+fixture['french']='Vous jouez ?';fe_rom,_=p.build_project(base,fe);endpoint=fixture['offset']+3
+assert fe_rom[endpoint]==254 and inline_event_end(fe_rom,fixture['offset'])==endpoint
+assert fe_rom[endpoint+1:endpoint+12]==base[endpoint+1:endpoint+12]
+assert expand(fe_rom,fixture['offset'])==c.encode('Vous jouez ?')
+record('A four-byte FE question uses a relay, preserves FE and leaves following choice events intact')
+''');f.write_text(s,encoding='utf-8')

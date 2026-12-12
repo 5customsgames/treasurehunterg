@@ -1,0 +1,2 @@
+from pathlib import Path
+f=Path('work/translate_dialogues17.py');s=f.read_text(encoding='utf-8').replace('Machine-tauuupe','Machine-taupe').replace('Mmm... Hein ? Que se passe-t-il, <F8:0C00> ?','Hein ? Quoi, <F8:0C00> ?').replace("il m'en fait voir de toutes les couleurs.","il me donne du fil à retordre.").replace('Je vois... Ce serait monsieur Baleine...','Alors... Monsieur Baleine...');f.write_text(s,encoding='utf-8')

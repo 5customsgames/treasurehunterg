@@ -1,0 +1,17 @@
+# Données personnelles du jeu et outils locaux
+/work/
+/assets/
+__pycache__/
+*.py[cod]
+*.sfc
+*.smc
+*.rom
+*.srm
+*.sav
+*.state
+*.bin
+*.exe
+*.dll
+*.log
+*.zip
+!/outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha*.zip

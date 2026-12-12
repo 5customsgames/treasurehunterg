@@ -1,0 +1,2 @@
+from pathlib import Path
+f=Path('work/translate_dialogues23.py');s=f.read_text(encoding='utf-8').replace("C'est quoi, ces trucs qui gigotent ?","Ça gigote ! C'est quoi ?").replace("Le tsunami de Hilhaide a modifié le cours du temps pour les êtres qu'il a engloutis.","Le tsunami de Hilhaide a changé le temps pour ses victimes.").replace('Vos sacs sont pleins ! Revenez quand vous aurez de la place ! Hiii !','Sacs pleins ! Faites de la place et revenez ! Hiii !');f.write_text(s,encoding='utf-8')

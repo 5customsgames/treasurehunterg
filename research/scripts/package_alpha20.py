@@ -1,0 +1,21 @@
+from pathlib import Path
+import hashlib,json,shutil,zipfile
+r=Path('outputs/treasure_hunter_fr');sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();rom=Path('work/treasure_hunter_fr_alpha20_candidate.sfc');rom_sha=sha(rom)
+p=json.loads((r/'projet_fr.json').read_text(encoding='utf-8'));assert len(p['entries'])==2774 and len(p['assets'])==735 and sum(bool(e['french']) for e in p['entries']+p['assets'])==3494 and not p.get('orphaned_entries')
+for filename in ['verification_construction.json','verification_graphismes.json','verification_lieux.json','verification_titre.json']:assert json.loads((r/filename).read_text(encoding='utf-8'))['built_sha256']==rom_sha
+editor=json.loads((r/'verification_editeur.json').read_text(encoding='utf-8'));assert len(editor['checks'])==34 and all(sha(r/f)==h for f,h in editor['files_sha256'].items())
+runs=[]
+for name,frames in [('alpha20_title_user_final',[2400]),('alpha20_title_user_up',[2400]),('alpha20_opening_final',[3100,3600,9000]),('alpha20_confirm_no_final_sram',[28500,28700]),('alpha20_confirm_yes_final_sram',[28500,28700])]:
+ d=Path('work/emulation')/name;m=json.loads((d/'run_manifest.json').read_text());assert m['rom_sha256']==rom_sha and m['exit_code']==0 and m['completed_frames']==str(m['expected_frames']);runs.append({'run':name,'manifest':m,'screenshots_sha256':{str(n):sha(d/f'frame{n:05d}.png') for n in frames}})
+evidence={'version':'alpha20','base_build_sha256':rom_sha,'native_runs':runs,'title':{'wording':['NOUVEAU JEU','CONTINUE'],'width':87,'capacity':96,'original_continue_bitmap_preserved':True,'both_cursor_positions_verified':True},'limitations':['Opening, title/cursor and save confirmation only; not a full playthrough.','No certification of all loading paths, naming screens or remaining graphics.','Native small-font reference and location-label coverage remain as documented in verification_lieux.json.']}
+(r/'verification_emulation.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+sram=json.loads(Path('work/confirmation_sram_evidence20.json').read_text(encoding='utf-8'));assert sram['no']['before']==sram['yes']['before'] and sram['no']['saved_region_unchanged'] and not sram['yes']['saved_region_unchanged'] and sram['yes']['other_slots_unchanged'];sram.update(built_sha256=rom_sha,save_region_start=2048,working_prefix_end=2048,limitations='SRAM comparison from the same natural save-statue anchor; not full save/load compatibility validation.');(r/'verification_confirmation.json').write_text(json.dumps(sram,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+f=r/'LIRE_MOI.txt';f.write_text(f.read_text(encoding='utf-8').replace('l’ouverture depuis une nouvelle sauvegarde','l’ouverture d’une nouvelle partie'),encoding='utf-8')
+for extension in ['ips','build.json']:shutil.copyfile(Path('work/treasure_hunter_fr_alpha20_candidate.'+extension),r/('treasure_hunter_fr_alpha20.'+extension))
+files=['LIRE_MOI.txt','CREDITS.txt','Lancer_editeur.cmd','notes_techniques.txt','etat_projet.json','inventaire_roms.json','thg_tool.py','thg_codec.py','thg_project.py','thg_editor.py','thg_graphics.py','thg_title.py','thg_places.py','thg_lz.py','projet_fr.json','jp_characters.json','dialog_source_roots.json','observed_short_roots.json','dialog_categories.json','treasure_hunter_fr_alpha20.ips','treasure_hunter_fr_alpha20.build.json','verification_construction.json','verification_editeur.json','verification_graphismes.json','verification_lieux.json','verification_titre.json','verification_confirmation.json','verification_emulation.json','apercu_intro_fr.png','apercu_sauvegarde_fr.png','apercu_chargement_fr.png','apercu_lieux_fr.png','apercu_titre_fr.png','apercu_confirmation_fr.png']
+(r/'manifest_files.json').write_text(json.dumps({f:sha(r/f) for f in files},indent=2)+'\n',encoding='utf-8');archive=r/'Atelier_Treasure_Hunter_FR_alpha20.zip';assert not archive.exists()
+with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
+ for f in files+['manifest_files.json']:z.write(r/f,f)
+with zipfile.ZipFile(archive) as z:
+ assert len(z.namelist())==35 and not any(n.lower().endswith(('.sfc','.smc','.srm')) for n in z.namelist());z.extractall('work/package_check_alpha20')
+print('Packaged',archive.stat().st_size,'bytes; ROM SHA256',rom_sha)

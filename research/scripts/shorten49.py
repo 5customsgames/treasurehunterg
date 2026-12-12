@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('work/translate_dialogues49.py');s=p.read_text(encoding='utf-8-sig')
+fix={"Moska... quoi ? Qu'est-ce que c'est ?":"Moska... Quoi donc ?","Tu viens de dire que c'était une statue de pierre.":"Une statue en pierre, non ?","Oui, mais cette pierre est bonne ! Elle croque sous la dent, et quel goût !":"Mais elle est bonne ! Croquante et pleine de goût !","<F8:0C02> ! <F8:0C03> ! Vous allez bien ?":"<F8:0C02> ! <F8:0C03> ! Ça va ?","On vante la vue sur la mer, mais l'auberge n'est qu'un trou dans le mur. Au moins, la nuit n'est pas chère !":"Vue sur mer, mais l'auberge est un trou dans le mur ! Au moins, c'est bon marché.","Vous avez chassé les rats ? Dites-le à l'aubergiste ! Il vous laissera sûrement dormir gratuitement.":"Vous avez chassé les rats ? Dites-le à l'aubergiste : il vous logera sûrement gratis !","Un fabricant de remèdes extraordinaires loge à l'auberge, paraît-il.":"Un as des remèdes logerait à l'auberge."}
+for a,b in fix.items():assert a in s;s=s.replace(a,b)
+p.write_text(s,encoding='utf-8')

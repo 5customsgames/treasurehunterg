@@ -1,0 +1,204 @@
+# Reprise du projet Treasure Hunter G FR
+
+État du 12 décembre 2026. Lire ce guide avant les anciens checkpoints.
+
+## Objectif et état réel
+
+Traduire **tout le jeu** Treasure Hunter G en français avec fidélité au japonais,
+puis fournir un outil exploitable pour retoucher les textes. Garder les catégories
+séparées : bestiaire, objets, équipements, objets clés, compétences, dialogues,
+tutoriels, messages de combat, menus et lieux.
+
+L'objectif reste actif et **n'est pas achevé**. L'alpha24 est la dernière livraison
+vérifiée. Elle contient 3 516 brouillons français, 2 774 candidats de dialogues et
+757 champs d'autres catégories. Ces nombres ne prouvent ni une extraction complète,
+ni une traduction relue, ni la validation de tous les chemins du jeu.
+
+La recherche alpha25 apporte 13 libellés d'inventaire, mais son extension globale
+de police échoue en combat. **Ne pas publier ce prototype comme version correcte.**
+
+## Demandes explicites à préserver
+
+- Conserver exactement **CONTINUE**, pas CHARGER.
+- Conserver **NOUVEAU JEU** en entier et la même police pour les deux choix.
+- Deux crédits centrés : **Traduction Française**, puis **5CUSTOMS**, dans la petite
+  police de la ligne originale THG English Release.
+- Le logo joint a été explicitement abandonné : ne pas le réintroduire.
+- Fournir un éditeur et maintenir les familles de textes séparées.
+- Sauvegarder le travail sur GitHub : https://github.com/spamkenny02/treasure .
+
+## Fichiers de référence
+
+| Fichier | Rôle |
+|---|---|
+| `outputs/treasure_hunter_fr/projet_fr.json` | Catalogue éditable actuel ; conserver les retouches |
+| `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha24.zip` | Dernier paquet distribué |
+| `outputs/treasure_hunter_fr/manifest_files.json` | SHA-256 des 43 fichiers du paquet |
+| `outputs/treasure_hunter_fr/thg_project.py` | Extraction, validation, compilation et IPS |
+| `outputs/treasure_hunter_fr/thg_editor.py` | Interface tkinter de retouche |
+| `outputs/treasure_hunter_fr/thg_codec.py` | Glyphes, commandes, ROM source et encodage |
+| `outputs/treasure_hunter_fr/thg_interface.py` | Mots graphiques des menus, réglages et touches |
+| `outputs/treasure_hunter_fr/thg_lz.py` | Décompression et recompression bornées |
+| `outputs/treasure_hunter_fr/thg_title.py`, `thg_credits.py` | Choix du titre et petite police des crédits |
+| `outputs/treasure_hunter_fr/thg_graphics.py`, `thg_places.py` | Sauvegarde/confirmation et noms de lieux |
+| `research/reports/inventory_actions_audit25.json` | Preuves du prototype d'inventaire dans le monde |
+| `research/reports/inventory_natural_battle_failure25.json` | Contre-exemple décisif en combat |
+| `research/notes/SESSION_CHECKPOINT.txt` | Journal technique très détaillé, plus récent en tête |
+| `research/SNAPSHOT.json` | Provenance, taille et hash des copies de recherche |
+
+Le dépôt conserve également les anciennes livraisons alpha20 à alpha23. Ne pas
+confondre leurs rapports avec la portée de l'alpha24. Les anciennes notes peuvent
+contenir des hypothèses explicitement réfutées ensuite.
+
+## Environnement et données locales
+
+Racine de travail d'origine :
+`C:/Users/UniKennY/Documents/ChatGPT/Translation`.
+Exécuter les scripts depuis cette racine.
+
+Sur cette machine, `work/` est une jonction vers
+`C:/Users/UniKennY/Documents/Codex/2026-12-01/on-x20/work`.
+L'ancien dossier `outputs/` à cet autre emplacement est périmé : **ne pas s'en servir
+pour restaurer ou modifier le produit actuel**.
+
+`work/` contient les ROMs personnelles, Mesen 2.1.1, savestates, diagnostics et preuves
+intermédiaires. Il est volontairement absent de Git. Les sources textuelles de
+recherche ont été copiées sous `research/`; les scripts y conservent souvent leurs
+chemins `work/...`. Sur un clone neuf, reconstruire ces préconditions avant de lancer
+les tests natifs. Ne pas prétendre avoir vérifié un test sans ses fixtures.
+
+Python 3.10+ standard suffit pour l'atelier ; tkinter pour l'éditeur. Quelques scripts
+de recherche utilisent Pillow. Aucun contrôle clavier/souris du bureau n'est nécessaire :
+les tests utilisent Mesen en mode headless. Une interruption antérieure de l'utilisateur
+a exclu l'automatisation des entrées du bureau.
+
+Base technique : ROM anglaise v1.0b2 Metalhawk / Obsolete Translations, sans en-tête.
+Le japonais est la référence éditoriale. Les ZIP originaux sur D: restent intacts.
+Ne jamais committer ROM, SRAM, savestate, émulateur ou fichiers temporaires.
+Le hash de la ROM source est vérifié par le chargeur ; voir `inventaire_roms.json`.
+ROM reconstruite alpha24 :
+`2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30`.
+
+Exemple de reconstruction, depuis la racine, avec une ROM locale autorisée :
+
+```powershell
+python outputs/treasure_hunter_fr/thg_project.py build <ROM_EN> outputs/treasure_hunter_fr/projet_fr.json work/rebuild.ips --rom-output work/rebuild.sfc
+```
+
+## Point de reprise concret : l'inventaire
+
+Le japonais distingue dix verbes contextuels que l'anglais a largement remplacés
+par USE. Le prototype les rétablit : ÉQUIPER, RETIRER, ENFILER, ENLEVER, REVÊTIR,
+BOIRE, UTILISER, MANGER, RELÂCHER, OUVRIR ; plus DONNER, LANCER et JETER.
+
+Les sources sont documentées dans `inventory_actions_audit25.json` :
+
+- Table de 25 pointeurs courts, PC `016A63..016A94`, banque CPU82.
+- Dix groupes de verbes originaux, PC `016A95..016ABC`, avec alias selon le type d'objet.
+- `016ABD..016AC0` : marqueur désactivé `---`, à conserver.
+- `016AC1..016AC4` : JETER, trois glyphes plus FF ; préserver le terminateur.
+- Références graphiques HAND/TOSS/DROP dans DF9BB2 : PC décompressés `0170`, `01E4`,
+  `01F0`, seconde moitié à `+0040` ; trois cases disponibles pour ces commandes.
+- Les captures réelles montrent ÉQUIPER pour la dague, BOIRE pour une potion,
+  ENFILER pour des chaussures. La grenouille est désactivée hors combat.
+
+### Essai alpha25 à ne pas livrer
+
+Les scripts importants sous `research/scripts/` :
+`prototype_inventory_extended25.py`, `inplace_font_probe25.py`,
+`prototype_all_inventory25.py`, `verify_inventory_prototype25.py`.
+
+L'essai étend la police de 4096 à 8192 octets, puis occupe VRAM E000..FFFF.
+La recompression de 2821 octets ne tient pas dans l'ancien emplacement de 2656.
+Le réagencement borné conserve la ressource DF8020 intacte (1734 octets) et déplace
+la police à DF86E6, avec 3384 octets disponibles jusqu'à DF941E. Le pointeur DF8002
+change ; le suivant DF8004 ne doit pas bouger.
+
+Dans le monde, le convertisseur partagé CPU82:AB94 est cloné pour convertir sur place
+7E2000..7E3FFF, puis le descripteur PC104A2 transfère8192 octets vers VRAM E000.
+Les8192 octets vidéo ont été comparés exactement au résultat attendu.
+
+**Ce succès partiel ne vaut pas validation en combat.** Le prototype avec transfert
+étendu du descripteur brut PC10497 corrompt le terrain, les sprites et le HUD pendant
+le menu d'inventaire d'un combat réel. Le contrôle alpha24 avec les mêmes entrées reste
+correct. Le conflit exact entre cache WRAM et propriété de VRAM F000 reste à isoler.
+Ne pas qualifier F000 de mémoire libre.
+
+Piste suivante : conserver une police de4096 octets et charger une variante d'inventaire
+ou seulement le mot actif dans des cases graphiques compatibles, avec restauration
+à la sortie. Un seul des dix verbes contextuels est visible à la fois : il n'est pas
+nécessaire de conserver les treize mots simultanément en VRAM. Stocker leurs bitmaps
+en ROM est possible. Étudier l'entrée/sortie d'inventaire et les transferts natifs avant
+un nouvel essai. Puis intégrer ces champs dans l'éditeur, tester les retouches isolées,
+les alias et les états équipés/déséquipés.
+
+## Combat naturel désormais disponible
+
+Sur la machine d'origine :
+
+- Avant combat : `work/emulation/alpha25_cave_center_up/route.state`, frame52340.
+- Premier tour prêt : `work/emulation/alpha25_first_battle/route.state`, frame53150.
+- Lire le `route_frame.txt` correspondant : la capture à FF77 peut se produire quelques
+  frames après la cible demandée. Utiliser `route_step25.py` pour lire la frame réelle.
+- Ces points proviennent de déplacements normaux avec la ROM alpha24 inchangée,
+  depuis la grotte et sa statue de sauvegarde, sans déclencheur de combat ajouté.
+- Les anciens essais `alpha18_combat_window` injectaient un lecteur de message :
+  ils ne constituent pas une preuve de combat naturel.
+
+Le pilote `run_mesen.py` accepte `battle_menu_hold` : X sur deux frames puis A désactivé.
+L'ancien A automatique fermait le menu de combat trop vite pour les captures espacées.
+`battle_items_hold`, `inventory_both`, `inventory_first_78` permettent le test de police
+avec des objets injectés dans les deux inventaires. C'est une fixture diagnostique,
+**pas une acquisition naturelle ni une preuve des effets en jeu**.
+
+Preuves à examiner en priorité :
+`alpha25_battle_menu_hold`, `alpha25_battle_frog_fr`, `alpha25_battle_frog_control24`.
+La capture fautive et son contrôle sont conservés dans `research/evidence/`.
+
+## Tests et précautions
+
+Alpha24 : 33 contrôles structurels,42 éditeur,43 interface,29 réglages,39 personnalisation,
+19 graphismes de sauvegarde,19 lieux,14 titre et7 crédits. Les rapports du paquet indiquent
+leur portée. La reconstruction depuis le ZIP doit reproduire IPS et ROM à l'octet près.
+
+Les scripts `check_project.py`, `check_editor.py`, `check_interface.py`, `check_config.py`,
+`check_custom.py`, `check_graphics.py`, `check_saved_locations.py`, `check_title.py` et
+`check_credits.py` sont copiés sous `research/scripts/`. Certains noms de fichiers
+candidats sont codés en dur : les adapter explicitement avec des fixtures identifiées.
+Un ancien rapport vert ou un nombre de champs ne certifie pas une nouvelle ROM.
+
+Pour Mesen : exiger un code de sortie0, la frame terminale, les hashes ROM/script/core,
+les données natives pertinentes et une inspection des captures. Les savestates se créent
+sur un callback d'exécution CPU, pas endFrame (blocage connu). `cpu.pc` est16 bits ;
+ajouter `cpu.k` pour retrouver la banque. Vérifier les signatures et les bornes avant
+chaque écriture, et normaliser le checksum de toute vraie livraison.
+
+Pièges établis à préserver :
+
+- C035..C039 doivent utiliser `far_stream`, pas le dictionnaire natif imbriqué.
+- Les commandes, icônes, variables et terminateurs FE/FF doivent conserver leur ordre.
+- Le bestiaire copie au maximum10 octets pour un nom,80 pixels ; d'autres moteurs
+  ont d'autres limites. La police des sauvegardes est indépendante et sans accents.
+- Ne pas réutiliser un FF de fin de chaîne comme espace libre. Les allocateurs proches
+  doivent réserver les sources, y compris les terminateurs et les autres familles.
+- SAVE et DASH avaient été mal lus SHOW/CASH dans certaines anciennes notes.
+- SELECT de l'écran des touches signifie valider, pas le bouton physique Select.
+- Les scripts d'empaquetage et de checkpoint ne sont souvent pas idempotents.
+
+## Travail restant et critère de fin
+
+Après l'inventaire : autres libellés graphiques (ALLIES, STATS, END TURN, transition de
+combat et ses textes anglais), autres chemins d'affichage, preuve d'extraction exhaustive,
+relecture française/japonaise en contexte, cohérence du glossaire, menus, combats, zones,
+sauvegardes et parcours complet. Le chemin réel de chargement via CONTINUE reste à certifier.
+
+Ne marquer l'objectif terminé qu'après une vérification de ces exigences à l'échelle
+réelle du jeu, avec un outil retouchable et un paquet reproductible. Écrire les limites
+observées ; ne pas convertir des prototypes ou des brouillons en certification implicite.
+
+## Git et reprise
+
+Le dépôt demandé est `https://github.com/spamkenny02/treasure`, branche `main`.
+Consulter `git status`, `git log -5 --oneline` et ce guide, puis inspecter les fichiers
+actuels avant de reprendre. Committer les changements vérifiés et les recherches
+explicitement marquées comme telles ; ne jamais pousser une ROM ou forcer l'historique.

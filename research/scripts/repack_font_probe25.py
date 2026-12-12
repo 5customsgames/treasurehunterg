@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/prototype_inventory_extended25.py');s=p.read_text(encoding='utf-8');s=s.replace("if len(packed)>u.FONT_CAPACITY:raise SystemExit('Overflow; no ROM written')\nb[u.FONT:u.FONT+len(packed)]=packed", "source0,n0=decompress(r,0x2f8020);new_font=0x2f8020+n0;capacity=0x2f941e-new_font;assert len(packed)<=capacity\nprint('Bounded repacking',hex(new_font),'capacity',capacity)\nb[new_font:new_font+len(packed)]=packed;struct.pack_into('<H',b,0x2f8002,0x8000+(new_font&32767))");p.write_text(s,encoding='utf-8')

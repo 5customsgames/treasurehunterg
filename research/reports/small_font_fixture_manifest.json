@@ -1,0 +1,20 @@
+[
+  {
+    "name": "small_accents_lower",
+    "text": "éèêëàâäî\nïôöùûüçœ",
+    "rom_sha256": "6e4a18f348b0a2851272329b4c550217490bd4206cdeaab58244d04095fa1658",
+    "fixture": "Only save location slot0 replaced with a font test; not an original location or a distributed ROM."
+  },
+  {
+    "name": "small_accents_upper",
+    "text": "ÉÈÊËÀÂÄÎ\nÏÔÖÙÛÜÇŒ",
+    "rom_sha256": "6ec5a50e0edaee7c74eb3b5ea04b5e7925bd8155134f6b13edc0e271a96ffce2",
+    "fixture": "Only save location slot0 replaced with a font test; not an original location or a distributed ROM."
+  },
+  {
+    "name": "small_punctuation",
+    "text": "Pied O.\nGorgo-,",
+    "rom_sha256": "ff342255e697203c332a3c2c6082344047041ffe3f374af918d803da8158ed9a",
+    "fixture": "Only save location slot0 replaced with a font test; not an original location or a distributed ROM."
+  }
+]

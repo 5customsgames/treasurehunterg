@@ -1,0 +1,2 @@
+from pathlib import Path
+f=Path('work/translate_dialogues27.py');s=f.read_text(encoding='utf-8').replace("Plus nous avançons vers le centre, plus la force d'attraction augmente !","Vers le centre, l'attraction augmente !").replace("Papa avait sans doute rapporté cet objet d'ici.","Papa l'a sans doute pris ici.").replace("Je vais à Stonehenge... Hein ? <F8:1689> !? Pourquoi avez-vous ça ?","Je vais à Stonehenge... <F8:1689> !? D'où vient-elle ?");f.write_text(s,encoding='utf-8')

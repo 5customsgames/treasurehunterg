@@ -1,0 +1,42 @@
+{
+  "tests": [
+    {
+      "helper": "B6:F5C5",
+      "manifest": {
+        "rom_sha256": "6a6076c821c7485fbf39f21521420c497f3720e20018da73c70834ab8fd81510",
+        "script_sha256": "ffbc59aafc56a0328ed8217d63804e32e1eb6a85239b12240872a3984c16f98b",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "choice_cursor",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frames_sha256": {
+        "3100": "c122e7bd436d11a1d837da88cf393c90af67f5d5191fa11b0687d182121d8a29",
+        "3300": "262d92722acf1e00fc9b82cbb9291632da22a79acdb94b729ae38e268ffb4687"
+      },
+      "visual_observation": "Oui/Non both fit native popup; cursor moves from Oui to Non after diagnostic down input."
+    },
+    {
+      "helper": "B6:F5F7",
+      "manifest": {
+        "rom_sha256": "c59a1803cc41711f0e388aac28a04b5bb61d4dbdec9f24f5316ea2d1646c75a9",
+        "script_sha256": "e05088c5590a22c924e09ec481cc7b5828df9674caee1da0d614296058b37d01",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "choice_cursor",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frames_sha256": {
+        "3100": "37413735ee0b17ee017075949d965aa1aaa2fb493a6c24c866fe04e942f4d9c8",
+        "3300": "16b305c6151c0b25fcb2fd1bf6a724eb473be0beb82f3cf3851c7f9f0bb2e7ec"
+      },
+      "visual_observation": "Oui/Non both fit native popup; cursor moves from Oui to Non after diagnostic down input."
+    }
+  ],
+  "base_rom_sha256": "bf927a287eb8415907faf30f3a85ac8caf967a1e9c434ab17024ea942d9bfbcb",
+  "limitations": "Initial-scene diagnostic question and calls to original choice helpers; no response confirmed, no natural scenario branches or full gameplay validation."
+}

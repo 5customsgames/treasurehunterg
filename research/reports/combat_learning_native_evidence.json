@@ -1,0 +1,44 @@
+{
+  "entry": "C050.message;selector51hex33",
+  "observed": [
+    "Red apprend Purification +.",
+    "WWWWW apprend Purification +."
+  ],
+  "runs": [
+    {
+      "manifest": {
+        "rom_sha256": "11773ba961bfd06fac9fb9872b4cfeb2346325e696bdf24a29d25095087c5dd7",
+        "script_sha256": "defe1c01d6ffa8f07376ed50b834271ac0633fdf008e361c033913142d8b12c1",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 24000,
+        "mode": "combat_window",
+        "timeout_seconds": 50,
+        "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+        "load_state_frame": 22000,
+        "simulated_frames": 2000,
+        "exit_code": 0,
+        "completed_frames": "24000"
+      },
+      "run": "alpha18_combat_learning",
+      "screenshot_sha256": "ad598af15135638ac8b1bf51c3ebaeb30053c28ad5fc30ae55f82e6b4644753f"
+    },
+    {
+      "manifest": {
+        "rom_sha256": "6d34723b1499f7e087e82ac3fa3e5b92c3adce1d311990fddb2cffa325ac63dd",
+        "script_sha256": "9cbb8fbb336310b81b38cdfaf5d11ceccea55ff3ee2ed2d019b67b657bd7daf7",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 24000,
+        "mode": "combat_window",
+        "timeout_seconds": 50,
+        "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+        "load_state_frame": 22000,
+        "simulated_frames": 2000,
+        "exit_code": 0,
+        "completed_frames": "24000"
+      },
+      "run": "alpha18_combat_learning_wide",
+      "screenshot_sha256": "95f032e841d8d61654ecf9591bb3350f208a4eb95dc3630da9ce314ddb4ebffe"
+    }
+  ],
+  "scope": "Same isolated native combat window fixture. Menu text suppressed and menu/palette disturbed; no natural learning or complete battle validation."
+}

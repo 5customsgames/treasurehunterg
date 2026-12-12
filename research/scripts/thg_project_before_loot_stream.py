@@ -1,0 +1,675 @@
+"""Contextual dialog catalog and reproducible French IPS builder (prototype)."""
+import argparse
+import copy
+import hashlib
+import json
+from pathlib import Path
+import re
+import struct
+from collections import defaultdict,Counter
+from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
+                       encode, special_tokens, french_font, FONT, FR_CODES,
+                       pc_to_cpu, cpu_to_pc, glyph_width)
+
+
+def trace_addresses(paths):
+    result=set()
+    for path in paths:
+        for line in Path(path).read_text().splitlines():
+            fields=line.split('\t')
+            try:result.add(cpu_to_pc(int(fields[1],16)))
+            except (ValueError,IndexError):pass
+    return result
+
+
+def candidates(rom):
+    decoder=Decoder(rom);rows=[]
+    supplement=Path(__file__).with_name('observed_short_roots.json')
+    short_observed=set(json.loads(supplement.read_text(encoding='utf-8'))['offsets']) if supplement.exists() else set()
+    roots_file=Path(__file__).with_name('dialog_source_roots.json')
+    short_curated=set(json.loads(roots_file.read_text(encoding='utf-8')).get('reviewed_short_offsets',[])) if roots_file.exists() else set()
+    for event in range(0x300000):
+        if rom[event]!=15:continue
+        start=event+1
+        try:decoded=decoder.decode(start)
+        except (ValueError,KeyError,IndexError):continue
+        plain=re.sub(r'<[^>]+>','',decoded['text'])
+        # This is deliberately labelled a candidate search, not an event disassembler.
+        if (sum(ch.isalpha() for ch in plain)<6 and start not in short_observed|short_curated) or decoded['opaque']:continue
+        if decoded['terminator'] not in (254,255):continue
+        if len(plain)>1500:continue
+        rows.append(dict(id=f'D{start:06X}',offset=start,
+                         length=decoded['length'],raw_hex=rom[start:start+decoded['length']].hex(),
+                         english=decoded['text'],references=decoded['refs'],
+                         controls=decoded['controls'],confidence='candidate',
+                         japanese='',jp_alignment='none',jp_raw_hex='',
+                         french='',status='todo',note=''))
+    # An index byte 0F inside a dictionary reference can look like an event marker.
+    # A nested candidate ending at the same FF is a suffix, not a second dialog.
+    disjoint=[]
+    for row in rows:
+        if disjoint and row['offset']<disjoint[-1]['offset']+disjoint[-1]['length']:
+            continue
+        disjoint.append(row)
+    manifest=Path(__file__).with_name('dialog_source_roots.json')
+    if manifest.exists():
+        evidence=json.loads(manifest.read_text(encoding='utf-8'))
+        if evidence['source_sha256']!=SOURCE_SHA256:raise ValueError('Manifeste des répliques incompatible.')
+        allowed=set(evidence['offsets'])
+        disjoint=[e for e in disjoint if e['offset'] in allowed]
+    classification_file=Path(__file__).with_name('dialog_categories.json')
+    classifications={}
+    if classification_file.exists():
+        metadata=json.loads(classification_file.read_text(encoding='utf-8'))
+        if metadata['source_sha256']!=SOURCE_SHA256:raise ValueError('Classement des dialogues incompatible.')
+        classifications=metadata['categories']
+    for row in disjoint:row.update(category=classifications.get(row['id'],'dialogues'),kind='dialog',family='events')
+    return disjoint
+
+
+CATEGORIES={'dialogues':'Dialogues','items':'Objets','equipment':'Équipements',
+            'key_items':'Objets clés','bestiary':'Ennemis / bestiaire',
+            'skills':'Compétences','places':'Lieux','menus':'Menus','tutorials':'Tutoriels','combat_messages':'Messages de combat'}
+
+
+def inventory_entries(rom,jp=None,kanji=None):
+    """138 records of 15 bytes; three 16-bit text pointers in fixed bank 9C.
+
+    These are real table entries, separate from event dialog candidates.
+    Their reinsertion has not yet been validated through the menu renderer.
+    """
+    decoder=Decoder(rom);entries=[]
+    for index in range(138):
+        record=0x16ad4+index*15
+        pointers=struct.unpack_from('<3H',rom,record)
+        if any(p<0xe000 or p==0xffff for p in pointers):raise ValueError('Table des objets incompatible.')
+        name_offset=0xe0000+pointers[0]-0x8000
+        first=rom[name_offset]
+        category='equipment' if 0x4d<=first<=0x58 else 'key_items' if index==0 or index>=127 else 'items'
+        decoded_name=decoder.decode(name_offset)['text']
+        decoded_name=re.sub(r'<BYTE:([45][0-9A-F])>',r'<ICON:\1>',decoded_name)
+        for field,pointer in enumerate(pointers):
+            offset=0xe0000+pointer-0x8000;decoded=decoder.decode(offset)
+            english=decoded['text']
+            if field==0:english=decoded_name
+            jp_text='';jp_raw=''
+            if jp is not None:
+                jp_ptr=struct.unpack_from('<H',jp,record+field*2)[0]
+                if 0x8000<=jp_ptr<0xffff:
+                    jp_offset=0xe0000+jp_ptr-0x8000
+                    try:
+                        jp_text,n=japanese_view(jp,jp_offset,kanji);jp_raw=jp[jp_offset:jp_offset+n].hex()
+                    except (ValueError,KeyError,IndexError):pass
+            entries.append(dict(id=f'I{index:03d}.{("name","description","battle_use")[field]}',
+                                family='inventory',category=category,
+                                kind=('name','description','battle_use')[field],record_id=index,game_id=index+1,
+                                record_offset=record,pointer_offset=record+field*2,
+                                offset=offset,length=decoded['length'],
+                                raw_hex=rom[offset:offset+decoded['length']].hex(),
+                                english=english,subject=decoded_name.strip(),
+                                japanese=jp_text,jp_raw_hex=jp_raw,jp_alignment='record_pointer',
+                                references=decoded['refs'],controls=decoded['controls'],
+                                confidence='table_structure',build_support='native_dictionary',
+                                active=not(field==2 and index>=127),
+                                french='',status='todo',note=('Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport.' if field==2 and index>=127 else 'Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé.')))
+    return entries
+
+
+def battle_entries(rom,jp=None,kanji=None):
+    decoder=Decoder(rom);entries=[]
+    for index in range(105):
+        pointer_offset=0x166000+index*2
+        ptr=struct.unpack_from('<H',rom,pointer_offset)[0]
+        offset=0x160000+ptr-0x8000
+        if not(0x1660d2<=offset<0x168000):raise ValueError('Table des noms de combat incompatible.')
+        decoded=decoder.decode(offset,64)
+        if decoded['opaque']:raise ValueError('Nom de combat non décodé.')
+        jp_text='';jp_raw=''
+        if jp is not None:
+            jp_ptr=struct.unpack_from('<H',jp,pointer_offset)[0]
+            jp_offset=0x160000+jp_ptr-0x8000
+            jp_text,n=japanese_view(jp,jp_offset,kanji)
+            jp_raw=jp[jp_offset:jp_offset+n].hex()
+        role='summoned_object' if index<10 else 'character' if index<13 else 'placeholder' if index<16 else 'enemy'
+        entries.append(dict(id=f'B{index:03d}.name',family='battle_units',category='bestiary',kind='name',
+                            battle_role=role,record_id=index,game_id=index+9,pointer_offset=pointer_offset,
+                            offset=offset,length=decoded['length'],raw_hex=rom[offset:offset+decoded['length']].hex(),
+                            english=decoded['text'],subject=decoded['text'],japanese=jp_text,jp_raw_hex=jp_raw,
+                            jp_alignment='record_pointer',references=decoded['refs'],controls=decoded['controls'],
+                            confidence='table_structure',build_support='near_pointer',active=role!='placeholder',
+                            french='',status='todo',note='Nom de combat : limite de copie de 10 octets confirmée dans les routines 0266A0 et 026E1C. Aucune description de bestiaire inventée.'))
+    return entries
+
+
+def ability_entries(rom,jp=None,kanji=None):
+    """40 name/description pairs at 82:F2EA, addressed by item-like IDs 8B..B2.
+
+    The consumer at 0266E6 subtracts 8B and multiplies by four. Repeated slots
+    remain explicit; they are not counted as distinct learned abilities.
+    """
+    decoder=Decoder(rom);entries=[];first_pointer={}
+    for index in range(40):
+        record=0x172ea+index*4;ptrs=struct.unpack_from('<HH',rom,record)
+        if any(p<0xfbf9 or p>=0xfe00 for p in ptrs):raise ValueError('Table des compétences incompatible.')
+        name=decoder.decode(0xe0000+ptrs[0]-0x8000,200)['text']
+        ability_type='weapon_technique' if index<8 else 'trap' if index<16 else 'magic'
+        duplicate=first_pointer.get(ptrs)
+        first_pointer.setdefault(ptrs,index)
+        for field,ptr in enumerate(ptrs):
+            offset=0xe0000+ptr-0x8000;decoded=decoder.decode(offset,240)
+            if decoded['opaque']:raise ValueError('Compétence non décodée.')
+            jp_text='';jp_raw=''
+            if jp is not None:
+                jp_ptr=struct.unpack_from('<H',jp,record+field*2)[0]
+                if 0x8000<=jp_ptr<0xffff:
+                    jp_offset=0xe0000+jp_ptr-0x8000
+                    jp_text,n=japanese_view(jp,jp_offset,kanji);jp_raw=jp[jp_offset:jp_offset+n].hex()
+            entries.append(dict(id=f'S{index:03d}.{("name","description")[field]}',
+                                family='abilities',category='skills',kind=('name','description')[field],
+                                ability_type=ability_type,duplicate_of_slot=duplicate,
+                                record_id=index,game_id=index+0x8b,record_offset=record,
+                                pointer_offset=record+field*2,offset=offset,length=decoded['length'],
+                                raw_hex=rom[offset:offset+decoded['length']].hex(),
+                                english=decoded['text'],subject=name,japanese=jp_text,jp_raw_hex=jp_raw,
+                                jp_alignment='record_pointer',references=decoded['refs'],controls=decoded['controls'],
+                                confidence='table_structure',build_support='native_dictionary',active=True,
+                                french='',status='todo',note=('Emplacement dupliqué : même source que le slot '+str(duplicate)+'. ' if duplicate is not None else '')+'Nom et effet uniquement ; aucun coût ou paramètre de combat modifié.'))
+    return entries
+
+
+def menu_entries(rom,jp=None,kanji=None):
+    """29 message pointers at 82:9F5D, read by 82:9F3A in CPU bank 83.
+
+    Slot zero is a one-character source kept pending analysis. Party help and
+    the item-recipient prompt were observed outside this table by the VWF reader.
+    """
+    decoder=Decoder(rom);entries=[]
+    for index in range(33):
+        pointer=0x11f5d+index*2 if index<29 else None
+        offset=0x10000+struct.unpack_from('<H',rom,pointer)[0] if pointer is not None else {29:0x1d48a,30:0xe7d8a,31:0x1b75da,32:0x1b7620}[index]
+        if pointer is not None and not 0x1d28e<=offset<=0x1d651:raise ValueError('Table des messages incompatible.')
+        decoded=decoder.decode(offset,160)
+        if decoded['opaque']:raise ValueError('Message de menu non décodé.')
+        jp_text='';jp_raw=''
+        if jp is not None and (pointer is not None or index>=31):
+            jp_offset=offset if index>=31 else 0x10000+struct.unpack_from('<H',jp,pointer)[0]
+            jp_text,n=japanese_view(jp,jp_offset,kanji);jp_raw=jp[jp_offset:jp_offset+n].hex()
+        entries.append(dict(id=f'M{index:03d}.message',family='menu_messages',category='menus',kind='message',
+                            record_id=index,game_id=index*2 if pointer is not None else None,
+                            pointer_offset=pointer,offset=offset,length=decoded['length'],
+                            raw_hex=rom[offset:offset+decoded['length']].hex(),english=decoded['text'],
+                            subject={29:'Aide de gestion du groupe',30:'Destinataire du don',31:'Choix Oui/Non (routine A)',32:'Choix Oui/Non (routine B)'}.get(index,'Message du moteur'),
+                            japanese=jp_text,jp_raw_hex=jp_raw,jp_alignment='record_pointer' if jp_text else 'none',
+                            references=decoded['refs'],controls=decoded['controls'],
+                            confidence='observed' if index>=29 else 'table_structure',
+                            build_support='choice_stream' if index>=31 else 'native_dictionary',active=index!=0,french='',status='todo',
+                            note=('Entrée zéro monocaractère conservée pour analyse.' if index==0 else 'Message natif, pas une réplique événementielle. Largeur et déclenchement à vérifier en contexte.')))
+    return entries
+
+
+def combat_message_entries(rom,jp=None,kanji=None):
+    """66 bank85 pointers at85:F565; consumer82:C86C..C899 calls VWF84:E30D.
+
+    Index is (WRAM18B4 &7F)-1. These are messages, never enemy names.
+    """
+    decoder=Decoder(rom);entries=[]
+    for index in range(66):
+        pointer=0x2f565+index*2
+        ptr=struct.unpack_from('<H',rom,pointer)[0]
+        if not 0xf5e9<=ptr<=0xfa11:raise ValueError('Table des messages de combat incompatible.')
+        offset=0x20000+ptr;decoded=decoder.decode(offset,200)
+        if decoded['opaque'] or decoded['terminator']!=255:raise ValueError('Message de combat non décodé.')
+        jp_text='';jp_raw=''
+        if jp is not None:
+            jp_ptr=struct.unpack_from('<H',jp,pointer)[0]
+            if not 0xf500<=jp_ptr<0xfc00:raise ValueError('Table japonaise des messages incompatible.')
+            jp_offset=0x20000+jp_ptr;jp_text,n=japanese_view(jp,jp_offset,kanji);jp_raw=jp[jp_offset:jp_offset+n].hex()
+        entries.append(dict(id=f'C{index:03d}.message',family='menu_messages',category='combat_messages',kind='message',
+                            record_id=index,game_id=index+1,pointer_offset=pointer,offset=offset,length=decoded['length'],
+                            raw_hex=rom[offset:offset+decoded['length']].hex(),english=decoded['text'],
+                            subject='Message de combat '+str(index+1),japanese=jp_text,jp_raw_hex=jp_raw,
+                            jp_alignment='record_pointer' if jp_text else 'none',references=decoded['refs'],controls=decoded['controls'],
+                            confidence='table_structure',build_support='native_dictionary',active=True,french='',status='todo',
+                            note='Lecteur82:C86C table85:F565, affichage84:E30D. Une ligne224px conservatrice ; contexte réel à vérifier.'))
+    return entries
+
+
+def extract_project(rom,jp=None,kanji=None,english_traces=(),japanese_traces=()):
+    observed=trace_addresses(english_traces);jp_observed=trace_addresses(japanese_traces)
+    rows=candidates(rom)
+    for row in rows:
+        p=row['offset']
+        if p in observed:row['confidence']='observed'
+        if jp is not None and jp[p-1]==15:
+            try:
+                text,n=japanese_view(jp,p,kanji)
+                row.update(japanese=text,jp_raw_hex=jp[p:p+n].hex(),
+                           jp_alignment='observed' if p in jp_observed else 'same_offset_candidate')
+            except (ValueError,IndexError,KeyError):pass
+    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)
+    return dict(format='thg-fr-dialogs-1',source_sha256=SOURCE_SHA256,
+                japanese_sha256=JP_SHA256 if jp is not None else None,
+                scope='Event-0F candidates; menus, graphics and other text paths are not complete.',
+                categories={key:dict(label=label,extraction='partial' if key in ('dialogues','items','equipment','key_items','bestiary','skills') or any(row['category']==key for row in rows+assets) else 'pending') for key,label in CATEGORIES.items()},
+                entries=rows,assets=assets)
+
+
+def refresh_project(previous,fresh):
+    if previous.get('format')!=fresh['format'] or previous.get('source_sha256')!=fresh['source_sha256']:
+        raise ValueError('Le projet à mettre à jour ne correspond pas à cette ROM source.')
+    prior={e['id']:e for e in previous['entries']+previous.get('assets',[])}
+    new_ids=set()
+    for row in fresh['entries']+fresh['assets']:
+        new_ids.add(row['id']);old=prior.get(row['id'])
+        if not old:continue
+        for field in ('french','status','note','canonical_french'):
+            if field in old:row[field]=old[field]
+        if old.get('french') and old.get('english')!=row['english']:
+            row['status']='draft';row['note']+=' Source redécodée : relecture de cette retouche nécessaire.'
+        if old.get('confidence')=='observed' and old.get('raw_hex')==row.get('raw_hex'):
+            row['confidence']='observed'
+        if old.get('jp_alignment')=='observed' and old.get('jp_raw_hex')==row.get('jp_raw_hex'):
+            row['jp_alignment']='observed'
+        if not fresh.get('japanese_sha256'):
+            for field in ('japanese','jp_raw_hex','jp_alignment'):
+                if field in old:row[field]=old[field]
+    orphans=[e for key,e in prior.items() if key not in new_ids and e.get('french')]
+    fresh['orphaned_entries']=previous.get('orphaned_entries',[])+orphans
+    if not fresh.get('japanese_sha256'):fresh['japanese_sha256']=previous.get('japanese_sha256')
+    return fresh
+
+
+def jump(pc):
+    return b'\xf8\x06'+pc_to_cpu(pc).to_bytes(3,'little')
+
+
+class Allocator:
+    def __init__(self,rom,reserved):
+        self.rom=rom;self.cursor=0x360000;self.reserved=reserved;self.regions=[]
+
+    def allocate(self,length):
+        # Keep each stream inside a LoROM bank. Aligned addresses avoid FF bytes
+        # in F8 jump parameters copied through the legacy FF-terminated buffer.
+        p=(self.cursor+15)&~15
+        while p+length<=len(self.rom):
+            if p//0x8000!=(p+length-1)//0x8000 or p%0x8000+length>0x7f00:
+                p=(p//0x8000+1)*0x8000;continue
+            hit=next(((a,b) for a,b in self.reserved if p<b and p+length>a),None)
+            if hit:p=(hit[1]+15)&~15;continue
+            if p%0x8000 and self.rom[p-1]!=0xff:
+                p+=16;continue  # Preserve the first FF after existing non-FF data.
+            if self.rom[p:p+length]==b'\xff'*length:
+                self.cursor=p+length;self.regions.append((p,length));return p
+            p+=16
+        raise ValueError('Espace libre insuffisant dans la ROM.')
+
+
+class NearAllocator:
+    def __init__(self,rom,bank_start,reserved=()):
+        self.rom=rom;self.start=bank_start;self.cursor=bank_start;self.end=bank_start+0x8000;self.regions=[]
+        self.reserved=sorted(set((a,b) for a,b in reserved if a<self.end and b>bank_start))
+
+    def allocate(self,length):
+        while self.cursor+length<=self.end:
+            p=self.rom.find(b'\xff'*length,self.cursor,self.end)
+            if p<0:break
+            self.cursor=p
+            hit=next(((a,b) for a,b in self.reserved if p<b and p+length>a),None)
+            if hit:self.cursor=hit[1];continue
+            if p>self.start and self.rom[p-1]!=0xff:
+                self.cursor+=1;continue
+            if self.rom[p:p+length]==b'\xff'*length:
+                self.cursor+=length;self.regions.append((p,length));return p
+            self.cursor+=1
+        raise ValueError('Espace libre insuffisant dans la banque de pointeurs courts.')
+
+
+class NativeTables:
+    """Use the English engine's unused E4..EC dictionary banks, no new CPU code."""
+    def __init__(self,rom,result):
+        self.rom=rom;self.result=result;self.bank=0;self.index=0;self.cursor=0x400
+        self.used_banks=set();self.cache={};self.regions=[]
+
+    def add(self,raw,deduplicate=True):
+        if len(raw)>240 or b'\xff' in raw:raise ValueError('Entrée de dictionnaire français trop longue ou contenant FF.')
+        if deduplicate and raw in self.cache:return self.cache[raw]
+        while self.bank<9:
+            base=0x3a0000-self.bank*0x8000
+            if self.index>=255 or self.cursor+len(raw)+1>0x7f00:
+                self.bank+=1;self.index=0;self.cursor=0x400;continue
+            pointer=base+self.index*2;body=base+self.cursor
+            if self.rom[pointer:pointer+2]!=b'\xff\xff' or self.rom[body:body+len(raw)+1]!=b'\xff'*(len(raw)+1):
+                raise ValueError('Banque de dictionnaire français déjà occupée.')
+            self.result[pointer:pointer+2]=(0x8000+self.cursor).to_bytes(2,'little')
+            self.result[body:body+len(raw)+1]=raw+b'\xff'
+            ref=bytes((0xe4+self.bank,self.index))
+            value=(ref,body);self.cache[raw]=value;self.used_banks.add(base)
+            self.regions.extend([(pointer,2),(body,len(raw)+1)])
+            self.index+=1;self.cursor+=len(raw)+1
+            return value
+        raise ValueError('Banques de dictionnaire français pleines.')
+
+
+def encoded_widths(raw,rom,font):
+    from thg_codec import COMMAND_LENGTH
+    widths=[0];i=0
+    while i<len(raw):
+        v=raw[i];i+=1
+        if v==0:widths.append(0);continue
+        if v==0xf8:
+            sub=raw[i]
+            # 0C/0E/14 copy player names (five glyphs); 10/12 can name a
+            # battle unit, 16/18 an item/ability (18 reads ID at WRAM 18DF then joins
+            # the same native lookup at 84:E6E0). Never count names as zero.
+            widths[-1]+={0x0c:48,0x0e:48,0x14:48,0x10:80,0x12:80,0x16:100,0x18:100}.get(sub,0)
+            if sub==0x04:
+                # Native84:E565 dispatches widths: modes0/1 read8bits,
+                # mode2 reads16bits, mode3 reads24bits, then decimal BCD.
+                mode=raw[i+1]
+                digits={0:3,1:3,2:5,3:8}.get(mode)
+                if digits is None:raise ValueError('Mode numérique natif inconnu.')
+                widths[-1]+=digits*max(glyph_width(rom,g,font) for g in range(1,11))
+            i+=1+COMMAND_LENGTH[sub];continue
+        if v==0xfc:i+=1;widths[-1]+=12;continue
+        widths[-1]+=glyph_width(rom,v,font)
+    return widths
+
+
+def validate_asset(row,rom,font):
+    if not row.get('active',True):raise ValueError(f"{row['id']} : champ inutilisé, ne pas traduire ce pointeur de remplissage.")
+    if special_tokens(row['english'])!=special_tokens(row['french']):
+        raise ValueError(f"{row['id']} : conserver icônes, commandes et variables dans le même ordre.")
+    if any(t.startswith(('<F8:06','<F8:08')) for t in special_tokens(row['english'])):
+        raise ValueError(f"{row['id']} : redirection préexistante à analyser.")
+    raw=encode(row['french'])
+    if any(v in (254,255) for v in raw):raise ValueError('Terminateur interdit dans une retouche.')
+    if row.get('build_support')=='choice_stream':
+        parts=raw.split(b'\xf8\x00')
+        if len(parts)!=2 or any(b'\x00' in part for part in parts):
+            raise ValueError(f"{row['id']} : conserver deux choix sur une ligne chacun.")
+        widths=[encoded_widths(part,rom,font)[0] for part in parts]
+        if max(widths)>48:raise ValueError(f"{row['id']} : choix trop large (maximum 48 pixels).")
+        if len(raw)>240:raise ValueError('Choix trop long pour le tampon.')
+        return raw,widths
+    widths=encoded_widths(raw,rom,font)
+    if len(widths)!=1:raise ValueError(f"{row['id']} : champ de menu sur une seule ligne.")
+    # Inventory names occupy a 96-pixel bitmap slice. A 100-pixel label was
+    # visibly clipped in the native scrolling menu; skill names have more room.
+    maximum=80 if row['family']=='battle_units' else (96 if row['family']=='inventory' else 100) if row['kind']=='name' else 224
+    if widths[0]>maximum:raise ValueError(f"{row['id']} : {widths[0]} pixels, maximum conservateur {maximum}.")
+    if row['family']=='battle_units' and len(raw)>10:
+        raise ValueError(f"{row['id']} : {len(raw)} octets, le moteur ne copie que les dix premiers.")
+    if len(raw)>240:raise ValueError(f"{row['id']} : plus de 240 octets dans le tampon de texte.")
+    return raw,widths
+
+
+def wrap_dialogue(text,rom,font):
+    """Reflow words to the native frame width; keep punctuation with its word.
+
+    The caller must still validate against the source frame's line count.
+    This never changes the frame, command sequence or words themselves.
+    """
+    if re.search(r'<(?:FC|BYTE):',text):
+        raise ValueError('Largeur inconnue pour certains marqueurs ; répartir ces lignes manuellement.')
+    words=[]
+    for word in text.split():
+        if words and re.fullmatch(r'[!?;:]+',word):words[-1]+=' '+word
+        else:words.append(word)
+    lines=[];line=''
+    for word in words:
+        attempt=(line+' '+word).strip()
+        maximum=216 if not lines else 224
+        if line and encoded_widths(encode(attempt),rom,font)[0]>maximum:
+            lines.append(line);line=word
+        else:line=attempt
+        if encoded_widths(encode(line),rom,font)[0]>(216 if not lines else 224):
+            raise ValueError('Un mot ou marqueur dépasse la largeur du cadre ; raccourcir le texte.')
+    if line:lines.append(line)
+    return '\n'.join(lines)
+
+
+def token_chunks(raw,maximum=224):
+    """Split only between glyphs/commands; reset the engine's 8-bit Y index."""
+    from thg_codec import COMMAND_LENGTH
+    tokens=[];i=0
+    while i<len(raw):
+        n=2+COMMAND_LENGTH[raw[i+1]] if raw[i]==248 else 2 if raw[i]==252 else 1
+        tokens.append(raw[i:i+n]);i+=n
+    chunks=[];current=bytearray()
+    for token in tokens:
+        if len(current)+len(token)>maximum:
+            chunks.append(bytes(current));current.clear()
+        current.extend(token)
+    chunks.append(bytes(current))
+    return chunks
+
+
+# JP uses player-name copies in these exact curated streams.
+# EN replaced them with literal names. Signature and ordered commands are fixed.
+RESTORED_PLAYER_NAMES = {
+    'D18FCEB': ('1a112c38111b4b1637314711fdd5112e2c3737113830113f33300023302f111e2c39481142333a113d3037343fee9aff', ('<F8:0C00>',)),
+    'D18FDED': ('20393744113a3930113a3111403e11382c4411fb5e113a391133343e00ee9d11ff', ('<F8:0C00>',)),
+    'D0FF708': ('1a4641301138303f11fd00111b4bf0d8ff', ('<F8:0C00>',)),
+    'D0FF8B5': ('253a111b4b163731114b111a1133303d302d4411faf900443a40113f3a112c112f4030370c111f3a3a39113f3af0e1ff', ('<F8:0C00>',)),
+    'D0FF906': ('1940330b111b4b1637310b1128333a463e11fd000b112a3a4046413000323a3ff0e3ff', ('<F8:0C00>',)),
+    'D190EA2': ('283011fd0b113f3a11fd3011232c3439112c392f11213a39322c471111ff', ('<F8:0C02>', '<F8:0C03>')),
+}
+
+
+def validate_translation(row,rom,font):
+    source_tokens=special_tokens(row['english'])
+    if row['id'] in RESTORED_PLAYER_NAMES:
+        signature,restored_tokens=RESTORED_PLAYER_NAMES[row['id']]
+        at=int(row['id'][1:],16);raw_source=bytes.fromhex(signature)
+        if row.get('offset')!=at or row.get('raw_hex')!=signature or rom[at:at+len(raw_source)]!=raw_source:
+            raise ValueError('Signature source du nom rétabli incompatible.')
+        source_tokens=list(restored_tokens)
+    actual_tokens=special_tokens(row['french'])
+    if source_tokens!=actual_tokens:
+        raise ValueError(f"{row['id']} : conserver les commandes et variables dans le même ordre.")
+    # Relocating text with an existing flow-changing command needs separate analysis.
+    if any(t.startswith(('<F8:06','<F8:08')) for t in source_tokens):
+        raise ValueError(f"{row['id']} : redirection préexistante à analyser manuellement.")
+    raw=encode(row['french'])
+    if b'\xff' in raw or b'\xfe' in raw:raise ValueError('Terminateur interdit dans le texte traduit.')
+    widths=[]
+    for line in row['french'].split('\n'):
+        if '<' in line and re.search(r'<(?:FC|BYTE):',line):
+            widths.append(None);continue
+        widths.append(encoded_widths(encode(line),rom,font)[0])
+    for i,width in enumerate(widths):
+        maximum=216 if i==0 else 224
+        if width is not None and width>maximum:
+            raise ValueError(f"{row['id']} : ligne {i+1}, {width} pixels pour un maximum de {maximum} ; ajouter un retour à la ligne.")
+    line_limit=min(4,len(row['english'].split('\n')))
+    if len(widths)>line_limit:
+        raise ValueError(f"{row['id']} : {len(widths)} lignes pour un cadre anglais de {line_limit} lignes. Redimensionnement du cadre à analyser.")
+    return raw,widths
+
+
+def make_ips(before,after):
+    if len(before)!=len(after):raise ValueError('Taille de ROM différente.')
+    result=bytearray(b'PATCH');i=0
+    while i<len(before):
+        if before[i]==after[i]:i+=1;continue
+        start=i
+        while i<len(before) and before[i]!=after[i] and i-start<65535:i+=1
+        if start==0x454f46:raise ValueError('Offset réservé par IPS.')
+        result.extend(start.to_bytes(3,'big'));result.extend((i-start).to_bytes(2,'big'));result.extend(after[start:i])
+    result.extend(b'EOF');return bytes(result)
+
+
+def build_project(rom,project):
+    if hashlib.sha256(rom).hexdigest()!=SOURCE_SHA256:
+        raise ValueError('La ROM source est modifiée ou ne correspond pas à EN v1.0b2.')
+    if project.get('format')!='thg-fr-dialogs-1' or project.get('source_sha256')!=SOURCE_SHA256:
+        raise ValueError('Projet ou ROM source incompatible.')
+    if any(e.get('french') for e in project.get('orphaned_entries',[])):
+        raise ValueError('Des retouches orphelines restent à réconcilier dans orphaned_entries ; aucune ne doit être perdue silencieusement.')
+    canonical={e['id']:e for e in candidates(rom)}
+    rows=project['entries']
+    if len(rows)!=len(canonical) or {e['id'] for e in rows}!=set(canonical):
+        raise ValueError('Identifiants du catalogue incomplets ou dupliqués.')
+    selected=[]
+    for row in rows:
+        ref=canonical[row['id']]
+        for field in ('offset','length','raw_hex','english','references','controls'):
+            if row.get(field)!=ref[field]:raise ValueError(f"{row['id']} : métadonnée source modifiée ({field}).")
+        if row.get('french'):selected.append(row)
+    asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)
+    asset_canonical={e['id']:e for e in asset_source};asset_rows=project.get('assets',[])
+    if len(asset_rows)!=len(asset_canonical) or {e['id'] for e in asset_rows}!=set(asset_canonical):
+        raise ValueError('Catalogue inventaire / bestiaire / compétences / menus incomplet ou dupliqué. Mettre à jour le projet avec conservation des retouches.')
+    selected_assets=[]
+    for row in asset_rows:
+        ref=asset_canonical[row['id']]
+        for field in ('family','category','kind','record_id','game_id','pointer_offset','offset','length','raw_hex','english','references','controls','active','build_support'):
+            if row.get(field)!=ref[field]:raise ValueError(f"{row['id']} : métadonnée source modifiée ({field}).")
+        if row.get('french'):selected_assets.append(row)
+    if not selected and not selected_assets:
+        return rom,dict(translated=0,dialog_translated=0,inventory_translated=0,bestiary_translated=0,ability_translated=0,menu_translated=0,allocations=[],warnings=[])
+    selected.sort(key=lambda e:e['offset'])
+    for a,b in zip(selected,selected[1:]):
+        if a['offset']+a['length']>b['offset']:raise ValueError(f"Candidats imbriqués : {a['id']}, {b['id']}.")
+    result=bytearray(rom);font=french_font(rom);changes=[];warnings=[];protected_writes=[]
+    native=NativeTables(rom,result)
+    source_spans=[(e['offset'],e['offset']+e['length']) for e in asset_source]
+    near_items=NearAllocator(rom,0xe0000,source_spans);near_battle=NearAllocator(rom,0x160000,source_spans)
+    near_menu=NearAllocator(rom,0x18000,source_spans)
+    compiled_assets={e['id']:validate_asset(e,rom,font) for e in selected_assets}
+    groups=defaultdict(list)
+    for row in asset_source:
+        if row['family'] in ('inventory','abilities','menu_messages'):groups[row['offset']].append(row)
+    spans=sorted((p,p+group[0]['length']) for p,group in groups.items())
+    overlapping=set()
+    for i,(start,end) in enumerate(spans):
+        for other,other_end in spans[i+1:]:
+            if other>=end:break
+            overlapping.update((start,other))
+    selected_by_id={e['id']:e for e in selected_assets}
+    original_stubs={};private_stubs={}
+    for row in selected_assets:
+        if row.get('build_support')=='choice_stream':continue
+        raw,widths=compiled_assets[row['id']]
+        if row['family']=='battle_units':
+            body=near_battle.allocate(len(raw)+1)
+            result[body:body+len(raw)+1]=raw+b'\xff'
+            result[row['pointer_offset']:row['pointer_offset']+2]=(pc_to_cpu(body)&0xffff).to_bytes(2,'little')
+            protected_writes.extend([(body,len(raw)+1),(row['pointer_offset'],2)])
+            changes.append(dict(id=row['id'],family=row['family'],pointer_offset=row['pointer_offset'],body=body,widths=widths))
+        else:
+            ref,body=native.add(raw)
+            group=groups[row['offset']]
+            same_all=all(e['id'] in selected_by_id and compiled_assets[e['id']][0]==raw for e in group)
+            inplace=same_all and row['offset'] not in overlapping and row['length']>=3
+            if inplace:
+                stub=row['offset']
+                if stub not in original_stubs:
+                    result[stub:stub+3]=ref+b'\xff';original_stubs[stub]=raw
+                    protected_writes.append((stub,3))
+            else:
+                key=(row['offset'],raw)
+                if key not in private_stubs:
+                    near=near_menu if row['family']=='menu_messages' else near_items
+                    stub=near.allocate(3);result[stub:stub+3]=ref+b'\xff';private_stubs[key]=stub
+                    protected_writes.append((stub,3))
+                stub=private_stubs[key]
+                if row['pointer_offset'] is None:raise ValueError(f"{row['id']} : source sans pointeur relocalisable, analyse nécessaire.")
+                result[row['pointer_offset']:row['pointer_offset']+2]=(pc_to_cpu(stub)&0xffff).to_bytes(2,'little')
+                protected_writes.append((row['pointer_offset'],2))
+            changes.append(dict(id=row['id'],family=row['family'],stub=stub,body=body,
+                                shared_source=len(group),private_pointer=not inplace,widths=widths))
+        if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
+    stream_rows=selected+[e for e in selected_assets if e.get('build_support')=='choice_stream']
+    short={}
+    for row in stream_rows:
+        if 3<=row['length']<6:
+            short[row['id']]=native.add(b'\x00'*5,deduplicate=False)
+    allocator=Allocator(rom,[(p,p+0x8000) for p in native.used_banks])
+    for row in stream_rows:
+        if any(row['offset']<start+length and row['offset']+row['length']>start for start,length in protected_writes):
+            raise ValueError(f"{row['id']} : la zone source chevauche une retouche de menu ; réexaminer cette racine candidate.")
+        raw,widths=compiled_assets[row['id']] if row.get('build_support')=='choice_stream' else validate_translation(row,rom,font)
+        if row['length']<3:
+            if len(raw)+1!=row['length']:raise ValueError(f"{row['id']} : réplique trop courte pour une redirection.")
+            result[row['offset']:row['offset']+len(raw)]=raw
+            protected_writes.append((row['offset'],len(raw)))
+            changes.append(dict(id=row['id'],inline=True,widths=widths));continue
+        segments=token_chunks(raw)
+        positions=[allocator.allocate(len(segment)+5) for segment in segments]
+        end=row['offset']+row['length']-1
+        for i,(segment,p) in enumerate(zip(segments,positions)):
+            following=positions[i+1] if i+1<len(positions) else end
+            result[p:p+len(segment)+5]=segment+jump(following)
+        root=row['offset']
+        if row['length']>=6:
+            prefix=jump(positions[0])
+        else:
+            ref,trampoline=short[row['id']]
+            result[trampoline:trampoline+6]=jump(positions[0])+b'\xff'
+            prefix=ref
+        # The event scanner also reads the original inline slot up to FE or FF. Fill
+        # its remainder with safe single-byte spaces so a cut dictionary operand
+        # cannot accidentally consume its terminator. The renderer jumps over this pad.
+        assert rom[end] in (0xfe,0xff)
+        result[root:end]=prefix+b'\x11'*(end-root-len(prefix))
+        protected_writes.append((root,end-root))
+        if row.get('confidence')!='observed':warnings.append(f"{row['id']} : racine non observée en émulateur.")
+        if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
+        changes.append(dict(id=row['id'],root=root,segments=positions,length=len(raw),widths=widths))
+    used={v for row in selected+selected_assets for v in encode(row['french']) if v in font}
+    for code in used:
+        start=FONT+(code-1)*22;result[start:start+22]=font[code]
+        protected_writes.append((start,22))
+    # At 4 MiB the checksum is the sum of all ROM bytes. Its four bytes sum to 510.
+    result[0x7fdc:0x7fe0]=b'\xff\xff\x00\x00'
+    checksum=sum(result)&0xffff
+    struct.pack_into('<HH',result,0x7fdc,checksum^0xffff,checksum)
+    protected_writes.extend(allocator.regions+native.regions+[(0x7fdc,4)])
+    counts=Counter(e['family'] for e in selected_assets)
+    return bytes(result),dict(translated=len(selected)+len(selected_assets),dialog_translated=len(selected),
+                             inventory_translated=counts['inventory'],bestiary_translated=counts['battle_units'],ability_translated=counts['abilities'],menu_translated=counts['menu_messages'],
+                             allocations=allocator.regions,near_item_allocations=near_items.regions,
+                             near_battle_allocations=near_battle.regions,near_menu_allocations=near_menu.regions,native_table_banks=sorted(native.used_banks),
+                             allowed_write_spans=protected_writes,
+                             changes=changes,font_codes=sorted(used),warnings=warnings,
+                             checksum=f'{checksum:04X}',sha256=hashlib.sha256(result).hexdigest(),
+                             emulator_validation='not automatically certified by builder')
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest='command',required=True)
+    ex=sub.add_parser('extract');ex.add_argument('english');ex.add_argument('project');ex.add_argument('--japanese');ex.add_argument('--trace',action='append',default=[]);ex.add_argument('--jp-trace',action='append',default=[]);ex.add_argument('--refresh',action='store_true')
+    bu=sub.add_parser('build');bu.add_argument('english');bu.add_argument('project');bu.add_argument('ips');bu.add_argument('--rom-output')
+    args=parser.parse_args()
+    try:
+        header,rom=load_rom(args.english)
+        if args.command=='extract':
+            jp=load_rom(args.japanese,True)[1] if args.japanese else None
+            chars=json.loads(Path(__file__).with_name('jp_characters.json').read_text(encoding='utf-8'))['characters']
+            project=extract_project(rom,jp,chars,args.trace,args.jp_trace)
+            target=Path(args.project)
+            if target.resolve() in {Path(args.english).resolve(),Path(args.japanese).resolve() if args.japanese else None}:
+                raise ValueError('Le projet doit être distinct des ROM sources.')
+            if target.exists():
+                if not args.refresh:raise ValueError('Le projet existe déjà. Utiliser --refresh pour conserver les retouches pendant la mise à jour.')
+                project=refresh_project(json.loads(target.read_text(encoding='utf-8')),project)
+            contents=json.dumps(project,ensure_ascii=False,indent=2)
+            temporary=target.with_suffix('.json.tmp');temporary.write_text(contents,encoding='utf-8');temporary.replace(target)
+            print(f"{len(project['entries'])} répliques candidates et {len(project['assets'])} champs de tables extraits.")
+        else:
+            project=json.loads(Path(args.project).read_text(encoding='utf-8'))
+            result,report=build_project(rom,project)
+            destinations=[Path(args.ips),Path(args.ips).with_suffix('.build.json')]
+            if args.rom_output:destinations.append(Path(args.rom_output))
+            protected={Path(args.english).resolve(),Path(args.project).resolve()}
+            if any(p.resolve() in protected for p in destinations) or len({p.resolve() for p in destinations})!=len(destinations):
+                raise ValueError('Les sorties doivent être distinctes des sources et entre elles.')
+            Path(args.ips).write_bytes(make_ips(rom,result))
+            if args.rom_output:Path(args.rom_output).write_bytes(header+result)
+            Path(args.ips).with_suffix('.build.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+            print(f"{report['translated']} champs insérés, {len(report['warnings'])} avertissements. Patch sans en-tête copieur.")
+    except (ValueError,KeyError,IndexError,OSError) as exc:parser.exit(1,f'Erreur : {exc}\n')
+
+
+if __name__=='__main__':main()

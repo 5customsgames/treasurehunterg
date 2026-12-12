@@ -1,0 +1,430 @@
+{
+  "unmatched": [
+    [
+      "I001.name",
+      "<ICON:53>Dagger "
+    ],
+    [
+      "I002.name",
+      "<ICON:53>Blunt "
+    ],
+    [
+      "I003.name",
+      "<ICON:53>Short "
+    ],
+    [
+      "I004.name",
+      "<ICON:53>Mid "
+    ],
+    [
+      "I005.name",
+      "<ICON:53>Long "
+    ],
+    [
+      "I006.name",
+      "<ICON:53>Great "
+    ],
+    [
+      "I007.name",
+      "<ICON:53>Enchanting "
+    ],
+    [
+      "I008.name",
+      "<ICON:53>Quick "
+    ],
+    [
+      "I009.name",
+      "<ICON:53>Rusty "
+    ],
+    [
+      "I010.name",
+      "<ICON:53>Fire "
+    ],
+    [
+      "I011.name",
+      "<ICON:53>Ice "
+    ],
+    [
+      "I012.name",
+      "<ICON:53>Bolt "
+    ],
+    [
+      "I013.name",
+      "<ICON:54>Wood "
+    ],
+    [
+      "I014.name",
+      "<ICON:54>Battle "
+    ],
+    [
+      "I015.name",
+      "<ICON:54>Sharp "
+    ],
+    [
+      "I016.name",
+      "<ICON:54>Bolt "
+    ],
+    [
+      "I017.name",
+      "<ICON:54>Great "
+    ],
+    [
+      "I018.name",
+      "<ICON:54>Cursed "
+    ],
+    [
+      "I019.name",
+      "<ICON:58>Wood "
+    ],
+    [
+      "I020.name",
+      "<ICON:58>2-headed "
+    ],
+    [
+      "I021.name",
+      "<ICON:58>Fire "
+    ],
+    [
+      "I022.name",
+      "<ICON:58>Sharp "
+    ],
+    [
+      "I023.name",
+      "<ICON:58>Great "
+    ],
+    [
+      "I024.name",
+      "<ICON:58>Cursed "
+    ],
+    [
+      "I025.name",
+      "<ICON:58>Curved "
+    ],
+    [
+      "I026.name",
+      "<ICON:56>Wood "
+    ],
+    [
+      "I027.name",
+      "<ICON:56>Ice "
+    ],
+    [
+      "I028.name",
+      "<ICON:56>Bolt "
+    ],
+    [
+      "I029.name",
+      "<ICON:56>Great "
+    ],
+    [
+      "I030.name",
+      "<ICON:56>Sharp "
+    ],
+    [
+      "I031.name",
+      "<ICON:56>Very Sharp "
+    ],
+    [
+      "I032.name",
+      "<ICON:57>Wood "
+    ],
+    [
+      "I033.name",
+      "<ICON:57>Wind "
+    ],
+    [
+      "I034.name",
+      "<ICON:57>Bolt "
+    ],
+    [
+      "I035.name",
+      "<ICON:57>Sharp "
+    ],
+    [
+      "I036.name",
+      "<ICON:57>Very Sharp "
+    ],
+    [
+      "I037.name",
+      "<ICON:55>Fire "
+    ],
+    [
+      "I038.name",
+      "<ICON:55>Wood "
+    ],
+    [
+      "I039.name",
+      "<ICON:55>Ice "
+    ],
+    [
+      "I040.name",
+      "<ICON:55>Soft "
+    ],
+    [
+      "I041.name",
+      "<ICON:55>Magic "
+    ],
+    [
+      "I042.name",
+      "<ICON:4D>Hard "
+    ],
+    [
+      "I043.name",
+      "<ICON:4D>Leather "
+    ],
+    [
+      "I044.name",
+      "<ICON:4E>Leather "
+    ],
+    [
+      "I045.name",
+      "<ICON:4E>Rings "
+    ],
+    [
+      "I046.name",
+      "<ICON:4E>Scales "
+    ],
+    [
+      "I047.name",
+      "<ICON:4E>Fire "
+    ],
+    [
+      "I048.name",
+      "<ICON:4E>Steel "
+    ],
+    [
+      "I049.name",
+      "<ICON:4E>Plate "
+    ],
+    [
+      "I050.name",
+      "<ICON:4D>Slumber "
+    ],
+    [
+      "I051.name",
+      "<ICON:4E>Great "
+    ],
+    [
+      "I052.name",
+      "<ICON:4E>Magical "
+    ],
+    [
+      "I053.name",
+      "<ICON:51>Plain "
+    ],
+    [
+      "I054.name",
+      "<ICON:51>Nice "
+    ],
+    [
+      "I055.name",
+      "<ICON:51>Fire "
+    ],
+    [
+      "I056.name",
+      "<ICON:4D>Nice "
+    ],
+    [
+      "I057.name",
+      "<ICON:4D>Iron "
+    ],
+    [
+      "I058.name",
+      "<ICON:4D>Magical "
+    ],
+    [
+      "I059.name",
+      "<ICON:4D>Silver "
+    ],
+    [
+      "I060.name",
+      "<ICON:4D>Scales "
+    ],
+    [
+      "I061.name",
+      "<ICON:52>Old "
+    ],
+    [
+      "I062.name",
+      "<ICON:52>Fire "
+    ],
+    [
+      "I063.name",
+      "<ICON:52>Leather "
+    ],
+    [
+      "I064.name",
+      "<ICON:52>Stone "
+    ],
+    [
+      "I065.name",
+      "<ICON:52>Fancy "
+    ],
+    [
+      "I066.name",
+      "<ICON:52>Great "
+    ],
+    [
+      "I067.name",
+      "<ICON:50>Heavenly "
+    ],
+    [
+      "I068.name",
+      "<ICON:50>Protect "
+    ],
+    [
+      "I069.name",
+      "<ICON:50>Attack "
+    ],
+    [
+      "I070.name",
+      "<ICON:50>Guard "
+    ],
+    [
+      "I071.name",
+      "<ICON:50>All-Mighty "
+    ],
+    [
+      "I072.name",
+      "<ICON:50>Clock "
+    ],
+    [
+      "I073.name",
+      "<ICON:50>Poison "
+    ],
+    [
+      "I074.name",
+      "<ICON:50>Reality "
+    ],
+    [
+      "I075.name",
+      "<ICON:4F>Normal "
+    ],
+    [
+      "I076.name",
+      "<ICON:4F>Good "
+    ],
+    [
+      "I077.name",
+      "<ICON:4F>Fast "
+    ],
+    [
+      "I078.name",
+      "<ICON:4F>Sprint "
+    ],
+    [
+      "I079.name",
+      "<ICON:4F>Strange "
+    ],
+    [
+      "I080.name",
+      "<ICON:4F>Smelly "
+    ],
+    [
+      "I124.name",
+      "<ICON:52>Ripped "
+    ],
+    [
+      "I130.description",
+      "OPART, calms down the storm"
+    ],
+    [
+      "I131.description",
+      "OPART, reduces gravity"
+    ],
+    [
+      "I132.name",
+      "Gold Spiral "
+    ],
+    [
+      "I132.description",
+      "OPART, used to escape dungeons"
+    ],
+    [
+      "I133.description",
+      "OPART, calms the confusion"
+    ],
+    [
+      "I134.description",
+      "OPART, suppresses lightning"
+    ],
+    [
+      "I135.description",
+      "OPART, it talks!"
+    ],
+    [
+      "I136.name",
+      "Feather "
+    ],
+    [
+      "I136.description",
+      "OPART, used to fly"
+    ],
+    [
+      "I137.description",
+      "Old stone lithography"
+    ]
+  ],
+  "layout": [
+    [
+      "I012.description",
+      "ATQ +29, Crit. +10, attaque de foudre",
+      "I012.description : 225 pixels, maximum conservateur 224."
+    ],
+    [
+      "I020.description",
+      "ATQ +6, Crit. +1, frappe devant et derrière",
+      "I020.description : 259 pixels, maximum conservateur 224."
+    ],
+    [
+      "I037.description",
+      "ATQ +8, Crit. +1, MAG +3, attaque de feu",
+      "I037.description : 242 pixels, maximum conservateur 224."
+    ],
+    [
+      "I039.description",
+      "ATQ +7, Crit. +1, MAG +3, attaque de glace",
+      "I039.description : 253 pixels, maximum conservateur 224."
+    ],
+    [
+      "I085.name",
+      "Potion de réveil",
+      "I085.name : 102 pixels, maximum conservateur 100."
+    ],
+    [
+      "I087.name",
+      "Remède universel",
+      "I087.name : 106 pixels, maximum conservateur 100."
+    ],
+    [
+      "I095.name",
+      "Graine de casque",
+      "I095.name : 103 pixels, maximum conservateur 100."
+    ],
+    [
+      "I098.name",
+      "Graine d'esquive",
+      "I098.name : 102 pixels, maximum conservateur 100."
+    ],
+    [
+      "I100.name",
+      "Graine explosive",
+      "I100.name : 104 pixels, maximum conservateur 100."
+    ],
+    [
+      "I104.name",
+      "Orbe soporifique",
+      "I104.name : 104 pixels, maximum conservateur 100."
+    ],
+    [
+      "I117.name",
+      "Poupée souriante",
+      "I117.name : 106 pixels, maximum conservateur 100."
+    ],
+    [
+      "I127.name",
+      "Carnet de voyage",
+      "I127.name : 105 pixels, maximum conservateur 100."
+    ]
+  ]
+}

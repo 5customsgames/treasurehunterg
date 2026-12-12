@@ -1,0 +1,4 @@
+from pathlib import Path
+f=Path('work/run_mesen.py');s=f.read_text(encoding='utf-8');start=s.index("if len(sys.argv)>4 and sys.argv[4]=='combat_window':");end=s.index("if len(sys.argv)>4 and sys.argv[4]=='fe_probe':",start)
+s=s[:end]+s[end:];line=" script=script.replace('frame%600==0 or (frame>=3000 and frame%100==0)','frame%600==0 or (frame>=2850 and frame<=3200 and frame%10==0)')\n script=script.replace('frame<3000','frame<2850')\n script=script.replace('local seen={}', 'local seen={}\\nlocal windowlog=assert(io.open(root..\"window_state.tsv\",\"w\"))')\n script=script.replace('frame=frame+1', 'frame=frame+1\\n if frame>=2850 and frame<=3200 then windowlog:write(string.format(\"%d %02X %02X %02X %02X\\\\n\",frame,read(0x7e1ffe),read(0x7e18b4),read(0x7e18b5),read(0x7e18ba)));windowlog:flush() end')\n script=script.replace('f:close();state:close()', 'f:close();state:close();windowlog:close()')\n"
+s=s[:end]+line+s[end:];f.write_text(s,encoding='utf-8')

@@ -1,0 +1,4 @@
+from pathlib import Path
+f=Path('work/translate_dialogues26.py');s=f.read_text(encoding='utf-8');pairs={'Ouah ! Mes oreilles sont bizarres ! Elles se bouchent ! Mes oreilleilleilles !':'Ouah ! Mes oreilles se bouchent ! Mes oreilleilleilles !','Si je ne vous bats pas ici, je ne pourrai retourner auprès du roi démon.':'Sans vous vaincre, je ne peux retourner auprès du roi démon.','Vite ! Brisez le sceau des cristaux ! Vite !':'Vite ! Libérez les cristaux !','Je vais augmenter votre niveau de SP.':"J'augmente votre niveau de SP.","Je voulais étudier la pyramide. Impossible d'entrer à cause des monstres. Combien de victimes ont-ils déjà faites...":"Les monstres empêchent d'étudier la pyramide. Ils ont déjà fait tant de victimes..."}
+for a,b in pairs.items():s=s.replace(a,b)
+f.write_text(s,encoding='utf-8')

@@ -1,0 +1,9 @@
+{
+  "entry": "B069.name",
+  "source": "https://github.com/Cykette/treasurehunterg/wiki/Treasure-Hunter-G",
+  "author": "Cykette",
+  "section": "Crimson Duel",
+  "reported_encounter": "Ara Forest, J-Elf with werewolves",
+  "validation_plan": "Reach natural encounter in Ara Forest with renamed hero, inspect enemy label and name-bearing messages. Compare to current F8:10 diagnostic. Guide gives navigation context only, ROM behavior remains authoritative.",
+  "done": false
+}

@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('work/check_saved_locations.py');s=p.read_text(encoding='utf-8').replace('treasure_hunter_fr_alpha19_candidate.sfc','treasure_hunter_fr_alpha20_candidate.sfc').replace("'native_observed':['P000.name']", "'native_observed':['P000.name'],'native_reference_run':'alpha19_small_font_native_dump','reference_scope':'Native font and P000 tile bytes match final build exactly; unchanged since alpha19'");p.write_text(s,encoding='utf-8')
+p=Path('work/check_confirmation_sram20.py');s=p.read_text(encoding='utf-8').replace("+'_sram'", "+'_final_sram'");p.write_text(s,encoding='utf-8')
+source=Path('work/treasure_hunter_fr_alpha20_candidate.sfc');target=Path('work/diagnostics/alpha20_opening_fresh_final.sfc');assert not Path('work/mesen/Saves/alpha20_opening_fresh_final.srm').exists();target.write_bytes(source.read_bytes())

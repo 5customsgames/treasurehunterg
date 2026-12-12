@@ -1,0 +1,29 @@
+{
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "rejected": [
+    {
+      "offset": 194075,
+      "reason": "Dictionary index 0F inside FB:0F at 02F619, not event byte. Parent status stream starts 02F613, ends 02F625: <F8:0E> is dreaming of delusion."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "D2F828E",
+      "reason": "Garbled decode, no JP alignment; packed data suspected but not proven. Kept candidate, not translated."
+    },
+    {
+      "id": "D2F858C",
+      "reason": "Garbled decode, no JP alignment; packed data suspected but not proven. Kept candidate, not translated."
+    },
+    {
+      "id": "D2F8C9E",
+      "reason": "Garbled decode, no JP alignment; packed data suspected but not proven. Kept candidate, not translated."
+    }
+  ],
+  "new_text_family_to_extract": {
+    "offset": 194067,
+    "text": "<F8:0E> is dreaming of delusion.",
+    "kind": "status message, not event dialogue",
+    "action": "Locate status pointer table and render routine before insertion."
+  }
+}

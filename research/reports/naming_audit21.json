@@ -1,0 +1,12 @@
+{
+  "rom_sha256": "84a7a9a4e73110dd18940826ae70104741ddb559599696dd6bf1f7c12c2ea6b6",
+  "resource": "C8B1DC",
+  "decoded_bytes": 4206,
+  "map_sha256": "33484de4f49a7799904a3338669028439208a076e4b07834f0b1e373659c5a62",
+  "finding": "Native grid contains uppercase A-Z, lowercase a-z and digits0-9; no textual English action labels found. Do not invent English source entries for this screen.",
+  "runs": [
+    "alpha21_name_screen",
+    "alpha21_name_commands"
+  ],
+  "limitations": "No accent keyboard extension or full naming/edit/cancel behavior validation."
+}

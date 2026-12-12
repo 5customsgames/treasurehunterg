@@ -1,0 +1,17 @@
+{
+  "run_manifest": {
+    "rom_sha256": "372997011fd3e6b9d802c15ae315e0df39fcdcbc8e4e89f19fb2fedd7e837543",
+    "script_sha256": "00a0aeb009c066e7dd88505e96827bcd3380d06b2b179b9e24a2315103cdb8eb",
+    "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+    "expected_frames": 3600,
+    "mode": "numeric_probe",
+    "timeout_seconds": 50,
+    "exit_code": 0,
+    "completed_frames": "3600"
+  },
+  "entry": "C030.message",
+  "value": 65535,
+  "screenshot_sha256": "b262d540d1ee33f47976b3a9feb3555a53b13c341aef0fcb765694d22c26dc66",
+  "observed": "Oukiii ! (PV : +65535), number and closing parenthesis fully visible on one line.",
+  "scope": "Redirected initial dialogue with WRAM value seeded; not real combat rectangle/index selector/transaction."
+}

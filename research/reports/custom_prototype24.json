@@ -1,0 +1,68 @@
+{
+  "fields": [
+    [
+      "VALIDER",
+      [
+        72,
+        73,
+        74,
+        75
+      ]
+    ],
+    [
+      "ATTAQUE",
+      [
+        174,
+        175,
+        132,
+        135
+      ]
+    ],
+    [
+      "COURSE",
+      [
+        46,
+        47,
+        104
+      ]
+    ],
+    [
+      "ANNULER",
+      [
+        105,
+        106,
+        107,
+        108
+      ]
+    ],
+    [
+      "TERMINER",
+      [
+        142,
+        143,
+        138,
+        224
+      ]
+    ]
+  ],
+  "blanks": [
+    75,
+    132,
+    135,
+    104,
+    108,
+    138,
+    224
+  ],
+  "stream_hex": "11656667111195969702696a6b6c0011656667111195969703001165666711119fa08588696a6b6c001165666711115f6079117a7b7c7d008f908bb1ff",
+  "stream_pc": 120832,
+  "source_pc": 119871,
+  "pointer_operands": [
+    87320,
+    87325
+  ],
+  "limitations": [
+    "Diagnostic only; fixed free address must become shared allocation.",
+    "Other consumers of shared glyphs need further path coverage."
+  ]
+}

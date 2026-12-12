@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/run_mesen.py');s=p.read_text(encoding='utf-8');anchor='emu.addMemoryCallback(placeRead,emu.callbackType.read,0x2472a7,0x2473ff,emu.cpuType.snes,emu.memType.snesPrgRom)';assert anchor in s;s=s.replace(anchor,anchor+'\nemu.addMemoryCallback(placeRead,emu.callbackType.read,0x0a1bc3,0x0a1bd0,emu.cpuType.snes,emu.memType.snesPrgRom)');p.write_text(s,encoding='utf-8')

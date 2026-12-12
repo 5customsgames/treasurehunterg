@@ -1,0 +1,45 @@
+from pathlib import Path
+base=Path('work/translate_dialogues29.py').read_text(encoding='utf-8');a=base.index('rows={');b=base.index("f=r/'projet_fr.json'",a)
+rows='''rows={
+'D10F978':"Ça veut dire qu'on aime l'aventure.",
+'D10F991':"On y va ?",
+'D10F9E0':"Il n'y a personne.",
+'D10F9F0':"Peut-être bien...",
+'D10FA14':"<F8:0C00>, j'ai rêvé que Papa revenait à la maison.",
+'D10FA81':"Va savoir !",
+'D10FA90':"Mais alors, tout le monde tomberait !",
+'D10FAA8':"Ah oui...",
+'D10FACC':"Alors, <F8:0C00>... On fait quoi ?",
+'D10FADF':"Que veux-tu dire ?",
+'D10FAF5':"Oui ! J'adore ça !",
+'D10FB81':"Gahahaha ! En réalité, tu es amoureuse de moi !",
+'D10FBA1':"Chauve !? Je ne suis pas chauve !",
+'D10FBD3':"Pas le temps de se chamailler ! Mes blessures sont enfin guéries. Préparons la prochaine aventure !",
+'D10FC15':"Gahahaha ! Sais-tu ce qui se trouve très, très loin sous nos pieds ?",
+'D10FC4B':"Un tout autre monde ! Imagine notre terre comme une immense planche...",
+'D10FC78':"Si notre monde est au-dessus, un autre, inimaginable, s'étend en dessous !",
+'D10FCBE':"Mais il y a l'attraction de la terre !",
+'D10FCE0':"Mais notre aventure a complètement déréglé cette attraction ! Le monde du dessous est plongé dans le chaos !",
+'D10FD27':"Je vais y rétablir l'ordre !",
+'D10FD43':"Gahahaha ! Exactement !",
+'D10FD5E':"Bien ! Préparons cette aventure !",
+'D10FDB8':"C'était moi !",
+'D10FDE4':"Raté... Je l'ai sauvé pour recevoir les compliments de <F8:0C02>, pourtant !",
+'D10FE1C':"Qui !? Un vieux chauve comme toi, ce n'est pas mon genre !",
+'D10FE52':"Aïe ! Ça fait mal !",
+'D10FE6F':"Et prendre les trésors au passage, n'est-ce pas ?",
+'D10FE94':"Bon, <F8:0C02> n'est pas là. Je rentre. Rembourse-moi vite ce service !",
+'D10FF00':"Je suis l'oiseau Shonen. Je trouverai la légendaire <F8:1689>. Je briserai ma coquille et je volerai !",
+'D10FF37':"Je ne délire pas. Mes recherches font de Stonehenge la porte du monde légendaire. Reste à trouver comment l'atteindre.",
+}
+'''
+base=base[:a]+rows+base[b:];a=base.index('notes={');b=base.index('for ident,note in notes.items()',a);base=base[:a]+'''notes={
+'D10FA14':'JP rêve du retour de Papa, pas rêve du père à accomplir. Variable EN du héros conservée en adresse.',
+'D10FC15':'JP question sur ce qui se trouve très loin sous terre, pas simple projet d’inspection.',
+'D10FCE0':'JP leur aventure a déréglé l’attraction et plongé le monde inférieur dans le chaos ; pas hypothèse vague sur une gravité différente.',
+'D10FD27':'JP part rétablir l’ordre, pas espoir conditionnel de pouvoir aider.',
+'D10FDE4':'JP sauvetage pour être complimentée par Rain, pas sauvetage parce que Rain apprécie le père.',
+'D10FE52':'JP protestation de douleur, aucune remarque sur un chapeau.',
+'D10FF00':'JP se présente comme un oiseau et projette de briser sa coquille pour voler ; pas découverte déjà accomplie de la plume.',
+'D10FF37':'JP reste à trouver le moyen d’atteindre la porte du monde légendaire, détail manquant en anglais.'}
+'''+base[b:];base=base.replace('batch29','batch30').replace('dialogue_batch_retour_maison','dialogue_batch_monde_dessous');Path('work/translate_dialogues30.py').write_text(base,encoding='utf-8')

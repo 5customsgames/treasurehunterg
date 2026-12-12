@@ -1,0 +1,3 @@
+from pathlib import Path
+import json,hashlib
+r=Path('work/emulation/alpha21_name_screen');v=(r/'decoded_C8B1DC_7FC000.bin').read_bytes();report={'rom_sha256':hashlib.sha256(Path('work/treasure_hunter_fr_alpha20_candidate.sfc').read_bytes()).hexdigest(),'resource':'C8B1DC','decoded_bytes':len(v),'map_sha256':hashlib.sha256(v).hexdigest(),'finding':'Native grid contains uppercase A-Z, lowercase a-z and digits0-9; no textual English action labels found. Do not invent English source entries for this screen.','runs':['alpha21_name_screen','alpha21_name_commands'],'limitations':'No accent keyboard extension or full naming/edit/cancel behavior validation.'};Path('work/naming_audit21.json').write_text(json.dumps(report,indent=2),encoding='utf-8')

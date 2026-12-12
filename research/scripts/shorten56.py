@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('work/translate_dialogues56.py');s=p.read_text(encoding='utf-8-sig')
+fix={"Youpi ! Le secret pour vivre vieux ? La distorsion du temps ! Hiii !":"Vivre vieux ? Grâce au temps distordu ! Hiii !","Depuis qu'elle connaît le péril, la jeune fille ailée envoie des messages à la surface. Ils passaient mal, miaou.":"Alertée du péril, la jeune fille ailée envoyait des messages à la surface. En vain, miaou.","Les gens de la surface ont tant de choses que leur coeur n'a plus de place, miaou.":"Trop d'objets à la surface ! Plus de place au coeur, miaou.","Y a-t-il aussi, à la surface, des animaux qui parlent après avoir fusionné par le phénomène Hilhaide ? Hiii !":"Des animaux parlent aussi en surface après une fusion par phénomène Hilhaide ? Hiii !","Mes sbires anéantis ! Impardonnable ! Je vais vous envoyer au royaume des morts !":"Mes sbires anéantis ! Vous paierez ! Au royaume des morts !"}
+for a,b in fix.items():assert a in s;s=s.replace(a,b)
+p.write_text(s,encoding='utf-8')

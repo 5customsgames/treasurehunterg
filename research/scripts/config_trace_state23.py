@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/run_mesen.py');s=p.read_text(encoding='utf-8');needle="local configlog=assert(io.open(root..'config_writes.tsv','w'))";s=s.replace(needle,needle+"\nlocal config_once=false");needle=" if frame<24000 then return end\n local st=emu.getState()";s=s.replace(needle,needle+"\n if not config_once and value==0xc0 then config_once=true;for k,v in pairs(st) do if string.find(k,'cpu') then configlog:write(k..'='..tostring(v)..'\\n') end end end");p.write_text(s,encoding='utf-8')

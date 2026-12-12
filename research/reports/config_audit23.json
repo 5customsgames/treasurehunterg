@@ -1,0 +1,198 @@
+{
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "jp_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "status": "Diagnostic prototype only; published alpha22 remains unchanged",
+  "native_runs": [
+    {
+      "name": "alpha23_config_audit",
+      "rom_sha256": "a8a133844e96a5d20f30050b94684cf6b55164aacd3ca6e34f7f4bf148d1fc9d",
+      "manifest": {
+        "rom_sha256": "a8a133844e96a5d20f30050b94684cf6b55164aacd3ca6e34f7f4bf148d1fc9d",
+        "script_sha256": "df655ba6237bbafa4e41ce4d923f0a3a617cd691332e0787b962068f6e98ad27",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "config",
+        "timeout_seconds": 178,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "screenshot_sha256": "0c2ffb5c5acce35c2e5251883c3db0f1c6a08b8d8ed17fcd11e8934e9570aa44"
+    },
+    {
+      "name": "alpha23_config_jp_native",
+      "rom_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "manifest": {
+        "rom_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+        "script_sha256": "ee9dbf2a370cd2e6c17315ce7c3f6d13a9597ac181ebd337c42b872f9c9a6faa",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "config",
+        "timeout_seconds": 178,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "screenshot_sha256": "deaa9c0e53b72cc6ea4e03fdf5f886ed9f81ec94efa3bc4d7957dafeb2bab2a2"
+    },
+    {
+      "name": "alpha23_config_fr_probe",
+      "rom_sha256": "5376a31a1b00f3d01655e73597ab95a1033c70f2fd421ca2dea118068699a84e",
+      "manifest": {
+        "rom_sha256": "5376a31a1b00f3d01655e73597ab95a1033c70f2fd421ca2dea118068699a84e",
+        "script_sha256": "54cdb9bf59103f2b53e2ca7b382edb08771f0f9cf4ad52521a056f7d7b44f1cd",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "config",
+        "timeout_seconds": 178,
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "screenshot_sha256": "869a00b99a1911b00b154198135cd171adbc84629d04c981a34441d4cd388ef6"
+    }
+  ],
+  "japanese_cursor_options": {
+    "もどす": "Return cursor to initial position",
+    "きおく": "Remember cursor position"
+  },
+  "french_options": [
+    "DÉBUT",
+    "MÉMOIRE"
+  ],
+  "source_stream": {
+    "pc": 119797,
+    "last_byte_pc": 119867,
+    "terminator": "FF;00 line separators",
+    "drawing_routine_cpu": "84:EB83 /84:EC1B",
+    "source_pointer_cpu": "83:D3F5",
+    "pointer_low_operand_pc": 87513,
+    "pointer_high_operand_pc": 87518,
+    "pointer_bank_operand_pc": 87523
+  },
+  "gray_selection": {
+    "routine_pc": 87598,
+    "position_table_pc": 87650,
+    "relative_columns": [
+      11,
+      16
+    ],
+    "relative_rows": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "width_cells": 4
+  },
+  "prototype": {
+    "fields": [
+      [
+        "CURSEUR",
+        [
+          192,
+          193,
+          194,
+          79
+        ]
+      ],
+      [
+        "COMBAT",
+        [
+          205,
+          206,
+          207
+        ]
+      ],
+      [
+        "MENU",
+        [
+          164,
+          165,
+          166
+        ]
+      ],
+      [
+        "DÉBUT",
+        [
+          76,
+          77,
+          78
+        ]
+      ],
+      [
+        "MÉMOIRE",
+        [
+          160,
+          161,
+          162,
+          163
+        ]
+      ],
+      [
+        "TOUCHES",
+        [
+          68,
+          69,
+          70,
+          71
+        ]
+      ],
+      [
+        "BASE",
+        [
+          139,
+          140,
+          141
+        ]
+      ],
+      [
+        "PERSO",
+        [
+          109,
+          110,
+          111
+        ]
+      ],
+      [
+        "SON",
+        [
+          171,
+          172,
+          173
+        ]
+      ],
+      [
+        "STÉRÉO",
+        [
+          96,
+          97,
+          98,
+          99
+        ]
+      ],
+      [
+        "MONO",
+        [
+          101,
+          102,
+          103
+        ]
+      ]
+    ],
+    "source_stream_pc": 119797,
+    "new_stream_pc": 120576,
+    "stream_hex": "a1a2a370aeafb011116d6e6f11119192939400a1a2a37095969711116d6e6f111191929394006566676811111111118c8d8e11117e7f80009c9d9e111111111111767778111171727374ff",
+    "limitations": [
+      "Diagnostic only: reserve tile4F requires complete graphical-stream reference audit before production.",
+      "DÉBUT and MÉMOIRE follow original Japanese cursor behavior; SHOW in English means remember."
+    ]
+  },
+  "remaining": [
+    "Audit blank4F glyph references in all graphic engine streams; map old blank4F/5F references onto blank64/74 to preserve their pixels.",
+    "Audit shared TOUCHES rendering in controller customization strings starting83:D43F; some source strings use only first3 of4 BUTTONS tiles.",
+    "Verify all option toggles, cursor positions, memory semantics and other consumers natively.",
+    "Integrate stream relocation into shared NearAllocator bank83, signatures/overlap protections, editable fields, tests and reproducible package."
+  ],
+  "reading_correction": {
+    "SAVE": "Previously misread as SHOW in thin bitmap font; original English text is SAVE. Japanese きおく confirms remember-position meaning.",
+    "DASH": "Previously misread as CASH; customization screen confirms DASH action."
+  }
+}

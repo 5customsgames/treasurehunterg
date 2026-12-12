@@ -1,0 +1,40 @@
+{
+  "scope": "Diagnostic initial two-line frame redirected to D09E4C1; WRAM18DF seeded. Not actual item acquisition or full-game validation.",
+  "maximum_current_name": "Fruit de casque, inventory gameID60,96px;100px budget covers current names.",
+  "runs": [
+    {
+      "run": "alpha17_f818_probe",
+      "manifest": {
+        "rom_sha256": "e103386f05ae1066a10b0f801084d96b926cefc6a98ef885f0c1701de486d993",
+        "script_sha256": "4eccbb3f9d184815087c0f1bc869d3e8d4ad47c9a27cba095e295f4e1352c52f",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "f818_probe",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frames": 3600,
+      "item": "Fruit d’épée",
+      "observed": "Two complete lines, French dynamic item name and text return visible. Screenshot3100 inspected.",
+      "screenshot_sha256": "49e82f2829906782b8b1d8b62a267d1e82623604b8fd3e03672773745ba4a1be"
+    },
+    {
+      "run": "alpha17_f818_wide",
+      "manifest": {
+        "rom_sha256": "e103386f05ae1066a10b0f801084d96b926cefc6a98ef885f0c1701de486d993",
+        "script_sha256": "4746119fa9bb714a9ab767cb89379823a5031470bf85899f9a235709fb4dcf47",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "f818_wide",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frames": 3600,
+      "item": "Fruit de casque",
+      "observed": "Two complete lines, French dynamic item name and text return visible. Screenshot3100 inspected.",
+      "screenshot_sha256": "4004fa6b09a5d75b103a80058b34841078f9464cdf611f0318648777def18dd5"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "run_manifest": {
+    "rom_sha256": "03f8f21dc08511f2bc5668c3f22d7c28c641f21370099a73a16d3fd824f2558c",
+    "script_sha256": "ccb5353e075cc10a2c5a29a71cd11563b4428a2176a10f808a0490da96bb6f29",
+    "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+    "expected_frames": 3600,
+    "mode": "first_dialog",
+    "timeout_seconds": 50,
+    "exit_code": 0,
+    "completed_frames": "3600"
+  },
+  "frame_sha256": "79cb54a076a5da9c3c21b690077975721180125e6310b2d8d9ec9db415b8c689",
+  "observation": "D0BD73D French fits two lines; visually inspected",
+  "limitation": "Initial-scene diagnostic reader only, not original Falua scene"
+}

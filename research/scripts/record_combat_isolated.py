@@ -1,0 +1,4 @@
+import json,hashlib
+from pathlib import Path
+r=Path('work/emulation/alpha18_combat_isolated');m=json.loads((r/'run_manifest.json').read_text());assert m['exit_code']==0 and m['completed_frames']=='24000'
+Path('work/combat_window_isolated_evidence.json').write_text(json.dumps({'manifest':m,'text':'Oukiii ! (PV : +65535)','entry':'C030.message via full82C7E5 A31','observed':'Single complete text including all five digits and closing parenthesis in top native combat message window.','screenshot_sha256':hashlib.sha256((r/'frame24000.png').read_bytes()).hexdigest(),'limitations':'Diagnostic disables original menu text reader after native call to prevent shared bitmap overwrite. Menu and palette disturbed, bottom menu area reuses same bitmap. Not natural combat, no whole-menu or gameplay validation.'},indent=2)+'\n')

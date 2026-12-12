@@ -1,0 +1,8573 @@
+002694 (29) <F8:040101B11B>
+<F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 
+
+00269F (18) <F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 
+
+017929 (15) Stop being childish!  
+
+017980 (13) Thank you very much!   
+
+01D00B (13) ?KNGFGFGFG
+
+
+
+02939F (21) Hey wow, this isn't half bad!
+Actually, I feel good!
+
+0293C8 (8)   Are you okay?
+
+0293DE (38) Yeah, it seems so.
+That medecine sure is something!
+It doesn't hurt at all anymore.
+
+02940F (10) I'm gonna blow...
+
+029440 (17) I'm gonna blow, so clear
+out of the way!
+
+0294D2 (30) Swimming in a sea so vast is
+wonderful. I love the feeling
+of the waves rippling over me.
+
+0294FD (30)   Hey, where did you learn how to
+talk like a human?
+
+029554 (59) We let humans ride us then. To
+settle a dispute, they took an
+item to an island with our help.
+
+029598 (55) On the return voyage, the sea
+was suddenly cleft in two in
+front of them. Swallowed into the
+
+0295D8 (34) rift, they lost consciousness.
+When they came to, they could
+apparently speak as humans do.
+
+029603 (42) I have a feeling that you may
+be able to help me find the
+reason behind all that.
+
+0296C0 (18)   Ehr... I'm not feeling so well...
+
+0296DF (8)   Are you seasick?
+
+029730 (23)   Oh nooo... urgggh...  
+
+029750 (53) I'll blow again, so go to my
+tail. I don't want anything out
+of you guys coming into my hole.
+
+02981D (42) I'm getting tired, and Carbuckle
+Island isn't far. I'll stop by
+on the way.
+
+029854 (38)   Carbuckle Island?
+Wouldn't that be where Carbuckle
+Cave is?
+
+029883 (25) How would I know? I'm
+far from able to explore it.
+
+029AB1 (14) Try not to fall in!
+
+029B1F (12) You went through the hole!
+
+029CDE (16) Odd... the ocean isn't moving
+at all.
+
+029CFB (18)   Hey, yeah... we're not moving,
+are we...
+
+029D76 (12)   Oh good... we're saved, then...
+
+029D97 (14)   W, what the heck is that!?
+
+029F44 (14)   Are you all right, Kujira?
+
+029F91 (34) ,
+then! We'll be there in no
+time, guys!  
+
+02F61B (11) ing of delusion.
+
+03CF5D (16) You're not the last guardian!?
+
+03CF76 (35) That monkey! NO!!! You can't be the
+last guardian!!
+
+03CF9D (36) So, that girl sacrificed herself to
+protect the last guardian!
+
+03CFC5 (35) And because of her, the seal on
+Bone Dino isn't completly gone!
+
+03D01E (32) Bone Dino, arise! Time to lay this
+pathetic world to rest!
+
+03D587 (16) What is... this voice? 
+
+03D59B (28) You're too late... the world has
+already started to change.
+
+03D5C6 (48) The world! A fresh new world!
+My paradise! Why can't you just
+accept it?
+
+03D5FA (39) Well, if I can't have it, then Bone
+Dino will destroy it all!!
+
+05F599 (34) When you think about it, we're
+lucky to all be alive right now.
+
+05F5CD (22) I don't feel so lonely anymore...
+
+05F619 (21) Maybe next time we can go on an
+adventure together...
+
+05F69A (28) This tree will always carry the
+memory of grampa...
+
+05F811 (38) If the sea doesn't calm down soon,
+supplies will run out and every
+town around will be in trouble!
+
+05F8A7 (43) There used to be someone, a long
+time ago, who spent a lot of time in
+that forest travelling from plant to
+plant. I wonder how...
+
+05F8D6 (32) More tsunamis and earthquakes...
+This world is coming to an end!
+
+05F8FA (49) The sea is bright blue and the
+world is at peace. Maybe I don't
+need this booze after all...
+
+05F95B (38) Lately, a lot of people have been
+going to Abnoba in search of
+knowledge.
+
+05F977 (10)  to Abnoba in search of
+knowledge.
+
+05F985 (24) Since the sea became so agitated,
+my husband has been drinking a lot.
+
+05F9A1 (30) There has been some very
+frightning earthquakes lately.
+
+05F9C3 (64) Neko Forest? The western forest?
+Don't go there! The plants will eat
+you alive! But yes, that place is
+famous for its big frogs.
+
+05FAEE (37) The hills behind the castle are
+scary. I heard that someone lost it
+after going there... munch, munch
+
+05FB39 (56) It seems that the King only
+thinks about invading other
+countries ever since the monsters
+appeared...
+
+05FBDA (18) Sorry, I'm just being an ass.
+
+05FC4E (18) Hyahahahaha hoho!
+
+05FC6E (40) Some old merchant snuck in the
+castle, and now we can't find him.
+
+05FCAB (36) Having to sleep in this armor
+really sucks! It kinda hurts!
+
+05FCD2 (14) Oh well... zzz...
+
+05FD34 (15) Uh? You're not from here, are
+you?
+
+05FD51 (16) Who the hell are you?
+
+05FD6F (35) Monsters have been roaming this
+place as of late... Why?
+
+05FD9D (24) I've never seen you before.
+You're not from Atlantis, are you?
+
+05FDC4 (29) Neigh! Welcome! Step right in!
+Brrr!
+
+05FDEF (37) Well well... And what brings
+people like you in this forgotten
+old place?
+
+05FE23 (33) Neigh! The key to longevity is to
+play with the space-time flow. Hihi!
+
+05FE4F (53) You come from the world above?
+Strange. Were you summoned by the
+Winged-Lady?
+
+05FE8F (67) The Winged-Lady usually doesn't
+meet with people from above. But
+who knows, you may be lucky.
+
+05FED6 (44) Maybe she will even be able to
+spare one of her special items.
+
+05FF45 (49) How can the Hilbade Phenomenon
+make animals and people from above
+able to chat together? Neigh!
+
+05FF84 (48) We will be separated from the
+rest of the world forever... You
+could never understand how it feels...
+
+05FFBF (40) This is our punishment for
+disturbing the stream of the world.
+We're stuck here forever...
+
+062C2F (3) next
+continent. Could you take
+
+063104 (8) 
+heard a voice... juiie! 
+
+0688AA (3) day, on
+Piesura Hill! 
+
+069D39 (6) catastrophe, however, by creating thesthe sky like this at night? 
+
+06CE06 (5) coming from the lighthouse. 1
+
+
+06F1EF (7) ble! Terrible!ws last
+mad scientist, Dr. Hello/! A
+
+06F9AF (3)  <F8:0C02> isn't here... 
+
+06FA35 (4) N <F8:0C02> isn't here... 
+
+06FC78 (9)  here you go.  after me and chase me ;xwO
+
+072161 (3) was this damn house. 
+
+072FB2 (5) them,
+knowing the odds were against me.  g
+
+073309 (3) ing Sword. 
+
+0740DC (5) Tvhunting
+
+074DAE (5) a little lonely... ord!
+
+076A19 (3)  <F8:0C02> isn't here... 
+
+077B1F (6) every living thing along with it.
+Q0
+
+0781DC (3) the sky like this at night? 
+
+07A222 (4)  all be alive right now.5
+
+07B52E (6) wrongggo, <F8:0C03>! 
+
+07C016 (4) B
+about Carbuckle Cave? 
+
+08F120 (25) 
+
+5
+
+jand build
+another ship! and build
+another ship! and build
+another ship! and build
+another ship! and build
+another ship! and build
+another ship! and build
+another ship! until I fell off. 9
+
+
+094FD4 (32) Brother! I'm dying!
+Heeeeeeeelllp!
+
+094FFE (30) Brother! Help me!!!
+Ahhhhhhhhhhhh!
+
+095428 (15) I am... Nooooo!
+
+0954AD (55) My friends... How could you!  
+Alright little twerps, you're dead! 
+
+095C1A (32) What power! It has to be a gift
+from God!
+
+095C3E (19) You may be strong...  
+
+095C85 (17) What the... How could...
+This is such a disgrace!
+
+095CA6 (12) A disgrace?
+
+095CC0 (29) Yes! Don't play dumb! I know
+your monkey is the reason why...
+
+095CE5 (18) <F8:0C03>? What are you talking
+about?
+
+095D05 (32) You'll soon see. But next time,
+you won't have your way with me!
+
+0960A2 (49) How... how could you defeat the
+strength of the Ancients of this
+pyramid? Grrrrr...
+
+0969A8 (25) Looks like I underestimated
+you. Please accept my appologies.
+
+09BE08 (34) Hey, what's up with you guys?
+Had a fight with your grand-father? 
+
+09BE2E (30) Well, it's not like any
+customers are gonna come. Go ahead
+and rest. 
+
+09BE93 (34) Oh, it's you! Have a rest if
+you want. 
+
+09BEEE (33) You got rid of those rats?
+Thanks.       
+
+09BF13 (60) Use the room on the second
+floor if you like. Let's keep that
+rat thing a secret, OK?  
+
+09BF96 (33) Welcome to Ravi, our tiny little
+town. Make yourself at home. 
+
+09BFDD (24) This place isn't an inn, but
+you can stay the night if you
+want.  
+
+09C060 (14) You don't seem to have enough
+money.  
+
+09C074 (23) Figures you'd show up without
+enough money... 
+
+09C0C8 (16) Sleep on that bed there.  
+
+09C0DC (29) The bedroom is over there.
+Enjoy.
+
+09C0FD (29) Your room's upstairs. Good
+night.  
+
+09C11E (33) It's a little cramped, but
+could you sleep over there? 
+
+09C161 (35) Did you get a good night's sleep?
+Come back again! 
+
+09C188 (14) You're looking better!  
+
+09C19A (24) Morning! Good luck today. 
+
+09C1F6 (16) Please wait a moment.
+
+09C20D (26) Payment, please.             
+
+09C230 (15) Hey you!! Pay the money! 
+
+09C292 (50) You don't want to rest? We've
+got nice, soft beds, so why not
+sleep here? 
+
+09C2CE (48) Leaving already!? What, was
+there a problem? You can sleep in
+that room over there. 
+
+09C308 (37) You're gonna leave even though
+you already paid!? Go ahead and
+rest.  
+
+09D292 (27) Hey! Who said you could come
+here and bother my customers?
+
+09D2C8 (32) If you wish to stay, come see me
+on the first floor.
+
+09D352 (20) The goods are over there.
+
+09D37A (44) We don't have much in the way
+of goods... our usual importer was
+caught by a monster. 
+
+09D3B0 (60) The person who usually runs
+this place has disappeared, so I'm
+taking over and running it as a
+weapon shop.  
+
+09D3EF (15) Buy something, eh?   
+
+09D416 (52) Here are our goods. May I
+recommend our women's <F8:163A>?
+We're quite proud of it. 
+
+09D454 (58) What!? The people in the town
+were all monsters? Wow... I knew
+something was wrong when I got
+back from my travels.  
+
+09D4AE (50) A lot of people die out here,
+you know? So I take their stuff
+and sell it to the survivors.  
+
+09D4E3 (14) The stuff's in here. 
+
+09D508 (16) May I help you? Something you
+need? 
+
+09D51B (50) ...is what I'd like to say, but
+there are monsters all over the
+place, so it's tough to get good
+stuff to sell. 
+
+09D551 (35) Goods are hard to come by
+lately, so prices are double.
+Sorry 'bout that. 
+
+09D57C (38) I'm running low on goods thanks
+to these goddamn monsters, so
+prices are double. Sorry.  
+
+09D5E9 (22) Thanks! Let me give you 500 Giv
+as an advance.  
+
+09D60A (26) If you get him, I'll give you a
+1000 Giv reward. 
+
+09D628 (7) Help me out here, OK?  
+
+09D645 (28) If you see someone who looks
+like him, let me know.  
+
+09D665 (39) If you want, I can sell you
+something. Come on in and take a
+look at my goods! 
+
+09D6C5 (41) We're sold out! Those monsters
+showed up in the forest, and so
+our supplies aren't coming in. 
+
+09D6F2 (20) You OK? Cheer up damn it! 
+
+09D73A (20) Well then, get that frog down
+there. 
+
+09D75A (42) I do have some stuff to sell,
+but with the way things are going,
+I've gotta double the prices.
+Please don't get mad!  
+
+09D892 (24) Oh, sure, take the <F8:1661>.
+My regards to Pops.  
+
+09D8C4 (11) Come back again sometime. 
+
+09D8D3 (8) Hang in there. 
+
+09D8F0 (15) Makin' money, eh? 
+
+09D910 (18) Looks like you are full.  
+
+09D926 (16) You're carrying too much. 
+
+09D944 (23) You don't have enough money>
+I'm going to have to take the
+stuff back. 
+
+09D960 (26) You don't have enough money, so
+I'll have to take everything back. 
+
+09D98B (20) I'll take the item back, then. 
+
+09D9A8 (21) I'll take the item back, then.  
+
+09D9D5 (24) Thanks for getting rid of those
+rats> I'll give you a discount.  
+
+09DA33 (18) Panpakapan! Papapapan!! 
+
+09DA48 (24) You're our 100th customer! 
+
+09DA64 (35) Everything you've got here is
+free! Congratulations! 
+
+09DC8D (25) You've got to pay first.   
+
+09E046 (44) I'm not a priest yet, but I'll
+be one after the upcoming
+ceremony. Is there anything I can 
+
+09E12E (48) You don't have enough money. If
+you don't use your money for good,
+you'll never receive God's
+blessing. 
+
+09E172 (11) Close your eyes. 
+
+09E1F5 (48) God has tears in His eyes. SP
+increase is impossible for those
+without experience. 
+
+09E229 (28) God is kind, so I'll return
+your 50 giv. 
+
+09E257 (27) <F8:0E>'s SP has gone up by  <F8:0401CE0370>.   
+
+09E278 (14) Sorry, but <F8:0E> doesn't have
+enough training. 
+
+09E28A (19) Greed is a sad thing.  
+
+09E2A4 (27) May prosperity come to humans,
+the earth, and the holy spirit. 
+
+09E38E (9) Please enter. 
+
+09E4C1 (24) There was a <F8:18> inside,
+but your inventory is full.  
+
+09ECBD (21) My dear Marilyn is lost in the
+forest. 
+
+09ED34 (17) If a monster shows up, I'm gonna
+run away. 
+
+09ED74 (12) Oh! It's Marilyn! 
+
+09ED8F (20) Hey, thanks! Here, have a
+Smiley Doll.  
+
+09EDAF (32) When you're feeling down, the
+smile on this doll's face will cheer
+you up! 
+
+09EDEB (32) I think I might head into the
+forest to look for Marilyn. 
+
+09EE2C (31) I'm lost too... am I pathetic,
+or what? 
+
+09EE52 (18) Looks like Marilyn's not here.  
+
+09EEED (24) I came to hunt the Werewolf. 
+
+09EF09 (37) That guy's filthy rich. He's
+got piles of Giv stashed away. 
+
+09EF73 (35) Oh, it looks like you beat that
+monster. You'll be able to get
+3000 giv.  
+
+09EF9A (29) Well of course you could do
+it... I'm the one who taught you.  
+
+09F035 (26) Oh, it was you brave souls that
+rescued me. 
+
+09F053 (45) Who's that woman over there?
+Why is she with my hero?
+
+09F08A (28) There's even a monkey!? Uki!
+No, no.  
+
+09F0AA (33) *These* people aren't my
+heroes. Hmph.     
+
+09F181 (19) Ha, ha, ha! Nowhere to run! 
+
+09F19B (17) Gotcha, <F8:0C00>!        
+
+09F1B9 (13) I'm avenging my father!! 
+
+09F1E7 (18) Some other weirdo just showed
+up. 
+
+09F202 (32) What was that!? Can't you learn
+anything?   
+
+0A07E6 (36) Well, for starters, let's head
+home. Harbatle's waiting for us
+anyhow. 
+
+0A081B (34) Let's go home to Gramps' place!
+Harbatle's probably waiting for
+us. 
+
+0A08CA (31) Hmm, my throat's getting dry.
+The bar's calling me, boys. 
+
+0A0949 (13) That's the monkey from the...  
+
+0A096B (13) Are you feeling better now? 
+
+0A097B (13) Very much so, thank you. 
+
+0A098D (28) These are my two grandsons,
+<F8:0C00> and <F8:0C01>. 
+
+0A09AF (16) Boys, this is... uhm... 
+
+0A09D5 (27) Oh, that's right! <F8:0C02> and
+little <F8:0C03>. 
+
+0A09F4 (19) The other day, when I was
+headed to the forest...  
+
+0A0A2A (13) Well, that's the gist of it.  
+
+0A0A3A (33) We're feeling much better now,
+thanks to your help. We're
+thinking of setting out tomorrow.  
+
+0A0A5E (43) There's no need for such a
+hurry, now! What with all the
+monsters about these days, it'd be
+better if you took your time in 
+
+0A0A8D (4) this town.  
+
+0A0AA9 (29) I only wish that that option
+was open to me, but...  
+
+0A0B4A (9) That's a nice little dance.  
+
+0A0E44 (42) I want to go. I hope that
+sounded modest! Let's go, let's
+go! 
+
+0A0F5F (4) Go right ahead.  
+
+0A109C (13) Oh! Come on in. 
+
+0A11CD (10) Sorry about that, <F8:0C03>.  
+
+0A128A (30) This is the training hall. We
+haven't opened up yet for the day. 
+
+0A12AF (13) Alright, come on in! 
+
+0A1320 (38) Was Ms. Mora at her house? I
+love to see her when she's in a
+good mood.  
+
+0A134A (37) It's been so long, though...
+ever since her husband passed
+away. 
+
+0A17C7 (16) Hey, <F8:0C03>'s coming along! 
+
+0A181B (15) He seems to have taken a shine
+to you. 
+
+0A182E (13) My name's <F8:0C01>. Nice to meet
+ya!   
+
+0A19A0 (48) Go get yourself some equipment.
+What, you need some money? Heck,
+I'm in the same boat! 
+
+0A19D9 (36) Go earn it yourselves! As long
+as you have Sword Essence, you'll
+find a way. 
+
+0A1A00 (42) Huh? Looks like there was a
+little bit of cash in my pocket
+after all. Here ya go. Earn the
+rest yourselves!  
+
+0A1A36 (18) I'm gonna hang out here until
+you're finished.  
+
+0A1ABC (10) Found the violin. 
+
+0A1AD1 (29) Hey, hey! That's my only
+memento of my husband. You can't
+just take it! 
+
+0A1AF5 (10) Returned the violin. 
+
+0A1B3E (34) Now why'd you go and break all
+the barrels? 
+
+0A1BC3 (27) Get up! I said get up!
+Lazybones! Good-for-nothings! 
+
+0A1BF5 (24) Come on now. Why are you crying
+this time? 
+
+0A1C17 (38) It's been three months that
+I've had to put up with
+this...from the moment you stepped
+into my house you haven't woken up 
+
+0A1C41 (3) without crying! 
+
+0A1C48 (29) But I'm scared! All those
+people... they were all dead!  
+
+0A1C68 (37) I keep on tellin' ya, it's just
+dreams you're seeing. Come on now,
+wipe your eyes and wake up. 
+
+0A1CA6 (28) Now what about you! Get up!
+What's it gonna take? 
+
+0A1CD6 (22) Murgh... ZzZ... Dad...
+
+0A1D5B (47) Do you have any idea what time
+it is? I tell you, my belly's
+gonna ring 10 any time now!  
+
+0A1D8E (25) You mean the clock in your
+belly is still keeping time!? 
+
+0A1DB1 (54) 'Course it is! As long as I'm
+still ticking, the clock will keep
+up. As a symbol of my undying love
+for your grandmother.  
+
+0A1DEB (36) Put your ear up to my chest and
+have yourself a listen. You can
+hear the ticking loud and clear. 
+
+0A1E22 (23) Whaddaya think? Pretty
+impressive, eh? 
+
+0A1E4B (6) It sure is nifty. 
+
+0A1E63 (14) This is terrible! This is
+terrible!  
+
+0A1E78 (17) There was a Ferric Falcon in
+the cave over there! 
+
+0A1E97 (12) What are you blabbing about
+now, Harbatle? 
+
+0A1EAC (10) The Ferric Falcon, I tell ya...
+The Ferric Falcon! 
+
+0A1EBA (34) What's wrong with you,
+Harbatle? Blabbing out the same
+nonsense my father did... 
+
+0A1EE5 (41) But it was real! He wasn't
+lying! I saw the very same bird he
+talked about. 
+
+0A1F12 (41) It's in the Aged Cave. Go see
+for yourself!   
+
+0A1F59 (14) Alright, let's have us a
+look-see. Come along, boys!  
+
+0A1F86 (28) Fine then, I'll go by myself.
+You boys look after the house
+while I'm gone. 
+
+0A1FE3 (18) <F8:0C00>! <F8:0C01>! Get over here!  
+
+0A20BD (18) If you're lying, I'm gonna
+extract our expenses out of you. 
+
+0A20D2 (9) Of course!  
+
+0A214C (31) I wonder what Dad was all
+excited about. 
+
+0A2171 (32) I never understood your father
+that well. Didn't he say anything
+to you two? 
+
+0A2195 (59) Yeah... just /I'm your father,
+so just trust me. I wouldn't do
+anything bad./ He never actually
+explained what he was up to. 
+
+0A21D3 (29) Hmm... I think it's about time
+you had a look about your father's
+Adventure Room. 
+
+0A21F3 (13) Dad's /Adventure Room/? 
+
+0A2209 (33) It's in Tania at your old
+house. The entrance is hidden,
+though, so you two wouldn't have
+known about it. 
+
+0A2230 (7) What!? A hidden room? 
+
+0A223F (8) Let's go check it out!  
+
+0A224E (29) But we'll have to get through
+the forest to the north of here
+before we get to Tania. 
+
+0A226F (24) To top it off, the monsters are
+really riled up these days 
+
+0A228A (11) I don't care...I'm still going! 
+
+0A229B (7) Yeah, me too! 
+
+0A22A5 (45) That's fine, but you two had
+better buy some weapons and armor
+before we set out. 
+
+0A22DF (38) I don't know what's gonna
+happen, but be prepared! Even I'm
+gonna get ready to bust some
+monsters if we run into danger.  
+
+0A258B (32) Why do you have so many long
+johns, Gramps? 
+
+0A25CA (19) Hey! How would you like it if I
+came into your house and started
+breaking things? 
+
+0A262B (18) If you find any frogs, I'd be
+more than happy to take them off
+your hands for ya.  
+
+0A2662 (10) Fine...you frog-hog. 
+
+0A26B8 (26) Okay, it's a deal then! These
+frogs are looking mighty tasty. 
+
+0A26DA (14) We're not open for business
+yet.  
+
+0A2766 (27) Don't be lying to me, now!
+
+0A278D (41) Don't be lying to me, now! You
+need more! 
+
+0A27BA (39) Don't be lying to me, now!
+Get going!    
+
+0A27E6 (14) I said get going, you
+good-for-nothing
+bump-in-the-roads! 
+
+0A27F1 (3) , you
+good-for-nothing
+bump-in-the-roads! 
+
+0A2806 (13) You kids want to learn the 
+
+0A2826 (28) If you use the attack button,
+you can bust up lots of stuff. 
+
+0A2846 (52) You can break barrels, clear
+away brush, and jump over bridges!   
+
+0A287E (20) It's lots of fun, especially
+when you find hidden stuff! 
+
+0A2896 (33) Hmm... who'd be willing to
+teach you a few things? Hmm.... 
+
+0A28BF (22) /Hmmm/? What do you mean,
+/hmmm..../  
+
+0A28D8 (13) Whaddaya think? I'm thinking!  
+
+0A290D (37) I'm awfully busy, so try not to
+get in my way. These awful rats
+are taking up all my time! 
+
+0A2936 (51) What in tarnation is going on!?
+All these rats keep crawling out
+of the basement! Gah! 
+
+0A294B (30)  on!?
+All these rats keep crawling out
+of the basement! Gah! 
+
+0A2978 (28) Hey, you beat up those rats?
+Thanks a ton! How much do you want 
+
+0A29B8 (24) That's it!? That's more than
+reasonable! Here ya go. 
+
+0A29F6 (13) Sounds like a deal! Here ya
+go... 100 Giv. 
+
+0A2A12 (24) Come on now, cut with the
+jokes! How am I supposed to pay 
+
+0A2A4D (31) I'm not kidding, that's way too
+much... Here, 50 should do it.
+You're not gonna get any more. 
+
+0A2A7B (30) Sounds like a deal! Oh, what
+the hey, I'll throw in a tip. How's
+200 Giv sound?
+
+0A2ADB (37) Hey, did ya hear that
+Harbatle's got a bit of a crush on
+Mora? Hee hee.  
+
+0A2B25 (16) Oh, this is terrible! This is
+terrible! 
+
+0A2B3F (42) What in tarnation is going on
+here? First the monsters take over
+the forest, and now they're in my
+basement! 
+
+0A2B54 (21)  on
+here? First the monsters take over
+the forest, and now they're in my
+basement! 
+
+0A2B6D (26) You got rid of the rats? Thanks
+a ton! Now I can use my basement
+again... 
+
+0A2BA0 (37) Sorry, but you're gonna have to
+leave your pet monkey outside! 
+
+0A2C2A (36) To perform an action, you have
+to face in the direction of an
+object and push the action button.  
+
+0A2C51 (35) If you perform an action on a
+person, you can talk to them. If
+you perform an action on a barrel,
+you can break it open. 
+
+0A2C77 (32) And if you perform an action on
+a treasure chest, you can steal
+other people's items. Score! 
+
+0A2CAB (17) Try performing actions in all
+sorts of places. 
+
+0A2CC2 (16) Then get outta here, you little
+brats. 
+
+0A2D7E (30) Plan ahead! If you can work
+your way around to behind an
+enemy, you can score mega-damage!  
+
+0A2DA1 (40) Wachaa! Listen up. Hit your
+foes from behind. You can inflict
+more damage that way. 
+
+0A2DCE (40) Chowaa! Listen up. Hit your
+enemies in the back, but watch
+your own!  
+
+0A2DF9 (18) Alright, give it another shot! 
+
+0A2E69 (13) Do you need me to explain to 
+
+0A2E8B (49) ATT lets you know how strong
+your attacks are. FGuard
+represents your defense from the
+front, while BGuard lets you know 
+
+0A2EC0 (3) how resilient you are from the
+back and sides..  
+
+0A2EC7 (53) Speed determines your turn in
+battle. Critical lets you unleash
+bonus power when attacking, and
+evade lets you avoid attacks. 
+
+0A2F15 (9) Come and get it! 
+
+0A2F22 (18) Very well! Let the training
+commence! 
+
+0A2F53 (48) Atcha!!! Orya!!!!! Okay, well
+done! For some more advanced
+training, head downstairs! 
+
+0A3014 (40) My /charm point/ is Tenzu.
+Please call him Mr. Tenzu.  
+
+0A3044 (12) Well tough beans, I'm gonna
+explain anyway. 
+
+0A30C0 (53) Resistance helps ward off
+poison, confusion and other status
+ailments. The higher the :, the better
+your defense.
+
+0A30F8 (34) Fire, ice, bolt, earth... you
+can use all sorts of attacks to
+take advantage of your enemy. For
+instance, fire will do especially 
+
+0A311E (3) large damage to ice monsters. 
+
+0A3125 (27) If you play carefully, you can
+end up inflicting loads of damage! 
+
+0A3174 (12) Alright! Ready to have a go? 
+
+0A31A1 (26) You feeling okay? Alright,
+let's have another go at it! 
+
+0A31D5 (30) You two really are a pair of
+tough litte nuts! Here, I'll give
+this <F8:1660> to <F8:0C00>. 
+
+0A320F (39) Hmm... looks like you can't
+carry any more. Well then, I'll
+guess I'll just give you some
+advice. 
+
+0A323A (33) If you eat seeds, you can
+permanently alter some of your
+stats, so you should eat them
+early on for maximum benefits. 
+
+0A325F (30) Just watch out for Loaded seeds.
+It can have nasty side effects, so
+you'd be better off not eating 'em.
+
+0A3281 (18) I'll give a <F8:1693> to <F8:0C01>. 
+
+0A32A3 (33) If you use your equipment like
+this, and... Tadaa! Look at this! 
+
+0A32E1 (17) If I just do this....alright,
+come over here and have a closer 
+
+0A330E (50) It's quite difficult, so don't
+expect to master it at first, but
+if you keep on trying, you'll
+eventually be able to use it. 
+
+0A3358 (41) Haha... listen, sonny, you can't
+just expect to master it
+straight..... off?
+
+0A33AD (15) Woah... that's pretty impressive!  
+
+0A33CC (9) Well done!  
+
+0A3461 (27) This place is no longer used
+for training. 
+
+0A3480 (33) It got way too popular for its
+own good, and now it's overrun
+with idiots. 
+
+0A34C9 (6) Dum-dee-dum. 
+
+0A34F4 (8) Toodle-doo. 
+
+0A350B (32) This place is an excellent place
+to act stupid.  
+
+0A3559 (5) Bum, bum-ba-dum. 
+
+0A3583 (29) I built myself a house, so I'll
+be fine even if there's another
+storm.  
+
+0A35B2 (32) Well, everyone got together and
+put together a dorm to sleep in.
+Next up, we'll put together a factory!
+
+0A35E7 (35) We've come to help out in
+rebuilding Rouen. One day, it will
+return to its former glory. 
+
+0A360E (37) I think that the town would
+look splendid covered in green. We
+should start planting seeds. 
+
+0A3648 (27) I found this in one of the
+rooms of my house that everyone
+helped me rebuild. 
+
+0A3667 (39) Somebody must have left it
+behind. I've been hanging onto it
+for a few days, but nobody has
+stepped forward to claim it. 
+
+0A36B0 (11) Received a clock. 
+
+0A36D1 (17) W... what's that? What just
+happened? 
+
+0A36EF (16) I wonder who the owner is... 
+
+0A3703 (17) I guess there really are such
+things as miracles, after all. 
+
+0A3730 (11) It's vanishing! 
+
+0A3745 (14) I wonder if it's Gramps' clock...
+
+0A3773 (13) Look! The clock... 
+
+0A3789 (35) When you grabbed the clock, it
+seemed like it slowly vanished... 
+
+0A37BF (14) Yeah, I'm sure of it! 
+
+0A37EE (30) I hear that you can pick up
+some decent equipment in Sebia.
+It's the next town from here. 
+
+0A3810 (29) Mora lives in the house to the
+west of here, while Harbatle lives
+in the one ot the east. But you
+know that already, don't you! 
+
+0A3832 (28) If you go to the training hall,
+they'll show you all sorts of neat
+techniques you can use. 
+
+0A3851 (39) It's been pretty dangerous
+around here, so you had better
+leave. We'll meet beside Mail's
+house.  
+
+0A38C0 (7) Well, how was it? 
+
+0A38CF (45) Dad was there, but then there
+were some strange guys, and then
+BAWAM the Ferric Falcon came down
+an' he got on, and then it blew 
+
+0A3900 (4) up, and then...  
+
+0A390B (33) I wonder if Daddy's okay... I
+wonder if Daddy's okay... 
+
+0A3931 (37) Not sure I took all that in,
+but you say that there was an
+explosion? I heard a really big
+noise a few minutes ago... 
+
+0A3960 (9) Well, he's got the gist of
+it... 
+
+0A396C (20) Huh!? I've gotta go see this
+for myself! 
+
+0A3A38 (45) Ahh! You surprised me. I've
+told you more than once... knock
+before entering! 
+
+0A3A6A (19) All I'm asking for is for you
+to knock!  
+
+0A3A80 (24) Before the door, try using the
+action button. You understand,
+don't you? 
+
+0A3AA4 (49) My husband passed on three long
+years ago. I still feel so empty
+inside... 
+
+0A3AE1 (63) He used to make violins. He
+worked for 30 years at it, but was
+only ever satisified with the last
+one that he made.  
+
+0A3B23 (51) He was a skilled craftsman, but
+it seemed as though he would never
+be pleased with his own work. 
+
+0A3B67 (45) Please, knock before coming in!
+I've been telling you this for ages.
+You kids never change, do you?
+
+0A3B98 (49) Many things have happened over
+the years, but in the end, I'm happy.
+As long as you're surrounded by
+good people, all will pass.
+
+0A3BE6 (31) Thanks so much for weeding my
+garden! Here's a little something
+for you. 
+
+0A3C46 (48) Hah, I know what you were just
+thinking... You were moping about
+how you only got 20 Giv. You young
+ones should be more grateful! 
+
+0A3C8B (23) Those who laugh at 1 Giv will
+be crying for 1 Giv later on! 
+
+0A3CB7 (17) Here's to kids and their
+obstinance! 
+
+0A3CD8 (10) Thanks, eh?  
+
+0A3D25 (36) Did you know that you can
+occasionally find things in
+treasure chests? 
+
+0A3D85 (35) The entrance to the cave has
+collapsed. It's really too bad...
+I'd like to do some exploring as
+well. 
+
+0A3DFC (32) Hey, cut that out! That note's
+not for prying eyes! 
+
+0A3E27 (32) Stop that! My diary's personal!    
+
+0A3E4E (13) Found Harbatle's note. 
+
+0A3E67 (16) There's nothing but Harbatle
+blabbering about Mora.  
+
+0A3E7E (13) Found Harbatle's diary. 
+
+0A3E9B (18) Hey hey! Stop breaking my
+barrels! 
+
+0A3ECF (30) My mom and dad aren't around so
+much. I spend a lot of time on my
+own... 
+
+0A3EF1 (36) I'm just glad you guys stop by
+here every now and then to say
+hello. 
+
+0A3F60 (21) Of course! We'll come and visit
+again real soon. 
+
+0A3F7E (39) ...I'm sorry. We're heading
+back to Tania, so I doubt we'll be
+able to visit as much. 
+
+0A3FAE (17) I'm gonna come by too!  
+
+0A3FC5 (37) But that's all I really look
+forward to these days! 
+
+0A3FEF (12) That's my allowance...  
+
+0A4063 (10) Returned 5 Giv. 
+
+0A408B (27) I should wash up before I go to
+sleep or else my bed's gonna get
+real messy. 
+
+0A40F1 (35) Ahh! Don't sneak up on me like
+that! You nearly scared me to
+death! 
+
+0A411A (24) I'm practicing my confession of
+love. I wonder what Mail's gonna
+say? 
+
+0A413D (21) Harbatle's buying a goat,
+apparently. That should come in
+handy. 
+
+0A4156 (33) You can find tons of frogs if
+you look around in the bushes.  
+
+0A4185 (55) Push X to see your status. Push
+the D-Pad left and right to
+choose a character, and use L and
+R to change the direction that 
+
+0A41C0 (3) they face. 
+
+0A41C7 (30) ... that's what it says on a
+piece of paper I found. Wonder
+what it means...  
+
+0A4206 (16) Everyone died in the fire... 
+
+0A4226 (16) Let's look over by Gramp's
+house.  
+
+0A4246 (19) You say you're looking for a
+girl? I just saw her cross that
+bridge over there.  
+
+0A429E (26) I want to help get this place
+sparklin' again! 
+
+0A42BC (47) We have to give it a shot. Bit
+by bit, this town'll get back to
+what it used to be. 
+
+0A4339 (32) We're gonna fix the house. If
+everyone works together, it'll be
+done in no time! 
+
+0A436B (47) We can't just go on expecting
+to live off of other folk. All the
+people that lost their homes are
+gonna build a giant new one. 
+
+0A43B4 (12) Hot diggity! Let's build us a
+house! 
+
+0A4497 (16) Woah! Nice one!  
+
+0A44B7 (9) It's a SwordSprout.  
+
+0A44C4 (24) Looks like the seed you and
+gramps buried is starting to
+sprout. 
+
+0A44E6 (10) Yeah, must be!
+
+0A459C (11) ... a SwordSprout. 
+
+0A45AA (38) .... so the SwordNut that you
+buried so long ago with Gramps is
+sprouting.  
+
+0A45E2 (42) It's no tree yet, but when the
+town's roughed up this much,
+anything helps. 
+
+0A4610 (33) Alright, Dad. I'll show you
+what I'm made of! 
+
+0A463B (5) Let's mosey. 
+
+0A465E (15) There's a map in this notebook.  
+
+0A4678 (29) The map's not in the best
+condition, but it looks like
+Temuria, the north continent. 
+
+0A46AB (17) Do ya think that a ship'd be
+easiest? 
+
+0A46C0 (20) Probably. Oceania's the closest
+harbor.  
+
+0A46F8 (8) That tree!!! 
+
+0A4735 (44) The seed I buried with Gramps
+is this big already? Wowzers!        
+
+0A47AD (21) What're we supposed to do now? 
+
+0A4800 (9) I found some books.  
+
+0A480C (26) It says here that Rouen's
+sandbox is quite the sight! 
+
+0A4997 (36) Hey, don't just sit about! Get
+down and do some training! 
+
+0A522F (8) Uki Ukikii.  
+
+0A523D (14) What's that boy? Old man
+Miller's got his leg caught in the
+mill? 
+
+0A5255 (29) <F8:0C02> can talk with <F8:0C03>?          
+
+0A5276 (6) That's pretty nifty! 
+
+0A5F83 (11) Nobody's answering... 
+
+0A6230 (17) Eek! Rats are awful!  
+
+0A6246 (34) Oh man, you can't imagine how
+great it is that those stinking
+rats are gone! 
+
+0A6271 (17) Here, this is the least I can
+do... 
+
+0A6295 (27) So this little monkey saved
+Mail! But can he dance? 
+
+0A62BC (22) Mail seems to be getting
+better, bit by bit. 
+
+0A62D5 (26) There's a boy who stops by once
+in a while to cheer her up.
+
+0A62FF (16) Mail's feeling much better now. 
+
+0A6313 (37) I saw <F8:0C02> around here a
+little while ago. I think she was
+headin' up to Rouen's place. 
+
+0A633C (26) It's great to see Mail feeling
+well enough to have a little fun. 
+
+0A6396 (31) Now where was it that you took
+off to? Aww, you're still the cutest!
+
+0A63DE (27) These ain't no normal mice,
+George!
+
+0A63FD (43) Better arm yourself... Those
+rats need a good whackin' with a
+sword. 
+
+0A649C (32) You can get into the basement
+from the next room. I beg you,
+please do something!  
+
+0A64C3 (13) What? You won't have any part of
+it! 
+
+0A64D4 (24) You give 'em a whoopin'? Gee,
+thanks for the help! 
+
+0A64F0 (20) While you're here, feel like
+picking up something? I'll put a 
+
+0A6519 (31) The stairs are just over there.
+Go on and take a gander.  
+
+0A653F (22) Oh just go buy what you need.
+I'll put a discount on whatever ya 
+
+0A656A (19) Oh really? Well then, see ya. 
+
+0A6581 (15) The weather's fine, and there's
+a nice breeze too. 
+
+0A65BC (39) Looks like she's still feeling
+down. She must have been through a
+lot!  
+
+0A65FD (20) Thanks so much, Mr. Monkey!  
+
+0A661A (43) I'm feeling a bit better.
+There's a boy that always stops by
+to cheer her up.
+
+0A6656 (18) You'll come back to play with
+me, right Mr. Monkey? 
+
+0A666E (52) I really do appreciate you guys
+coming out. It can get pretty
+lonely!  
+
+0A66CE (4) Mr. Harbatle!  
+
+0A66D5 (33) Hey! Are you two okay? Oh,
+that's a relief! I was worried
+about you guys. 
+
+0A66FA (46) What should we do now? We can't
+just rely on the good people of
+this town. 
+
+0A676C (45) Thanks so much, <F8:0C00> and <F8:0C01>.
+My injuries aren't that serious,
+and Harbatle has always been
+very good to me in times like these.  
+
+0A679D (48) The violin? Oh, don't worry
+yourself about that, child. My
+husband would be much happier
+knowing that it's being used.  
+
+0A67D1 (45) I've lost both my house and my
+garden, yet I feel like I've
+gained something more valuable.  
+
+0A6803 (35) You're going to the Neko Forest,
+right? You're gonna need some o'
+this medicine.
+
+0A680C (26)  to the Neko Forest,
+right? You're gonna need some o'
+this medicine.
+
+0A682A (51) It'll make you extra slippery,
+so when the plants try an' gobble
+ya up, you'll shoot straight
+through them! 
+
+0A6860 (19) ...Nurunuru Nurinuri Nurunuru
+Nurinuri... 
+
+0A6878 (8) ...and that should do it! 
+
+0A6889 (52) Don't get too confident just
+because you have the medicine,
+though. You never know just what
+might happen in Neko Forest. 
+
+0A68C1 (34) Holy cow, whatta frog!
+Galbani's eyes would be popping
+out. 
+
+0A68E7 (32) Listen, scallywags! Next time
+knock before barging in!
+Understood?  
+
+0A69B4 (6) Ukiukiki. 
+
+0A69C0 (18) He wants to borrow the violin. 
+
+0A69EE (16) He hopes you'll cheer up. 
+
+0A6AFC (34) Thanks so much for saving Mail!              
+
+0A6B25 (47) I couldn't do anything! The
+minute those flames started, I
+just had to get out.  
+
+0A6B6B (31) I feel horrible for what I did,
+but some day I'm gonna get big and
+strong so I can defend Mail. 
+
+0A6BBB (19) Keep an eye out for Mail, but
+don't strain yourself. 
+
+0A6BD3 (4) Don't worry!  
+
+0A6BDE (18) Hang in there. I'm counting on
+you to take good care of Mail.  
+
+0A6BF6 (40) I'll do whatever it takes to
+get her back to how she was! 
+
+0A6C22 (37) I'm madly in love with Mail,
+and she's madly in love with me!
+Bet you're jealous!  
+
+0A6C62 (21) With all the monsters these
+days, it's hard to get supplies
+in. 
+
+0A6C8E (49) I'm not sellin' weapons. The
+weather's nice, so I'm thinkin' about
+goin' out for a picnic or somethin'. 
+
+0A6CEF (13) Hey hey! Don't get into
+mischief, now!  
+
+0A6D2B (39) I... I think they're down here.
+There's all sortsa noises... It's
+pretty scary! 
+
+0A6D9C (18) Sorry to disappoint you, but
+we're out of stock. 
+
+0A6DB2 (28) I'm heading out to Oceania Town
+to stock up on frogs. I'm getting
+the jitters just thinking about it! 
+
+0A6E22 (41) 5000 Giv a piece! But hey, I
+can see you're a man who knows his
+items. 50 Giv, then! Quite the 
+
+0A6E71 (9) Y'all come back now. 
+
+0A6EAB (49) What, still too rich for ya?
+Okay, okay, 40's my final offer.
+Any lower and I won't make a 
+
+0A6EF2 (12) Man, I hate customers like you. 
+
+0A6F05 (25) Hey, where's your cash? Stop
+wasting my time! 
+
+0A6F25 (26) You've got too much stuff. Come
+back some other time.  
+
+0A6F43 (15) What?!? Then skedaddle!  
+
+0A7034 (46) Did you hear about that shiny
+thing that fell from the sky to
+the forest north of here? If you
+ask me, it sounds like a monster 
+
+0A7080 (20) Hey, do you boys know why
+there's a clock in your Gramp's 
+
+0A70A7 (54) It's such a romantic story, eh?
+It was his wife's clock, and he
+swallowed it so he'd never forget
+her. Sigh... 
+
+0A70E1 (9) I tell ya, that's the power of
+love, what he did.  
+
+0A70EE (45) A long time ago, he was a
+treasure hunter, but was drafted
+when the war came along.  
+
+0A711F (29) He took his wife's clock as a
+momento, but was afraid he might
+lose it. 
+
+0A7140 (41) After all, it could have been
+stolen or damaged in battle. So he
+took it with him down to the pub,
+and when he got good and liquored 
+
+0A716D (3) up, down it went. 
+
+0A7174 (50) Something'd have to get through
+him to get to the clock that way.
+And somehow, it never stopped
+ticking. That's the power of love 
+
+0A71B1 (34) You're gonna pass through the
+North Forest on the way to your
+Dad's place. That'll be pretty scary! 
+
+0A71D6 (32) Watch out! On the other side of
+that crystal, there are monsters
+all over! 
+
+0A71FA (32) They say that the tsunami was
+pretty terrible. This world's just
+getting tougher and tougher to
+live in.  
+
+0A721E (36) Mee mah moh moh! Mee mah moh
+mee!  
+
+0A7245 (35) Ain't singin' great? It's so much
+fun. I can't stop!!! 
+
+0A72AE (35) This is terrible! This is terrible!
+The Green Forest is on fire!
+
+0A7401 (30) Bro! Where'd you take off to?
+Rouen's gonna get burned to a
+crisp! 
+
+0A747A (17) Hmm... Don't think any of my
+drinks'd be healthy for children.  
+
+0A748F (11) C'mon, kiddo. Chin up!  
+
+0A74B6 (11) C'mon man, you gotta sell me a
+frog. 
+
+0A74E0 (6) Bah, git out of hyaa! 
+
+0A752E (14) What a deal! What a deal! What
+a steal! 
+
+0A7559 (13) Now git out of hyaa! 
+
+0A757D (7) We meet again.  
+
+0A75F4 (18) Can't do it if I'm not sloshed! 
+
+0A760A (20) The master is utterly without
+graces. 
+
+0A7626 (17) Yyyyeaaahhh! Here ya go!  
+
+0A764B (38) Even without his magic, the
+master is still unbelievably rude. 
+
+0A7753 (36) Oh don't worry about money,
+sweetie. You kids have been
+through such a rough ride. 
+
+0A77C5 (37) Oh, my heart is just breaking
+for you! If you want something,
+you go right on ahead and help
+yourself. 
+
+0A77FF (61) Well, boys, get outside and get
+dirty! You can get new clothes
+afterward. 
+
+0A7857 (50) You'd better go and make an
+entry about your travels at the
+church. Count me out, though... I get
+uncomfortable in places like that. 
+
+0A788D (31) Okay, here's how you can beat
+up enemies that aren't taking any
+damage from normal attacks.  
+
+0A78B0 (59) If you get around to their
+sides or behind, things should get
+easier. Now watch this trick! 
+
+0A7900 (16) I'm glad that church doesn't
+trouble me much now.
+
+0A7942 (52) You should check out
+everything...barrels, bushes,
+drawers, people, doors... you
+never know what you might find 
+
+0A797A (3) hidden somewhere. 
+
+0A7981 (34) I set up traps, but flying
+monsters never seem to want to
+land in them. 
+
+0A79A7 (42) <F8:1615> will hit both in
+front and behind. If you learn to
+use it well, it can be extremely
+effective.  
+
+0A79D5 (36) If you're going through the
+north forest, you should watch out
+for the slugs and their special
+attack... 
+
+0A79E1 (24)  through the
+north forest, you should watch out
+for the slugs and their special
+attack... 
+
+0A79FD (34) You won't be able to do a thing
+when you're that confused.  
+
+0A7A23 (55) If you're heading to the forest
+to the west of Tania, make sure to
+crack open the buds to get at the
+seeds inside. 
+
+0A7A5E (35) I find that I can get more
+damage throwing tusks than using
+them. 
+
+0A7A85 (35) All right! Now that the monsters
+are gone, we can hang around outside
+the town again.
+
+0A7ADD (38) But after you're done fighting
+I can heal you back up with a
+<F8:1653>. 
+
+0A7B07 (33) I'm worried about how gloomy my
+husband has been lately. 
+
+0A7B2C (56) If you're going back to Tania,
+be sure to keep an eye out for the
+spiders in the forest so that you
+don't get poisoned. Otherwise 
+
+0A7B38 (44)  back to Tania,
+be sure to keep an eye out for the
+spiders in the forest so that you
+don't get poisoned. Otherwise 
+
+0A7B68 (4) you'll get hurt even when
+walking!  
+
+0A7B70 (53) You said you're going to go to
+Mt. Abnoba? To see a magician?
+I've heard all sorts of strange
+people go there... I wonder what 
+
+0A7B80 (37)  to go to
+Mt. Abnoba? To see a magician?
+I've heard all sorts of strange
+people go there... I wonder what 
+
+0A7BA9 (3) we'll find. 
+
+0A7BB0 (42) The water's so rough that port
+officials aren't letting any ships
+leave Oceania. What are we gonna
+do? 
+
+0A7BDE (40) This time you're off to Neko
+Forest!? Honestly, what are you
+thinking of? 
+
+0A7C0A (35) You're really toughening up!
+Whatever you've been doing to get
+yourself buff, keep on going! 
+
+0A7C34 (34) After you're done fighting you
+nurse him back to health.  
+
+0A7C5A (40) When you're having a fight with
+your hubby, I find that throwing
+things is more effective for damage. 
+
+0A7C9F (56) SP's special, ya know. It doesn't
+increase by itself when you gain
+a level, so you need to stop by the
+church to see a priest after.    
+
+0A7CDB (39) Hang in there! If you keep
+coming back to the church to power
+up your SP, you'll do okay in the
+end. 
+
+0A7D06 (35) Don't you bathe? That's
+disgusting! 
+
+0A7D5C (29) Lookit, don't be touching that
+stuff!  
+
+0A8413 (25) C'mon! Let's stop by Rouen's
+place! 
+
+0A84F9 (41) He's not here. I guess it must
+have been Dad on the Ferric Falcon. 
+
+0A8534 (27) I wonder where that Adventure
+Room that gramps was talking about
+is?  
+
+0A881B (9) Huh? Come in... 
+
+0A882D (5) Come on in!
+
+0A8AB3 (19) So, whatcha gonna do now?  
+
+0A8ACA (29) I'm gonna go give my Dad's
+letter to the magician.  
+
+0A8AEA (33) The magician? Ho! You hear that
+one from your Daddy?  
+
+0A8B0F (40) You just keep talkin' about
+your dreams, and you'll end up
+like your old man. If you can't
+tell, I'm the random grumpy dude.  
+
+0A8B3B (20) You've got to keep your dreams
+in check. 
+
+0A8B61 (28) Hah! Get your head out of the
+clouds! 
+
+0A8C45 (33) So did you find something?               
+
+0A8C6A (22) Naw, this is too tough. I give
+up! 
+
+0A8C83 (26) Hahah! I just realized how easy
+this is! 
+
+0A8CA1 (28) You can't live your life just
+chasing after dreams. 
+
+0A8CC1 (13) Just like you said! 
+
+0A8CF7 (14) Why couldn't you just let go? 
+
+0A8D0B (20) What if you let them know about
+the Land of the World Tree? 
+
+0A8D23 (43) The World Tree would just attract
+those who are concerned with nothing
+but the expansion of their land.
+
+0A8D5D (18) This has to stay a secret. 
+
+0A8D90 (49) Do you know about Carbuckle
+island? They say that them funny
+little people have a hoot playing
+around all day.  
+
+0A8DC5 (34) Hey, have you fellas ever been
+to enemies's Port? I just wanna go
+once! 
+
+0A8E0A (52) You hear so much stuff about
+your Dad, from him being able to
+talk to werewolfs to having raised
+monoliths that it's not clear 
+
+0A8E42 (3) what's the truth. 
+
+0A8E55 (27) My, you sure are a mess, aren't
+you?  
+
+0A8E74 (52) Come now, what's that face all
+about? You have to open your eyes
+before you let a good ball go by. 
+
+0A8EAC (50) Now you're heading to the
+western woods? Geez, I wonder
+what's wrong with you kids these
+days! 
+
+0A8EE2 (30) Ooh, if that lazy oaf of mine
+stays at that Frog Casino for one
+more night... 
+
+0A8F04 (46) He's probably back at the
+Ribbit-ribbit Black Death game
+again.... how immature. 
+
+0A8F36 (34) My, it's been a while! Just as
+dirty as ever, I see.  
+
+0A8F88 (13) Aw come on... let's play
+outside! 
+
+0A8F99 (22) I wanna go play in the mud,
+too!  
+
+0A8FB3 (12) Yeah! Me too!
+
+0A8FC3 (16) We're gonna play outside
+tomorrow, too!  
+
+0A8FE6 (34) Sis took off all of a sudden.
+She said she had something in her
+eye... 
+
+0A9032 (33) That stupid bee just came
+straight at me out of the tree...
+The sting hurts!  
+
+0A9064 (29) Hey, you didn't have to do that
+for me, but thanks a ton! Stupid
+bee! Here's a reward.  
+
+0A9086 (10) This is for helping out...  
+
+0A90AD (28) I don't think that this'll fit
+in your rucksack. Come back when
+you've made some room.  
+
+0A90D2 (27) We'll be able to use these frogs
+to take care of the monsters.. 
+
+0A90F1 (38) Foohnee foohnee foohneeee!!! I
+dunno, I'm just so happy I feel
+like saying foohnee! It's fun! 
+
+0A9177 (36) Looks like your dad would have
+been happy even if you were the
+only ones to believe him. 
+
+0A919E (49) Well, I can't really believe in
+a bridge that appears out of air
+either.  
+
+0A91D6 (40) I just loved the way your
+father's face lit up when he tries
+to impress people with his
+stories. I'll never forget it. 
+
+0A921B (33) Wonder what Brown's up to? Still
+on a journey, I guess...
+
+0A9240 (41) Oh, you look so disappointed!
+Did you lose something important? 
+
+0A9273 (36) I thought that monkey was quite
+agile... why isn't it even moving?
+Is it nervous? 
+
+0A92DE (52) I heard that when Aroshu's troops
+set out on their expedition, they got
+caught by the storm! Hahaha.
+
+0A9343 (46) Hey, you guys are finally back?
+Your house is so full of spider
+webs that it's hard to walk two
+steps! 
+
+0A9375 (59) Howdy! What's that? You're
+gonna go to Mt. Abnoba? Sounds
+tough! It looms over the
+North-East horizon...  
+
+0A93C0 (42) Oceania isn't so bad in itself,
+but monsters have been flooding
+out of the woods just north of
+there. 
+
+0A93ED (18) Well, it's not like that sort
+of thing is uncommon these days... 
+
+0A9403 (25) Hey! What's with the long face?
+Cheer up! 
+
+0A9420 (50) Hey! If you're going to the
+woods, make sure to crush all the
+buds. Wait till you taste what's
+inside! 
+
+0A9431 (33)  to the
+woods, make sure to crush all the
+buds. Wait till you taste what's
+inside! 
+
+0A9456 (33) Hey hey...back off, buddy.
+You're a little too slippery for
+my tastes.  
+
+0A947B (32) I just love weather like this!
+The laundry gets dried so much
+quicker. 
+
+0A94C6 (44) Why don't you take a look
+through there? There's a treat in
+store! Hehehehehe. 
+
+0A9504 (54) Hehehehehe. Gotcha, didn't I?
+Your old man used to pull that on
+me all the time. Now it's my turn!
+ 
+
+0A9544 (37) You little twerps! Are you
+trying to pull a fast one over
+Barbar? Just like your old man... 
+
+0A957B (27) Hehehehe. You're here, but I
+don't think you have a reason to
+be. Hehehe. 
+
+0A959A (33) Hehehe. You lovebirds have a
+fight? Hehehe. You'll get what's
+comin' to ya... Hehehe. 
+
+0A95C1 (49) Hehehe. You're heading to Neko
+Forest? Have fun with the
+man-eating plants! Hehehehe. 
+
+0A95F6 (54) You might have gotten that
+medicine off of old Mora, but that
+doesn't mean that it's going to
+work on little brats! Hehehe. 
+
+0A9630 (41) Oh, Mora gave you the slippery
+medicine? That's Mora for you,
+always so kind! 
+
+0A965D (47) You little kids again! It's about
+time you got back... I was worried. How
+is Mora?
+
+0A96B8 (49) A huge bird was spewing fire,
+flying to the north. I'm telling
+the truth, really!  
+
+0A96ED (39) If you're not going straight
+away, you might as well give the
+idea some sleep at the inn. 
+
+0A96FD (23)  straight
+away, you might as well give the
+idea some sleep at the inn. 
+
+0A9724 (32) Your Dad was a bit of a showman
+when it came to stories, but it
+was a lot of fun listening to him. 
+
+0A9748 (46) You're looking down in the
+dumps. If you feel like chasing
+down your girlfriend, she ran
+crying into the south woods. 
+
+0A977A (36) That's it, my boy, comfort her
+in her tears. The secret to
+scoring for generations!
+Mwahahaha!  
+
+0A97A2 (30) The forest to the west freaks
+me out. 
+
+0A97C4 (33) So you found that super frog?
+Galbani was looking for it too,
+but I guess he's going to turn up
+empty-handed. 
+
+0A97E9 (38) His feet got all chewed up, so
+he went to Oceania to recuperate
+near a doctor. 
+
+0A9813 (34) I wonder what your Dad is up to.
+Lately it seems like I see him less
+and less.
+
+0A98C7 (22) AAAAAAAAAAAAAAHHHHH! What do
+you think you're doing?! 
+
+0A98E1 (27) Coming into a lady's room like
+that! Get out now!  
+
+0A994C (30) You spying little pervs!         
+
+0A9982 (38) Come on now, what's with the
+long face? I don't know what could
+be bothering you so much, but do
+try and cheer up. 
+
+0A9A55 (30) Grah! What is it? I'm havin' my
+afternoon nap! Stop botherin' me! 
+
+0A9B06 (47) Don't tell me, I remember. It's
+<F8:0C00> and <F8:0C01>, right? You know our
+names, don't ya? 
+
+0A9B38 (18) Atchoh!!!! Chowahhh!!!! 
+
+0A9B59 (32) Achaaaa! I'm still 28! Don't be
+calling me an old man! 
+
+0A9B7E (19) Well, you two are sure putting
+on your best faces. 
+
+0A9B98 (39) Hey, thanks! Now here's some
+training for ya! Atchoh!!!!
+
+0A9BC5 (34) <F8:0C00> and <F8:0C01>! You two never
+showed up at the training grounds
+in Rouen, did you?  
+
+0A9BEB (32) Babel!!! Chowah!!!! Life is
+training! Babel!!!! 
+
+0A9C0F (17) I'll give you training right
+here and now! 
+
+0A9C72 (27) Alright, I'm gonna show <F8:0C01>
+all about equipping. 
+
+0A9CB9 (50) ..actually, on second glance it
+looks like <F8:0C01> already has
+Delusion attached to <F8:1693>. 
+
+0A9CF4 (46) Hmm... You've grown up quite a
+bit, haven't you? Off on a journey
+with your cute little girlfriend. 
+
+0A9D25 (30) Oh, it's so great to be young.
+I'm really jealous of you! Atcho! 
+
+0A9DA9 (58) Delusion is useful for stopping
+the enemies in their tracks, but
+if you hit them they'll wake up,
+so watch out! Atcho!!! 
+
+0A9DED (29) Hm.... So this is your dad's
+house...huh.  
+
+0A9E10 (55) Look carefully for the enemy's
+weak point, and attack it> use
+fire if it is vulnerable to fire. 
+
+0A9E4B (37) Of course, you must work
+carefully to defend yourself
+against the exploitation of your
+own weak points. 
+
+0A9E8C (11) Atchoh! So, feel like another 
+
+0A9EE3 (32) Atchoh! Chowahhhh! Life is
+training! Atchoh!!!!! 
+
+0A9F10 (19) You're the old men of Rouen
+Dojo!
+
+0A9F2A (19) Mister Tenzu's handsome! 
+
+0A9F60 (54) Hey! <F8:0C00> and <F8:0C01>! That girl
+and the little monkey were headed
+for the forest that the crystal
+fell into. 
+
+0A9F9A (37) It seems like she was crying...
+You had better not be the reason! 
+
+0A9FC7 (49) Did you find the girl and her
+little monkey? I thought I saw
+them heading over to the forest
+where that crystal fell. 
+
+0AA014 (38) You won't gain any EXP by
+fighting weak enemies. Always
+challenge yourself!  
+
+0AA03E (41) Neko Forest? Young thrillseekers
+used to go on dates there, I hear!
+
+0AA06B (40) That new-fangled slippery
+medicine gets you out of those
+man-eating plants as fast as you
+went in! 
+
+0AA097 (33) I heard that Mora used to go on
+dates there often. That must have
+been fun!  
+
+0AA0C4 (27) Hey, you're still hooked up
+with that cute girl? How'd ya do it? 
+
+0AA0E3 (26) For that matter, why? When I
+was your age it'd be a new girl
+every week! 
+
+0AA101 (32) But I guess you're more
+levelheaded than I was, to want to
+go steady like that. Very
+commendable! Atchoh!!!! 
+
+0AA14B (22) Hmm... This training sure is
+tough. 
+
+0AA165 (17) I want a girlfriend too...
+
+0AA188 (28) Atchoh!!!! I've got a girlfriend
+now, too! 
+
+0AA1AD (33) Hey, what happened to your
+girlfriend? Aw shucks, ya broke up?
+
+0AA1D1 (32) Ah, never you mind! When you're
+as young as you are, girls are
+everywhere!  
+
+0AA202 (17) Not too bad, Mister Tenzu!  
+
+0AA227 (30) Yoyoyoyoyoyo, yoyoyoyoyoyo.
+yoyoyoyoyoyo, yoyoyoyoyoyo.    
+
+0AA24E (46) Hmm? Oh, no, not a drop of
+meaning! When you get to be my
+age, you start to want to try out
+things that make no sense. 
+
+0AA263 (25)  of
+meaning! When you get to be my
+age, you start to want to try out
+things that make no sense. 
+
+0AA2C2 (57) Rats and Fire Rats fight just
+about equally well, but I'm a wimp
+for fire, so Fire Rats are extra
+tough for me. 
+
+0AA2FF (36) Oceania is really far to the
+east... even further than Mt.
+Abnoba!  
+
+0AA327 (54) The western forest is deadly.
+Visitors are always getting eaten
+by the man-eating plants. That
+must be absolutely terrifying!  
+
+0AA361 (22) Oceania Town is terrible for
+tsunamis. 
+
+0AA37B (28) Rouen's finally starting to pick
+up its spirits again. 
+
+0AA579 (15) Hey, a note! Read it, read it!  
+
+0AA58C (9) It's Dad's handwriting.  
+
+0AA598 (39) Lesson 1 - Get interested in
+the things around you, and don't
+be afraid to get your feet wet.  
+
+0AA5E7 (11) Hey, a note! Read it!  
+
+0AA5F6 (34) Lesson 2 - Be prepared! Never
+let your guard down.  
+
+0AA628 (27) Lesson 3 - When you sleep,
+sleep well.  
+
+0AA647 (20) Turn it over! There's something
+on the back, too. 
+
+0AA65F (45) Huh? What's this? /There is one
+more room to this room. See if you
+can see what I mean./  
+
+0AA739 (8) It's so dark!
+
+0AA7DE (25) Woah! Take a look at this room!
+Wowzers. I wonder if there are any 
+
+0AA7FB (4) snacks sitting around...  
+
+0AA807 (20) So, this is Dad's Adventure Room...
+
+0AA87D (9) Hey, what's this?  
+
+0AA88E (14) Huh? It's flat...  
+
+0AA8A4 (14) It looks like a shield, but 
+
+0AA8B6 (3) it's as thin as paper. 
+
+0AA8D4 (9) I wonder what this is.  
+
+0AA8E5 (11) Flat again...
+
+0AA8F8 (68) A bear? This is a man-eating
+bear, but he's flat as a piece of
+paper. What was this made for? And
+how? 
+
+0AAB4C (30) It's Dad's notebook. Probably
+just more crap about ancient ruins. 
+
+0AAB6E (18) There are two letters here.  
+
+0AAB88 (10) Read 'em! Read 'em! Read the 
+
+0AABA1 (16) The first one's addressed to us...
+
+0AABB9 (24) I'll put the book in my rucksack. 
+
+0AABD9 (38) Okay, let's put everything that's
+important in <F8:0C01>'s rucksack.  
+
+0AAC10 (14) I'm gonna read the letter.  
+
+0AAC4D (13) What IS this? The World Tree? 
+
+0AAC5E (3) The Collapse of the Earth? 
+
+0AAC69 (21) Does the letter have it written
+to deliver it somewhere? 
+
+0AAC86 (21) Yeah, but with the other
+nonsense inside it, why should we 
+
+0AAC9F (3) do anything with it at all? 
+
+0AACA9 (33) You've got a point. I remember
+Dad blabbing about his stupid
+stories just to shut us up. 
+
+0AACD1 (15) Yeah, let's just forget about it.
+
+0AAD01 (8) But, we saw the Ferric Falcon, 
+
+0AAD18 (18) <F8:0C02>... well, I guess that's true,
+but... 
+
+0AAD32 (27) I think that he's telling the
+truth. I've often felt that this 
+
+0AAD51 (4) world seems to be darkening.  
+
+0AAD5D (15) Yeah, but you don't know our
+Dad. He's been spouting the same 
+
+0AAD70 (3) crap since we were kids. 
+
+0AAD7B (45) But I think I understand.
+What's written in the letter isn't
+the gibberish that it seems to be. 
+
+0AADB0 (30) How can you say that? Is there
+something you know that we don't?  
+
+0AADE4 (12) Can't you tell us? 
+
+0AADFA (19) ...I'm sorry... Not just yet... 
+
+0AAE17 (35) Don't worry about it. When you
+feel like you can tell us, though... 
+
+0AAE47 (27) I'm really very sorry.             
+
+0AAEAD (63) Dear <F8:0C00> and <F8:0C01>, How are
+the both of you? Please forgive my
+silence up until this point, as I
+didn't want to have you involved. 
+
+0AAEF0 (65) During one of my excavations
+long ago, I came across the secret
+of Oparts and the world's trees,
+but paid little heed to my discovery.
+
+0AAF35 (69) My interrests lay with treasure
+hunting, not academia. I chose the
+adventure at hand over research
+and study.  
+
+0AAF7E (76) Afterwards, an angel came to me
+in a dream. She showed me the
+danger our world is in, becoming a
+map leading not only to the 
+
+0AAFA0 (42) . She showed me the
+danger our world is in, becoming a
+map leading not only to the 
+
+0AAFCE (3) danger, but to the Earth Tree. 
+
+0AAFD5 (70) Treasure hunting is undoubtedly
+more my style, and, the treasure
+being the safety of the world, I
+can't imagine a more worthy quest.  
+
+0AB01F (57) For now, I've left for the
+Earth Tree. When I return, we'll
+talk further. I look forward to
+seeing you both then. 
+
+0AB05C (47) I have only one request. Please
+deliver the other letter here to
+the magician on Mt. Abnoba.  
+
+0AB08F (74) P.S. Take care of yourselves,
+and never lose your courage or
+sight of your dreams. To my
+beloved sons, Brown G. 
+
+0AB13E (15) Well, I guess Mt. Abnoba is our
+next stop. 
+
+0AB150 (25) I don't know if there's a magician
+or not, but we should check it out. 
+
+0AB17D (11) What're we gonna do? 
+
+0AB1C2 (21) Dad seems like he's up to
+something big. 
+
+0AB1F9 (15) There's one way to be sure. 
+
+0AB20F (15) There's a collection of your
+father's writing here. 
+
+0AB2DE (36) You might regret just sitting
+around here, even though it's
+easier to do. 
+
+0AB306 (16) I'm still in a fight with my
+old man.  
+
+0AB31A (60) All the awful things that we
+said to him, and he was only
+looking out for our best
+interests. There's no other way...  
+
+0AB35D (9) You comin' along? 
+
+0AB375 (37) This isn't much of a map>
+there's only 7 places marked. The
+closest place is just north of
+Oceania. 
+
+0AB39D (39) We've still got to go to the
+island and the continent of
+Temuria, so we have to go by ship. 
+
+0AB3CB (6) Yeah, I guess you're right. 
+
+0AB3E4 (9) I'm going too! 
+
+0AB3FA (15) There's a map in this notebook.  
+
+0AB410 (27) Well, then Oceania Town would
+be a good choice, right? 
+
+0AB432 (37) But your father said he didn't
+want you two to be involved. 
+
+0AB494 (9) Ukikikkii! 
+
+0AB4AD (10) Ukikikikkii! 
+
+0AB4BD (37) Dad's letters and notebooks...
+they're all filled with the World
+Tree and the end of
+civilization... all his delusions. 
+
+0AB4E6 (30) Why should I believe in that
+notebook and set off on a journey
+when I'll just be made to look
+like a fool? 
+
+0AB50B (10) Why do you say that? 
+
+0AB519 (48) He snuck about under our noses
+for his own purposes. I had no
+idea. 
+
+0AB550 (9) I'm not going. 
+
+0AB57E (18) But...Your Dad was right about the
+Ferric Falcon AND the magician.
+
+0AB594 (36) Your father might be in grave
+danger.           
+
+0AB5BF (19) Are you saying that you'll just
+sit aside and not help him? 
+
+0AB5E3 (9) <F8:0C00>, you loser!  
+
+0AB97C (19) Harghh! Hey! Don't forget
+this... I won't! 
+
+0AB9A9 (13) What was wrong with that guy? 
+
+0ABA5E (57) Hahaha! Well, it's been a while!
+I thought you might have fallen
+dead in your house, so I stopped by
+to make sure. 
+
+0ABB2D (19) Alright, let's check around town
+to see what we can find out. 
+
+0ABB51 (8) Let's go back home.  
+
+0ABC44 (15) Hey, old man, what are you
+doing? 
+
+0ABC5F (16) Huh? Oh, nothing, nevermind. 
+
+0ABC72 (31) I'm your father, so just trust
+me. I wouldn't do anything bad.  
+
+0ABC94 (46) Liar! You keep on distracting
+us with your big stories about
+Ferric Falcons and big trees, but
+you're really up to something! 
+
+0ABCC5 (18) No, no. I'm not up to anything
+at all. 
+
+0ABCDD (12) Please, stop fighting! 
+
+0ABCEF (55) Explain yourself to me! I have
+every right to keep yelling... you
+disappeared without notice, and
+come back 2 months later saying 
+
+0ABD2A (3) that nothing's happening! 
+
+0ABD3B (27) To the man who follows his
+dreams, both romance and peril
+follow.  
+
+0ABD5B (26) If you die chasing your dream,
+then what? 
+
+0ABD6E (7) ,
+then what? 
+
+0ABD86 (27) Then it won't be my problem any
+more. 
+
+0ABDC8 (24) Dreams and bravery are all that
+make a man! 
+
+0ABDEA (22) You're not coming up with these
+proverbs for your own benefit!
+
+0ABE04 (28) You haven't said a word since
+you returned, Dad. 
+
+0ABE24 (33) Did you ever stop to think of
+how lonely <F8:0C01> will be? 
+
+0ABE49 (14) Say something, Dad! 
+
+0ABE5D (27) ...it's nothing. Nothing for
+you two to be concerned about,
+anyway.  
+
+0ABE7B (12) You idiot! 
+
+0ABF9B (6) Stop crying. 
+
+0ABFAC (12) Okay, are you going to go to
+gramps?  
+
+0ABFF6 (27) Wait up! Don't leave me behind!    
+
+0AC183 (29) Hey hey, stop that now. If you
+want tears, I'll give you tears. 
+
+0AC1D3 (14) I doubt we're going to find
+candy. 
+
+0AC1EB (16) Well, there might be something. 
+
+0AC228 (34) Let's check out the Adventure
+Room a little more. We might find
+some candy! 
+
+0AC254 (33) /The Study of Mowing Throughout
+the World/ ...sounds like a best-seller
+to me. 
+
+0AC300 (64) /Secrets of the Ancient World -
+Those who fail to see the wisdom
+that comes from knowledge of the
+past are many./ Huh... 
+
+0AC349 (61) From the giant tree, there fell
+three seeds, which formed the spirits
+of morning, noon and night. I'm not
+sure I really understand this.
+
+0AC38F (57) It says that in the heat of
+wars past, ancient civilizations
+fell to rubble so that new ones
+could rise to take their places. 
+
+0AC3D1 (49) /Trouble Spots the World Over/
+Hey, Neko Forest is here too...
+just west of Tania. 
+
+0AC40B (34) /Gamrius' Adventures in the
+Sixth Century/... sounds like a
+fun read. 
+
+0AC431 (28) Gamrius? I wonder if he's one
+of our ancestors.  
+
+0AC456 (65) /The Many Vases of the World/
+This book even tells you what type
+of vase to bury the dead in. 
+
+0AC4A0 (24) /The Way of the Fang/... huh! I
+wonder what this is all about. 
+
+0AC4BB (62) The damage you inflict with fangs
+depends on the enemy's resisitance to
+them. There is more than one way to
+use this type of weapon.
+
+0AC4FD (67) The amount of damage given
+correlates to the user's HP. Of
+course, you can always toss them
+as well!  
+
+0AC549 (26) /Strange Dolls of the
+Universe/. What's this one about?  
+
+0AC566 (65) Smiling dolls heal the HP of
+anyone standing near them, but
+watch out for frowning ones! They
+can sap your HP just as easily. 
+
+0AC5B0 (51) If you don't think before moving,
+then you'll find that battles become
+much more difficult... what's this
+book about? 
+
+0AC5EC (49) Worry less about experience
+points and more about tactics....
+what's this book about? 
+
+0AC626 (28) /All About Stinky Boots/!?
+What's this book? 
+
+0AC645 (60) The stink from stinky boots will
+make you go crazy in battle. Even if
+you use an item, it doesn't matter.
+Stinky things stink.
+
+0AC68A (25) They're all written in ancient
+script. It gives me a headache
+trying to read them. 
+
+0AD403 (16) It's saying that it's going to
+eat us. 
+
+0AD420 (32) Wow <F8:0C02>! You sure do impress!
+You can talk to plants!? 
+
+0AD452 (12) Kyuukyuu!  
+
+0AD470 (18) He's saying that he wants to
+make amends.  
+
+0AD48A (28) Huh? You can talk to flowers
+too, <F8:0C01>? 
+
+0AD4AB (10) ...naw, just kidding! 
+
+0AD4D8 (32) Huff... huff.. I'm telling you,
+we shouldn't have come to a place
+like this... huff... huff... 
+
+0AD4FC (36) Ever since the ancient wars,
+I've been frozen in this form,
+unable to move. 
+
+0AD524 (25) Huff... huff... I just want to
+die nice and peacefully. This is
+horrible. 
+
+0AD54A (56) Why can't I just die? Am I just
+going to keep on sitting here
+forever? Why? Because of that
+attack? 
+
+0AD568 (26)  to keep on sitting here
+forever? Why? Because of that
+attack? 
+
+0AD593 (62) You misused the power bestowed
+upon you, and so you will sit
+forever.  
+
+0AD5E8 (57) You say you're looking for a
+special type of frog? The princess
+might be able to help, but I doubt
+she'll meet with the likes of you.  
+
+0AD625 (37) Furthermore, she is known for
+her quick temper. If I were you, I'd
+be on my way. Go home.  
+
+0AD64E (37) We were once people just like
+you, and now look at us! 
+
+0AD68E (50) Why do we look like this? It
+was the Hilbade tsunami. Heeheen...
+
+0AD6C4 (53) Somehow the Hilbade tsunami did
+this to us, ensuring that we would
+never die. Heeheeen... 
+
+0AD70A (8) Do you know what happens when 
+
+0AD727 (19) I'm not lying, I know it.  
+
+0AD73E (39) I don't think anything happens.
+You just vanish into nothingness...
+That's what I think anyway.
+
+0AD776 (8) Do you know what happens when 
+
+0AD793 (11) Really... huh.
+
+0AD7A2 (38) Nothing happens. People keep on
+living... it's their flesh that
+falls away. 
+
+0AD7D9 (40) Please don't wreck the vases.
+It's really really tough to repair
+them. 
+
+0AD805 (34) You broke one of the vases? Oh,
+don't worry yourself too much. We
+can always fix them.  
+
+0AD838 (37) Ultimately, I guess it really
+doesn't matter how many vases are
+broken, because we can always glue
+the cracks together. 
+
+0AD86D (41) The vase! The vase! The vase!
+You broke it, didn't you? I can't
+believe it! Arghhhhhh! 
+
+0AD8A8 (53) Looks like you've taken quite a
+shine to our vases. If they fall
+down and break, we just glue 'em
+back together and put them back. 
+
+0AD8E1 (53) Vases that are standing up will
+be activated after a countdown, so
+during dangerous times it's better
+to keep your distance. 
+
+0AD927 (32) I see that your monkey enjoys
+playing the violin. 
+
+0AD94B (44) I bet he could confuse an enemy
+that's nearby by playing some wild
+tunes! 
+
+0AD9AA (47) Once I used to be human, too.
+Believe it or not, I was the princess
+of Atlantis! 
+
+0AD9DD (36) I never dreamt that I would end
+up like this, but really, it's not
+so bad. 
+
+0ADA05 (31) I mean, I'm able to live my life
+out quietly here. Please leave me as
+I am.
+
+0ADA28 (47) You came here for the frogs,
+right? Check out the swamp flowers,
+and you should find some sleeping
+inside.
+
+0ADA5B (34) If you think you can get it
+home, you're welcome to try. Meh
+meh meh. 
+
+0ADAD2 (28) Don't come any closer! This is
+not a place for strangers.  
+
+0ADB05 (42) Use these stairs to go get your
+frog. My hip is killing me!
+
+0ADB37 (55) What? You want me to show you
+the secret stairs? My hip's gonna
+be sore, but I guess there's no
+other way. 
+
+0ADCBD (22) Uh oh! These buds are really
+slipping around! 
+
+0ADCD9 (22) They were supposedly distracted
+by all the fun at Oceania. 
+
+0ADCF3 (22) C'mon, let's have a go at it!  
+
+0ADD70 (49) It is written that you traveled
+from the port town of enemies by
+ship to the North Continent. 
+
+0ADE69 (51) We do not cherish the thought
+of bloodshed. If you hand the girl
+over, the others' lives will be spared.
+
+0ADEA2 (23) Who are you? Why do you keep
+hunting us? 
+
+0ADEC1 (17) For the love of the Dark Lord! 
+
+0ADED6 (21) Destroy them my pretties! 
+
+0ADF8A (49) Where did this... strength come
+from? Where... grhh... Now I am  so mad!
+Get ready to die!
+
+0ADFBF (55) If we fail, we know what 
+punishment lies in store for all
+of us at his hands. Stand strong!  
+
+0AE04D (12) You got it! Go!  
+
+0AE11B (26) Yeeeeeeaaaaaaaah! I'm lil' bro
+Sinifie! Yeeeaaah!!  
+
+0AE13F (8) Yyyeeaaaahhh! 
+
+0AE1A5 (45) I am Shinifian! We challenge
+you to a duel!        
+
+0AE1DC (16) Action time!     
+
+0AE6D8 (39) Woah...Training inside this
+pyramid is freaking me out, but my
+head feels kinda cool at the same
+time... Far out. 
+
+0AE71D (34) See if you can get to my
+apparition without touching the
+monsters I summoned! 
+
+0AE75B (42) You ijits! I said NOT to touch
+any of the monsters. So DON'T! 
+
+0AE789 (27) I'll let you in on a little
+secret... using <F8:1693> will
+help you out quite a bit. 
+
+0AE7FA (12) Well done. Here's your prize. 
+
+0AE81F (34) <F8:1696> stinks! If the enemies
+confuse you, they'll win for sure!
+
+0AE846 (16) Huh! Then I won't let anyone
+through! 
+
+0AEC19 (35) So this is where the treasure
+has been hiding all this time! 
+
+0AEC46 (18) We've come this far and you're
+still hesitating? 
+
+0AEC6A (27) You really think the Dark Crown
+is up there?  
+
+0AEC89 (42) Whoever holds the crown
+controls powers of the ancients
+beyond your comprehension!  
+
+0AECBA (28) Bah, so what you've gotten
+yourself all worked up over is a
+fairy tale?  
+
+0AECDD (60) Let's see here... /When the
+Dark Crown's rest is disturbed,
+evil will rise from the depths/...
+now that's just a bunch of hogwash.
+
+0AED1D (54) Listen, dummy, it's treasure.
+Whoever planted it obviously
+didn't want people taking it, so
+they made that stupid story up. 
+
+0AED58 (5) Here goes! 
+
+0AED78 (15) Frankly, it's better if you
+don't come. 
+
+0AED8B (15) I think this far will do. 
+
+0AED9E (31) I've little use for guides at
+this point. 
+
+0AEDD3 (22) Sleep well, you coward.
+
+0AEF55 (19) Well, there's no doubt of that,
+but...  
+
+0AEF6F (10) Right, but... 
+
+0AEF80 (15) But the legend says...  
+
+0AF17E (13) Finally, I too will...  
+
+0AF1A5 (8) W... what the!? 
+
+0AF42D (29) W... what was that! What just
+happened?   
+
+0B1067 (13) The exit's closed! 
+
+0B11AF (37) The fog's gotten too thick to
+press on. You'd best take a
+break.
+
+0B11DA (24) The fog's gone for now, but
+weather on a mountain is fickle at 
+
+0B1205 (24) The hole's been closed in.
+There's no way we're getting through.
+
+0B1223 (42) The monsters are gone, but that's
+due to this fog. We'd best
+take a break. 
+
+0B1270 (19) Ahh... ahhhh... ahchooo! 
+
+0B1299 (38) Brrrrrrr... Training's tough, but
+I'll keep going. 
+
+0B12CB (10) Murgh. A monster... 
+
+0B12DC (22) From the waterfall...
+monsters... ghaaa... 
+
+0B1321 (36) My butt is itchy, but I'm not
+gonna scratch. More of life's
+little lessons! 
+
+0B134A (37) When you drink milk, your nose
+gets snottier. Even the smallest
+thing can become a lesson! 
+
+0B13A6 (33) Try to get to my apparition
+without touching any of the mice I
+summoned. 
+
+0B13CA (14) If you can, I'll give you a prize. 
+
+0B13E9 (15) I'm just going to deliver this
+letter. 
+
+0B13F2 (6)  to deliver this
+letter. 
+
+0B13FB (24) This is unforgiveable! You must
+train! 
+
+0B1417 (35) You have to kill me without
+touching my mice!      
+
+0B144A (44) Hey buddy, I said you couldn't
+touch the mice! So don't touch them!  
+
+0B14AC (48) See if you can't do something
+about those barrels and vases! Try
+again!  
+
+0B1509 (15) Well done. Here's your prize. 
+
+0B1545 (40) If those of your friends who
+succumb to delusions receive
+damage, they will awaken. 
+
+0B1575 (54) Healing spells are only able to
+revive those party members who are
+still conscious, because it relies on
+tapping into the will of the wounded.
+
+0B162E (43) Lots of things come to me when
+I just look at this ancient
+fresco. Hey! Something just came
+to me again! 
+
+0B165C (21) Let's have stir-fried veggies
+for dinner. 
+
+0B1677 (37) This fresco seems to tell the
+story of an ancient battle.  
+
+0B16D8 (20) If you can destroy my apparition,
+there's a prize in it for ya.
+
+0B16FD (15) I just want to deliver this
+letter.  
+
+0B170F (24) Tough beans! You're gonna
+train!  
+
+0B172B (17) Kill my apparition!!    
+
+0B175C (41) Why don't you try throwing
+something if you can't catch up?
+Try again!  
+
+0B17A4 (16) Wonderful! Here's a prize. 
+
+0B17DE (40) If you line up in a line,
+you'll be able to do greater
+damage with <F8:168E>. 
+
+0B180A (47) <F8:1693>'s combination of
+enemy-killing power and
+ally-transporting ability means
+that when you use it well, you'll 
+
+0B183D (4) be really good.  
+
+0B185F (32) T... they're coming from all
+around. We mustn't stop learning!!!! 
+
+0B193E (5) Did you kids come for some 
+
+0B1958 (26) You need to kill all the
+monsters that I summon. 
+
+0B1983 (15) I just want to deliver this
+letter.  
+
+0B1995 (24) Dag nabbit! You're gonna train
+first! 
+
+0B19B1 (24) Get 'em all! Every last one of
+the buggers! 
+
+0B19E8 (37) Think about what order you want
+to attack them in this time! Try
+again! 
+
+0B1A36 (12) Well done. Here's your prize. 
+
+0B1A60 (45) <F8:168B> gets rid of enemies no
+prob. And when there's something
+in the way, use <F8:168B>, or maybe
+even <F8:1693>.
+
+0B1A99 (37) Always wake up drunk poor
+people! Lessons for life, I say! 
+
+0B1B0F (33) You should go after the enemies
+that attack multiple allies first. 
+
+0B1B34 (28) It's good to learn how to toss
+stuff like <F8:1693> and items.  
+
+0B1B54 (50) It's sometimes best to retreat
+so that you can use lots of items
+to heal yourself. 
+
+0B1BBE (12) Those who wish to pass... 
+
+0B1BCE (10) ...must destroy all three of us. 
+
+0B1BDC (10) We are quite powerful.  
+
+0B1C50 (7) Take precaution.  
+
+0B1C5B (7) Climb the cliff,  
+
+0B1C66 (9) for there's a tower up top. 
+
+0B1C74 (10) Watch out for falling boulders. 
+
+0B1C82 (10) The boulders will fall from
+above, 
+
+0B1C90 (11) so take care while climbing. 
+
+0B1CAD (10) Watch out for falling boulders. 
+
+0B1CBB (9) Keep your eyes peeled. 
+
+0B1CDC (12) What? You're giving up already?  
+
+0B1CEC (12) It's still too early to lose
+hope.  
+
+0B1D3A (15) Ah, you've finally made it.  
+
+0B1D4D (15) It looked pretty tricky, so I
+called a helper. 
+
+0B1D60 (17) Let's see what happens this
+time.  
+
+0B1D75 (17) I won't lose this time! 
+
+0B1D9C (15) What strength!        
+
+0B1DAF (13) Ungh! This is tough.  
+
+0B1DC0 (14) In just that time... 
+
+0B1DD2 (15) ...you've become quite strong. 
+
+0B1DED (13) But, there's no way you'll win. 
+
+0B1DFE (12) We, in our infinite wisdom... 
+
+0B1E0E (12) ...have also been training... 
+
+0B1E1E (12) ...and we're not gonna give up! 
+
+0B200B (37) You should take this with you.
+It will undoubtedly prove
+invaluable one day. 
+
+0B2033 (17) This is the OPART known as
+<F8:1686>.  
+
+0B2052 (42) Out of Place ARTifact...
+Something from the ancient days
+infused with unbelievable power.  
+
+0B2083 (45) And <F8:0C02>, if you ever feel
+like a little fling, you know
+where I am. I'll be waiting...  
+
+0B20C4 (16) Well, have a nice little trip!
+Ciao!  
+
+0B2359 (17) Well, let's just get back to our
+house.  
+
+0B24F2 (52) Welcome, those who stand up
+against the king of darkness. I am
+to lead you to him. 
+
+0B252C (19) Hey, it's the girl who blew up
+the Ferric Falcon!
+
+0B2545 (11) Hey, who are you? 
+
+0B2557 (19) My name is... Hel!  
+
+0B257B (54) Your death is imminent. The
+time for repentance is over. Drill
+Zombies, attack! 
+
+0B337A (12) <F8:0C02>! What's wrong?  
+
+0B344E (10) Grrah! The door's locked! 
+
+0B3952 (37) <F8:0C02>, you now see your true
+power. I'm sorry to have had to
+surprise you like that. 
+
+0B39B1 (41) There is great power dormant
+inside you. It doesn't have to be
+all at once, but bit by bit you
+need to discover it.  
+
+0B39DE (32) You won't be able to hold fast
+to your ideals forever.  
+
+0B3A04 (37) There is something much more
+important that you must never
+neglect. Don't forget that. 
+
+0B3A2D (17) Try to get some rest. 
+
+0B3DAF (29) Wow, what a weird dream. Uh...
+I don't really remember that much
+of it though.  
+
+0B3DBE (14) . Uh...
+I don't really remember that much
+of it though.  
+
+0B3EF9 (16) Let's check out the tower! 
+
+0B3F0D (9) Hey! Wait up!  
+
+0B3F1C (15) Alright, let's check this place
+out! 
+
+0B3F46 (5) Into the hole. 
+
+0B3F60 (48) The color of the sky, the winds,
+the trees... everything's changing. 
+
+0B3F99 (20) But I can feel a small light... 
+
+0B3FB8 (19) Bah, just a nightmare. 
+
+0B4102 (17) Whaaa! Not again!  
+
+0B411C (29) The ancient magic of Atlantis
+is tough on the practicioner.  
+
+0B4144 (17) Hrm... I wonder what's so awful? 
+
+0B4221 (32) Are you alright!? Sorry, I
+haven't cleaned in so long... 
+
+0B440E (9) This world's pretty big. 
+
+0B441E (20) Yup. No doubt about it.  
+
+0B4463 (4) What is it?  
+
+0B449A (29) Hey hey! Hold on a sec! I'm not
+finished! 
+
+0B44CF (46) Ya know, the world being so
+big, it wouldn't surprise me if at
+least a few of the things Dad
+wrote about were true. 
+
+0B451D (15) Ahah! I've got an idea!  
+
+0B454B (25) This is gonna be really cool, I
+promise!  
+
+0B4574 (24) That's a great idea! Yeehaw.      
+
+0B45B3 (11) C'mon <F8:0C02>, join in!   
+
+0B4602 (12) T...t...there's no way!!  
+
+0B468B (35) Grr... stupid bats ruining our
+fun!   
+
+0B46F4 (33) You'd better finish what you
+started before we take care of
+these things.  
+
+0B48B7 (25) Hehehe. That's it... take off
+the shirt.... Oh momma... 
+
+0B48D9 (20) Huh!? Who the hell are you? 
+
+0B48F0 (34) How can you just barge in like
+that? Have you no respect for
+privacy? 
+
+0B491A (25) Hehehe... Peeping's just too
+much fun to quit... hehehe. 
+
+0B493C (50) Hey, you guys want a go at
+this? Actually, on second thought,
+I'll get in trouble if kids are
+involved... It's probably too 
+
+0B4972 (4) exciting for ya!  
+
+0B4A1A (43) It's suicide to set out this
+late on the mountain. There's no
+telling what perils await. 
+
+0B4A49 (15) I'm sorry, but it's madness to
+set out this late. 
+
+0B4A7F (40) Setting out at this time of
+night will be your end. Of course,
+I can't say that setting out at
+noon will be safe, but...  
+
+0B4B0A (6) Don't you have some sort of 
+
+0B4B14 (3) motive for this? 
+
+0B4B23 (28) Hang on... the sun's gone down
+and it's quite foggy. Why not stay 
+
+0B4B43 (3) for the night? 
+
+0B4BC2 (13) Don't you have some sort of
+motive for this? 
+
+0B4BF4 (27) It's not showing up. I quit...
+let's look for it later.  
+
+0B4C2A (16) Welcome! You're early. 
+
+0B4C57 (7) You came here looking for me, 
+
+0B4C6A (15) Naw, we're after the wizard, not
+some broad.  
+
+0B4C81 (12) We're one and the same! 
+
+0B4CA7 (25) For the last 200 years, anyway.  
+
+0B4CDC (27) My name's Mio, but everyone just
+calls me /The Magician/ usualy.
+
+0B4CFE (26) Kind of an unfortunate name,
+but at least there's only one 
+
+0B4D1C (3) person with it! 
+
+0B4D2B (42) I already foretold your coming
+and your reasoning for it. I saw
+it in my vase. 
+
+0B4D67 (28) Through it, I can see all sorts
+of happenings around the world. 
+
+0B4D8A (30) And I already got the letter
+you came to deliver. 
+
+0B4DAE (14) H... hey! When'd you get that?  
+
+0B4DDC (49) Hey, that girl you've got in
+tow is even cuter than I thought
+she was. Just my sort. 
+
+0B4E13 (8) What?! What?!? 
+
+0B4E30 (12) Hey, how about we get a little 
+
+0B4E40 (3) more comfortable? 
+
+0B4E47 (18) Uhm... I don't know... Which is
+to say that... 
+
+0B4E5F (19) First things first! What was in
+the letter? 
+
+0B4E7D (30) Beh, I don't need to read it.
+Something about the world 
+
+0B4E9F (3) succumbing to darkness, probably. 
+
+0B4EA6 (21) The world coming to ruin...
+it's just one of my Dad's stupid
+stories. 
+
+0B4EC3 (49) Wrong, little boy. This little
+world is headed right for trouble
+as we speak. 
+
+0B4EFB (56) However, I really don't care
+what happens to those who rule
+this world. It matters not. 
+
+0B4F3A (35) It's just too boring for me to
+get caught up in. Sorry, kids. 
+
+0B4F67 (45) But if cute little <F8:0C02> stays
+to... ehr... help me out around the
+house, I can see sparing some time.
+
+0B4F98 (33) No way! <F8:0C02>'s not anyone's
+slave, and she's not going to do
+any of the other things you want
+to do with her either! 
+
+0B4FC1 (18) Yeah, I say so too! So there! 
+
+0B4FDB (45) Well, isn't that nice! Two
+little knights to protect you,
+<F8:0C02>. I guess that puts an end to 
+
+0B500C (3) the proposal, then. 
+
+0B5016 (29) It's really too bad... it's
+been a while since I've seen a 
+
+0B5037 (3) girl so... precious-looking. 
+
+0B5074 (26) It's already quite late, and
+the sun's down. If you wish to 
+
+0B50A8 (10) I've prepared a room for you 
+
+0B50C4 (28) Oh, don't say that. I've prepared
+this room for you, after all.
+
+0B520C (33) The sun's down and there's fog
+everywhere. Please, stay the night. 
+
+0B544A (16) Sweet dreams, then.  
+
+0B54D7 (12) I don't like this one bit...  
+
+0B5505 (8) Ukikiiikii 
+
+0B552A (24) We really should check out the
+middle of the tower, don'tcha think?  
+
+0B559E (27) The fog has cleared. I pray
+that your travels are uneventful.  
+
+0B55D8 (18) I'm praying for your safety. 
+
+0B55F1 (26) Next time, <F8:0C02>, don't bring
+the baggage along with you. 
+
+0B560E (26) I've got an idea for just the
+two of us. Until then!  
+
+0B5633 (15) Take as long as you wish. 
+
+0B5645 (27) Especially you, <F8:0C02>.      
+
+0B56A6 (38) People from the world over come
+here to train. So long as you do
+not interfere, you may do as you
+wish. 
+
+0B56D3 (11) Don't be a pest!!! 
+
+0B56EE (25) I've been staring at this wall
+for 38 years. Where's my damn
+enlightenment? 
+
+0B5718 (54) On a clear day you can see the
+ocean from here, and the island in
+the middle. Beyond the island
+there's another continent, but 
+
+0B5752 (3) beyond that... 
+
+0B5764 (42) Hrm... hhm... grr... I wonder
+if they have any books here with
+more pictures in them. 
+
+0B579B (42) According to this book, the
+world's shaped like a board, so if
+you go any further, you'd just
+fall off.  
+
+0B57C8 (59) But THIS book says that the edge
+of the world is like an elephant's leg,
+and you can't get by. I wonder which
+book is on the mark. 
+
+0B5811 (48) It is precisely because there
+are so many powers in this world,
+and they have such variety, that
+the world remains in balance. 
+
+0B5844 (30) I think books are the same. The
+fact that there are so many makes
+them so much more fun to read. 
+
+0B586D (25) The rooftop's this way. Go
+ahead and have a looksee. 
+
+0B5897 (17) foohnee foohnee foohnee
+foohnee foohnee  
+
+0B58AB (56) 300000 times every day! foohnee
+foohnee foohnee foohnee foohnee
+foohnee foohnee foohnee foohnee
+I hate this!  
+
+0B58F0 (57) foohnee foohnee foohnee foohnee
+foohnee foohnee foohnee foohnee
+Only 22500 more times before
+the next step.  
+
+0B5936 (50) I hate this part of the training!
+foohnee foohnee foohnee foohnee
+foohnee foohnee foohnee foohnee
+foohnee 
+
+0B5989 (33) Hey, I've been found! It seems
+like my training is still incomplete!  
+
+0B59AE (29) Alright, tomorrow I'm gonna
+hide in an even trickier place! 
+
+0B5A05 (41) I'll stop trying to find out
+new things today, and just
+concentrate on things I already
+know. 
+
+0B5A51 (35) What! You found me again! Man,
+I need to get better hiding spots. 
+
+0B5ABE (60) If enemies keep avoiding your
+attacks, get them from the side or
+behind, or just try to get the drop
+on them. You should fare much better.
+
+0B5AFF (38) Ooh boy, I can't wait until we
+blow up that stupid mole and frogs
+come out of it.  
+
+0B5B34 (48) Get away from the <F8:1673>after
+using it! Otherwise, you'll be in
+a pickle!
+
+0B5BF8 (24) Let's find out what's in the
+tower. 
+
+0B5E4E (40) I wonder what's keeping that
+pyramid up. It looks like it's
+about to fall apart any second. 
+
+0B5E7A (28) Ahhh!!!! Ahhhh!!!! The pyramid,
+the pyramid! Ahhhh!!!!!!!  
+
+0B5E9A (26) That pyramid's going to
+collapse any time now! 
+
+0B5EA4 (16)  to
+collapse any time now! 
+
+0B6300 (10) But what about Dad! 
+
+0B6394 (26) He's fine! Just take care of
+yourself at this point. 
+
+0B64C3 (15) Finished, Sir Hel.
+
+0B64D7 (24) This bomb should be more than
+enough to take care of that pesky 
+
+0B64F3 (3) Ferric Falcon. 
+
+0B64FD (6) Very well. 
+
+0B759A (18) This is scary! Let's get outta
+here!  
+
+0B75D3 (15) Shhh!!! Shaddup for a sec! 
+
+0B75F4 (13) Who's that guy?  
+
+0B760D (12) That's Dad, isn't it? 
+
+0B765C (10) I wonder what that is over
+there... 
+
+0B768C (20) Hey! Who's that there!? 
+
+0B79B9 (31) I wonder what's going on, what
+with all the monsters about these
+days.  
+
+0B79C5 (19)  on, what
+with all the monsters about these
+days.  
+
+0B79E8 (23) Which way should we go? Don't
+tell me you're scared... 
+
+0B7A3E (19) I wonder what this machine
+does... it looks like it makes the
+holes in the cave. 
+
+0B7A5C (14) Is somebody making these holes? 
+
+0B7A72 (31) Probably. This cave never ran
+this deep before.  
+
+0B7ADE (35) Mr. Monkey! You had better run>
+this cave's collapsing! Get out
+quick! 
+
+0B8521 (38) There are these huge stone pillars
+standing all around. I think that the
+soldiers were calling it /Stonehenge/
+or something like that.
+
+0B854A (39) But they said they wouldn't
+admit me if I told anyone, so you
+gotta keep it a secret, okay? 
+
+0B8579 (35) Well fine then, I won't tell
+you. How'd ya like that? 
+
+0B85A0 (30) Don't tell anybody else about
+Stonehenge, okay? It's a secret. 
+
+0B85C2 (14) K...king! Haha!  
+
+0B85D4 (44) The soldiers that were standing
+guard around there apparently set
+out to Stonehenge to round them up. 
+
+0B861E (33) You truly are the king of
+kings!  
+
+0B8642 (55) It reminds me of a play last
+year at the Akrass festival. It
+was the sad story of love between
+a knight and an elf. 
+
+0B867C (65) She wasn't able to reveal her
+true form in the mortals' land,
+and... oh, even thinking about it
+makes me cry!  
+
+0B86C1 (35) You're Argon, King of Monsters,
+aren't you! I'll strike you down
+with my holy sword. 
+
+0B86EA (29) Oh, I burn for you! Partake of
+my love! 
+
+0B8747 (32) That guy over there keeps on
+telling everybody to keep quiet
+about his secret... now everyone
+knows anyway. 
+
+0B876B (23) Oh, so you haven't met with him
+yet?  
+
+0B8786 (27) There was something glowing
+that was flying to the south. I
+wonder what it could be? 
+
+0B87A5 (12) Your highness! Haha!!!! 
+
+0B87B5 (18) Keep that spring in your step,
+kids! 
+
+0B87F3 (21) Only those with clearance may
+enter. Go home! 
+
+0B8834 (27) I cannot let you pass. Return. 
+
+0B8853 (11) That's all there is! 
+
+0B8890 (27) Hmm? What are you doing there?
+Huh...  
+
+0B88AF (36) Anyhow, I've been ordered not
+to let anyone pass, and I intend
+to follow through on that. 
+
+0B956C (10) Look, it's become a road. 
+
+0B957D (17) I wonder if Dr. Hello carved
+this out. 
+
+0B9797 (46) Huh? Hey, whaddaya think you're
+doin'? We're the only ones who get
+to play here. Get lost!  
+
+0B97CD (33) This is so boring... I wish we
+could go outside of the town
+borders, but there are too many
+monsters.  
+
+0B9817 (33) Yeah, git outta here! There's
+nothing here anyway, so scram. 
+
+0B9846 (38) The catacombs are full of
+treasure.          
+
+0B9893 (21) Git outta here! Git outta here!
+Whatta putz. 
+
+0B98B4 (26) If you guys go an' get it, I'll
+give it to ya! 
+
+0B9AFF (39) I came to conduct an
+investigation of the pyramid, but
+with the road out I was unable to
+get through. 
+
+0B9B2A (45) I really do hope that I'll be
+able to proceed soon with my
+research. It's impossible with the
+road out and so many monsters about.
+
+0B9B6A (41) You're <F8:0C00> and <F8:0C01>? Your
+father was the one who discovered
+the pyramid! 
+
+0B9B97 (42) Dr. Hello is conducting some
+most unusual research at the Babel
+Dome. 
+
+0B9BC5 (34) I wonder if the first group of
+investigators ever made it as far
+as the pyramid... 
+
+0B9C08 (55) My name's Galgaga, and I deal
+in drugs. I heard that there's
+some sweet-ass frogs hanging out
+in the sewers below the town.  
+
+0B9C43 (13) Oh wow! Will ya take a look at
+that! You mean you're gonna give me
+
+0B9C9B (27) Oh wow, thanks a ton! I'll go
+grab the Hi-potion... just wait here!  
+
+0B9CF7 (50) I'm looking for my son Galbani,
+but I can't seem to track him
+down. He sells drugs, like me...  
+
+0B9D6A (27) Dum, dum... ah, here it is.
+Take that for me. 
+
+0B9D89 (36) But woaahhhhh! This might be a
+bit rough for you guys. 
+
+0B9DC6 (16) Oh, have another on the house. 
+
+0B9E02 (35) It's so sad that the festival
+has to be stopped on account of
+the monsters. 
+
+0B9E29 (43) When I get up there on stage, I
+tell ya, the girls are swooning
+left, right and center! 
+
+0B9E58 (35) When that giant black bird set
+down on top of the Babel Dome, I
+was pretty surprised, I tell ya! 
+
+0B9E7F (35) Dr. Hello is up to something...
+I'm sure of it. 
+
+0B9EA6 (34) Suko Forest is no longer
+impenetrable, but the monsters have
+increased in number triplefold.
+
+0B9EDC (27) I'm so relieved that the
+festival was stopped this year.  
+
+0B9EFB (28) Now I don't have to see the
+/Gorganbachuruball Show/, which is
+okay by me. 
+
+0B9F1B (27) That show makes you feel so
+wretched that you feel like swooning
+just by watching it.
+
+0B9F3A (45) The black bird was surprised as
+well, not only by me but by the
+iron mole. That was quite a sight,
+I tell you.  
+
+0B9F93 (18) Right. We don't have time to
+sit around. 
+
+0B9FB0 (34) Look, if you don't get this
+high potion to Kujira quickly,
+he's gonna be in trouble.  
+
+0B9FED (51) You're better off not going to
+the northern temple. There are
+some strange experiments going on
+there that seem pretty fishy. 
+
+0BA001 (31)  to
+the northern temple. There are
+some strange experiments going on
+there that seem pretty fishy. 
+
+0BA024 (41) It's probably better if you
+didn't go to the northern temple.
+There are some people conducting
+bizarre experiments there. 
+
+0BA051 (32) There was this huge bird here
+not too long ago. I'm not sure if
+it's safe yet. 
+
+0BA0B6 (33) Dr. Hello's experiment blew up
+in his face again. Man oh man...  
+
+0BA0E3 (42) Dr. Hello might be some sort of
+angel, but it seems like he only
+has carcasses for friends.  
+
+0BA160 (18) Woah! What are you doing
+sneaking up on me like that? 
+
+0BA188 (39) I heard that Dr. Hello's
+experiments are quite dreadful.        
+
+0BA1B3 (43) I saw it! Some sort of black
+machine that looked like a bird
+landed on the Tower of Babel! 
+
+0BA1EA (36) I want to get to the town of
+Haama, but it's too dangerous with
+all the monsters about.  
+
+0BA258 (36) Everyone's playing underground
+to keep safe, so I've been left out.  
+
+0BA280 (25) I wonder if Galgaga over at the
+inn would play with me...  
+
+0BA29D (39) Galgaga at the inn is really
+nice, but I'm scared of Dr. Hello,
+the guy who lives in the tower.  
+
+0BA2C8 (21) Heheheh! I'm a some sort of
+super-man! 
+
+0BA2E0 (38) But it's kind of boring being
+the only one... oh well. 
+
+0BA34C (11) It doesn't look like it opens. 
+
+0BA3C8 (33) Hey! This is our underground
+base! You're not allowed in here. 
+
+0BA410 (34) Yeah, git outta here. This is
+our secret.     
+
+0BA46F (19) Git outta here! Git outta here!
+Man!  
+
+0BA4AE (58) I pick up crap from here and
+there, and when I pack it together
+I can make these stinky balls. Try
+throwing one of them. 
+
+0BA4F1 (13) But I'm not giving you any
+more. 
+
+0BA8BB (20) Sorry, no guests.  
+
+0BA8DB (45) Hm? The plans for the
+investigation of the pyramid? The
+Mole Machine blueprints? What is
+this? 
+
+0BA9A4 (14) Ahhhhh! What the...? 
+
+0BA9FF (13) Let's get in, let's get in! 
+
+0BAF8B (8) We're here. 
+
+0BAF9A (64) Ah, that's quite alright. In
+fact, I should thank you. It's
+been so long since I've been able
+to swim, and it feels so nice. 
+
+0BAFE1 (49) Ah, it's so nice to be able to
+relax. But having remembered how
+much fun it is to swim, I can't
+just sit around! 
+
+0BB019 (10) Yeah, I'll see you again
+sometime.  
+
+0BB02A (8) I understand...
+
+0BB073 (25) Wait for a second. I'll go get
+a Hi-potion for ya.  
+
+0BB0D8 (11) Here's your Hi-potion! 
+
+0BB0EA (20) ...hey, it's a Hi-potion! 
+
+0BB105 (24) Hey Kujira, answer us!         
+
+0BB126 (13) Come on, give us a reply! 
+
+0BB150 (10) You waited for me! 
+
+0BB164 (13) No answer...    
+
+0BB183 (32) I can't.... I can't hear the
+sounds of life. 
+
+0BB1AA (21) Even if he wanted to sleep, he
+should have hung in there a bit
+longer. 
+
+0BB1C6 (14) nrgh...*snore* *snore* 
+
+0BB1ED (18) What took you so long? 
+
+0BB22A (11) I feel funny...
+
+0BB239 (16) Kujira looks exhausted...    
+
+0BB24D (32) That's cause we're just
+standing around. We need to find a
+Hi-potion pronto! 
+
+0BB296 (7) Thank you. 
+
+0BB2A4 (40) Blood's still flowing freely
+from the wound... Don't worry,
+we'll be right back with a
+Hi-potion for you. 
+
+0BB2D3 (17) Wait here. We'll bring it right
+back.  
+
+0BB31C (7) Wait for me.  
+
+0BB344 (4) Thank you.  
+
+0BB361 (19) Just a bit longer, so hang in
+there. 
+
+0BB37B (44) After we get the Hi-potion
+you'll be able to swim as much as
+you please. So don't force yourself
+now... just relax.
+
+0BB432 (4) Thank you.  
+
+0BB43B (27) This stuff really works. I'm
+feeling a lot better already. Thanks. 
+
+0BB45A (12) See you later.  
+
+0BB46D (9) Definitely. 
+
+0BB47D (5) Well then... 
+
+0BB4DA (29) He took off, even being injured
+that badly.  
+
+0BB500 (18) Why? Tell me why!
+
+0BB52A (20) Kujira!? Where'd he take off to?  
+
+0BB577 (26) I was worried. I thought you
+had taken off somewhere. 
+
+0BB608 (13) Kujira! What are you doing
+there! 
+
+0BB623 (9) Here's the Hi-potion.  
+
+0BB643 (11) Yeah, let's meet up. 
+
+0BB65F (7) It's a promise.  
+
+0BB695 (21) Let's try to get our hands on a
+Hi-potion.  
+
+0BB6AE (30) I feel uncomfortable. Kind of
+like he's not going to wait up for
+us. 
+
+0BB6D0 (12) He said /I understand/. 
+
+0BB6E0 (35) But it's not like he can go
+anywhere, waking up in the middle
+of the ocean that badly injured.
+He can't exactly swim away... 
+
+0BB707 (11) Well, let's hurry it up, anyway! 
+
+0BB730 (14) Waaaahh! *sniffle* *sniffle*  
+
+0BB74C (19) But, Kujira... Kujira...  
+
+0BB9D0 (35) Behold! Our greatest invention,
+the Mole Machine!!! 
+
+0BB9FC (23) Climb aboard! We're retreating...
+Full speed ahead!   
+
+0BBA17 (17) I'll listen to what you have to
+say after we're back in the tower.
+
+0BBA3D (18) Go! Mole Machine! Go!!! 
+
+0BBA77 (41) Uh... Ahh! The engines have
+caught on fire! Maybe we made a
+mistake in the plans... 
+
+0BBABE (45) What are you talking about?
+This thing is a sleekly crafted
+beast! This is just a minor random
+setback. 
+
+0BBAF7 (29) B... but... the failure has
+spread to the driving mechanism.
+We can't move!! 
+
+0BBB24 (10) ...well then fix it.  
+
+0BBB3D (26) This has become too serious! We
+can't do anything!! 
+
+0BBBA9 (9) Mole Machine?  
+
+0BBCB1 (10) Mole Machine!!  
+
+0BBD13 (8) We can't bloody do it, okay? 
+
+0BBD26 (30) It's going to take some time.
+If we wait around, the fire's
+gonna get us. 
+
+0BBD2D (23)  to take some time.
+If we wait around, the fire's
+gonna get us. 
+
+0BBD52 (23) This seems like a simple
+rotator problem. 
+
+0BBD6D (19) You should take a rest at the
+town near here.  
+
+0BCB3D (24) You look simply exhausted.
+Please use the second floor. 
+
+0BCB61 (16) Thanks. We're feeling better
+now! 
+
+0BCB74 (10) Don't worry about it.  
+
+0BCB82 (19) But why are they persecuting
+you?  
+
+0BCB98 (17) Because I'm a Castrato.    
+
+0BCBAD (8) Castrato?    
+
+0BCBB8 (55) I'm the voice of the court.
+From the time I was a small child
+I rejected a normal life, living
+only to train my voice. 
+
+0BCBF2 (35) While my voice can reach as
+high as a child soprano, it has
+the volume of an adult. 
+
+0BCC24 (45) Until now I've been training
+the children in music, but I have
+a feeling that I can't go on.  
+
+0BCC87 (34) I can't fight the decree of the
+king. I guess I'll just have to go
+home. 
+
+0BCD5F (10) Sensei! Yay! 
+
+0BCD78 (24) Sensei's voice is as pleasant
+as Lion's. 
+
+0BCD9C (50) A legendary singer, whose
+beautiful voice was said to be
+able to repel evil spirits. Haven't
+you heard that story before?
+
+0BCDD1 (15) You didn't see the stone
+monument just outside?  
+
+0BCDF7 (12) Hi Sensei!     
+
+0BCE20 (14) We're orphans. 
+
+0BCE5E (20) Everyone in my family was
+killed by the monsters.  
+
+0BCE85 (21) Falua Sensei! It's time for
+hymns! 
+
+0BCEB0 (25) Falua Sensei and our friends
+are our family.  
+
+0BCEEA (28) Singing's fun, but I... but...  
+
+0BCF26 (27) It's written that Lion's lovely
+voice sealed away the evil spirits.  
+
+0BCF33 (14) 's lovely
+voice sealed away the evil spirits.  
+
+0BCF4E (14) ...but from one's side it is
+vague.  
+
+0BCF67 (13) It's too badly damaged to read.  
+
+0BD02F (16) If we don't hide Falua Sir... 
+
+0BD043 (22) The king and his soldiers are
+nearby.  
+
+0BD077 (11) Huh? What was that? 
+
+0BD086 (11) Are they here already?  
+
+0BD0B5 (27) I hate stubborn people. Stop it!! 
+
+0BD0E3 (18) Those voices... it sounds like
+Falua and the children. 
+
+0BD0FF (15) The spirits... they're suffering!
+
+0BD119 (11) This is our chance! 
+
+0BD1BC (31) Falua! I know you're there.
+Reveal yourself!  
+
+0BD1ED (9) And what's that supposed to
+mean? 
+
+0BD3F6 (11) What came out!? 
+
+0BD4EF (13) What in tarnation is that? 
+
+0BD71E (27) Why did you help me? You could
+have stayed hidden.  
+
+0BD73D (41) And that voice... Such a powerful
+throat! Maybe I misjudged you...
+a little.
+
+0BD76D (32) Kastoraht, with his collapsed
+throat, is no good in court.  
+
+0BD791 (29) Stay here and teach the
+children songs. That's an order! 
+
+0BD7C0 (26) I'm returning! My men! Are you
+ready? 
+
+0BD7FA (9) Wonder if he's dead... 
+
+0BD80B (13) This is it, brave ones. 
+
+0BD81F (29) Will you see me as far as the
+castle? You will be handsomely
+rewarded. 
+
+0BD868 (27) If there are any monsters, your
+top priority is to makes sure that
+they don't get to me. Understand? 
+
+0BD887 (53) I absolutely hate being hurt!
+If I do get hit, I'm gonna do
+myself in with this bomb. I'd
+rather be dead than in pain! 
+
+0BD92F (8) Your Magesty... 
+
+0BD942 (10) Huh? W... well then... 
+
+0BD955 (11) ...Thank you very much! 
+
+0BD97E (16) Thanks. Come back some other
+time and we'll play some more. 
+
+0BD99B (14) Next time let's sing together.  
+
+0BD9B6 (27) All four of you, thanks a lot! 
+
+0BD9DE (37) We're so glad that Falua Sensei
+can stay with us.  
+
+0BDA10 (28) It's fun singing. I like fun
+things.  
+
+0BDA5B (35) It's said that the sound of the
+blade through the air is like a
+singing voice. 
+
+0BDA81 (39) This is of no use to me. I'll
+give it to you for saving me...
+please take it. 
+
+0BDFD8 (14) There's a crystal here, too!  
+
+0BE012 (8) The second...  
+
+0BE160 (11) What is it saying? 
+
+0BE17B (13) Bye! See you later!  
+
+0BE196 (17) It's saying that they hope that
+we meet again. 
+
+0BE1B9 (25) Hey, hold on a second. Nobody
+move. 
+
+0BE207 (24) Wait, everyone come over here.
+Don't move a muscle.
+
+0BE33B (11) Hari-ri-ri-ri-ri-riii! 
+
+0BE358 (10) Hari-ri-ri-ri-riii! 
+
+0BE369 (11) Hari-ri-ri-riiiii. 
+
+0BE3FD (11) It's saying that they think
+that it's a lie. 
+
+0BE40B (13) Ha-ri-ri-rii-riiiiii.  
+
+0BE41C (18) It says that they can tell by
+the smell. 
+
+0BE436 (15) Hari-ri-ri-ri-ri-ri-riiiiii.  
+
+0BE449 (33) They seem to want us to take
+care of the monster in this cave
+for them. 
+
+0BE4CA (8) Hariiiii!    
+
+0BE4F5 (10) Hari-riiiiii! 
+
+0BE505 (37) It says that you're quite brave,
+and that the legend is repeating
+itself.
+
+0BE52E (63) /From the white island, heroes
+bearing a golden helix will chase
+the monsters down and return the
+island to peace./  
+
+0BE571 (23) It seems like it's a famous
+legend here on Carbuckle Island.
+
+0BE5B2 (11) Hari-hari-hariiii. 
+
+0BE5C3 (9) Hariiiiii. 
+
+0BE5D2 (10) Harii-hai-harii. 
+
+0BE7F3 (10) What is it saying?  
+
+0BE80F (13) I wonder what it's trying to say. 
+
+0BE82D (40) Woah! You can talk with
+Carbuckles too? That's pretty nifty! 
+
+0BE86A (13) Hari-ri-ri-ri-rii-riiii. 
+
+0BE87E (12) Hari-hari-ri-riiiii. 
+
+0BE891 (3) I think that it's asking us if 
+
+0BE8F3 (10) Hari-ri-ri-riiii! 
+
+0BE917 (24) It seems like there are monsters
+on the way! Oh no, 8 of them?!?
+
+0BE9D1 (31) It says that the enemies are
+pretty dreadful. I wonder if it's
+talking about Rats...  
+
+0BEA00 (12) Hari-hari-hariiiii. 
+
+0BEA10 (37) It's saying that for someone as
+small as they are, it's quite a
+dreadful monster.     
+
+0BEA38 (11) Hari-ri-ri-ri-riiii! 
+
+0BEA47 (25) It's thanking us for getting
+rid of all the monsters on this
+island.  
+
+0BEA63 (12) Hari-ri-ri-ri-riiiii!  
+
+0BEA8C (15) What's got it all excited? 
+
+0BEAA4 (45) <F8:0C02>, could you look up what
+was written in my Dad's notebook
+about Carbuckle Cave? 
+
+0BEAF0 (31) It seems that it's going to
+teach us some sort of spell.
+Thanks, Mr. Carbuckle. 
+
+0BEB00 (15)  to
+teach us some sort of spell.
+Thanks, Mr. Carbuckle. 
+
+0BEB16 (17) Alright. Hari-ri-ri-ri-riiiii! 
+
+0BEB2E (42) It's saying that it knows one way
+to get into the underground cave,
+and that it'll show us the way.
+
+0BEB7A (7) Ukikikii. 
+
+0BEBB5 (12) Hari-ri-ri-ri-riiiii!  
+
+0BEBC5 (36) Huh? It's saying that the
+Carbuckles will dance in prayer
+for our safety. 
+
+0BEE01 (18) Hari-hari-hariiiiii! Harii! 
+
+0BEE58 (8) Hariiiii!    
+
+0BEE64 (11) It says that it's in this
+grass. 
+
+0BEF6D (16) Something's written in
+Carbucklese. 
+
+0BEF82 (63) /From the white island, heroes
+bearing a golden helix will chase
+the monsters down and return the
+island to peace./  
+
+0BEFC5 (14) It seems like some sort of
+legend. 
+
+0BF02B (55) In order to obtain the helix,
+you must proceed underground, hear
+unheard noises, see unseen things,
+and choose unchosen objects. 
+
+0BF06D (7) Something's written here.  
+
+0BF082 (9) What's that supposed to mean?  
+
+0BF320 (14) Is this the third OPART?  
+
+0BF332 (39) Yeah, that's probably right.
+But I wonder why Dad only
+investigated weird things like this.
+
+0BF35D (9) Are you gonna try it out? 
+
+0BF3D7 (16) Let me rest a second.  
+
+0BF3FF (10) Alright, let's mosey! 
+
+0BF6DB (24) Help me, Guardian... Get me out
+of here...  
+
+0BF6F7 (13) Guardian? What's that?  
+
+0BF9B2 (18) It seems like it was originally
+intended for something to be inlaid
+here. 
+
+0BFA33 (11) Set <F8:168A> in the hole. 
+
+0BFB4D (47) I'm investigating the
+underground city, but it seems that
+I'll need <F8:168A>... it functions as
+some sort of key. 
+
+0BFDD6 (29) Why will you not comply like
+the others?
+
+0BFDF6 (48) Know what it means to give up
+the twisted world of those humans
+who opposed lies here.
+
+0BFE29 (34) Do you intend to follow in
+these illogical footsteps?
+
+0C0CD8 (28) 
+
+
+
+
+
+
+
+w
+we'll still be together... whatFalconthat6
+
+
+
+
+
+dou. Please accept my appologies.
+
+0C1592 (3) was this damn house. 
+
+0C1973 (15) 7BCG J JKFG2!P
+
+0C78EA (11) 
+
+
+
+
+
+ <F8:0C02> isn't here... <FC:fc>
+
+0CACCC (24) 72263
+37!
+!
+!
+7
+373
+8 the guts pose!
+
+0CB6CA (9) 32
+0
+
+actors on the stage
+
+0CB84C (13) 
+6
+0600
+the sky like this at night? that
+
+0D0383 (5) her! That
+lady from my dream!
+me your 
+
+0D9CD8 (14) 
+
+
+
+
+
+
+
+
+ a while since I've seen a that
+
+0D9CEA (11) 
+
+
+
+
+
+ that far! closest
+
+0E87FB (31) Grr!! This one won't open
+either. Something's written on
+this door, too, but it's written
+in the same language as the other 
+
+0E8825 (19) Hm... I can read most of these
+characters...  
+
+0E8844 (9) What's that mean?  
+
+0E8855 (22) I'm not sure myself. That's just
+what's written here.  
+
+0E8875 (11) That's what's written here. 
+
+0E888A (35) My name is Goganba. If you
+tickle my feet, I'll start
+laughing and let go, so get a good 
+
+0E88B1 (3) grip on my shoulders and we'll get
+going. 
+
+0E88B9 (33) It says /Proceed to the crystal
+room, learned one/  
+
+0E899E (25) This is ancient writing. I'm
+not able to read this.  
+
+0E89BB (37) Perhaps what's written here
+will serve as a key to open the
+door.  
+
+0E89E4 (20) I wonder if Dad decoded it? 
+
+0E8A28 (32) I love you! I love you!
+L..ll.....lllovely Angelina! 
+
+0E8A57 (25) We don't have a choice. It
+tells us here that we have to yell
+it real loud!  
+
+0E8A7C (32) I love you! I love you!
+L...l... lovely Angelina!!! 
+
+0E8AB1 (9) This is so embarassing! 
+
+0E8B0C (6) It opened... 
+
+0E8B16 (30) So, if we say the proper words,
+the lock will come loose, right? 
+
+0E8B50 (13) T... those are the proper words? 
+
+0E8B64 (18) Aren't you getting embarassed
+yelling that?  
+
+0E8B83 (28) I love you! I love you! L..
+ll... lllovely <F8:0C02>!  
+
+0E8BA5 (15) You're beet red! 
+
+0E8F30 (30) The second OPART! Do ya think
+this'll make the sea calm for us?  
+
+0E8F52 (15) Let's get back to the harbour
+quickly! 
+
+0E9792 (19) I don't think this is the way
+to get to the pyramid... 
+
+0E97AE (22) I'm getting sick of this
+passageway. Let's go home.  
+
+0E9DEA (16) It's been a while!  
+
+0E9E0E (43) Nooo!!! I'm the world's last
+mad scientist, Dr. Hello!   
+
+0E9E48 (36) This is just wasting our time.
+Let's go back.   
+
+0E9EF4 (19) W... why did we just land like
+that? 
+
+0E9F12 (33) These rocks and camps, I believe
+they might be trying to draw
+some sort of power.  
+
+0EA262 (24) It says /Get out of my way!/ 
+
+0EABB4 (18) Yeouch! My butt hurts!  
+
+0EABDC (12) That was close! 
+
+0EABFF (7) That was scary...Thanks!  
+
+0EBF3D (10) Ah, you're finally here! I've 
+
+0EBF4B (3) been waiting for some time now. 
+
+0EBF61 (30) Bwahaha! I am Lady Mary,
+servant of the Dark Lord! 
+
+0EBF88 (12) Who's this little brat? 
+
+0EBF9D (38) I told you, I'm Mary!                  
+
+0EBFC9 (6) Fine, then. 
+
+0EBFD2 (42) Even the sleeping monsters will
+be thankful that someone has
+come from Emon.    
+
+0EC003 (45) It's an old story. When
+monsters first appeared on this
+land, the ancients erected these
+pyramids. 
+
+0EC037 (42) Now, I don't know anything
+about /mystical/ powers or
+anything like that, but it strikes
+me that if we're going to find 
+
+0EC065 (4) something to help us contain
+these monsters, it'd be located
+somewhere around here. 
+
+0EC06E (29) If so, I'd place my bets on the
+king's burial casket as the best
+place to search.  
+
+0EC099 (24) Wake up, wise-ass.     
+
+0EC0BE (15) I'm pooped! How was I supposed
+to listen to that? 
+
+0EC0D4 (30) Ehhhh! I call on those monsters
+most deeply held within sleep's
+grasp.  
+
+0EC0F5 (45) After ten thousand years you're
+free! It's time to conquer earth!
+And it's time to start the
+party... of BLOOD AND DEATH!
+
+0EC652 (4) Who's there? 
+
+0EC669 (10) The monsters that were sealed
+away? 
+
+0EC6C8 (15) This girl stinks!     
+
+0EC6E1 (25) I'm <F8:0C01>. Who's the stinker? 
+
+0EC718 (16) I'm... getting... tired... 
+
+0ECA62 (32) If you had killed the Coctrices
+just after they had finally woken
+up...  
+
+0ECA8E (42) However! The party isn't over
+yet. The party of BLOOD AND
+DEATH!!! Boh ho ho!  
+
+0ECB12 (38) W..woooaaahhh!!!!
+Eaaarrthquaaake!   
+
+0ECB3C (36) The pyramid's power is fading!
+It's Mary's fault! 
+
+0ECB64 (16) Woaaah! Whaaat shoould weee
+dooooo!? 
+
+0ECB78 (6) Get out of here fast! 
+
+0ECBEE (15) The exit's blocked! 
+
+0ECC01 (17) W..w...what are we g.gonna do!? 
+
+0ECC2C (18) Eee... T..tthat's i..it!!!!! 
+
+0ECC56 (12) The golden helix! 
+
+0ECC7F (37) Quick! Use the helix and get us
+out of here!  
+
+0ECE41 (30) Oh come on! Let's take a better
+look around inside this pyramid. 
+
+0EDAED (32) Wait for me at the banquet on
+the third floor. I will join you
+shortly. 
+
+0EDD12 (14) Try a bit of this.  
+
+0EDD83 (9) What's all of this about?  
+
+0EDD8F (37) Charlene still can't believe
+that her own child is dead. 
+
+0EDDBF (18) He was eaten by a monster not
+too long ago. 
+
+0EDDE1 (31) Please, I beg of you. For just
+3 days could you lend us <F8:0C01>?  
+
+0EDE03 (43) Charlene's been so upset.
+Would it hurt to let her see her
+dream for just that long? 
+
+0EDE5D (11) What the hell was that?!? 
+
+0EDE78 (19) Something crashed into the hill
+just behind here! 
+
+0EDE98 (26) I can see something glistening
+from Stonehenge, on the hill out
+the back. 
+
+0EDEB5 (19) What in the world is that? It
+just came falling from the sky?
+
+0EDECB (13) Well, go figure out what it is
+and then report back here! 
+
+0EDEDF (26) B...but, there's been a lot of
+monsters there lately, and... 
+
+0EDEFC (35) Those were orders! It may be a
+spy from Tohto. Go and investigate! 
+
+0EDF45 (47) After three days we'll return
+him to you. She might even come to
+recognize that he's not her son
+before then.  
+
+0EE20E (18) My cute little baby!   
+
+0EE22C (23) Say, do you want to play a game
+with me in your room? 
+
+0EE25D (45) Now now, what are you going on
+about, my little prince? Let's go
+play in your room. 
+
+0EE273 (23)  on
+about, my little prince? Let's go
+play in your room. 
+
+0EE46B (48) My prince, this won't do!
+Really, to make friends with such
+scruffy children! Let's try to
+find you some better friends. 
+
+0EE4AB (37) That's what I thought. It
+wouldn't do for the prince to make
+friends with such boring people.  
+
+0EE4D7 (22) What's going on? Help me out
+here!  
+
+0EE4DE (15)  on? Help me out
+here!  
+
+0EE536 (8) Quiet down... 
+
+0EE541 (17) Let's go. We're getting out of
+here.  
+
+0EE580 (35) Now now, my prince, where are
+you off to? You musn't leave my
+side... you know that!
+
+0EE5A7 (43) Listen, lady, you've mistaken
+me for someone else! I'm not a
+prince... my name's <F8:0C01>. 
+
+0EE5D9 (38) My little prince....oh, you're
+ever so cute. Come along with Mommy
+now. 
+
+0EE60B (18) Hey... Hey!!! I told you, you've
+got it all wrong!  
+
+0EE675 (11) Hachu-chuu-hachuu. 
+
+0EE683 (57) /I'm a good little bee.
+Those nasty magic bees outside kept
+bullying me around, so I had to
+escape/...that's what he's saying.
+
+0EE6DA (29) What? You can talk with bees,
+<F8:0C02>?
+
+0EE6FC (6) That's pretty nifty. 
+
+0EE75F (55) Use your special skills in
+combat. You can step on your own
+traps to whisk yourself away from
+danger, or use axes and swinging 
+
+0EE79A (3) swords to send enemies flying on
+all sides. 
+
+0EE7A8 (32) This is the third floor. The
+banquet is just to the east. 
+
+0EE815 (26) Huh! Don't be ridiculous! I'm
+not slacking! 
+
+0EE886 (28) Uhm... ehr... that is to say. I
+was taking a power nap. 
+
+0EE8B6 (18) During banquets, use these
+stairs over here. 
+
+0EE8CC (48) The queen's room is on the second
+floor, but in order to access it, you
+must use the stairs east near the
+King's throne on the first floor.
+
+0EE90D (29) If you are headed towards the
+banquet, please do so this way. 
+
+0EE92E (30) If the weather gets better, I
+guess my spirits might clear up as
+well... 
+
+0EE968 (23) Too bad, but our victory! 
+
+0EE9B2 (41) ....Oh, I'm just joking,
+darling! Really, children are so
+fun to tease. 
+
+0EEB1D (22) I wonder what the deal is with
+that Stonehenge thing behind the
+castle...  
+
+0EEB41 (25) My body's become so hard that I
+can't even get close to Stonehenge. 
+
+0EEB68 (41) If you try to hit <F8:1679>,
+then they'll just skip out of the
+way. Let's think up a better tactic! 
+
+0EEB9F (36) Maybe we could do something
+with our axes and our traps... oh
+I don't know. 
+
+0EEBD3 (56) Oooh.. I can't control myself
+in high places. Just getting up on
+this table makes me feel terribly
+good. Wohahhh... Really, this is 
+
+0EEC0F (3) great. Hahahaha. 
+
+0EEC1D (37) Things are getting too spooky
+around here! I hope I can keep my
+cool... 
+
+0EEC54 (35) Armor gets really heavy, so
+some times you just need to cut it
+off and relax. This is great! 
+
+0EEC8C (37) I love sleeping so soundly that
+you drool all over yourself. It's
+number one! 
+
+0EED42 (18) It is now time for the feast.
+Please proceed. 
+
+0EED58 (15) Please wait until the feast has
+concluded. 
+
+0EEDAA (36) Now now... I'm busy, so don't
+get in the way. Shoo... 
+
+0EEE13 (15) There's no way you're getting
+through! 
+
+0EEE27 (16) His Majesty is currently on
+business.  
+
+0EEEAD (15) Please proceed to the banquet
+on the 3rd floor. 
+
+0EEEC0 (28) You may not pass without the
+king's permission. 
+
+0EEF0E (45) Have you seen Stonehenge? I
+used to be a researcher there.
+Just for that, I was arrested!  
+
+0EEF43 (13) I'm a researcher of Stonehenge.  
+
+0EEF57 (23) I'm of the belief that
+Stonehenge is charging up for something.
+
+0EEF75 (55) In the same way that you can
+change your body's power by resting
+in a vase, I believe that these stones
+
+0EEFB0 (3) amplify the power of the earth.
+
+0EEFBA (37) To put it simply, Stonehenge is
+charging up in the /vase/ of the
+earth. 
+
+0EEFE6 (28) Accordingly, the power of the
+earth can be weakened and 
+
+0EF006 (3) strengthened in different places. 
+
+0EF015 (28) There are tales of a tool that
+the ancients used to lessen the 
+
+0EF035 (3) grip that the earth exerts. 
+
+0EF03C (31) According to legend, the tool
+is called /Old Map/. 
+
+0EF0B7 (20) I tried to persuade her, but it
+was of no use. 
+
+0EF0CE (48) I'm afraid of what injuries the
+truth might inflict on the queen's
+heart at this point.  
+
+0EF101 (31) But <F8:0C01> can't be expected to
+live as her son forever. 
+
+0EF123 (37) Charlene is resting at the
+moment. If you can find a way to
+stealthily take <F8:0C01> back, then do so.
+
+0EF14B (15) That's the only solution. 
+
+0EF167 (38) Please try to avoid the queen
+from this point on. Leave the rest
+to me. 
+
+0EF192 (33) Please, leave before you are
+discovered by the queen. Quickly! 
+
+0EF419 (31) Where are you going? Where are
+you going with my son? 
+
+0EF426 (18) ? Where are
+you going with my son? 
+
+0EF435 (3)  with my son? 
+
+0EF483 (23) Wait... this has
+gone on too long. 
+
+0EF4A9 (43) It doesn't matter any more. My
+prince has gone to where I can no
+longer reach him. 
+
+0EF4DD (75) I've finally come to understand.
+I suppose that in my grief I just
+clung onto the hope of finding him
+again. But that's foolishness.
+
+0EF52D (48) He would not wish to see me
+like this... doing these things.      
+
+0EF564 (50) I'm sorry, <F8:0C01>. You're a very
+sweet child. Come over any time
+you like> you're always welcome. 
+
+0EF5B7 (21) I'll come back some day.
+Thanks... Mom. 
+
+0EF5D3 (8) Thank you, <F8:0C01>. 
+
+0EF622 (63) Say Charlene, there's something
+that I must do. It's... it's my duty
+as king to see that it is done.
+
+0EF669 (53) That's it, Charlene. If we
+attack Tohto now, we'll be able to
+secure their castle. Furthermore...
+
+0EF6AC (9) Charlene...   
+
+0EF6D5 (9) Thank you all. 
+
+0EF6E2 (13) Come to play any time you like.  
+
+0EF78F (15) We have just 2 or 3 questions
+for you.  
+
+0EF7BD (38) Is that so? Well, then here's
+your reward. I suggest that you
+accept it! 
+
+0EF7F8 (21) Well then, we have no
+alternative but to kill you. 
+
+0EF85B (23) You won't live to see the end
+of the day! 
+
+0EF93A (9) Prepare yourselves! 
+
+0EFA85 (16) Yeehaw! There's another one!  
+
+0EFAB6 (12) What? You must be crazy!
+Oops... 
+
+0EFB1A (10) Fumu-fumu Fumu-fumu. 
+
+0EFB28 (10) Koso-koso Koso-koso. 
+
+0EFB53 (46) No!!! Call me /Dr. Hello, the
+world's last mad scientist!/  
+
+0EFB99 (18) That's the spirit! Now get on
+board, quickly! 
+
+0EFBC2 (21) Mole Machiiiine!! Go!!
+
+0EFBE3 (48) Hmm... the lights seem to have
+been broken. Nevermind, that's of
+little concern as long as the Mole 
+
+0EFC17 (4) Machine can move!  
+
+0EFC27 (53) That doesn't matter> we can
+move still! Now we've found your
+father's whereabouts!   
+
+0EFC68 (26) I've invented a jar for peeping
+toms to look in! When we arrive, 
+
+0EFC86 (3) I'll let you guys have a test run! 
+
+0EFC95 (28) Bah... don't worry about it!
+We'll get there no prob! 
+
+0EFD04 (11) We found it! 
+
+0EFDEF (27) Turn the light on! I hate the
+dark!  
+
+0EFE16 (6) T...these tremors are r...rreally
+
+0EFE44 (28) I don't think we're gonna make
+it that far! 
+
+0EFFB9 (26) I can see the forest... it's
+swamped with soldiers. 
+
+0F0586 (41) I'm going to return to Babel to
+do some more research. If I can
+make something useful for you, 
+
+0F058C (35)  to return to Babel to
+do some more research. If I can
+make something useful for you, 
+
+0F05B3 (4) I'll let you know!  
+
+0F05BE (15) Then, until we meet again! 
+
+0F05DA (5) Farewell. 
+
+0F06D8 (11) Go right ahead. 
+
+0F09F3 (9) Who could that be? 
+
+0F0A68 (27) ...zzz... It's scary... it's
+scary!... ...zzz... sniff... 
+
+0F0AE7 (19) ..huh? What's wrong? <F8:0C00>? 
+
+0F0E9F (26) I forgot that the night sky was
+this beautiful. 
+
+0F0EC3 (23) When I was little I used to
+climb up on the roof whenever my 
+
+0F0EDE (3) Dad would get mad at me. 
+
+0F0EEB (11) Did you go up there to look at 
+
+0F0EFA (4) the sky like this at night?  
+
+0F0F0D (32) Well... Usually my Dad would
+climb up after me and chase me 
+
+0F0F31 (3) until I fell off. 
+
+0F0F5A (6) Tons of times! 
+
+0F0F6A (30) I was always getting beat up by
+my Dad. No matter how little a 
+
+0F0F8C (3) thing it was about, he'd give me a
+good smack. 
+
+0F0F9B (23) You sure do love your father,
+don't you <F8:0C00>? 
+
+0F0FBA (13) Huh? What makes you say that!? 
+
+0F0FCF (33) You light up whenever you talk
+about him.  
+
+0F0FF8 (11) I don't see why I would... he 
+
+0F1007 (4) never does anything for us.  
+
+0F103B (28) Don't stop liking me, okay? No
+matter what I am...  
+
+0F105F (11) Uh... what are you trying to say?
+
+0F1076 (26) Don't worry about it... really,
+it's...  
+
+0F1094 (14) I'm just mumbling... sorry. 
+
+0F10C8 (7) I wonder if that foghorn is 
+
+0F10D3 (3) coming from the lighthouse. 
+
+0F10DE (31) It's almost like a dinosaur...
+it sounds kind of sad. 
+
+0F1114 (25) Sort of like a lost child
+calling out for somebody... 
+
+0F12C6 (21) That... It must be Kujira...
+
+0F12E2 (12) What's the matter, <F8:0C02>? 
+
+0F12F1 (8) Let's go to bed.  
+
+0F1303 (15) I said, let's go back and get
+some rest at the inn. 
+
+0F1316 (12) Yeah, I'm getting pretty sleepy... 
+
+0F144F (6) I heard a voice!  
+
+0F14BD (18) It sounds like the crying voice
+of a whale. 
+
+0F14D6 (25) That must be Kujira. It does
+sound like he's crying, doesn't
+it.  
+
+0F153D (22) This is Galbani's special healing
+tonic! 
+
+0F155A (30) You really aren't ones to give
+up, are you? 
+
+0F157B (15) Very well. Give it a try. 
+
+0F158D (25) This is the first time I've had
+the opportunity to meet such
+obnoxious people.  
+
+0F15B3 (12) I'll bring it for you young
+ones... 
+
+0F15C8 (14) Kujira used the Hi-potion.  
+
+0F15F6 (14) The pain isn't so bad now... 
+
+0F1611 (13) Look at him go! 
+
+0F1626 (6) Glad to hear it... 
+
+0F1633 (5) Are you going to get on? 
+
+0F1645 (6) Is that alright? 
+
+0F1652 (24) Sure is. You want to cross the
+ocean to get to the next continent,
+right? 
+
+0F1672 (7) Yeah, that's right... 
+
+0F1680 (36) I have to wait a little for my
+temperature to drop. I'm still
+healing, so I can't swim so quickly.
+
+0F1866 (40) Welcome to the Frog Casino,
+where dreams are made! We're still
+preparing for the day's business. 
+
+0F1D86 (35) Sorry kids, but until the sea
+calms down, no boats leave the
+harbor. All that we can do is pray
+to the god of the seas. O Goganba, 
+
+0F1DAD (3) can you hear us? 
+
+0F1DB5 (27) Wait a minute, that isn't
+Gogamba's crystal you're holding
+there, is it? 
+
+0F1DD4 (39) But I'm afraid it's too late.
+The strength of the tsunami pulled
+all the ships to the floor of the
+sea. 
+
+0F1DFF (32) Oh... if the light had only
+burned a little longer from the
+lighthouse, my precious :2 might
+have been saved... 
+
+0F1E2A (16) If my ship's gone, then I've no
+choice... 
+
+0F1E3E (20) I'll have to start over and build
+another ship! 
+
+0F1E63 (19) You mean we're out of luck for
+ships? 
+
+0F1E79 (19) Yep... all the ships here have
+sunken.  
+
+0F1EC2 (49) The sea round these parts looks
+quiet enough, but once you get out
+into open water it's frightening.
+In just the last couple days, more 
+
+0F1EF7 (3) than a few sailors have gone to
+their graves. 
+
+0F1EFF (37) I tell you, it's all the
+crystal's fault! Ever since that
+thing fell out of the sky, the
+sea's been raging day and night! 
+
+0F1F28 (54) Nothing but trouble, these
+days! Raging tsunamis, sunken
+ships, islands coming out of the
+sea... what in tarnation is going on?
+
+0F1F69 (34) This port town was just
+recently established, so nobody
+has been living in these parts
+for very long.
+
+0F1FAA (44) The legends say that Goganba
+lives in Herman's cave, but that
+the door is sealed.  
+
+0F1FDA (29) The incantation to open the
+door is written there. However,
+being written in an ancient
+tongue, it is next to impossible 
+
+0F1FFB (4) to decipher.  
+
+0F2003 (56) There used to be somebody who
+specialized in the classical
+languages around these parts, but
+just a little while ago he left. 
+
+0F203F (3) He said he had an adventure to go
+on, or something like that. 
+
+0F2046 (12) I wonder if he's talking about
+Dad!  
+
+0F2055 (28) I believe his name was Brown G.   
+
+0F2075 (32) Hey, it really is Dad that
+you're talking about! I wonder if
+something might be written down
+about this in his notebook!  
+
+0F209A (47) The Crystal of Oceania! I only
+wish that you had gotten here
+sooner, before my ship was swallowed
+by the sea. 
+
+0F20D4 (33) Rouen's been around for quite
+some time now. The houses and
+streets have an old-fashioned
+humble simplicity to them that I 
+
+0F20F9 (3) quite like. 
+
+0F2128 (39) I heard a rumor that there are
+some strange people doing strange
+things up on Mt. Abnoba.  
+
+0F2172 (20) It's what the god who calms the
+seas carries with him, apparently.  
+
+0F218E (38) Herman's Cave? I know of it.
+It's a cave beyond the forest to
+the north.  
+
+0F21B8 (49) When evening comes, we had
+better get to sleep right away. If
+not, the nighttime cries of the
+monsters will keep us awake.  
+
+0F21ED (43) Listening to that voice, I
+thought up a good story. I'll
+write it down some day... do you
+promise to read it?  
+
+0F2240 (20) It really is a famous one, isn't it.
+
+0F2258 (47) It's the story of two brothers,
+a young girl and a monkey who go
+on an adventure. It's filled with
+bravery and good cheer.  
+
+0F229E (44) There's an adventurer that came
+here to capture that legendary
+frog, but he ran into a monster
+and hurt his legs. Now he's stuck 
+
+0F22CE (3) here... I feel so sorry for him. 
+
+0F22E5 (40) When evening falls, you can
+hear strange voices calling out.
+Sometimes I wonder if there really
+are such things as ghosts... 
+
+0F2311 (48) During the night there have
+been strange voices coming from
+downtown. If you go to the second
+floor, you can hear them quite well.
+
+0F2345 (42) The forest to the west of here
+has been dubbed the /Neko Forest/
+on account of the rumors of
+cat-like monsters. 
+
+0F2373 (18) I just love weather like this,
+don't you?  
+
+0F23D9 (51) I'm not able to sell as many
+potions now that the monsters have
+grown scarce. Ah well, who am I to
+argue with peace?  
+
+0F2456 (37) I came to catch that frog that
+everyone's been talking about, but
+I went and hurt my legs. It
+doesn't look like I'll be able to 
+
+0F247F (4) move for a while.  
+
+0F2487 (41) It's too bad, because if you
+extract the oil from that frog you
+can make medicine. But with this
+injury, there's no way that I can 
+
+0F24B4 (3) track it down. 
+
+0F24BB (32) The whale's injuries? Of course
+they're treatable! I just need
+some oil of frog.  
+
+0F24DF (53) I'm after that frog in the
+western forest too, but with all
+the monsters wandering about, I
+ended up hurting my legs as well.  
+
+0F2527 (21) Woah, that's some frog! I
+didn't know they came this big... 
+
+0F2579 (21) Oh, thank you! Hang on a sec,
+I'll go make a Hi-Potion.
+
+0F25C7 (22) Hmm... go get that frog from
+the western forest! 
+
+0F2759 (27) Alright, this is it. Go ahead
+and take it. 
+
+0F2778 (29) But I think that this one will
+hurt you, being so young and
+tender...  
+
+0F292F (29) At night, the lighthouse's
+foghorn calls out across the bay. 
+
+0F2950 (28) It's so noisy that I can't
+sleep. Can't you do something
+about it? 
+
+0F2970 (31) You're friends with Galbani
+from next door? I've wanted to
+meet him for so long... 
+
+0F2993 (37) So you guys are going to Neko
+Forest? Sorry, the walls are thin
+around here, ya know... I heard
+the whole thing.  
+
+0F29A3 (21)  to Neko
+Forest? Sorry, the walls are thin
+around here, ya know... I heard
+the whole thing.  
+
+0F29BC (47) There's a rumor that man-eating
+plants and talking donkeys live in
+the western forest... Granted, it's
+just a rumor, but... 
+
+0F29EF (39) This inn's so cheap that I'm
+thinking about just living here
+from this point on. 
+
+0F2A33 (35) All of a sudden, there was this
+island that just appeared, so I
+put out a bridge to reach it. 
+
+0F2A5A (56) Neko Forest!? You had better
+watch out for the man-eating
+plants! There's some slippery
+medicine that you can use to help...
+
+0F2A96 (36) If my grandma's still kicking
+around, you might be able to get
+some from her, but... 
+
+0F2B7B (6) Earthquake!? 
+
+0F2B8A (23) Stop your squabbling! It's
+irritating my back! 
+
+0F2BC1 (15) I said, stop acting up on my
+back. 
+
+0F2BD8 (18) How are you able to talk? 
+
+0F2BED (18) I won't tell the likes of you. 
+
+0F2C10 (22) I'm getting sleepy now, so
+please go away. 
+
+0F2C31 (30) We want to get to the next
+continent. Could you take us there?
+
+0F2C52 (45) A long time ago I used to help
+people cross over to the other
+continent, but my tail got sore,
+and I don't feel like swimming any 
+
+0F2C92 (54) I'm fine just lounging about
+here at the surface. I hurt my
+tail, so I don't feel much like
+swimming. 
+
+0F2CCC (42) What is it? I'm just relaxing.
+Please, stop bothering me. 
+
+0F2CFA (24) Just wait here. I'll go get a
+Hi-potion for you. 
+
+0F2D15 (10) You don't need to come back. 
+
+0F2D27 (14) What is it now?
+
+0F2D3D (11) Sorry for being so persistant...
+
+0F2D4B (14) That's right... you are persistant.
+
+0F2D60 (25) ...but we really have to get
+across the ocean. 
+
+0F2D7C (9) You already told me that. 
+
+0F2D8D (25) Here, this is a Hi-potion. Just
+give this a try... 
+
+0F2DA9 (26) No, I'm going to bed. Stop
+bothering me.  
+
+0F2DB3 (16)  to bed. Stop
+bothering me.  
+
+0F2DD2 (11) You really are persistant,
+aren't you...  
+
+0F2DE7 (10) Are you crying? 
+
+0F2DF4 (12) It's none of your business. 
+
+0F2E07 (13) Try using a Hi-potion.  
+
+0F2E22 (8) I don't care if you let us on 
+
+0F2E34 (24) Why are you so nosy?   
+
+0F2E53 (13) You're crying because you can't 
+
+0F2E64 (3) swim any more. 
+
+0F2E6A (22) You can never understand how
+this feels...  
+
+0F2E87 (14) Well maybe, but...  
+
+0F2E98 (30) Even if I take your medicine,
+my body's probably already been
+destroyed by the sickness.  
+
+0F2EBD (9) You'll never know if you don't 
+
+0F2EE9 (20) Won't you just give it a try?  
+
+0F2F00 (10) ...I said go home. 
+
+0F2F11 (22) Fine, fine. That's all you'll
+hear about it out of me. You 
+
+0F2F2B (3) really don't get it, do you? 
+
+0F2F8C (31) Mr. Whale really does want to
+swim, you guys. 
+
+0F2FB3 (20) What? Mr. Turtle can talk too? 
+
+0F2FCA (44) Yes, I can. My grandfather said
+that it might be something to do
+with the Hilbade tsunami, but I
+wonder... 
+
+0F2FFA (32) I just think that Kujira
+doesn't have any confidence in
+himself any more. 
+
+0F301E (25) He's just convinced himself
+that it's because his tail is
+hurting. 
+
+0F303B (40) Once you've stopped swimming,
+it can be kind of scary to try to
+start doing it again. 
+
+0F307E (46) Kujira really does want to swim
+again, but his tail just hurts too
+much for him to bear. 
+
+0F30D0 (12) Kujira's crying... 
+
+0F312C (41) Welcome! You can gamble your
+frogs here!            
+
+0F3158 (47) If you beat a game, you'll be able
+to get a really good prize, but if you
+fail you'll have to forfeit your
+little froggy.
+
+0F319A (26) Good luck! I hope you get
+something nice! 
+
+0F31EE (31) Keep your eyes on your frog,
+and push the button to dash! 
+
+0F3211 (39) Jump on other frogs to propel
+yourself. Careful timing will
+help you jump even further!
+
+0F323C (50) Use the D-pad to jump to a
+different courses to jump on the
+other frogs. 
+
+0F32CE (17) I'm afraid I'll have to take
+one of your frogs off your hands. 
+
+0F32FC (33) I'm sorry, but you must have a
+frog in order to participate. 
+
+0F333B (31) Congratulations!!! Enjoy your
+new <F8:18>.
+
+0F3367 (19) Oh! So close!!       
+
+0F33BC (54) Press the D-pad left and right
+to avoid the ball. To win,
+continue avoiding it until the
+timer reaches zero. 
+
+0F347C (50) Use the left and right keys to
+move your frog, and then catch the
+flies with your tongue by pushing
+the button. 
+
+0F34B2 (30) You have 10 chances to catch
+all the flies before your time
+runs out. 
+
+0F3559 (52) After clearing three separate
+games, you can have your fill of
+gold! Let's ribbit! 
+
+0F35A3 (16) The Ribbit of Darkness game! 
+
+0F35B7 (22) Let's hope you go home with
+your pockets lined with gold! Will 
+
+0F35F3 (33) First, I have to take one of your
+frogs... Okay, we're about to start...
+Ready? Set? Go!
+
+0F3624 (48) ...w...what was that? You came
+all the way to the World of the
+Ribbit of Darkness and you won't
+take part?  
+
+0F3684 (27) Very well then. I hope you have
+a safe trip home. 
+
+0F36A5 (33) So where are your frogs? You
+can't participate if you don't
+have at least one frog. 
+
+0F36F5 (35) First class! Splendid! Next up,
+the Fly Catching game! Go! 
+
+0F371E (39) Wonderful! Splendid! Next up...
+Dodgeball!
+
+0F374B (57) Wow! That's fantastic! Splendid!
+And finally, it's time for you to help
+yourselves to the Giv. Get the
+falling coins as quickly as you can.
+
+0F3797 (32) Congratulations! You got  <F8:0402F61A00>
+Giv.    
+
+0F37C2 (19) Ooh, that was close! Please try
+again. 
+
+0F3873 (34) Okay! Let's ribbit our way to the
+Ribbit of Darkness World!
+
+0F38C8 (36) That is not the appropriate passcode.
+
+0F3A5F (58) This is giving me the willies!
+The foghorn isn't in use, but I can
+still hear it. I'm getting scared...
+I bet ghosts live in there.
+
+0F3A9D (31) The old man staying at the inn
+is apparently a really famous
+pharmacist.  
+
+0F3AC0 (44) Listening to that voice made me
+think of a sad story. Later, I'll
+write that story down, and I want
+you to read it. 
+
+0F3AF0 (26) The world really can change in
+an instant. 
+
+0F3D22 (47) I wish there was something to
+do... all my friends were eaten by
+the monsters, so I'm on my own
+now.  
+
+0F3D57 (35) I wonder what I should do...
+Maybe I should go and try to find
+some new friends. 
+
+0F3D80 (17) Woah! Look at that... It's a
+sandcastle! 
+
+0F3FEA (11) This is freaking me out! 
+
+0F4008 (42) If the fairies were only able
+to rejoin, we wouldn't have to
+worry about the forces of darkness
+any more.  
+
+0F4036 (35) The fairies have been scattered
+and sealed away, but I'm not sure
+what ever happened to the Guardians.
+
+0F405D (19) Is there really any hope left? 
+
+0F4083 (38) Those fairies who have escaped
+the earth, the guardians, the people
+from the land of the World Tree... 
+
+0F40AD (25) I pray for their safety. I only
+hope victory won't cost them that. 
+
+0F4904 (30) Hehehe. Fire!                    
+
+0F4926 (27) Why'd you do it!? The town...
+Gramps... 
+
+0F4944 (46) Master Hel's decision. The
+sprite who escaped to this town
+was to be burned, and this seemed
+the easiest way to take care of her! 
+
+0F497A (8) Hel's orders?  
+
+0F498A (54) It doesn't matter if you're
+confused. You're about to join
+/Gramps/... in hell! 
+
+0F4ADE (39) I heard this big DONNNG noise,
+came running, and saw this. I
+wonder what it is... 
+
+0F4B4D (33) If something this big hit you
+on its way down... 
+
+0F4B91 (14) Please. Just listen.   
+
+0F4BAB (7) Who are you!? 
+
+0F4BC2 (32) I don't know what's wrong with
+this old man. He has the voice of
+a young girl!! 
+
+0F4BE5 (10) Listen to what I have to say.  
+
+0F4C41 (24) Some shady characters seem to
+have resurrected the Lord of
+Darkness! 
+
+0F4C63 (34) And then the Dark Lord is going
+to release the seal on Bone Dino! 
+
+0F4C7B (10) 
+to release the seal on Bone Dino! 
+
+0F4C99 (11) Huh? What was that? 
+
+0F4CB3 (28) It's supposedly a sealed message
+from the fairies. 
+
+0F4D9B (26) W...who are you? What's
+happening to me?  
+
+0F4DB9 (35) Just a little while ago... did
+you do something to me? What was
+it? What's wrong with me!? 
+
+0F4E0D (14) S...stay back! Don't come any
+closer! 
+
+0F4F57 (34) What's the world coming to,
+with things like this just falling
+out of the sky? 
+
+0F4F7D (40) The girl just went running into
+the woods, crying her eyes out. I'm
+worried... it's so dangerous these
+days with all the monsters about.
+
+0F4FC5 (33) Every part of my old life has
+just burned up. What am I going to
+do now?  
+
+0F4FEB (40) <F8:0C02> was heading back to
+Rouen. Did you two get into a
+fight or something?  
+
+0F5018 (33) Let's return to what's left of
+Rouen to start.  
+
+0F59E3 (9) What about Ms. Mora!? 
+
+0F5AF8 (4) Harbatle!  
+
+0F5B05 (23) Oh, my lovely house! It's...
+it's burning! 
+
+0F5B20 (31) If you stay here, you'll die!
+Run!
+
+0F5B42 (10) V... very well!! 
+
+0F5BF2 (52) Don't worry yourselves about
+me, young ones. Take this and run.
+It's the last violin my husband
+ever made... 
+
+0F5D81 (25) Leave Ms. Mora to me. Just
+hurry and find your grandfather! 
+
+0F635B (31) If you press action on these
+flames, you can put them out, but 
+
+0F637E (3) your hands aren't up to the task.
+I think that you had better run. 
+
+0F6459 (41) Gak! Thanks to those blasted
+flames, I've lit up like a torch!
+
+0F65A2 (14) Help me!!! Help me!!!
+
+0F6686 (13) Help meee!
+Where's my brother? 
+
+0F670E (11) Get around back and try to get
+in!  
+
+0F6FCE (19) <F8:0C03>, get Mail somewhere safe!
+
+0F6FFE (16) rr... urrgghh... 
+
+0F7053 (10) Way to go, <F8:0C03>! 
+
+0F7322 (18) Boys, don't come any closer.
+Run away, quickly. 
+
+0F7379 (25) Wait, stay here for a moment.
+It's too late for me... 
+
+0F7399 (42) <F8:0C00> and <F8:0C01>, I want you two
+to protect these two. The forces
+of darkness are seeking them out
+as we speak... 
+
+0F73D6 (8) It's not ticking... 
+
+0F73E5 (35) The clock... it's stopped.                
+
+0F740C (24) After all that time...        
+
+0F7A3B (30) Grampa, I can't hear you...
+Say something!
+
+0F7A70 (37) ...<F8:1A14>...<F8:1A14>The clock...<F8:1A14>it...<F8:1A14>stopped.     
+
+0F7AD8 (22) He obviously loved you like his
+own child...
+
+0F7B84 (24) Grampa! We need a doctor!!
+
+0F7BE3 (15) We should go. 
+
+0F7D04 (36) He said he... liked...
+...together, he said, we'd plant
+the Sword Sprout. 
+
+0F7D6C (35) ... we weren't strong enough,
+and so... this... 
+
+0F7DBE (39) His clock will live on... in
+our hearts.     
+
+0F81A2 (9) Uwaaaaaaah! 
+
+0F81AF (9) Dwaaaaaaah! 
+
+0F81BC (7) Eeeeeeek! 
+
+0F81C7 (7) Ukikiiiiiiii! 
+
+0F824C (6) That hurt! 
+
+0F8613 (23) Welcome, <F8:0C00>, <F8:0C01>, <F8:0C02> and
+<F8:0C03>. Welcome, one and all. 
+
+0F8633 (24) Especially you, <F8:0C01>. I am glad
+to finally meet you in person.
+
+0F8653 (26) Big brother! It, it's her! That
+lady from my dream! 
+
+0F8673 (11) What is this place? 
+
+0F8683 (16) This is Atlantis, the ancient
+continent that sank under the 
+
+0F8697 (3) strain of the world. 
+
+0F869F (8) Strain... of the world? 
+
+0F86AC (25) By the powers of darkness, a great
+beast was resurrected that laid waste
+
+0F86C9 (3) to the world. 
+
+0F86D1 (14) You mean the Ancient War? 
+
+0F86E4 (33) That is what you call it, yes.
+The number of lives it claimed is 
+
+0F8709 (3) beyond our power to count. 
+
+0F8710 (26) We, the Atlanteans, had long collected
+and manipulated the power of the
+
+0F872E (3) earth for ourselves.
+
+0F8735 (29) Using Stonehenge, the Pyramids, and
+the monoliths to collect it, it was
+
+0F8756 (3) used for every purpose, from moving
+stones to flying machines and
+
+0F875D (19) sealing monsters. 
+
+0F8797 (3) realized that, by overusing that
+power, we had created a tear in
+
+0F87CA (42) Storms and floods ravaged the land,
+but worst of all, the Bone Dino was 
+
+0F87F8 (20) awakened and the Ancient War began.
+
+0F8810 (22) We had prepared for such a
+catastrophe, however, by creating the
+
+0F882A (31) Ferric Falcon to escape to the World
+Tree and live with the elves.
+
+0F884D (36) From there, with the help of the
+elves' 6 Guardians, we resealed
+
+0F8875 (3) the Bone Dino.
+
+0F887C (28) But it was too late to save our land.
+The tear had created a massive
+
+0F889C (34) tsunami which crashed into Atlantis,
+shaking the entire continent free
+
+0F88C2 (36) from the planet, sinking it into the
+ocean and taking every human, no,
+
+0F88EA (3) every living thing along with it.
+
+0F88F1 (33) The remaining islands swirled
+around the void left by Atlantis, 
+
+0F8916 (29) finally settling into the world
+that you know now.  
+
+0F893D (22) Big brother, what's she talking
+about? I don't get it at all!
+
+0F8958 (23) My apologies, <F8:0C01>. Here, take this
+Feather. 
+
+0F89A3 (37) The Dark Lord is seeking to reawaken
+the Bone Dino. 
+
+0F89CC (38) Of the 6 Guardians, five have
+already been sealed in crystals.  
+
+0F89F6 (24) If the last elf is sealed away, the
+seal will be undone.  
+
+0F8A12 (40) You must go to the World Tree and
+find him before the Dark Lord does... 
+
+0F8A3E (35) You will face many obstacles, but
+you must overcome them. 
+
+0F8A65 (31) If you fail, and the beast is
+unleashed, then there is no hope
+
+0F8A99 (27) There is only one way. Find the
+Ferric Falcon, and use the <F8:1689>.   
+
+0F8AB8 (22) You must hurry. I will return you
+to Stonehenge. 
+
+0F90A4 (21) Hey! Big brother, ask her about
+my dreams! 
+
+0F9104 (17) Tell me, what are these things? 
+
+0F9118 (47) These are... no, it is best that
+you do not know yet. You will find
+out for yourselves in the future. 
+
+0F914B (7) You can't know that! Tell us now!
+
+0F919A (35) Actually, the Hilbade Phenomenon
+somehow altered the flow of time.
+
+0F91C1 (30) No longer is the distance from
+youth to old age a seemingly random
+number of years. 
+
+0F91E3 (38) On the contrary, we have found
+that every human life has it's own
+definite pattern... 
+
+0F9236 (17) Here's your reward, the Burning
+Sword. 
+
+0F924D (18) Take this, the Flaming Sword. 
+
+0F927E (36) You're all carrying too much.
+Lighten your load, then come back. 
+
+0F92B1 (15) Come again!        
+
+0F9300 (29) I'm researching an invention that
+will defeat most monsters with ease! 
+
+0F932D (8) Neigh, whinny. 
+
+0F9347 (27) You may wait inside. Make
+yourselves comfortable.  
+
+0F9367 (28) Please hurry. The preparations
+at Stonehenge have already been
+completed. 
+
+0F9C36 (38) Please help me... There's a monster
+in my house... My wife and children
+are in there! 
+
+0F9C9B (25) Please. You've got to help me.
+My house is over there.  
+
+0F9D22 (19) You must help Aguppa! 
+
+0F9D4B (28) There's a monster in Aguppa's
+house!! Hurry and kill it!! 
+
+0F9D7D (9) Monster, monster! 
+
+0F9D99 (12) There! It's over there! 
+
+0F9DB7 (18) The monster... killed
+everyone... 
+
+0F9DDB (32) My grandmother was killed by a
+monster in this very town...... 
+
+0F9E20 (14) That's odd. I wonder if......  
+
+0F9E3C (25) Why's it so quiet? I'm getting
+sleepy...  
+
+0F9E6E (14) This isn't the monster's work. 
+
+0F9F10 (15) It won't open. What's going on
+here? 
+
+0F9F23 (10) I'm gonna take a nap... 
+
+0F9F37 (13) You can't just sleep in here. 
+
+0FA0C0 (11) Damn, it's a trick! 
+
+0FA0D2 (11) They're trying to drown us! 
+
+0FA126 (8) Gotta be a way out... 
+
+0FA13C (12) <F8:0C00>, helllllp... glub glub 
+
+0FA6FF (19) Mio, you saved us... Thank you...  
+
+0FA718 (31) Everyone's safe? That was a
+close call!    
+
+0FA73B (10) How did you find us? 
+
+0FA74B (30) <F8:0C02>'s heart called out to me,
+and I just followed it here. 
+
+0FA770 (42) And now I'll make good on her
+promise to serve as my slave, if
+that's okay with all of you.  
+
+0FA7B6 (30) <F8:0C00>, <F8:0C01>... Look after <F8:0C03> for
+me...  
+
+0FA7EF (49) Ahahahahaha! I'm only kidding.
+I honestly wouldn't know what to
+do with a slave, anyway. 
+
+0FA824 (30) My interest is in her heart, not
+her body, really.  
+
+0FA846 (39) Besides, it's only a matter of
+time before... hehehe. 
+
+0FA882 (31) Now then! <F8:0C02>, I'm going to
+teach you how to drain health. 
+
+0FA895 (12)  to
+teach you how to drain health. 
+
+0FA8AA (7) Drain health? 
+
+0FA8B4 (24) Yes. Pay close attention, and
+remember everything I do. 
+
+0FA8D0 (22) Give me <F8:0C02>'s love! <F8:16A7>!
+
+0FA919 (29) Mmmmm! Dee-lish! You sure you
+don't want any? 
+
+0FA939 (12) Well, maybe just a little...... 
+
+0FA951 (24) You'll be amazed at how
+rejuvenating it can be.  
+
+0FA972 (10) Well, anyway. Ciao! 
+
+0FA9A1 (19) Capricious as ever, I see...... 
+
+0FAC0B (31) Never a dull moment around you
+four, is it? We have got to stop
+meeting like this. 
+
+0FB99F (9) I see smoke... 
+
+0FB9E6 (49) It's not repaired yet, so it can't
+fly. Just leave it to me though, I'll
+have her back in shape in no time
+flat.
+
+0FBA35 (30) Oh yeah. Here, take this. I'm
+sure it'll come in handy. 
+
+0FBA69 (32) You go take care of business,
+and I'll wait here for you. She'll
+be flying by then. 
+
+0FBAB4 (29) Wait wait wait! There is one
+more thing...
+
+0FBAE0 (35) My greatest invention! The
+Recorder Recovery Machiiiiine! 
+
+0FBB2A (56) Press this button on the back
+of the Falcon, and presto! Save
+your game, and full recovery too! 
+
+0FBBA0 (38) It even boosts your SP Level!
+Now, tell me, how cool is THAT?  
+
+0FBBE5 (13) Dr. Hello, you RULE! 
+
+0FBCD1 (15) Awwk! Don't encourage him! 
+
+0FBDDD (13) Looks like you saved the world...
+
+0FBE33 (15) Full speed ahead! Take-off!  
+
+0FBFF0 (33) No, it's all right. We had one
+good adventure. 
+
+0FC01A (50) So long as I can remember all
+the adventures we had together, I
+don't think I'll ever be sad again.
+
+0FC06A (29) Bye-bye! We'll see you again! I
+just know we will! 
+
+0FC0A9 (8) Hey. Don't cry. 
+
+0FC0BA (24) C'mon, Dr. Hello's waiting. Get
+a move on!  
+
+0FC0F2 (17) Yeah... my heart's still pounding!
+
+0FC112 (22) Going? You're going away? 
+
+0FC13B (34) B-but, why do you have to go?
+Huh? You don't have to go! 
+
+0FC161 (31) Don't leave! Hey, let's go on
+another adventure! Come on! Don't
+leave...  
+
+0FC1C1 (5) B-brother... 
+
+0FC20F (24) I'm sorry. But this is as far as I
+can go...
+
+0FC230 (30) <F8:0C00>, <F8:0C01>... thank you. For the
+adventures, the memories... Thank you.
+
+0FC257 (15) Well, guys... this is good-bye. 
+
+0FC389 (32) We must return to the World Tree.
+We are forever indebted to you.
+
+0FC3B2 (7) Farewell.   
+
+0FC51E (25) ...that explosion... there's no
+way he could've... 
+
+0FC545 (22) You can't keep crying forever.
+Get a move on! 
+
+0FC57A (17) Dad... do you think... 
+
+0FD060 (21) So, where're we supposed to go
+from here? 
+
+0FD30B (9) Waaahhhhhh! 
+
+0FD322 (19) Waugh! When are we going to get
+up there? 
+
+0FD339 (20) At least we don't have to climb
+it. We should be happy.
+
+0FD371 (45) Wooooow, it's huuuuge! Really,
+REALLY huge! Hugely huge! Just
+look at it all go by... 
+
+0FD3A2 (32) Go by... we're flying!? <F8:0C02>!
+Are you doing that? 
+
+0FD3E1 (10) Then, who is...? 
+
+0FD3FF (54) I have sacrificed so much for
+the sake of protecting a secret.
+And yet... 
+
+0FD44B (48) Wow, my ears feel all weird! Ear,
+earyearyearyearyear... 
+
+0FD47F (18) Swallow the saliva, and you
+will be cured. 
+
+0FD4AE (9) Huh! Really!  
+
+0FD4CD (19) Hey! Another weird ear-feeling!
+
+0FD7D5 (31) Once, the Hilbade Phenomenon
+altered our world drastically. 
+
+0FD7F8 (37) The Dark Lord seeks to restore
+it to it's former glory. 
+
+0FD821 (35) Big brother, who is this weirdo?
+And what's he complaining about? 
+
+0FD847 (28) I am not so easily deceived by
+your childish tricks!!
+
+0FD866 (16) Are you a wandering minstrel? 
+
+0FD886 (18) This is one of the Dark Lord's
+followers. 
+
+0FD8A6 (32) There is no way I can return to
+the Dark Lord unless I defeat you. 
+
+0FD8D5 (34) Fate cannot allow us both to
+live. Let us go forward to meet it,
+then!
+
+0FDA06 (13) Another crystal...
+
+0FDA1C (36) If all 6 Guardians are sealed
+in crystal, then the Bone Dino will
+reawaken...... 
+
+0FDA47 (25) Hurry! Free them! Quickly!
+
+0FDF89 (8) This is the World Tree? 
+
+0FE39F (21) I can raise your SP Level. 
+
+0FE3BD (29) But I'm afraid that's all I can
+do for you... 
+
+0FE3DF (38) If you level up come back here
+and I'll raise your SP levels for
+you. 
+
+0FE418 (47) The Pyramid excavation's been
+stalled due to all the monsters.
+There's nothing anyone can do...  
+
+0FE44B (30) At this rate...... The whole
+project will die...... 
+
+0FE46D (37) The excavation can't continue
+if we can't enter the site......  
+
+0FE4A3 (48) When the Pyramid was
+discovered, a language called Enoch
+was found carved in stone. Most
+people think it came from Atlantis.
+
+0FE4D7 (22) Oho! You must be <F8:0C00>, and
+you're <F8:0C01>, correct? 
+
+0FE4F0 (45) This is the Pyramid, which your
+father discovered, himself. But,
+now it's all falling apart...  
+
+0FE52E (27) I heard that giant bird droppings
+were found in the Pyramid.
+
+0FE54D (26) But, what kind of bird would
+leave droppings that huge? 
+
+0FE56B (24) On second thought, maybe I'd
+rather not find out!  
+
+0FE7C7 (10) <F8:0C02>! Are you all right? 
+
+0FE7E5 (17) You'll be fine.. Don't worry.
+
+0FE7FD (19) See, even <F8:0C03> says you'll be
+all right, okay?
+
+0FE823 (28) The Dark Lord... I saw him...
+Now I can't stop shaking. 
+
+0FE846 (17) Just terrible...        
+
+0FE884 (4) Thank you.  
+
+0FE973 (45) No way! You can order me all you
+want, but I don't wanna go anywhere
+that's swarming with monsters like
+that! Gives me the chills!
+
+0FE9B2 (27) Before this, the glittering
+thing fell down there. 
+
+0FEA1B (10) Another crystal! 
+
+0FEBBC (23) Look at the Old Map!    
+
+0FEBD6 (28) The earth's gravity is
+weakening. This is it! Let's go! 
+
+0FEC1B (13) It's too strong! 
+
+0FEC38 (33) We're being pulled towards the
+middle... I can't control it!
+
+0FEC5C (14) We'll get flattened!
+
+0FEC9E (22) Sensors pick up a huge power
+reading at the center. 
+
+0FED3B (35) It's the same as the flattened
+thing in dad's adventure room. 
+
+0FED62 (33) I bet dad brought it from here.     
+
+0FEEEA (14) Uwaah! What the heck was that!  
+
+0FF027 (18) We've found him! The last elf!  
+
+0FF052 (8) It's sealed!! 
+
+0FF079 (11) You little brats!!
+
+0FF443 (49) Oh! <F8:0C00>! <F8:0C01>! And a cute
+girlfriend, to boot! Even a pet
+monkey!  
+
+0FF478 (35) But never mind that now! What
+are you doing here in the first
+place!? 
+
+0FF4A2 (35) I went to Stonehenge, and...
+Oh? <F8:1689>!? What's this in here?
+
+0FF4D2 (54) M... my Adventure Diary!
+Hahaha! You really are my sons!
+The Treasure Hunter blood flows in
+you both! I am so proud of you! 
+
+0FF50C (25) All right! Let's get the Ferric
+Falcon at Babel Dome! 
+
+0FF539 (62) Listen. During my adventures, I
+learned that the Ancients had left
+behind 7 powerful artifacts when
+they went to the World Tree.  
+
+0FF57B (24) In my Diary, I called these the
+7 OPARTS. 
+
+0FF59A (45) I thought that if I could find
+all of them, I might be able to reach
+the World Tree myself. 
+
+0FF5CB (29) So, I began searching for them,
+knowing the odds were against me. 
+
+0FF5F0 (41) But! One night, I had a dream
+where a winged girl came to me with
+a message. 
+
+0FF607 (18) 
+where a winged girl came to me with
+a message. 
+
+0FF626 (27) She said that the World Tree was
+in danger, and I needed to save it.
+
+0FF648 (54) That's why I tried to fly the
+Ferric Falcon, to help me find all
+of the OPARTS...... 
+
+0FF688 (29) Yeah. The Falcon and I were in
+pretty bad shape. 
+
+0FF6A9 (25) I couldn't fly it again without
+this <F8:1689>...  
+
+0FF6C6 (18) Hello said he'd repair it, though. 
+
+0FF6DF (26) Really? All right! Let's go to
+Babel Dome! 
+
+0FF708 (17) I've met that J-Elf guy before! 
+
+0FF71D (35) He calls himself a Treasure
+Hunter, but he's just a thief. 
+
+0FF744 (31) There's almost nothing he won't
+do for money. A real bastard.  
+
+0FF76A (54) But never mind. It's nothing
+you need to concern yourself with!
+We've got to get to Babel Dome! 
+
+0FF819 (8) What about you!? 
+
+0FF82F (39) Wait, Dad! I just want to talk
+to you, just get an explanation! 
+
+0FF869 (43) We saw you riding the Falcon
+out of the cave. Hel planted the
+bomb on it before he left.
+
+0FF8B5 (48) To J-Elf - I hereby challenge
+you to a duel! Noon today, on
+Piesura Hill! 
+
+0FF906 (35) Huh? J-Elf? Who's that? You've
+got the wrong guy. 
+
+0FF99E (22) Oh, Dr. Hello said he fixed it. 
+
+0FF9CB (12) What? Read it! 
+
+0FF9E1 (19) Well that's 'cause you're <F8:0C00>-G.  
+
+0FF9FE (51) We got attacked too. By some
+guy who called himself the baby
+brought back from Hell. 
+
+0FFAB7 (40) I'm giving this to you bastards,
+so you better read it!
+Don't even think about throwing it
+away before you read it! 
+
+0FFAE3 (19) I thought I was ready for
+anything, but even I'm scared! 
+
+0FFC5D (17) Hey, sleepyhead. Feeling better,
+now?
+
+0FFC85 (10) <F8:0C03>'s gone, too...  
+
+0FFC98 (6) What is it?
+
+0FFCCE (10) Yeah, a lot better...  
+
+0FFCE1 (15) But, also, a little lonely...  
+
+0FFCF4 (9) Now that <F8:0C02> isn't here... 
+
+0FFD14 (10) I thought I heard a voice... 
+
+0FFD28 (11) That lodger, maybe? 
+
+0FFDFF (16) We are our father's sons. 
+
+0FFE16 (44) It's a possibility. All the same,
+you're not going on this stupid
+adventure alone.
+
+0FFEB6 (10) Our minds're made up. 
+
+0FFF21 (11) Now, don't try and stop me! 
+
+0FFF33 (27) What the heck're you saying?
+You hit your head or something?  
+
+0FFF55 (49) Gahahaha! The devil you say!
+I'll warn you, this one's going to
+be even harder! Still coming? 
+
+0FFF95 (5) All right, then! 
+
+109716 (5) middle of the tower, don'tcha think? A kid
+
+10F491 (26) Look at what I found! It just
+fell out of the sky. 
+
+10F4BA (44) Matter of fact, just after it
+fell, monsters began appearing in
+swarms... just a coincidence? 
+
+10F533 (48) Hold! This place is dangerous.
+As a soldier, I'm afraid I cannot
+let you pass. 
+
+10F7F5 (16) Just the noise of the wind?
+
+10F811 (9) What a pretty sky.  
+
+10F821 (13) It's so peaceful. 
+
+10F838 (23) The only thing Dad ever found
+was this damn house. 
+
+10F853 (40) He died like he lived, just
+another stupid adventurer... 
+
+10F880 (16) Who's a stupid adventurer!? 
+
+10F8AB (19) Who else! Nice to see you again, too!
+
+10F8CC (26) B-but how!? How did you survive
+that explosion? 
+
+10F907 (22) Dad, you're not serious! Another
+adventure!? 
+
+10F924 (7) Flipside? 
+
+10F951 (32) Doesn't he realize? The same blood
+flows in each of us.
+
+10F978 (16) The blood of adventurers. 
+
+10F9E0 (9) Nobody here.  
+
+10F9F0 (7) I guess so... 
+
+10FA14 (25) Um... do you think Dad ever found
+his dream, <F8:0C00>? 
+
+10FA81 (6) Like what? 
+
+10FA90 (17) Wouldn't they all fall off? 
+
+10FACC (12) So, <F8:0C00>... now what? 
+
+10FADF (8) What blood? 
+
+10FAF5 (11) Yeah! Adventurers! 
+
+10FB81 (25) Gahahahaha! I think you're
+sweet on me.  
+
+10FBA1 (16) Hey! I am NOT bald!! 
+
+10FBD3 (59) No time to argue with you. My
+wounds've healed. Gotta start
+planning my next adventure! 
+
+10FC15 (42) Gahahahaha!! I'm thinking of
+seeing what's up underground, you
+know?  
+
+10FC4B (41) A whole other world! See, if the
+planet's flat, like a plank... 
+
+10FC78 (60) And we live on the topside, then
+it stands to reason that there's life
+on the flipside, too!  
+
+10FCBE (20) No, there's gravity there, too. 
+
+10FCE0 (67) But, unless I miss my guess,
+gravity works so differently, the
+whole world'd be in chaos!  
+
+10FD27 (18) With any luck, I can help out! 
+
+10FD43 (15) Gahaha! Naturally! 
+
+10FD5E (22) Right! Better get started!   
+
+10FDB8 (9) Thanks to me. 
+
+10FDE4 (42) Don't thank me. <F8:0C02> seemed to
+like him, so I decided to help out a
+little. 
+
+10FE1C (36) As if I'd waste myself on a bald
+middle-aged lunatic like you!  
+
+10FE52 (9) That hat's not fooling anyone! 
+
+10FE6F (26) And get filthy rich, while you're
+at it. 
+
+10FE94 (49) Well, if <F8:0C02> isn't here, then I'll
+just be going. By the way, you owe me
+for this one.
+
+10FEB9 (12) . By the way, you owe me
+for this one.
+
+10FF00 (51) My name is Shonen. Ever since I
+found the <F8:1689>, my only dream
+has been to fly. 
+
+10FF2F (4) 
+has been to fly. 
+
+10FF37 (56) I'm not kidding. I have studied
+Stonehenge, and believe it is a
+doorway into another world. 
+
+10FF73 (61) I've seen a skeletal bird flying
+in the north sky. A monstrous bird.
+    
+
+10FFB4 (41) If I could fly, I'd defeat that
+demon bird. No, seriously.  
+
+117ACE (5) Lion just kidding! 
+
+117AD0 (3)  just kidding! 
+
+11A070 (3)  voice
+of a whale. 
+
+11C70D (5) 5Mthinking
+
+121162 (3) them,
+knowing the odds were against me. 
+
+121344 (10) or selling? 
+ vendors <FC:82>p2
+
+1221F0 (6)  is good-bye. 0C
+
+
+12354B (4) 8use all sorts of attacks to
+take advantage of your enemy. For
+instance, fire will do especially 
+
+12F4F3 (8) KLchallenge<FC:03>
+
+
+13180D (12) succumbing to darkness, probably. 
+<FC:80>p0reveal*6
+
+133D69 (9) lonely!  too...
+just west of Tania. 4gotta2
+
+134745 (5)  has learned seems
+
+136950 (5)  so I
+can't buy them! <F8:00>
+
+136CAA (5)  so I
+can't buy them! <F8:00>
+
+1374FE (3) I wouldn't do anything bad. 
+
+13843D (6) 5childRead
+
+13E401 (5) 31ri-riiiii. 
+
+140415 (3) is there nothing I
+can do? 
+
+1409D2 (3) it
+for 40 Giv. 
+
+1422B0 (5)  your safety. <F8:0C01>. Nice to meet
+ya! 
+
+1422B2 (3) <F8:0C01>. Nice to meet
+ya! 
+
+1430A0 (4) e baby
+brought back from Hell. G
+
+1432A3 (3) is there nothing I
+can do? 
+
+14485F (3) niiiight! 
+
+145640 (6) !I've prepared
+this room for you, sweet
+
+14CA7B (5) +/500 Giv
+as an advance. 
+
+14FEF7 (6) transporting ability means
+that when you use it well, you'll 
+0
+
+
+155181 (41) Eternal darkness is drawing ever
+nearer!
+
+1551AE (35) Not even you can stop his return! 
+
+15622A (18) Dark Lord, help! 
+
+156240 (32) I failed to crush the vermins! 
+
+1598D3 (8) Guardians?   
+
+1598F2 (33) Well then, make sure that those
+fairies remain sealed.
+
+159927 (38) The fairies and Guardians are
+looking for ancient ruins, too. 
+
+15995B (30) Huh. The fairies even protect
+such basic animals as them...
+
+15997D (41) On the World Tree, 6 fairies
+were chosen to become Guardians  
+
+1599AA (16) and protect all living things.  
+
+1599CC (13) Huh. As you wish. 
+
+159CEE (24) Love has always been the
+greatest weakness of humanity. 
+
+159D0A (37) And for it, now, you have brought
+me the last fairy!
+
+159D37 (11) The last fairy?  
+
+159D45 (20) Feigning ignorance? It matters
+little, now. 
+
+159D72 (34) Hear me, Bone Dino! The time
+has come to awaken! 
+
+159DBA (37) <F8:0C02>? She tricked you. Her true
+form is now revealed. 
+
+159DE4 (34) The power of the Bone Dino is
+rising. Can you feel it? 
+
+159E12 (59) Now, the 6 Guardians are sealed.
+Let darkness cover this world! Arise!
+Bone Dino! 
+
+159EC8 (27) Watch as your dying world is
+put out of it's misery...... 
+
+159EE7 (34) But first, you shall meet utter
+defeat by my hand! 
+
+159F30 (14) Uooooooaahh! 
+
+159F44 (36) Hear me! My loyal servants!
+Your master calls to you! 
+
+159F6C (43) From the void of death, come and
+aid me once again!  
+
+15A9F1 (16) The Dark Lord! His love! 
+
+15AA1F (25) Ieeeeeeeii! Master Hel, please
+hold on!
+
+15AA56 (33) Master Hel... this time, I swear
+I will not fail you!  
+
+15AA95 (15) It is the will of the Dark Lord!
+
+15AAC2 (21) We offer our souls to you! 
+
+15AD59 (15) <F8:0C02>! Are you okay!?
+
+15AE64 (26) Yes. But we still need to stop
+the Bone Dino before he......
+
+15AE85 (16) Hurry! Get above ground! 
+
+15B067 (32) I'll help everyone still trapped
+in the crystals. 
+
+15D4EA (11) A memory of the past? 
+
+15D50A (17) Something odd is happening. 
+
+15D541 (12) W, what? What's this? 
+
+15D55D (30) The fairies are showing us a
+memory of the ancient times. 
+
+15D584 (24) I think I see. It's of the
+Ancient War.  
+
+15D5D7 (46) Thank you very much. It's not
+much, but you can stay at my house
+if you like.  
+
+15D6AE (19) Huh, what? What'd you say? 
+
+15D6D3 (22) Here, you can have this old
+key, too, if you like!  
+
+15D74B (30) This person is a fugitive.
+Alert us at once if you see them! 
+
+15D78B (30) When alone against many, all
+bullies are cowards. 
+
+15D7D0 (10) Cowards, huh? 
+
+15D8FF (10) That's great, big brother! 
+
+15D910 (19) We should go warn Falua! 
+
+15DA44 (25) You! How did you find this
+place? 
+
+15DA60 (30) A singer, with pale skin. He's
+a fugitive from the Court. 
+
+15DA86 (30) Hey! We've seen him. Not here,
+but to the south. 
+
+15DABB (8) Come, let's hurry!  
+
+15DB08 (41) You, stay back here! We are
+soldiers of the realm! Understand? 
+
+15DB7B (24) That's Falua's place, all
+right. 
+
+15E183 (34) If you attempt to surpass the
+power of the Earth, the balance of
+time and space will crumble.  
+
+15E1D8 (32) Hey, what's the matter? Did you
+kill the monsters? 
+
+15E580 (41) Your dad? Ah, wasn't he healing
+at the inn? I think he left, already.  
+
+15E5AD (40) That Shonen is a strange kid.
+He spend all day up on the roof,
+staring at the sky...  
+
+15E5D9 (27) My son is living at the castle to
+be a soldier.
+
+15E5F8 (26) It's good to have a war from
+time to time, isn't it? 
+
+15E626 (57) In the cave to the northeast,
+there's an inscription on a wall
+to the left of the entrance, but I'm
+not sure what it says. 
+
+15E663 (51) I saw a wounded man running not
+far from here. Must be really
+tough to run in his conidition. 
+
+15E6C3 (60) Kids today, I swear. Walk in
+your house unannounced, and start
+rifling through your things
+without a by-your-leave. 
+
+15E70D (39) But you... you knocked! I'm
+impressed! Here, take this. 
+
+15E74A (42) But you... you knocked! I'd
+like to give you some kind of
+reward, but I haven't got 
+
+15E778 (3) anything. Too bad. 
+
+15E78A (41) A wounded pickpocket ran into
+that inn. But, hey, that's good.
+If you fall, stand up again. 
+
+15E7BE (20) Young men are so rude nowadays. 
+
+15EAEB (54) This is the Fall of the Ancient
+World. Now, Bone Dino will awaken
+from it's deep sleep!! 
+
+15EB28 (44) A new world ruled by darkness
+will be built upon the ruins of
+the Ancient World! 
+
+15EB73 (31) Feel the ground tremble. Hear it's
+scream echo up from the depths of
+the planet.
+
+15EBA7 (30) What's happened? Why is Bone Dino
+incomplete?  
+
+16259F (7) Queen
+<F8:1A0A>And theirall the
+monsters about these days, it'd be
+better if you took your time in Queen
+<F8:1A0A>And their
+
+16A09A (3) Queen
+<F8:1A0A>And their
+
+16B201 (8) D<FC:7c><FC:f6> seem to
+have resurrected the Lord of
+Darkness! 
+
+16D492 (3) 
+about? Does your tummy hurt? 
+
+16D751 (3) tator problem. 
+
+1700A3 (10) eh4<F8:02F808>ri-riiiii. 
+
+173908 (10) eh4<F8:02F808>ri-riiiii. 
+
+174576 (6) a after me and chase me BN
+
+1754D9 (10)  your safety. Evenwhat3Read
+
+1754DB (8) Evenwhat3Read
+
+179C61 (4)  the town of
+Rekur, it seems. N
+
+17AABC (6) pray
+that your travels are uneventful. ing Sword. 
+
+
+17B690 (10) eh4<F8:02F808>ri-riiiii. 
+
+17C14F (3) 's this book? 
+
+180B18 (3) as you do
+not interfere, you may do as you
+wish. 
+
+180D1A (3) as you do
+not interfere, you may do as you
+wish. 
+
+180F16 (3) as you do
+not interfere, you may do as you
+wish. 
+
+186C16 (11) mtns45SVGN
+
+187035 (7) Thattempleiii! 
+
+18DF0E (9) 2?<FC:fb>
+me your N2
+
+18E591 (5) or not. you loser! 
+
+18E847 (16) , we'd plant
+the Sword Sprout. Turnthiss
+0ahdhet
+
+18ED44 (10) O
+HUNsaying? ... 
+
+18F6EF (41) The surge in monster sightings
+has me worried. It's not safe to
+go out for a stroll anymore.  
+
+18F71D (58) When you're wounded, the best
+thing to do is stay at an Inn. If
+you can't afford the price, then
+you're really out of luck. 
+
+18F75C (47) I'm sorry kid, but your father
+left not long ago. He wouldn't
+listen to reason and rest more.
+
+18F796 (46) I dunno. It's been a few days,
+he could be at the Underground
+City or even Stonehenge by now. 
+
+18F7D8 (48) If you want, I can give you the
+possessions that he left behind. 
+
+18F821 (33) Well, this is all of it. Not a
+whole lot, but, here you go. 
+
+18F84E (37) I heard your father say that
+this old stone was the key to the
+Underground city.
+
+18F8F0 (36) Huh, what's this? Isn't that
+<F8:0C00> and <F8:0C01>? My two sons?   
+
+18F917 (21) Of course! Is your head all
+right, Dad? 
+
+18F92F (32) But what are you doing here?
+Where am I? Is this Heaven?  
+
+18F952 (9) No, it's Rekur Town. 
+
+18F95E (23) Oh, of course, of course. I can't
+stay here... 
+
+18F97E (44) I've got to save the world...
+must stop Bone Dino... ugh... 
+
+18F9B1 (18) Dad! You need to rest!  
+
+18F9CA (49) Don't be silly, I'm just fine.
+I'll find the 7 OPARTS and fly the
+Ferric Falcon to the World Tree... 
+
+18FA2B (17) Uuugh... the underground city...  
+
+18FCA1 (10) Hey, it's you! 
+
+18FCD5 (19) I know you're lying!
+
+18FCEB (48) I am J-Elf. They call me the
+Red Man, who relit the fires of
+Hell itself. 
+
+18FD59 (42) Blood is red, and red is my
+color! I am invincible!!! 
+
+18FD95 (39) W, what was that!? You will see
+my power by the light of the Dark
+Crown!  
+
+18FDD2 (14) Haaaaahh!    
+
+18FDED (33) Only one of us may stay on his
+feet! You must die!  
+
+18FE27 (8) What the hell? 
+
+18FE33 (34) That hell guy and the Turtle
+Samurai are a pretty weird pair,
+huh? 
+
+18FE58 (15) You are so right!
+
+18FF07 (9) Cooooool... 
+
+19021E (19) But money can't buy happiness. 
+
+19024B (49) Hohihohihohiii... I can only be
+happy with my fellow dolls. Please... 
+
+19037C (9) Found a map.
+
+190389 (52) This is Sebia Town. Rouen is
+west. Irato Forest is north. Tania
+is past the forest, it says. 
+
+190877 (34) This is a Recovery Statue. Talk
+to it to use it.  
+
+1908B1 (18) HP & SP recovered! 
+
+190A47 (35) This is a Record Statue. Talk
+to it to use it.  
+
+190A7E (9) Save your game?  
+
+190B53 (25) Several things are written
+here. Where are the seven keys to 
+
+190B70 (3) the Puzzle of the Ancients
+hidden? 
+
+190B77 (39) At Demon Tower, Carbuckle Cave,
+Underground City, Herman's Cave, 
+
+190BA2 (31) the Pyramid, Kulha Pit, and
+Stonehenge, the OPARTS are hidden. 
+
+190BC5 (37) OPARTS? What the heck? I
+must've read that wrong. 
+
+190BF1 (39) At Demon Tower, Carbuckle Cave,
+Underground City, Herman's Cave, 
+
+190C1C (32) the Pyramid, Kulha Pit, and
+Stonehenge, the OPARTS are hidden.  
+
+190C40 (21) Nope, read it right the first
+time. 
+
+190C5B (30) Going back and reading it bit
+by bit is the best way, I think. 
+
+190C8B (39) At Demon Tower, Carbuckle Cave,
+Underground City, Herman's Cave, 
+
+190CB6 (31) the Pyramid, Kulha Pit, and
+Stonehenge, the OPARTS are hidden. 
+
+190CE3 (28) If you find the <F8:1686>,
+what will you use it for? 
+
+190D0E (29) Your first Map Point is near
+here, north of Oceania Town, 
+
+190D2F (3) Herman's Cave. 
+
+190D3D (17) Hm? There's some graffiti near
+the bottom, let's see... 
+
+190D52 (29) Love? Yeah? Angelina? A woman's
+name. Looks like whoever wrote it
+
+190D73 (3) was crying at the time.
+
+190D7C (17) Dad has no honor. 
+
+190DAB (31) According to the map, Herman's
+Cave should be here... right? 
+
+190DD3 (17) Hm? There's some graffiti near
+the bottom, let's see... 
+
+190DE8 (35) Love? Yeah? Angelina? A woman's
+name. Looks like whoever wrote it
+was crying at the time.  
+
+190E11 (11) What was that sound?  
+
+190E25 (24) There's some ancient writing
+inscribed on the door. Maybe it 
+
+190E41 (3) has something to do with it. 
+
+190E65 (35) The password is written on the
+door!? Okay! Shout it out!  
+
+190EA2 (30) We have to find Rain and Ponga.  
+
+190EC6 (9) Yeah, big brother! 
+
+190EDD (16) Is this Herman's Cave? 
+
+190EF2 (27) Look at Dad's map, maybe that'll
+help. 
+
+190F11 (19) What about that door?      
+
+190F2B (20) I know! It's written on the map!
+
+190F4D (43) It says to shout. Maybe it
+means that word on the door. 
+
+190F98 (14) OK then! I'll shout!
+
+190FC0 (15) That's not Dad's writing. 
+
+190FD5 (15) It's so weird, I can't read it! 
+
+190FE9 (9) That must be the Ancient 
+
+190FF6 (4) Language.  
+
+191001 (17) There are 5 more places written
+in the notebook.
+
+191016 (28) Carbuckle Cave, the Pyramid,
+Stonehenge, Kulha Pit, and the
+
+191036 (3) Underground City. 
+
+191040 (29) Carbuckle Cave... Is it on this
+island?  
+
+191064 (36) Carbuckle Cave... Is there really
+an OPART here? 
+
+19108F (15) The monster took the <F8:1686>.    
+
+1910A2 (39) Herman's Cave, Oceania's Crystal.
+Carbuckle Island, Gold Spiral.
+
+1910CD (32) Just 4 places left to go. Dad,
+I hope you didn' get this notebook
+
+1910F1 (3) wrong anywhere. 
+
+1910FB (25) The Pyramid, Stonehenge, Kulha
+Pit, the Underground City. Four 
+
+191118 (3) places left. 
+
+191132 (22) Something about the Pyramid
+must be written in the notebook. 
+
+19114C (37) Why not visit Dr. Hello's house
+while we're here?  
+
+191177 (29) The Doctor's house is in Akrass
+Town, I think. 
+
+1911B3 (24) The notebook says that the
+Pyramid is to the north... 
+
+1911CF (26) Could the Pyramid and the
+Underground City be connected?  
+
+1911F0 (26) Stonehenge, the Underground
+City, Kulha Pit, the Pyramid. 
+
+19120E (3) Those are written in the notebook. 
+
+191215 (21) Isn't there an OPART inside the
+Pyramid, somewhere? 
+
+191231 (25) 4 OPARTS found so far. Only 3
+left. 
+
+19124E (29) Kulha Pit, Stonehenge, and the
+Underground City are written here.
+
+19127D (19) But, I really want to see dad...
+
+191295 (26) Well, he's in Rekur Town. At
+last, we'll see him again...
+
+1912BA (25) Dad's in Rekur Town. At last,
+we'll see him again... 
+
+1912DA (40) Written in the notebook are
+Stonehenge, Kulha Pit, and the
+Underground City... 
+
+191309 (30) We've been to 5 places and
+found 5 of the OPARTS.  
+
+19132B (23) Only two places left.
+Stonehenge and Kulha Pit.  
+
+191349 (39) 7 places are listed, and we've
+been to 6, and found 6 OPARTS. 
+
+191374 (17) The last place is Kulha Pit.  
+
+19138C (36) Dad's notebook is starting to
+look a little travel-worn. 
+
+1913C7 (29) Dad wrote something on the back
+of the notebook... 
+
+1913E8 (16) What's it say?   
+
+1913FD (25) Hahahaha. It's you. That's
+<F8:0C01>'s face. 
+
+19141B (14) It looks more like yours...
+
+19142E (15) What!? That's beyond ridiculous!
+
+191467 (34) I'll buy <F8:1642> from you
+for 900 Giv. 
+
+1914D6 (9) Great, here you go. 
+
+1914EA (9) That's too bad.  
+
+19151F (42) I'll give you 280 Giv for 1
+<F8:1602>. Please bring me all
+the <F8:1602> you find. 
+
+19158A (47) Oh... wow. That's a whole lot
+of 'em. Please, say you'll take
+ <F8:04035E0170> for them.
+
+1915C4 (41) Oh, that's too bad. Please take
+care not to get attacked on the
+road at night, okay? 
+
+1915FB (29) All you have is that rusty
+sword? I have no need for that. 
+
+19161C (34) I collect sharp, fine edged,
+high quality short swords.  
+
+191648 (50) Froooogs! Froooogs! Fun frogs,
+pleasant frogs. I'll buy 'em! I'll
+sell 'em!  
+
+1916FA (14) Alright! 5 frogs.    
+
+191739 (6) You don't have enough Giv! 
+
+19174A (15) You can't carry anymore!
+Jeez... 
+
+19175E (13) Is that so? Well, see you later.
+
+1917C1 (13) Alright! Here you go. 
+
+1917E2 (23) You don't have any frogs, so I
+can't buy them! 
+
+19180D (28) Whoa that stinks! Will you give
+me your <F8:1651>?
+
+191867 (17) Well then, here's  <F8:04035E0170> Giv.  
+
+191883 (18) Is that so? I really like smelly
+things though... 
+
+19189A (37) No matter how strong you are
+against confusion, it won't help
+against the power of stinky boots. 
+
+1918C3 (40) It doesn't matter who you
+are, you'll get confused. So please
+sell them to me!
+
+191904 (43) Ohhh! The agony! The delusions!
+Delusions! Oh, is there nothing I
+can do? 
+
+191970 (26) Th, thank you! Here's your 1200
+Giv! 
+
+1919B1 (46) Ohh! You don't have any!? What
+can I do about these endless,
+horrible delusions?  
+
+1919E6 (40) Ohh! Everything is just running
+around in my head!  
+
+191A13 (41) Ohhhh! What can I do about
+these endless, horrible delusions?  
+
+191A41 (41) Whew! The delusions have stopped!
+But... well, it makes me feel a bit
+lonely...  
+
+191A7E (29) If you have a frog, I'll buy it
+for 40 Giv.  
+
+191AE0 (38) Alright, I'll take your  <F8:04015D0170>
+frogs, and give you  <F8:04035E0170> Giv. Here
+you go.
+
+191B11 (9) Well then, see you later. 
+
+191B83 (13) Good. Well, here it is. 
+
+191B9F (21) You don't have enough money. We
+have nothing left to talk about
+then. 
+
+191BB9 (33) It seems you're carrying too
+much. Please come again when your
+load is lighter. 
+
+191BDF (19) That's too bad, it's such a fine
+doll... 
+
+1928B1 (15) We have arrived!
+
+1928D8 (14) Have a look in the peeking pot! 
+
+192909 (17) There's a peeking pot here too!? 
+
+192921 (26) Of course there is. I invented it! 
+
+19293F (26) What? Then the one at Mio's
+place was...?  
+
+192960 (49) Hahahaha! That was a gift
+showing my overflowing love to my
+beloved Mio! 
+
+1929A3 (26) Aaaaanyways! Look into the
+peeking pot! 
+
+1929FC (19) It's dad! He's been badly hurt!  
+
+192A18 (28) Dr. Hello, where is this place?
+Where's our dad?  
+
+192A3B (17) West from here, in the town of
+Rekur, it seems. 
+
+192A52 (19) Let's go to Rekur! Where dad is! 
+
+192A6C (40) When you meet your father tell
+him I've repaired all of the Ferric
+Falcon except for the power supply.
+
+192AA7 (47) What! You've already found your
+father!? No kidding. Well, what
+happened, did you forget something?
+The town of Rekur is to the west.
+
+192ADA (4) You got that?  
+
+192BEE (31) So, we're finally back to Babel
+Dome... 
+
+192C16 (23) Dr. Hello! Is the Ferric Falcon
+fixed? 
+
+192C3B (30) There's not need for irony. The
+Ferric Falcon, Ferric Falcon! I got
+the <F8:1689>! 
+
+192C95 (33) Hey, little lost Brown. Your
+kids finally found you, eh? 
+
+192CBD (9) Follow me. 
+
+192DCF (19) Whoa, it's the Ferric Falcon
+dad was flying!  
+
+192DE6 (19) The one that got blown up and
+was in the cave?  
+
+192E0A (18) Welcome to my atelier!! 
+
+192E28 (16) This is the atelier of science, 
+
+192E3C (3) mystery, and beauty! 
+
+192E48 (17) Do you know who I am? 
+
+192E75 (14) Dr. Hello, right?  
+
+192E90 (43) Noooooo! I am the world's last
+mad scientist, Dr. Hellooooo! 
+
+192EE1 (50) When you call me, make sure you
+say it right - /the world's last
+mad scientist, Dr. Hello/!  
+
+192F37 (29) When the Ferric Falcon crashed
+here it was utter confusion! 
+
+192F5C (6) What about our dad? 
+
+192F6D (52) Your dad? Ah, the man in the
+Ferric Falcon. He was here a few
+days ago. In any case he was
+
+192FA5 (34) gravely injured. And then, all of
+a sudden, he said /I have to hurry!/
+and left.
+
+192FCB (34) His wounds weren't well healed,
+and in the shape he was in...  
+
+192FF1 (17) Where'd our dad go?  
+
+19300D (40) Well now, he said something
+about the Pyramid... I'm also
+quite interested in the Pyramid... 
+
+193058 (31) What? Has something happened
+AGAIN!? Let's go down to the lab 
+
+19307B (3) and have a look. 
+
+1932BB (56) This is the laboratory of the
+world's last mad scientist, Dr. Hello.
+Persons with no purpose will not
+
+19331F (13) You do not have one! 
+
+193331 (9) Well then, DELETION! 
+
+19334E (11) Please pass.    
+
+19338F (29) DR. HELLO IS BUSY WITH
+RESEARCH. LEAVE.
+
+1933B6 (45) I AM FUELED BY HI-POTIONS. GIVE
+ME ONE AND I WILL LET YOU PASS. 
+
+193422 (10) Handed over Hi-Potion. 
+
+19344F (11) Then you cannot pass.  
+
+193504 (44) I am standing here to eliminate
+all those who would bother the
+professor. 
+
+19357B (15) Then you must be eliminated.
+Niya! 
+
+193596 (31) Wait. Saying no is strange as
+well. Niya!  
+
+1935BA (44) What were you thinking?                              
+
+193623 (12) I am aaaaaaaaa! 
+
+193648 (33) I am - Professor's Research -
+Botherrrrrrrrrrrrr! 
+
+193682 (37) Intruders! No one may bother the
+Doctor! Leave now!
+
+193701 (32) <F8:0C00>! I have come for your
+life! My father... my father's
+enemy! 
+
+19372C (12) Huh? What's this?  
+
+193742 (18) Die like a man!    
+
+19376E (33) Oh man, I'm not standing on
+anything, am I? 
+
+1937BD (70) W<F8:1A02>a<F8:1A02>a<F8:1A04>a<F8:1A04>o<F8:1A08>o<F8:1A08>o<F8:1A04>a<F8:1A02>o<F8:1A01>a<F8:1A01>a<F8:1A01>aaaaaaaoooo<F8:1A05>o<F8:1A05>a<F8:1A14>aa!
+
+193810 (19) Who was that turtle guy? 
+
+19382C (21) Let's call him Leonardo! 
+
+193849 (30) Leonardo? What kind of a name
+is that? Eh, whatever. Let's go. 
+
+1944D2 (25) My Bear robot is on a rampage! 
+
+194520 (17) Please stop it!       
+
+194627 (25) This is a reward for stopping
+the Bears. 
+
+19464C (35) It's the <F8:1682> to the professor's
+house in Akrass. You can get to the
+pyramid through there.
+
+194673 (32) The way... no, just go to the
+house in Akrass and you will
+understamd.  
+
+194697 (29) When the professor is feeling
+better, please visit again. 
+
+1946BE (26) The professor will be feeling
+better then. 
+
+194926 (20) Why? Why has it come to this?  
+
+19494F (24) NO! Not my Mice Robots too! 
+
+194993 (28) Failure! Another Failure! No,
+well, that is... 
+
+1949B3 (36) If I fear failure, I'll never
+be able to do anything! But, well...
+
+1949F7 (36) My experiment was mistaken?        
+
+194A2A (22) For just a while... please, leave
+me alone... 
+
+194A69 (31) AH! ANOTHER FAILURE. PROFESSOR,
+PROFFESOR, . 
+
+194A9B (47) Excuse me, the professor is
+depressed and needs to be alone. I
+will show you out, but please come 
+
+194B8F (26) What did you say? Did you say
+that you've found the Old Map? 
+
+194BB7 (11) But I didn't say anything! 
+
+194BC7 (19) Hahahaha! I saw it in the
+peeking-pot! 
+
+194BF9 (38) With the power of the Old Map
+you might be able to enter the
+center of Stonehenge. It will
+certainly be most dangerous though.
+
+194C26 (8) Certainly! 
+
+194C4E (39) If so, go through Suko Forest.
+The path has been cleared it seems.  
+
+194C79 (27) My Mole-Machine, it is broken
+AGAIN!!
+
+194C98 (35) Hahaha! If you fear failure,
+you can't do anything! Wahahaha!
+
+194CC0 (15) I see. That's probably good too. 
+
+194CD7 (45) If you're going to Stonehenge,
+pass through Suko Forrest. Take
+care! 
+
+194CE3 (33)  to Stonehenge,
+pass through Suko Forrest. Take
+care! 
+
+194D0B (7) Take care! 
+
+194E47 (8) That's amazing! 
+
+194E56 (17) How long is the check going to
+take? 
+
+194E97 (25) Damn! Monsters have even come
+here!?  
+
+194F19 (45) I've fixed everything except
+the power supply. Once we add the
+<F8:1689> and perform a check, I think
+it'll fly. 
+
+194F4D (6) 2 or 3 more days...
+
+194FBA (19) The explosion was caused by the
+monsters? 
+
+195039 (14) This is terrible! Monsters have
+come!  
+
+195065 (29) Monsters are coming up! Please
+go down and take care of them! 
+
+195086 (20) Monsters! Monsters! Be careful! 
+
+1950AD (17) Take this! It will certainly be
+useful!  
+
+1950C3 (24) I will give you one more! It
+will certainly be useful!  
+
+195359 (23) Fire, damn it! Quick, back
+upstairs! 
+
+1953B4 (44) Fire you say? There's gunpowder
+in the lab, if the fire reaches
+there it's all over!! 
+
+1953FE (12) It's no good, let's give up.  
+
+19540D (18) Use this rope and escape outside. 
+
+19542A (8) We don't have a choice. 
+
+195458 (4) lives away!  
+
+195474 (11) Wait! Do you want to die?  
+
+19548D (54) Don't be stupid! If there's an
+explosion in the air, I can't help
+you! All of my inventions are
+failures! And more over, I haven't 
+
+1954C7 (3) even checked it yet! 
+
+1954E3 (15) But a failure is a failure! 
+
+195500 (18) Don't jump aboard!  
+
+195519 (9) Well, yes, but...
+
+19552B (34) Ha, you guys are by far crazier
+than I am!  
+
+1956BB (18) What about the Ferric Falcon?
+Are we just going to leave it? 
+
+1956D8 (19) It's like you always say.  
+
+1956FB (22) If you fear failure, you'll never
+be able to do anything! 
+
+19575A (5) The Dark Lord! 
+
+19576B (26) <F8:0C00>! <F8:0C01>! This is the final
+Opart! 
+
+1957BB (47)  Go to the land of the World
+Tree! The 7 OPARTS were created by
+the ancients for the purpose of
+going to the World Tree! 
+
+1957EE (23) The 7 OPARTS will guide you to
+the World Tree! 
+
+19580C (29) I'll defeat the Dark Lord! Go to
+the World Tree as soon as possible! 
+
+19582D (35) Find the freedom orb at the
+World Tree, and then release the
+fairies from the crystals!  
+
+19585E (29) Why are you saying such obvious
+things? Did you hit your head or
+something? 
+
+19587F (15) Go now! Fly!! 
+
+19589A (7) Dark Lord!  
+
+1958C7 (15) Fire you said? Nooooo! 
+
+19591E (13) But, it can fly, right? 
+
+195938 (35) The Ferric Falcon is our friend.
+It'll fly, and we're going to fly
+with it.
+
+195979 (17) Dad? You're coming too, right!?
+
+195991 (19) Dad! I'm your son!  
+
+1959AB (12) I get it, dad! 
+
+1959EC (26) Fly! Fly in the sky!     
+
+195A5F (25) Let's go! The world is full of
+adventure! 
+
+195B36 (13) It's terrible! Terrible!
+
+1962CE (43) Damn! We just escaped but the
+body is on fire, we can't fly! 
+
+1963DD (35) Dad... but dad... but... but... dad! 
+
+196408 (12) <F8:0C01>! Cut it out! 
+
+19641C (43) But dad is... dad... Whaaaaa!
+Daaaad!     
+
+19644F (38) <F8:0C01>! Stop crying! Please, I'm
+begging you, so quit it! 
+
+19647D (27) Don't cry. Your father is fine.
+With luck as good as his, there's 
+
+19649C (4) no need to worry.  
+
+1964A4 (32) Like when he crashed into Babel
+Dome, there were huge explosions,
+
+1964C8 (3) and he was badly hurt.
+
+1964ED (3) cry, either of you.
+
+196526 (27) Damn it! We're too heavy! The
+Ferric Falcon is too heavy! 
+
+196549 (11) Heavy? Why?  
+
+19655C (33) Well, when I was fixing it I
+attached a lot of different parts! 
+
+196596 (10) Grab the control stick! 
+
+1965A8 (8) I'm pulling!!
+
+1965BA (12) Even the parrot is going nuts!
+
+1965DA (11) It's no good! The control stick 
+
+1965E9 (4) came loose!  
+
+1965F5 (9) Whaaaaaaat!? 
+
+19660C (10) Ukikikikiii! 
+
+19661E (9) It's so bright! 
+
+19662F (15) What's happening? 
+
+196648 (28) Bro! The OPART that dad gave us
+is shining!  
+
+19666C (30) What? What's that? Oh, never
+mind, just use it! 
+
+1966AE (19) Quickly, use that OPART! 
+
+1966E3 (13) The Odd stone talked! 
+
+19672A (26) Oh! Gravity has weakened, we
+can fly! 
+
+19676B (8) We're flying! 
+
+19678D (16) Of course! Who do you think I am?
+
+1967A5 (8) The world's - 
+
+1967B5 (12) last mad scientist -
+
+1967DA (8) That's right! 
+
+196801 (9) What was that? 
+
+196821 (25) He said that Fossile is about
+to attack! 
+
+196842 (13) Is it strong?   
+
+1968AE (18) Use an OPART to reduce gravity!
+
+196CEA (9) What's that?  
+
+196CFD (30) This is Bifrost, the rainbow
+bridge that connects the world of 
+
+196D1F (3) man to the World Tree. 
+
+196D2A (7) The Aurora? 
+
+196D39 (17) Humans call it that, yes. 
+
+196D54 (8) What do you mean by /humans/? 
+
+196D68 (18) The Odd stone is talking again!  
+
+196E30 (10) The clouds are starting to look 
+
+196E49 (11) It's dark! I'm scared! 
+
+196E5C (12) The wind is blowing violently. 
+
+196EA5 (13) Whaaa! Save meeee! 
+
+196EBC (9) Ukikikikiii! 
+
+196ED3 (14) The <F8:1688> spoke again! 
+
+196F5E (19) Appease the anger!
+
+197D70 (17) Use an OPART to stop lightning!
+
+197DB3 (17) An OPART can stop storms!
+
+197E94 (17) Time to teleport! 
+
+198DFA (9) NNNNBNyour Daddy? 
+
+19CA71 (5)  enough to have a little fun. Fire attack in a line 3 spaces far
+
+1A094B (5) swooning<FC:02>
+
+1A46EC (9) 
+2
+0closestclosest
+
+1A53BA (3)  want me to say?
+
+1A5CF7 (9) did it! Queen
+<F8:1A0A>And theirTakethat
+
+1A5CF9 (7) Queen
+<F8:1A0A>And theirTakethat
+
+1A60FF (3) ou'll be
+all right, okay?
+
+1A6277 (9)  just kidding! did it!  want me to say?monks 
+
+1A6279 (7) did it!  want me to say?monks 
+
+1A627B (5)  want me to say?monks 
+
+1A700C (9) Good niiiight!  
+
+1A7019 (11) Have good dreams. 
+
+1A7028 (15) Huh? Bro, you're so nice! 
+
+1A703B (49) Dummy. I'm just saying it 'cause
+if you have scary nightmares and
+start crying, then I can't sleep.
+
+1A7073 (20) This is the town where we live.  
+
+1A708B (20) There's lots of grass and
+trees, it's a great place. 
+
+1A70A3 (32) Dad's house is to the North
+West. Let's go there tomorrow.  
+
+1A70CA (16) Let's go to dad's house
+tomorrow.  
+
+1A70E6 (9) Yes, let's do that.  
+
+1A70F6 (17) Hey <F8:0C03>, do you wanna sleep
+in the bed with me? 
+
+1A7116 (30) He says that he's no good at
+sleeping on soft things.  
+
+1A713B (44) I wonder what the Majin's like?
+Maybe he's scary... maybe he'll
+bite us! 
+
+1A716B (22) He's not going to bite you,
+you'd taste bad! 
+
+1A7176 (11)  to bite you,
+you'd taste bad! 
+
+1A7185 (16) Whaaa? I'm not yucky! 
+
+1A71BE (28) <F8:0C02>, what are you muttering
+about? Does your tummy hurt? 
+
+1A71DE (15) N, no. I'm fine.  
+
+1A7208 (18) Learned the magic <F8:18>. 
+
+1A723D (61) It's dad's adventure log... All
+sports of stuff is written here>
+maps, diary, riddles... But the
+handwriting is terrible.  
+
+1A727E (12) My handwriting is messy too! 
+
+1A728E (18) Tomorrow, we'll read it through.
+
+1A72A7 (17) I wonder how Ms. Mora is doing?  
+
+1A72BC (14) I wonder if Mail is doing okay... 
+
+1A72CE (6) Ukikikiii 
+
+1A72D8 (19) He said that she's probably
+doing fine.  
+
+1A72F2 (14) When I squeeze my eyes shut
+it's all dark. 
+
+1A7303 (26) My heart is going thumpity
+thump. 
+
+1A730E (15)  thumpity
+thump. 
+
+1A732D (36) I think we're born to experience
+as much as we can in life. 
+
+1A7362 (12) Something's tickling my back. 
+
+1A7372 (12) It hurts a little.  
+
+1A7382 (54) Ahahaha... s, stop it! That
+tickles! Heeheeheeheeheehee
+heeheeheeowheeheeheehee...!! 
+
+1A73C1 (12) Just go to sleep, already! 
+
+1A73D4 (44) Hey, big brother, I just had a
+strange dream. I dreamed I was a
+frog, and you caught me. 
+
+1A73F6 (10) . I dreamed I was a
+frog, and you caught me. 
+
+1A7404 (49) I tried to tell you that I
+wasn't really a frog, but you
+couldn't understand me. 
+
+1A7439 (48) You ate me, and I tasted really
+good, and then I was in your
+stomach and... it was scary... 
+
+1A746D (25) Well, don't worry, it was just
+a dream... tell you what, why
+don't you dream a good dream to
+make yourself feel better?  
+
+1A748A (43) Yeah! That's a great idea! This
+time, I'll dream that you're a
+frog, too. 
+
+1A74AA (11)  that you're a
+frog, too. 
+
+1A74B9 (23) Then, even if we get eaten,
+we'll still be together... 
+
+1A74D7 (26) Hee hee hee... hee hee... My
+axe'll cut you in two! 
+
+1A74F5 (20) <F8:0C01>? Hey! What's wrong!?
+
+1A750F (14) Mumble mumble snore axey axe... 
+
+1A7523 (24) He's just talking in his sleep...
+I wonder what he's dreaming of?
+
+1A7542 (8) Ukikikiiii! 
+
+1A754E (10) What is it, <F8:0C03>?  
+
+1A755C (8) Ukikikiii!! 
+
+1A7576 (10) Ukikii, ukikikiiiii! 
+
+1A7584 (15) What? What's he saying? 
+
+1A7597 (30) He wants a new vest, that's
+all. He's just being selfish...... 
+
+1A75B9 (23) I could make one for him! Would
+that be okay? 
+
+1A75DF (20) He says he's not sure about
+that, actually. 
+
+1A75FA (10) Hey hey hey, big brother!! 
+
+1A7608 (13) You sure are happy. What's up? 
+
+1A7619 (13) Ehehehe, look at this.  
+
+1A762A (12) Blockhead. Get some sleep. 
+
+1A763D (10) Mumble mumble snore! 
+
+1A764B (9) Huh? What's that mean?  
+
+1A7658 (29) It's a new way of saying /good
+night/! I came up with it myself!  
+
+1A7679 (10) Oh... uh, okay.  
+
+1A7687 (18) <F8:0C02>, <F8:0C02>! Mumble mumble
+snore! 
+
+1A769D (10) Mumble mumble snore, <F8:0C01>! 
+
+1A76AB (10) Ukikikiii ukiki 
+
+1A76B9 (23) <F8:0C03> said, Mumble mumble
+snore, everybody. 
+
+1A76D4 (9) D, did he, really...? 
+
+1A76E4 (10) Mumble mumble snore. 
+
+1A76F2 (10) Mumble mumble snore. 
+
+1A7700 (9) Ukikikiii ukiki 
+
+1A770D (8) Good night... 
+
+1A7719 (24) You're not saying it right...
+Don't be embarrassed, though,
+you'll get the hang of it. 
+
+1A7738 (17) I had a really bad nightmare
+and now I can't sleep... 
+
+1A774D (23) Don't let it worry you. Think
+of something happy, and you'll be
+asleep before you know it. 
+
+1A7768 (9) Okay, I'll try... 
+
+1A7786 (7) What is it?  
+
+1A7796 (14) Mr. <F8:0C03>, Mr. <F8:0C03>! 
+
+1A77B2 (13) Ehehe, look at this. 
+
+1A77C3 (12) Blockhead. Get some sleep. 
+
+1A77FA (8) What what? 
+
+1A7806 (7) Hey! Hey! Hey! 
+
+1A7811 (11) What what what? 
+
+1A7820 (11) Hey! Hey! Hey! Hey! Hey! 
+
+1A782F (19) If you haven't actually got
+anything to say, go to sleep.  
+
+1A7851 (11) <F8:0C02>... are you awake?  
+
+1A7867 (10) Big brother's asleep. 
+
+1A7875 (10) Mmm, looks that way. 
+
+1A7897 (7) What do you think of him?
+
+1A78A2 (14) He's a very good brother.  
+
+1A78CC (26) I think he really likes you,
+<F8:0C02>. 
+
+1A78F1 (11) It's just a feeling I've got.
+
+1A7900 (27) Sorry, I forgot... I'm supposed
+to be asleep... Good night.  
+
+1A7922 (22) Have you ever heard of the
+Moskanko Statue? 
+
+1A793C (15) Mosk...? No, what is it? 
+
+1A794F (28) It's a new OPART I made up!
+It's powerful and tasty! 
+
+1A796F (17) Tasty? Isn't it made of stone?  
+
+1A7984 (33) Yeah, but it's delicious stone!
+And it's really chewy, too! 
+
+1A79AC (26) This bed is cold, but it kinda
+feels good, y'know? 
+
+1A79CA (7) It feels weird.
+
+1A9348 (4) + feeling so well...
+
+1A9DD4 (17) 662200
+
+
+
+
+
+<FC:fc> don't have enough Giv! 
+
+1AA9C0 (6) 4cted a normal life, living
+only to train my voice. rd. 
+
+1AAC11 (8) 
+M
+d
+ so I
+can't buy them! 
+
+1AD73F (3) anything
+
+1ADE19 (24) FN6N6N6K
+K
+K
+K
+K
+K
+
+
+
+
+
+
+1AEA22 (15) 's going to
+eat us. to <F8:0C01>.was talking about
+is? aaah! <F8:00><F8:00>
+
+1AF4E4 (8) Hmm, I'm okay...
+
+1AF4F3 (18) <F8:0C03>'s legs are all twisted. 
+
+1AF509 (11) <F8:0C03>, are you okay? 
+
+1AF51B (14) He says they'll be all right. 
+
+1AF55B (8) Ukikikii. 
+
+1AF571 (16) <F8:0C02>! <F8:0C03>! Are you all right? 
+
+1AF607 (39) Big brother, what is the Gold
+Spiral used for?  
+
+1AF640 (64) To the north is Herman's
+Forest. Fire monsters live there,
+so equipping water weapons and
+fire armors would be a good idea.  
+
+1AF6AC (54) They say someone built an inn
+in one wall of the cave just for
+the spectacular view of the sea. 
+
+1AF6E6 (42) Tell you what... for exterminating
+those rats, you can stay at the
+inn one night, free of charge.
+
+1AF714 (30) It seems they make you a strong
+medicine just for staying here. 
+
+1AF736 (34) The rats are gone, and yet he
+didn't raise the price at all. What a
+great inn, huh?
+
+1B0ED3 (3) it
+for 40 Giv. 
+
+1B24E9 (9) this... every<FC:00>6
+
+
+1B73E5 (14) <F8:1A00>Found a bag  
+
+1B933D (9) 
+
+
+;half bad!
+Actually, I feel good! feeling so well...
+
+1BD882 (34) LEHcGdmdtVdetV7
+G
+e
+e
+e
+m
+t
+m
+tyou, eh? 
+
+1C2C34 (3)  to climb
+it. We should be happy.
+
+1C4AD8 (7) <FC:e3><FC:fb>stupid
+
+1C6E7F (19) Be calm. We are not trying to
+destroy the world, but heal it!
+
+1C6E96 (37) Now, the world will return to
+the way it was meant to be... 
+
+1C6EFC (10) Fall to the ground!
+
+1C6F19 (9) Just one left...... 
+
+1C6F2A (7) Dark Lord!
+
+1C6F43 (24) Fenril, have you located the last
+fairy yet?
+
+1C6F67 (38) We've no need for Guardians! If
+the last fairy is sealed, 
+
+1C6F91 (44) Bone Dino will be complete, and
+we shall rule the world! 
+
+1C6FCF (18) Hurry, hurry, bring it along!  
+
+1C73AF (27) Why... why do you want to
+destroy the world so badly!? 
+
+1C7825 (33) Please calm down, my lord, hurry...   
+
+1C784A (30) ... and find the last guardian
+ASAP! 
+
+1C787A (12) I shall get it done. 
+
+1C788A (35) For the Dark Lord's new world.
+And, for the Dark Lord's love.  
+
+1C7A93 (11) You have failed.
+
+1C7AB0 (11) Do you despair so easily?  
+
+1C7ACB (19) You should go to the Old World!
+
+1C7B07 (13) To those who disappoint me, I 
+
+1C7B18 (4) will give only death.  
+
+1C7B4B (15) Please, forgive me, Dark Lord. 
+
+1C7B68 (40) To die in the Dark Lord's love
+is only to go to be born again.  
+
+1C7BB6 (12) Please, have mercy! 
+
+1C7BDC (15) Just give me one more chance! 
+
+1C9338 (5) to reach
+the World Tree myself.... 
+
+1CB91E (3) to power
+up your SP, you'll do okay in the
+end. 
+
+1CBA69 (3) to power
+up your SP, you'll do okay in the
+end. 
+
+1D0889 (3) beast was resurrected that laid waste
+
+1D4495 (9) 7KCof you guys coming into my hole.cmedicine
+
+1DF084 (6) back to health. 
+0
+
+
+1E0293 (4)  you're
+at it. s
+
+1E1316 (17) NMpKtsrNstttls you mean by /humans/? 
+
+1E1494 (5) 3
+ a while since I've seen a 
+
+1E1B68 (7)  <F8:04035E0170> Giv. so I
+can't buy them! 't help
+you! All of my inventions are
+failures! And more over, I haven't 
+
+1E1D08 (3)  Well then, I'll
+guess I'll just give you some
+advice. 
+
+1E3356 (7) i... any closer.
+Run away, quickly. they
+
+1E3358 (5) any closer.
+Run away, quickly. they
+
+1EB9DD (5) use all sorts of attacks to
+take advantage of your enemy. For
+instance, fire will do especially silence
+
+1EDD8E (3) Shall I teach you how to hit
+
+
+1EDFDA (3) Shall I teach you how to hit
+
+
+1EF900 (3) still pounding!
+
+1F1612 (5) did it! research squad 
+
+1F1614 (3) research squad 
+
+1F40E4 (4) 
+ so I
+can't buy them! 
+
+1F47CD (16) $
+e baggage along with you. !!4Wzi
+... <FC:00>
+
+1F7880 (48) Yourselves, perhaps? No, no.
+Holding on to such faint hopes is
+futility. 
+
+1F78FF (36) You must be thinking of some
+other lady! I'm a student!  
+
+1F7945 (30) Go and defeat a phantom for me,
+and bring it back here. 
+
+1F79AD (14) Very good. Here is your reward.  
+
+1F79D2 (34) <F8:1697> can make you sleepy.
+I've been too afraid to sleep. 
+
+1F79F8 (18) I can't just let you pass. 
+
+1F7A93 (29) It's escaped!! After it, Fossile!!
+
+200EAC (5) did it! them
+
+2016D0 (3)  want me to say?
+
+202265 (5) 1200
+Giv! young
+
+20682E (6) Wleash
+bonus power when attacking, and
+evade lets you avoid attacks. going to find
+candy. 
+
+206B1D (8) t We might find
+some candy! getsClimb
+
+20934F (3) ! Hurry and kill it!! 
+
+209659 (5) aaah!  vendors 
+
+2099FD (5) aaah!  vendors 
+
+209B61 (3) g harder
+than normal.
+
+209C0A (5) Pserious0
+
+20B631 (11) 
+8more.  well!! succumbing to darkness, probably. ced
+training, head downstairs! 
+
+20BCC7 (3)  I WILL LET YOU PASS. 
+
+20C960 (3)  I WILL LET YOU PASS. 
+
+20C9BB (10) E This is
+terrible! e my eyes shut
+it's all dark. It doesn't hurt at all anymore.It doesn't hurt at all anymore.
+
+20F3E2 (5) i... day, on
+Piesura Hill! 
+
+20F3E4 (3) day, on
+Piesura Hill! 
+
+20F771 (5) pray
+that your travels are uneventful. for a trip. Ciao! 
+
+2109BC (7) <FC:1f><FC:0f><FC:87>
+
+210EF2 (5) open to me, but... 01
+
+2110E6 (3)  monster in this cave
+for them. 
+
+21198E (3)  <F8:0C02> isn't here... 
+
+2128B2 (5) open to me, but... 01
+
+213D57 (8) prob and so
+our supplies aren't coming in. 
+rG
+
+2146DF (5) i... day, on
+Piesura Hill! 
+
+2146E1 (3) day, on
+Piesura Hill! 
+
+216FC8 (10) 1BBshiny0Wclock
+
+21CD33 (4) 
+?
+Are we just going to leave it? 
+
+21CD49 (4) Bcreated by
+the ancients for the purpose of
+going to the World Tree! 
+
+22392E (8) 13research0!6
+
+223CB5 (5) ?Hm, bum-ba-dum. 
+
+22A2F5 (3) Queen
+<F8:1A0A>And their
+
+22A94C (14) i... <FC:07><FC:07>flying
+machines to sealing monsters. 2Willthat
+
+22A94E (12) <FC:07><FC:07>flying
+machines to sealing monsters. 2Willthat
+
+22C2CF (3) Adventure
+
+23341C (3)  to climb
+it. We should be happy.
+
+234496 (5)  want me to say?sure
+
+2347BC (6) nBoostfight
+
+23706A (3)  the town of
+Rekur, it seems. 
+
+23C2BF (7) back to health. but...!! <FC:00>
+
+2419A5 (3)  <F8:0C02> isn't here... 
+
+242718 (5) OOhappened
+
+25625F (6)  a
+Hi-potion for you. 020
+
+2567BA (7) m getting
+sleepy... sealed in crystals. it to me though, I'll
+have her back in shape in no time
+flat.
+
+264A9F (7) rning! A?weapon. 
+
+264D52 (3) the sky like this at night? 
+
+26CE4D (3)  feeling so well...
+
+26D721 (8) ailments. The higher the :, the better
+your defensewhat2?
+
+
+283060 (5) even checked it yet! A2
+
+283B38 (3)  want me to say?
+
+283F86 (6) fight with your grand-father?7 vendors 
+
+284A26 (3) as a reward? 
+
+289EA5 (3) still pounding!
+
+28F6FA (5) thing it was about, he'd give me a
+good smack. <F8:00>
+
+29013B (4)  the town of
+Rekur, it seems. 
+
+
+290476 (3) g harder
+than normal.
+
+2904B9 (8) thing it was about, he'd give me a
+good smack. Steals a lot of HP from the targetNOd
+
+296283 (3) ares and
+start crying, then I can't sleep.
+
+29674E (10) i... ah... persistPK
+
+
+296750 (8) ah... persistPK
+
+
+296E74 (4)  the town of
+Rekur, it seems. 2
+
+298393 (11)  want me to say?Queen
+<F8:1A0A>And their<F8:02FDEA>fight
+
+298395 (9) Queen
+<F8:1A0A>And their<F8:02FDEA>fight
+
+298AF7 (3) beast was resurrected that laid waste
+
+298C79 (3) beast was resurrected that laid waste
+
+298DF9 (3) beast was resurrected that laid waste
+
+29CAF1 (7) ?
+We're quite proud of it. for Marilyn. promise
+
+2A3774 (7) middle of the tower, don'tcha think? happened<FC:03>
+
+2AED2F (5) attacked on the
+road at night, okay? <FC:fc>
+
+2B5927 (3) e Burning
+Sword. 
+
+2B5933 (3) could
+have stayed hidden. 
+
+2B8F2F (5)  the wrong guy. <FC:f8>
+
+2BD649 (3) leash
+bonus power when attacking, and
+evade lets you avoid attacks. 
+
+2BD95D (4)  the town of
+Rekur, it seems. M
+
+2BDBBE (5) , we'd plant
+the Sword Sprout. sweet
+
+2C00EB (3)  want me to say?
+
+2CDEBA (5) must overcome them. become Guardians 
+
+2D26B4 (5) Gm
+hurry and find your grandfather! 
+
+2D42C5 (6) night... night... +
+
+2D8AA9 (9) 82note<FC:0f>eyes
+
+2DA58E (8) dering minstrel? e you to
+the World Tree! N40
+
+2E0192 (7) in. danger<FC:c0>
+
+2E1230 (5) monks Sensei
+
+2E31D6 (7) ! <F8:0C02> isn't here...  well!! t
+
+2E4D59 (4) 7 a while since I've seen a 
+
+2E54F0 (4)  <F8:0C02> isn't here... 6
+
+2F56D1 (3) as a reward? 
+
+2FB988 (8) 6item to an island with our help.fightclimb
+
+2FBE82 (6)  Well then, I'll
+guess I'll just give you some
+advice. %%I

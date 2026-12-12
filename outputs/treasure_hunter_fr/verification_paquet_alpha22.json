@@ -1,0 +1,10 @@
+{
+  "version": "alpha22",
+  "checks": [
+    "39 payload hashes match",
+    "Extracted toolkit reproduces published IPS and native-tested ROM byte-for-byte",
+    "No ROM or save data distributed"
+  ],
+  "zip_sha256": "71a0880575b54a2fdd7575e31d8a0caf32fe388072603ec867eb8d823ce5e59a",
+  "built_rom_sha256": "a8a133844e96a5d20f30050b94684cf6b55164aacd3ca6e34f7f4bf148d1fc9d"
+}

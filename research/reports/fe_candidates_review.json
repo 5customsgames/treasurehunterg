@@ -1,0 +1,1032 @@
+[
+  {
+    "offset": 663360,
+    "text": "Do you think we should go? ",
+    "length": 13,
+    "terminator": 254,
+    "refs": [
+      "FD:1C",
+      "F7:AC"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 664890,
+    "text": "Yeeeouch!     ",
+    "length": 15,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 665153,
+    "text": "That's a fine-looking frog. You\nlooking to sell?  ",
+    "length": 21,
+    "terminator": 254,
+    "refs": [
+      "FD:0D",
+      "FB:97",
+      "FD:A7",
+      "FD:B0",
+      "F7:C3"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 665205,
+    "text": "Well, the going price for frogs\nis 10 Giv apiece. You've got  <F8:04015D0170>\nfrogs there, so... how's  <F8:04035E0170> Giv?  ",
+    "length": 48,
+    "terminator": 254,
+    "refs": [
+      "FD:1E",
+      "FD:0F",
+      "FD:C8",
+      "F7:C5"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:04015D0170>",
+      "<F8:04035E0170>"
+    ]
+  },
+  {
+    "offset": 665215,
+    "text": " price for frogs\nis 10 Giv apiece. You've got  <F8:04015D0170>\nfrogs there, so... how's  <F8:04035E0170> Giv?  ",
+    "length": 38,
+    "terminator": 254,
+    "refs": [
+      "FD:C8",
+      "F7:C5"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:04015D0170>",
+      "<F8:04035E0170>"
+    ]
+  },
+  {
+    "offset": 665406,
+    "text": "Hey! You kids ready to go?  ",
+    "length": 16,
+    "terminator": 254,
+    "refs": [
+      "FD:90",
+      "F7:C9"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 665623,
+    "text": "secrets of breaking stuff? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F7:CF"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 666008,
+    "text": "as a reward?  ",
+    "length": 4,
+    "terminator": 254,
+    "refs": [
+      "F7:D8"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 666158,
+    "text": "that much? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F7:DC"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 666608,
+    "text": "Alright! How about some\ntraining on how to use your action\nbutton?",
+    "length": 19,
+    "terminator": 254,
+    "refs": [
+      "FD:8A",
+      "FD:07",
+      "FD:0E",
+      "FD:5A",
+      "F7:E4"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 666928,
+    "text": "Muki!!",
+    "length": 7,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 667258,
+    "text": "you how parameters work? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F7:F1"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 667634,
+    "text": "Hey, want to know a secret?",
+    "length": 20,
+    "terminator": 254,
+    "refs": [
+      "FD:2B",
+      "FD:22",
+      "FD:6E"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 667808,
+    "text": "Shall I teach you how to hit\nenemies in their weak points?",
+    "length": 18,
+    "terminator": 254,
+    "refs": [
+      "F7:FC",
+      "FD:72",
+      "FD:75",
+      "FB:FD",
+      "FA:EA"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 669329,
+    "text": "If you want it, you can have it.",
+    "length": 13,
+    "terminator": 254,
+    "refs": [
+      "F6:20"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 671520,
+    "text": "You guys are still gonna come\naround from now on, right?  ",
+    "length": 24,
+    "terminator": 254,
+    "refs": [
+      "FD:A6",
+      "FD:44",
+      "FD:10",
+      "FD:21",
+      "F6:4C"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 671771,
+    "text": "Come on... give the money back. ",
+    "length": 24,
+    "terminator": 254,
+    "refs": [
+      "FD:76",
+      "FD:35",
+      "F6:52"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 678519,
+    "text": "beyond our power to count. ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F0:1C"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 681078,
+    "text": "Would you fellas mind takin'\nout those nasty rats?  ",
+    "length": 24,
+    "terminator": 254,
+    "refs": [
+      "FA:42",
+      "FA:44",
+      "FA:4D",
+      "F6:89"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 681224,
+    "text": "discount on top! ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F6:8E"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 682894,
+    "text": "That's why I'm eating my Wheaties! ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F6:AD"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 683474,
+    "text": "Well, this here's <F8:1652>and it's an\nextract from frogs that's good for\nhealing. How about it?",
+    "length": 51,
+    "terminator": 254,
+    "refs": [
+      "FD:1E",
+      "FD:01",
+      "FD:05",
+      "FD:16",
+      "FD:C8",
+      "F6:B9",
+      "FD:07"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:1652>"
+    ]
+  },
+  {
+    "offset": 683599,
+    "text": "deal, wouldn't ya say? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F6:BC"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 683744,
+    "text": "single Giv! Just take it, you\nthief!  ",
+    "length": 4,
+    "terminator": 254,
+    "refs": [
+      "F6:BF"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 683865,
+    "text": "It's the all-healing wonder-drug,\n<F8:1652>! The burnin' means it's\nworkin'! How about it?",
+    "length": 41,
+    "terminator": 254,
+    "refs": [
+      "FA:8F",
+      "FD:1D",
+      "F6:C3",
+      "FD:07"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:1652>"
+    ]
+  },
+  {
+    "offset": 684184,
+    "text": "stomach? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F6:C9"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 685253,
+    "text": "So, got any deals for me? ",
+    "length": 15,
+    "terminator": 254,
+    "refs": [
+      "F6:DB"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 685294,
+    "text": "The going price is 15 Giv per\nfrog, and you've got  <F8:04015D0170>. Is  <F8:04035E0170>\nGiv a deal? ",
+    "length": 48,
+    "terminator": 254,
+    "refs": [
+      "FD:0F",
+      "FD:B0",
+      "F6:DD"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:04015D0170>",
+      "<F8:04035E0170>"
+    ]
+  },
+  {
+    "offset": 685300,
+    "text": " price is 15 Giv per\nfrog, and you've got  <F8:04015D0170>. Is  <F8:04035E0170>\nGiv a deal? ",
+    "length": 42,
+    "terminator": 254,
+    "refs": [
+      "FD:B0",
+      "F6:DD"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:04015D0170>",
+      "<F8:04035E0170>"
+    ]
+  },
+  {
+    "offset": 695963,
+    "text": "try at it?  ",
+    "length": 4,
+    "terminator": 254,
+    "refs": [
+      "F5:65"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 701005,
+    "text": "understand what your Dad means.  ",
+    "length": 4,
+    "terminator": 254,
+    "refs": [
+      "F5:C0"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 703172,
+    "text": "Let's go talk to some more people...\nunless you think that we should just\npack in for the night.",
+    "length": 53,
+    "terminator": 254,
+    "refs": [
+      "FD:86",
+      "FD:0E",
+      "FD:1B",
+      "FD:4F",
+      "FD:1C",
+      "FD:00",
+      "FD:2D",
+      "F5:DA"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 704455,
+    "text": "What're you doing?  ",
+    "length": 14,
+    "terminator": 254,
+    "refs": [
+      "FD:08",
+      "F5:EE"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 710422,
+    "text": "you die? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F4:19"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 710530,
+    "text": "you die? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F4:1D"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 714498,
+    "text": "Won't you stop for training? ",
+    "length": 13,
+    "terminator": 254,
+    "refs": [
+      "F4:3E"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 714663,
+    "text": "Try again?   ",
+    "length": 11,
+    "terminator": 254,
+    "refs": [
+      "FD:27"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 717369,
+    "text": "xylH8xsaying. s8%QT",
+    "length": 14,
+    "terminator": 254,
+    "refs": [
+      "F2:9D"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 725901,
+    "text": "Did you come here to train? ",
+    "length": 11,
+    "terminator": 254,
+    "refs": [
+      "F4:63"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 726137,
+    "text": "Are you gonna try again? ",
+    "length": 11,
+    "terminator": 254,
+    "refs": [
+      "F4:69"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 726719,
+    "text": "Did you guys come to train? ",
+    "length": 11,
+    "terminator": 254,
+    "refs": [
+      "F4:71"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 727367,
+    "text": "training? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F4:7C"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 731016,
+    "text": "go, <F8:0C03>! %QB",
+    "length": 6,
+    "terminator": 254,
+    "refs": [
+      "F0:01"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:0C03>"
+    ]
+  },
+  {
+    "offset": 741522,
+    "text": "stay, you may. ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F3:03"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 742775,
+    "text": "Leaving so soon? ",
+    "length": 13,
+    "terminator": 254,
+    "refs": [
+      "F3:0D"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 747652,
+    "text": "go, <F8:0C03>! %",
+    "length": 4,
+    "terminator": 254,
+    "refs": [
+      "F0:01"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:0C03>"
+    ]
+  },
+  {
+    "offset": 750163,
+    "text": "QShall I teach you how to hit\nIQB",
+    "length": 7,
+    "terminator": 254,
+    "refs": [
+      "F7:FC"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 750741,
+    "text": "lK9:j's changing. E?go, <F8:0C03>! %QT",
+    "length": 15,
+    "terminator": 254,
+    "refs": [
+      "F4:BD",
+      "F0:01"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:0C03>"
+    ]
+  },
+  {
+    "offset": 754919,
+    "text": "I saw it in the forest behind the\ncastle. It's really cool, but you\ngotta promise not to tell anyone.",
+    "length": 44,
+    "terminator": 254,
+    "refs": [
+      "FD:6B",
+      "FD:B4",
+      "F3:3F",
+      "FD:45",
+      "FD:D6"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 755503,
+    "text": "Have you heard about Stonehenge?",
+    "length": 10,
+    "terminator": 254,
+    "refs": [
+      "F3:4B",
+      "FD:07",
+      "FD:63"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 760916,
+    "text": "this frog?",
+    "length": 11,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 760941,
+    "text": "Oh come on... Let me see what I\ncan offer you... ehr... here's a\nHi-potion. How about it? ",
+    "length": 31,
+    "terminator": 254,
+    "refs": [
+      "FD:21",
+      "FD:03",
+      "F3:67"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 761045,
+    "text": "Badam  ",
+    "length": 8,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 780440,
+    "text": "we're monsters.     ",
+    "length": 7,
+    "terminator": 254,
+    "refs": [
+      "F2:12"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 804053,
+    "text": "0L7headed",
+    "length": 6,
+    "terminator": 254,
+    "refs": [
+      "FA:08"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 819035,
+    "text": "\n2!2!==Mare. pEE",
+    "length": 14,
+    "terminator": 254,
+    "refs": [
+      "F4:BF"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 838519,
+    "text": "\n606251l0p",
+    "length": 11,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 845712,
+    "text": "<F8:02FF00>",
+    "length": 5,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": [
+      "<F8:02FF00>"
+    ]
+  },
+  {
+    "offset": 849717,
+    "text": "1602\n\n\n\n\n\n\n+ a while since I've seen a N−the sky like this at night? I\n\n\n\n\n\n\n\n",
+    "length": 28,
+    "terminator": 254,
+    "refs": [
+      "F3:00",
+      "F1:00"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 876854,
+    "text": "\n\n\n\n\n\n\n\n\n\n",
+    "length": 11,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 894066,
+    "text": "NFtdk.",
+    "length": 7,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 920933,
+    "text": "−bOMG269−62m6IUKQr1K267−023u're welcome to try. Meh\nmeh meh. ",
+    "length": 30,
+    "terminator": 254,
+    "refs": [
+      "F4:2B"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 953024,
+    "text": "Aren't you gonna open it? ",
+    "length": 8,
+    "terminator": 254,
+    "refs": [
+      "F2:48"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 964770,
+    "text": "QShall I teach you how to hit\nIQB",
+    "length": 7,
+    "terminator": 254,
+    "refs": [
+      "F7:FC"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 975936,
+    "text": "Who are you children? Friends\nof the prince? ",
+    "length": 22,
+    "terminator": 254,
+    "refs": [
+      "FD:AD",
+      "F2:8F"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 980853,
+    "text": "You'll be handsomely rewarded...",
+    "length": 12,
+    "terminator": 254,
+    "refs": [
+      "F2:DC",
+      "F9:30",
+      "F9:61"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 983329,
+    "text": "3+xm7035Rqm7055",
+    "length": 16,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 991772,
+    "text": "Do you know the song that Falua\nwrote? ",
+    "length": 22,
+    "terminator": 254,
+    "refs": [
+      "FD:22",
+      "F1:4E"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 992576,
+    "text": "Can I have it? ",
+    "length": 3,
+    "terminator": 254,
+    "refs": [
+      "F1:61"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 992593,
+    "text": "Oh, come on! I'll give you this\nHi-potion! Whaddaya say? ",
+    "length": 31,
+    "terminator": 254,
+    "refs": [
+      "FD:21",
+      "FD:35",
+      "FD:01",
+      "F1:62"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 992669,
+    "text": " Badam!",
+    "length": 8,
+    "terminator": 254,
+    "refs": [],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 995779,
+    "text": "Froggy Ra-ace! You don't need\nme to tell you the rules, do ya?  ",
+    "length": 29,
+    "terminator": 254,
+    "refs": [
+      "F1:A4"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 995975,
+    "text": "Froggie Race!!! The prize is a\nshiny new <F8:164A>. Care to give\nit a try? ",
+    "length": 33,
+    "terminator": 254,
+    "refs": [
+      "FD:98",
+      "FB:8F",
+      "F1:A8"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:164A>"
+    ]
+  },
+  {
+    "offset": 996234,
+    "text": "It's Dodgeball! Shall I explain\nthe rules for you?",
+    "length": 36,
+    "terminator": 254,
+    "refs": [
+      "F1:AC"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 996362,
+    "text": "It's Dodgeball! The prize is a\nHeaven ring. Care to try a round?",
+    "length": 38,
+    "terminator": 254,
+    "refs": [
+      "FD:98",
+      "F1:AF"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 996431,
+    "text": "It's the Fly Catching game!\nShall I explain the rules for you? ",
+    "length": 31,
+    "terminator": 254,
+    "refs": [
+      "FA:29",
+      "F1:B0"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 996584,
+    "text": "It's the Fly Catching game,\nwith a pair of Strange Boots up\nfor grabs! Care to give it a whirl?",
+    "length": 33,
+    "terminator": 254,
+    "refs": [
+      "F1:B3"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 996648,
+    "text": "It's the Ribbit of Darkness game!\nShall I explain the rules for you?",
+    "length": 35,
+    "terminator": 254,
+    "refs": [
+      "F1:B5"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 996817,
+    "text": "you give the game a shot?  ",
+    "length": 4,
+    "terminator": 254,
+    "refs": [
+      "F1:BA"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 996953,
+    "text": "I'll ask you one more time...\nWill you give the game a try? ",
+    "length": 26,
+    "terminator": 254,
+    "refs": [
+      "FD:1B",
+      "FD:11",
+      "F1:BD"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 997383,
+    "text": "Enter passcode. ",
+    "length": 14,
+    "terminator": 254,
+    "refs": [
+      "F1:C6"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 997625,
+    "text": "Next...",
+    "length": 6,
+    "terminator": 254,
+    "refs": [
+      "FA:22"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 1008304,
+    "text": "Yeouch! ",
+    "length": 6,
+    "terminator": 254,
+    "refs": [
+      "F1:F4"
+    ],
+    "opaque": [],
+    "controls": []
+  },
+  {
+    "offset": 1010628,
+    "text": "go, <F8:0C03>! %QB",
+    "length": 6,
+    "terminator": 254,
+    "refs": [
+      "F0:01"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:0C03>"
+    ]
+  },
+  {
+    "offset": 1011209,
+    "text": "go, <F8:0C03>! %:jyour game? 7Qn",
+    "length": 11,
+    "terminator": 254,
+    "refs": [
+      "F0:01",
+      "EE:A9"
+    ],
+    "opaque": [],
+    "controls": [
+      "<F8:0C03>"
+    ]
+  },
+  {
+    "offset": 1020625,
+    "text": "Hey there! I'm a scholar horse.\nWould you mind if I came with you?  ",
+    "length": 33,
+    "terminator": 254,
+    "refs": [
+      "FD:09",
+      "F0:41"
+    ],
+    "opaque": [],
+    "controls": []
+  }
+]

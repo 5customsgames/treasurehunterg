@@ -1,0 +1,103 @@
+{
+  "fields": [
+    [
+      "CURSEUR",
+      [
+        192,
+        193,
+        194,
+        79
+      ]
+    ],
+    [
+      "COMBAT",
+      [
+        205,
+        206,
+        207
+      ]
+    ],
+    [
+      "MENU",
+      [
+        164,
+        165,
+        166
+      ]
+    ],
+    [
+      "DÉBUT",
+      [
+        76,
+        77,
+        78
+      ]
+    ],
+    [
+      "MÉMOIRE",
+      [
+        160,
+        161,
+        162,
+        163
+      ]
+    ],
+    [
+      "TOUCHES",
+      [
+        68,
+        69,
+        70,
+        71
+      ]
+    ],
+    [
+      "BASE",
+      [
+        139,
+        140,
+        141
+      ]
+    ],
+    [
+      "PERSO",
+      [
+        109,
+        110,
+        111
+      ]
+    ],
+    [
+      "SON",
+      [
+        171,
+        172,
+        173
+      ]
+    ],
+    [
+      "STÉRÉO",
+      [
+        96,
+        97,
+        98,
+        99
+      ]
+    ],
+    [
+      "MONO",
+      [
+        101,
+        102,
+        103
+      ]
+    ]
+  ],
+  "source_stream_pc": 119797,
+  "new_stream_pc": 120576,
+  "stream_hex": "a1a2a370aeafb011116d6e6f11119192939400a1a2a37095969711116d6e6f111191929394006566676811111111118c8d8e11117e7f80009c9d9e111111111111767778111171727374ff",
+  "limitations": [
+    "Diagnostic only: reserve tile4F requires complete graphical-stream reference audit before production.",
+    "DÉBUT and MÉMOIRE follow original Japanese cursor behavior; SHOW in English means remember."
+  ]
+}

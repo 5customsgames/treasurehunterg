@@ -1,0 +1,10 @@
+{
+  "version": "alpha21",
+  "checks": [
+    "All36 payload hashes match",
+    "Extracted toolkit reproduces published IPS and native-tested ROM byte-for-byte",
+    "No logo image, ROM or save data is distributed"
+  ],
+  "zip_sha256": "dbf64af4ea6565c1a21c10a1a34de614efbd06da361b7d5a97dfb24207caf291",
+  "built_rom_sha256": "165fd8d0d195fdf736c9be897c89046500cf38fc77b233193a55692abbe73a53"
+}

@@ -1,0 +1,48 @@
+{
+  "run": "alpha19_native_codec",
+  "matches": [
+    {
+      "source": "0xacafd9",
+      "output_bytes": 8276,
+      "compressed_bytes": 634,
+      "sha256": "0ce3c7846d469f1bb8302e760950e07caded3fc7419316bf31528de9cb64a0de"
+    },
+    {
+      "source": "0xacb63e",
+      "output_bytes": 1025,
+      "compressed_bytes": 449,
+      "sha256": "0dfc3f2de3bbf9bfe5ec61669ddd673a34a5f99492c6e17624907743a856483a"
+    },
+    {
+      "source": "0xc8ac7d",
+      "output_bytes": 2048,
+      "compressed_bytes": 1073,
+      "sha256": "987c4f39555262e8d3db92dd84183e375a920f3549b19198ed30dc1fcea528fe"
+    },
+    {
+      "source": "0xcbe449",
+      "output_bytes": 4096,
+      "compressed_bytes": 2015,
+      "sha256": "014c5adb79a741aa1260ce6d3ca3545db8af540af27422305e94fdc5b9cd1569"
+    },
+    {
+      "source": "0xcbec28",
+      "output_bytes": 7314,
+      "compressed_bytes": 1490,
+      "sha256": "3c3a26d58ad218b0b4a017478599c232381e567bc9744bb254ac1941f33e9af1"
+    },
+    {
+      "source": "0xdf8020",
+      "output_bytes": 4096,
+      "compressed_bytes": 1734,
+      "sha256": "b2745787560401b0bf85f64abf4cd620f94d2becead929645c2cb618b8f5ff28"
+    },
+    {
+      "source": "0xdf89be",
+      "output_bytes": 4096,
+      "compressed_bytes": 1979,
+      "sha256": "dad2a48a9aea9c9a820ffca0fe4f11ddfe1227a6d0c8a27beb8a3bcf1d6b13c4"
+    }
+  ],
+  "scope": "Every captured decompression output reproduced byte-for-byte, including DF89BE graphics and CBEC28 save tilemap."
+}

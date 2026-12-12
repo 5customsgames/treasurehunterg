@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "Native AC-bank table points to the expanded French compressed resource",
+    "Relocated labels occupy verified unused source ROM space",
+    "Original location resource is preserved",
+    "All 28 populated save locations are independently editable and translated",
+    "All 28 decompressed labels contain exactly the requested two lines",
+    "All four empty reserved slots and the trailing byte remain unchanged",
+    "Changing one location preserves all unedited labels and clears stale characters",
+    "A ninth character on a location row is rejected",
+    "A third location row is rejected",
+    "French accents count as one eight-pixel tile each",
+    "Unsupported symbols in this independent native font are rejected",
+    "Unused slots cannot be edited as real locations",
+    "French small font is relocated into verified free AC-bank space",
+    "All pre-existing small-font glyphs and trailing resource data are preserved",
+    "All32 accented letters and the three punctuation tiles are visible bitmaps",
+    "Original small-font compressed resource is preserved",
+    "Every Japanese reference retains its exact same-index source tile words",
+    "Native VRAM contains every added accented letter and punctuation bitmap",
+    "Native save screen VRAM contains the exact French Grotte d’Iraato tile words"
+  ],
+  "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+  "resource_pc": 1459059,
+  "compressed_bytes": 499,
+  "labels": 28,
+  "native_observed": [
+    "P000.name"
+  ],
+  "native_reference_run": "alpha19_small_font_native_dump",
+  "reference_scope": "Native font and P000 tile bytes match final build exactly; unchanged since alpha19",
+  "limitations": "Only P000 location encountered naturally; other zones, original map IDs and all playthrough paths remain to verify."
+}

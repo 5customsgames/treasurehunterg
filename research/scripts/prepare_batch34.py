@@ -1,0 +1,50 @@
+from pathlib import Path
+f=Path('outputs/treasure_hunter_fr/thg_project.py');s=f.read_text(encoding='utf-8');needle="RESTORED_PLAYER_NAMES = {";s=s.replace(needle,needle+"\n    'D18FCEB': '1a112c38111b4b1637314711fdd5112e2c3737113830113f33300023302f111e2c39481142333a113d3037343fee9aff',\n    'D18FDED': '20393744113a3930113a3111403e11382c4411fb5e113a391133343e00ee9d11ff',");s=s.replace('in these exact three source streams.','in these exact curated source streams.');f.write_text(s,encoding='utf-8')
+base=Path('work/translate_dialogues33.py').read_text(encoding='utf-8');a=base.index('rows={');b=base.index("f=r/'projet_fr.json'",a)
+rows='''rows={
+'D18FA2B':"Argh... À la cité souterraine...",
+'D18FAEB':"Allez-y.",
+'D18FCA1':"Toi ! Oui, toi !",
+'D18FCD5':"Ne mens pas. Je sais tout !",
+'D18FCEB':"Je suis J. <F8:0C00> ! On m'appelle l'homme rouge revenu de l'enfer !",
+'D18FD59':"Le rouge est la couleur du sang, le sang est ma couleur ! Je suis l'homme rouge immortel !",
+'D18FD95':"Quoi !? Je vais te montrer mon pouvoir, baigné de la lumière de la Couronne noire !",
+'D18FDD2':"Haaaaah !",
+'D18FDED':"Un seul <F8:0C00> suffit ! Meurs !",
+'D18FE27':"Qu'est-ce que c'était ?",
+'D18FE33':"Samouraï-tortue, homme de l'enfer... On ne rencontre que des gens bizarres !",
+'D18FE58':"Mais que se passe-t-il !?",
+'D18FF07':"Pas très classe...",
+'D1901F6':"Hohi-hohi-hohiii ! Voici <F8:04035E0170> Giv.",
+'D19021E':"Mais l'argent ne fait pas le bonheur.",
+'D19024B':"Hohi-hohi ! Je suis la poupée porte-bonheur. Enchanté !",
+'D19037C':"Un livre !",
+'D190389':"On lit : Ici, Sebia. Rouen à l'ouest. Au nord, la forêt d'Irato. Au-delà, Tania.",
+'D190877':"C'est une statue de soins. Adresse-lui la parole.",
+'D1908B1':"PV et SP restaurés !",
+'D190A47':"C'est une statue de sauvegarde. Adresse-lui la parole.",
+'D190A7E':"Sauvegarder ?",
+'D190B53':"Il y a plein de choses écrites. Sept lieux cachant les mystères",
+'D190B70':"des Anciens ?",
+'D190B77':"La tour du Démon, la grotte des Koropokkuru, la cité souterraine, la grotte d'Herman,",
+'D190BA2':"la pyramide, la grotte de Kulha et Stonehenge. Sept lieux abritant les Ooparts...",
+'D190BC5':"Ooparts ? C'est quoi ? Cette écriture est difficile à lire...",
+'D190BF1':"La tour du Démon, la grotte des Koropokkuru, la cité souterraine, la grotte d'Herman,",
+'D190C1C':"la pyramide, la grotte de Kulha et Stonehenge. Sept lieux abritant les Ooparts...",
+'D190C40':"C'est mal écrit ! Pas facile à lire !",
+}
+'''
+base=base[:a]+rows+base[b:];a=base.index('notes={');b=base.index('for ident,note in notes.items()',a);base=base[:a]+'''notes={
+'D18FCEB':'JP J. suivi du nom du héros et homme revenu de l’enfer ; pas rallumeur des feux infernaux. F8:0C00 rétabli par signature exacte comme les trois dialogues précédents.',
+'D18FDED':'JP un seul homme portant le nom du héros suffit ; F8:0C00 rétabli par signature source exacte.',
+'D18FF07':'JP critique l’allure, pas compliment enthousiaste anglais.',
+'D19024B':'JP poupée porte-bonheur Hohi-Hohi se présente, pas bonheur seulement auprès des autres poupées.',
+'D19037C':'JP écrit/livre trouvé, pas carte.',
+'D190B53':'JP sept lieux gardant les mystères antiques, pas sept clés matérielles. Suite 190B70.',
+'D190B70':'Suite de 190B53 ; source JP commune.',
+'D190B77':'Liste répartie avec 190BA2 ; Koropokkuru harmonisé et lieux conservés dans le même ordre.',
+'D190BA2':'Suite de 190B77 ; source JP associée.',
+'D190BF1':'Même liste de sept lieux que 190B77 ; suite 190C1C.',
+'D190C1C':'Suite de 190BF1 ; source JP associée.',
+'D190C40':'JP écriture sale difficile à lire, pas confirmation d’une première lecture exacte.'}
+'''+base[b:];base=base.replace('batch33','batch34').replace('dialogue_batch_rekur_auberge','dialogue_batch_double_rouge_livre');Path('work/translate_dialogues34.py').write_text(base,encoding='utf-8')

@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/run_mesen.py');s=p.read_text(encoding='utf-8');needle="if not config_once and value==0xc0 then config_once=true;";s=s.replace(needle,needle+"local q=read(0x56)|(read(0x57)<<8)|(read(0x58)<<16);configlog:write(string.format('SOURCE56=%06X\\n',q));for n=0,127 do configlog:write(string.format('%02X',read(q+n))) end;configlog:write('\\n');");p.write_text(s,encoding='utf-8')

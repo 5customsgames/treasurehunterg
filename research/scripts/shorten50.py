@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('work/translate_dialogues50.py');s=p.read_text(encoding='utf-8-sig')
+fix={"Nous allons refaire ce monde. Le détruire une fois pour le reconstruire.":"Détruire ce monde une fois... Puis le rebâtir.","Inutile de ramener les Gardiens ! Il suffit de sceller la dernière fée...":"Pas besoin des Gardiens ! Scellez la dernière fée...","Alors Jormungand, le Serpent-Monde, renaîtra pleinement, et les ténèbres régneront !":"Jormungand renaîtra, complet ! Les ténèbres régneront !","Rassurez-vous, Seigneur. J'ai envoyé quelqu'un piloter le colosse...":"Un pilote envoyé au colosse...","Pour le nouveau monde du Seigneur des ténèbres. Et pour son amour.":"Pour votre nouveau monde, Seigneur. Et pour votre amour.","Quand ce vieux monde périra-t-il ?":"À quand la fin du vieux monde ?","N-non ! Sans votre amour, Seigneur des ténèbres, je ne peux plus vivre !":"N-non ! Sans votre amour, Seigneur, je ne peux plus vivre !"}
+for a,b in fix.items():assert a in s;s=s.replace(a,b)
+p.write_text(s,encoding='utf-8')

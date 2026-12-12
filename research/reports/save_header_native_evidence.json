@@ -1,0 +1,24 @@
+{
+  "status": "diagnostic_native_display_verified_not_integrated",
+  "text": "Choisir case",
+  "source_resource_pc": "25EC28",
+  "original_compressed_bytes": 1490,
+  "modified_compressed_bytes": 1458,
+  "decompressed_bytes": 7314,
+  "bottom_rows": [
+    "1BD2",
+    "1C52"
+  ],
+  "top_rows": [
+    "1B92",
+    "1C12"
+  ],
+  "rom_sha256": "740c5cbbd36025f0bede0cc9b3cf7e775f593e44c77aa5960476fc8e05bbf7f8",
+  "screenshot": "work/emulation/alpha19_save_header_fr_fixed/frame30000.png",
+  "remaining": [
+    "Now Saving!",
+    "No Data",
+    "place label"
+  ],
+  "scope": "Native save screen reached through normal route; diagnostic ROM only, editor and public package unchanged."
+}

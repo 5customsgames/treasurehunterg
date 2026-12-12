@@ -1,0 +1,47 @@
+# Treasure Hunter G — traduction française 5CUSTOMS
+
+Projet de traduction SNES / Super Famicom en cours, accompagné d'un éditeur Python.
+Le jeu n'est **pas encore entièrement traduit ni validé**.
+
+- [Guide de reprise pour un autre LLM](HANDOFF.md)
+- [Atelier alpha24, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha24.zip)
+- [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)
+- [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
+
+L'éditeur distingue dialogues, tutoriels, objets, équipements, objets clés,
+bestiaire, compétences, messages de combat, menus et lieux. Les textes restent
+majoritairement des brouillons à relire en contexte.
+
+## Utilisation
+
+Python 3.10+ avec tkinter ; aucune bibliothèque tierce pour l'atelier.
+Décompresser l'archive puis lancer `Lancer_editeur.cmd`, ou exécuter :
+
+```powershell
+python outputs/treasure_hunter_fr/thg_editor.py
+```
+
+La base technique est la version anglaise v1.0b2 Metalhawk / Obsolete Translations.
+La ROM japonaise sert de référence éditoriale. Aucune ROM n'est distribuée.
+
+SHA-256 de la ROM anglaise sans en-tête :
+`aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b`
+
+La valeur exacte de référence, contrôlée par le chargeur, est dans
+`outputs/treasure_hunter_fr/inventaire_roms.json` et `thg_codec.py`.
+
+## Sources et recherches
+
+`outputs/treasure_hunter_fr/` contient l'atelier, les données, IPS, aperçus et rapports.
+`research/` conserve une copie des scripts, catalogues historiques et notes issus
+du travail local. Ces scripts sont de la recherche : certains essais sont invalides
+ou dangereux à réexécuter sans lecture préalable. Voir `research/SNAPSHOT.json`.
+
+`work/` reste ignoré : ROMs personnelles, émulateur, savestates, captures intermédiaires
+et diagnostics. Sur la machine d'origine, c'est une jonction vers l'ancien dossier
+de recherche. Les tests natifs nécessitent ces ressources locales ; ils ne sont pas
+entièrement exécutables sur un clone vierge sans reconstruire leurs préconditions.
+
+Les archives alpha20 à alpha24 sont conservées comme livraisons historiques.
+Les recherches alpha25 ne sont pas une livraison : l'extension globale de police
+fonctionne dans certains menus mais corrompt l'affichage en combat.

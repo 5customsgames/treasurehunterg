@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('work/run_mesen.py');s=p.read_text(encoding='utf-8').replace("if k=='snesVideoRam' or k=='snesWorkRam' then", "if k=='snesVideoRam' or k=='snesWorkRam' or k=='snesSpriteRam' then").replace("(k=='snesWorkRam' and 131071 or 65535)", "(k=='snesWorkRam' and 131071 or (k=='snesSpriteRam' and 543 or 65535))");p.write_text(s,encoding='utf-8')
+p=Path('work/check_confirmation_sram20.py');s=p.read_text(encoding='utf-8');s=s.replace("'first_changes':changes[:12]", "'first_changes':changes[:12],'last_change':max(changes) if changes else None,'saved_region_unchanged':a[2048:]==b[2048:],'other_slots_unchanged':a[4096:]==b[4096:]")
+s=s.replace("print(results);", "assert results['no']['before']==results['yes']['before'];assert results['no']['saved_region_unchanged'] and not results['yes']['saved_region_unchanged'] and results['yes']['other_slots_unchanged'];print(results);");p.write_text(s,encoding='utf-8')

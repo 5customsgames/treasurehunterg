@@ -1,0 +1,58 @@
+{
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "table_offset": 3112960,
+  "pointers": [
+    32800,
+    35262,
+    37918,
+    39858,
+    41443,
+    42676,
+    47939,
+    48213,
+    53009,
+    59611,
+    60145,
+    60254,
+    61358,
+    61482,
+    62074,
+    62188
+  ],
+  "jp_table_identical": true,
+  "candidates": [
+    {
+      "candidate_offset": 3113614,
+      "resource_index": 0,
+      "resource_start": 3112992,
+      "next_resource_start": 3115454,
+      "offset_within_resource": 622
+    },
+    {
+      "candidate_offset": 3114380,
+      "resource_index": 0,
+      "resource_start": 3112992,
+      "next_resource_start": 3115454,
+      "offset_within_resource": 1388
+    },
+    {
+      "candidate_offset": 3116190,
+      "resource_index": 1,
+      "resource_start": 3115454,
+      "next_resource_start": 3118110,
+      "offset_within_resource": 736
+    }
+  ],
+  "assessment": "Three garbled event candidates occur inside first two bounded resource blocks. Strong compressed/graphics hypothesis; format and actual consumer not yet proven. Keep candidates pending proof, do not translate gibberish.",
+  "external_search": {
+    "compression_spec_found": false,
+    "queries": [
+      "Treasure Hunter G decompression source compression",
+      "Treasure Hunter G compression Metalhawk",
+      "treasurehunterg decompress",
+      "Treasure Hunter G RLE"
+    ],
+    "primary_repository_checked": "https://github.com/Cykette/treasurehunterg",
+    "result": "Repository empty; wiki is author achievement walkthrough, not compression source. Do not infer compression format from it."
+  }
+}

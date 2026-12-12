@@ -1,0 +1,137 @@
+{
+  "date_client": "2026-12-12",
+  "status": "Alpha25 prototype fails natural battle layout; do not release",
+  "runs": [
+    {
+      "name": "alpha25_cave_center_up",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "6d9437ec1d379f8fdb9c9218018bd5a5dda349775b079fcca841c42d30726848",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 52350,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+        "load_state_frame": 51930,
+        "simulated_frames": 420,
+        "exit_code": 0,
+        "completed_frames": "52350"
+      },
+      "route_frame": "52340"
+    },
+    {
+      "name": "alpha25_first_battle",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "1885df490baaf399930a212660c57ed2933eb0a74dd14598767ca0744b924c03",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53160,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 820,
+        "exit_code": 0,
+        "completed_frames": "53160"
+      },
+      "route_frame": "53150"
+    },
+    {
+      "name": "alpha25_battle_menu_hold",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "10713c1b7038dfe3a79209f2b9de1da2d0948ceb37105deed8f70dd321dbe95b",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53500,
+        "mode": "menu",
+        "timeout_seconds": 50,
+        "load_state_sha256": "2662cb5cac932786e5a0aca4f67b1904dca3b8ce12b75a98a276a52cd0960717",
+        "load_state_frame": 53150,
+        "simulated_frames": 350,
+        "exit_code": 0,
+        "completed_frames": "53500"
+      },
+      "route_frame": null
+    },
+    {
+      "name": "alpha25_battle_frog_fr",
+      "manifest": {
+        "rom_sha256": "bed35739ee2e36160dcf166e54c3dfdc774d17561e0c26550bcaa7f32701a6a1",
+        "script_sha256": "ca8aaafd775bc3ae6ffa82fa855c98bc679b7675dd8583247458c50e76f45722",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "2662cb5cac932786e5a0aca4f67b1904dca3b8ce12b75a98a276a52cd0960717",
+        "load_state_frame": 53150,
+        "simulated_frames": 670,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "53820"
+      },
+      "route_frame": null
+    },
+    {
+      "name": "alpha25_battle_frog_control24",
+      "manifest": {
+        "rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+        "script_sha256": "362e16fe8032535b377cdb2908e4d8ece499783a0d0366fb5fc5d5031f40e9d7",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "2662cb5cac932786e5a0aca4f67b1904dca3b8ce12b75a98a276a52cd0960717",
+        "load_state_frame": 53150,
+        "simulated_frames": 670,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "53820"
+      },
+      "route_frame": null
+    }
+  ],
+  "observations": [
+    "Natural battle reached by walking from original cave save-statue route, on unchanged published alpha24 ROM.",
+    "Before-battle anchor alpha25_cave_center_up/route.state; exact frame in route_frame.txt.",
+    "Ready first-turn anchor alpha25_first_battle/route.state, frame53150.",
+    "Battle menu X must be followed by held A=false; old automatic A closes it before100-frame captures.",
+    "Published alpha24 shows correct baseline battlefield and its OBJETS/TALENTS menu.",
+    "Expanded8192 font with raw descriptor1049B=20 corrupts the battlefield/HUD/sprites when opening seeded frog inventory; alpha24 control remains normal.",
+    "Root cause is not yet isolated between extended VRAM page ownership and cached WRAM/font usage; do not describe F000 as free."
+  ],
+  "next_work": [
+    "Keep alpha24 as supported reference.",
+    "Use context-specific4096-byte inventory font/limited word overlay rather than global8192 expansion, or prove a different safe memory layout.",
+    "Add editor fields after the battle-safe rendering path is implemented."
+  ]
+}

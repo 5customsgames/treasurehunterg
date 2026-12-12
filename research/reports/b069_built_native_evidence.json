@@ -1,0 +1,40 @@
+{
+  "base_build_sha256": "65cd34de7b2f77814e0b97f709daae69f4f66392adc0b8636936e8c1306afb17",
+  "entry": "B069.name",
+  "mechanism": "Native F8:10 unit-name lookup ID4E, copied bounded stream executes F8:0C00 hero name",
+  "observed": [
+    "J. ALICE",
+    "J. WWWWW"
+  ],
+  "runs": [
+    {
+      "run": "alpha19_b069_built",
+      "manifest": {
+        "rom_sha256": "da772e726d1aba6e45af6ab2e58db3c29d4db9a9d36e21bd978495c0d98aeca1",
+        "script_sha256": "b159ad3a39745400c1280f9d491ad0a4dda18972e965cdeb6a04b3a3e0587a2b",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "alias_renamed",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "screenshot_sha256": "746ae01a9b4b07dcf6bf9f2d79fdec92e134c9b1c1d6dd132b6d89599a1b6d80"
+    },
+    {
+      "run": "alpha19_b069_wide",
+      "manifest": {
+        "rom_sha256": "da772e726d1aba6e45af6ab2e58db3c29d4db9a9d36e21bd978495c0d98aeca1",
+        "script_sha256": "9511569f5eb3253bb3755e1bd0c99764deb9836cc0d56faf7711d945fe382940",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "alias_wide",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "screenshot_sha256": "e98d5b80b2836daa313ecf8142bbf7ed0e79fa7516a2f4a9ad35047e55d7290f"
+    }
+  ],
+  "scope": "Diagnostic redirects initial dialogue only; B069 pointer and name bytes are from actual built candidate, not manually substituted. Other battle consumers and natural encounter unverified."
+}

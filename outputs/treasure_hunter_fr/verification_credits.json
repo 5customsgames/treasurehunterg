@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "The tiny-font renderer reproduces the original THG English Release line pixel-for-pixel",
+    "Both requested credit lines have the expected text, centered native pixels and original white color",
+    "The lowercase cedilla is present below the original-style c",
+    "No logo palette hook or credit-sprite rearrangement is installed",
+    "Native VRAM contains both replacement credit rows: alpha24_credit_text_final",
+    "Native VRAM contains both replacement credit rows: alpha24_credit_text_up",
+    "Credit-only customization leaves the original game-choice pixels unchanged"
+  ],
+  "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+  "lines": [
+    "Traduction Française",
+    "5CUSTOMS"
+  ],
+  "widths": [
+    74,
+    33
+  ],
+  "font_reference": "Original first THG English Release line, exact existing glyphs reused",
+  "logo_enabled": false
+}

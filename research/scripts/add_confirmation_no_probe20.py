@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/run_mesen.py');s=p.read_text(encoding='utf-8');anchor="if len(sys.argv)>8 and sys.argv[8]=='load_game':";assert anchor in s;s=s.replace(anchor,"if len(sys.argv)>8 and sys.argv[8]=='confirmation_no':\n script=script.replace('emu.setInput(buttons,0)', 'if frame>=28490 and frame<28494 then buttons.down=true end\\n emu.setInput(buttons,0)')\n"+anchor);p.write_text(s,encoding='utf-8')

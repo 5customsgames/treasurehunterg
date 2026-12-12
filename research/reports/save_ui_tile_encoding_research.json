@@ -1,0 +1,101 @@
+{
+  "vram_source": "work/emulation/alpha19_save_dump/snesVideoRam.bin",
+  "header_text_observed": "Choose a Spot",
+  "header_tile_words": [
+    8883,
+    8946,
+    8953,
+    8953,
+    8957,
+    8927,
+    8704,
+    8923,
+    8704,
+    8915,
+    8954,
+    8953,
+    8958
+  ],
+  "header_tile_ids": [
+    691,
+    754,
+    761,
+    761,
+    765,
+    735,
+    512,
+    731,
+    512,
+    723,
+    762,
+    761,
+    766
+  ],
+  "glyph_matches": [
+    {
+      "tile": 691,
+      "vram_offset": 22112,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 723,
+      "vram_offset": 23136,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 731,
+      "vram_offset": 23392,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 735,
+      "vram_offset": 23520,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 754,
+      "vram_offset": 24128,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 761,
+      "vram_offset": 24352,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 762,
+      "vram_offset": 24384,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 765,
+      "vram_offset": 24480,
+      "raw_rom_first_match": -1
+    },
+    {
+      "tile": 766,
+      "vram_offset": 24512,
+      "raw_rom_first_match": -1
+    }
+  ],
+  "font_hypothesis": "Atlas row gaps account for double-height glyphs; flatten(tile) gives C63 h82 o89 s8D e7F a7B S73 p8A t8E hex. Relative to atlas60 these match native character codes minus11 hex. Neither candidate source byte sequence nor full tilemap words found raw in ROM.",
+  "scope": "Runtime tile mapping only; source encoding/consumer/compression unresolved.",
+  "wram_map": {
+    "dump": "work/emulation/alpha19_save_ram_dump/snesWorkRam.bin",
+    "header_offset": 105554,
+    "header_cpu": "7F9C52",
+    "map_offset": 105536,
+    "map_cpu": "7F9C40",
+    "proof": "Exact26-byte header words and full64-byte first row match VRAMF012/F000."
+  },
+  "write_probe": {
+    "run": "alpha19_save_map_trace",
+    "range": "7F9C52..7F9C6B",
+    "frames": [
+      27990,
+      30020
+    ],
+    "writes_observed": 0,
+    "scope": "Could be preloaded earlier or indirect DMA/WRAM port writes; not proof of no writer."
+  }
+}

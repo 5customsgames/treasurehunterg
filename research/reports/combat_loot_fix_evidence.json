@@ -1,0 +1,99 @@
+{
+  "fix": "C035..C039 far_stream avoids native dictionary parent and F818 nested name conflict",
+  "observed": [
+    "Ouki ! (Fruit de casque obtenu)",
+    "Youpi ! Fruit de casque trouvé !",
+    "Reçu : Fruit de casque !",
+    "Objet obtenu : Fruit de casque.",
+    "Trouvé : Fruit de casque."
+  ],
+  "runs": [
+    {
+      "run": "alpha18_combat_loot_fixed",
+      "manifest": {
+        "rom_sha256": "9244aeb76bddc8cf3040b1909980046184ec50febf93dee6fcf4b6d99a153412",
+        "script_sha256": "9c203fef9087087a655fb1c12546c67c0908cf25583e82aea7b16a7605f4366e",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 24000,
+        "mode": "combat_window",
+        "timeout_seconds": 50,
+        "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+        "load_state_frame": 22000,
+        "simulated_frames": 2000,
+        "exit_code": 0,
+        "completed_frames": "24000"
+      },
+      "screenshot_sha256": "6debd13f88028d7ee37f2a555e38ca44dbebf87e46d197bb35111ecfc4cd0f29"
+    },
+    {
+      "run": "alpha18_combat_loot_blue",
+      "manifest": {
+        "rom_sha256": "fcfc2e8b4071f0a2c33386b8c971dfc47d9910c7b4ffada7081870e125dfc4b6",
+        "script_sha256": "e12942635eb48563b71d4731173718464f5cd3913e5ce8ccf62890e1c25f2da1",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 24000,
+        "mode": "combat_window",
+        "timeout_seconds": 50,
+        "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+        "load_state_frame": 22000,
+        "simulated_frames": 2000,
+        "exit_code": 0,
+        "completed_frames": "24000"
+      },
+      "screenshot_sha256": "f7d78fbe9cf70f0c0949d6a6f3aea0a394b898e6de31b124fc537d72653c6ecd"
+    },
+    {
+      "run": "alpha18_loot_red",
+      "manifest": {
+        "rom_sha256": "1b5aa9b7ce4eef920a1e2124d0644b3f41babc4f38b38a4d53c0abe9a726b96d",
+        "script_sha256": "ea0ed8dc45498ac4491e7424bb399ccd6d182dfd5b498b19c9f07e40d3369f25",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 24000,
+        "mode": "combat_window",
+        "timeout_seconds": 50,
+        "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+        "load_state_frame": 22000,
+        "simulated_frames": 2000,
+        "exit_code": 0,
+        "completed_frames": "24000"
+      },
+      "screenshot_sha256": "24cc22781408f1c0f65de24803e1da73c7240340e2df32ba14827a37d0580ffb"
+    },
+    {
+      "run": "alpha18_loot_rain",
+      "manifest": {
+        "rom_sha256": "8f68970ede9c30a08f4cb6e0da4b7e63ab5af7944aa03553dab3a22d29b5f4e2",
+        "script_sha256": "067cfadd0c50fd892be70ec0193b673462abb33f909fc027086844fc7a437e08",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 24000,
+        "mode": "combat_window",
+        "timeout_seconds": 50,
+        "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+        "load_state_frame": 22000,
+        "simulated_frames": 2000,
+        "exit_code": 0,
+        "completed_frames": "24000"
+      },
+      "screenshot_sha256": "72963557a49851e1c7bb56af2ad2afc58347b16a9839f26fdbf97ef28ffcdbbb"
+    },
+    {
+      "run": "alpha18_loot_generic",
+      "manifest": {
+        "rom_sha256": "0de19e309807f7d873c25f8b493fabed1af7aad113da832d430a643263a05e31",
+        "script_sha256": "759eb3ed82e4ae2bd9e62f07cff834907c51081e3aaaa59d61cd8deaa2a0b41e",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 24000,
+        "mode": "combat_window",
+        "timeout_seconds": 50,
+        "load_state_sha256": "cbad8d9120a0dc0ad1b5ebe77cdbdba129f55e625dba7c4d7f3cbd16001edd6e",
+        "load_state_frame": 22000,
+        "simulated_frames": 2000,
+        "exit_code": 0,
+        "completed_frames": "24000"
+      },
+      "screenshot_sha256": "aa62caaf78f66fc9811ec25e57f3d8cef4c6051bda0c9e6c7237184c064f249e"
+    }
+  ],
+  "scope": "Isolated native window, menu renderer suppressed. Not natural item acquisition or full battle validation.",
+  "all_five_variants_inspected": true
+}

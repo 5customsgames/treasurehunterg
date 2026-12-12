@@ -1,0 +1,44 @@
+{
+  "checks": [
+    "Configuration stream lives in a verified unused bank83 allocation",
+    "Original configuration source preserved",
+    "Only low/high pointer operands change; all setup instructions and bank remain intact",
+    "Selection rectangles, columns and state-handling routine preserved",
+    "Both cursor rows use complete four-cell labels",
+    "Four settings rows retain their native separators and terminator",
+    "No configuration selection produces no stream or hook",
+    "Editing an unrelated option preserves original cursor glyph references",
+    "Configuration source tampering is rejected",
+    "Resource stays inside native allocation 0x2f89be",
+    "Resource tail and next stream unchanged 0x2f89be",
+    "Resource stays inside native allocation 0x2f9bb2",
+    "Resource tail and next stream unchanged 0x2f9bb2",
+    "Unrelated glyphs, icons and alphabet tail unchanged",
+    "Old blank reference retains blank pixels 0xe34",
+    "Old blank reference retains blank pixels 0xe74",
+    "Old blank reference retains blank pixels 0xeb4",
+    "Old blank reference retains blank pixels 0xef4",
+    "Native completed current ROM alpha24_config_integrated",
+    "Native decompressor returns exact French font alpha24_config_integrated",
+    "Native VRAM contains exact transformed French font alpha24_config_integrated",
+    "Native completed current ROM alpha24_custom_integrated",
+    "Native decompressor returns exact French font alpha24_custom_integrated",
+    "Native VRAM contains exact transformed French font alpha24_custom_integrated",
+    "Native completed current ROM alpha24_toggle_integrated",
+    "Native decompressor returns exact French font alpha24_toggle_integrated",
+    "Native VRAM contains exact transformed French font alpha24_toggle_integrated",
+    "All four option bits respond to native directional input",
+    "Default plural shares the complete singular TOUCHE in three cells"
+  ],
+  "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+  "native_runs": [
+    "alpha24_config_integrated",
+    "alpha24_custom_integrated",
+    "alpha24_toggle_integrated"
+  ],
+  "limitations": [
+    "Targeted settings and seeded route tests; no full playthrough.",
+    "Controller commands now translated; further paths still require review.",
+    "Blank glyph4F use beyond audited menu templates and settings streams still requires wider path coverage."
+  ]
+}

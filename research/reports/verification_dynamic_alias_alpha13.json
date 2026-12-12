@@ -1,0 +1,43 @@
+{
+  "base_rom_sha256": "bc0b3e389d271ec51f5b544292bc99038c54ff7f58af515b3fb437ca08f47701",
+  "tests": [
+    {
+      "kind": "default",
+      "manifest": {
+        "rom_sha256": "f89f2cb49c58d5bc30145388d630075a570b3be771b4b6f918a2bf3ba1d98537",
+        "script_sha256": "512e7aa729a40fe1df9a5d229899169b56b054939e6a381b7d479c7e4df5f649",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "first_dialog",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frame3100_sha256": "8e7093819198ba73ee161b8f6dff55d9e22e71c97daad0945c7e643af5cf311d",
+      "visual_observation": "Je connais J. Red !"
+    },
+    {
+      "kind": "renamed",
+      "manifest": {
+        "rom_sha256": "f89f2cb49c58d5bc30145388d630075a570b3be771b4b6f918a2bf3ba1d98537",
+        "script_sha256": "ce59629994b004463eb398e3c57b485b6b02f818350c07ff7a9f2a34bd4feb67",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 3600,
+        "mode": "alias_renamed",
+        "timeout_seconds": 50,
+        "exit_code": 0,
+        "completed_frames": "3600"
+      },
+      "frame3100_sha256": "f6885375cd6809da9ae154af6dd455a723b61493064848020e586b7e02eeccc5",
+      "visual_observation": "Je connais J. ALICE !"
+    }
+  ],
+  "native_name_reader": "84:E611 reads actor pointer from82:A189; actor00 address1B5F; at most five glyphs copied into7E:F700 followed by return jump",
+  "renamed_fixture": {
+    "address": "7E:1B5F",
+    "frame": 2900,
+    "name": "ALICE",
+    "purpose": "Diagnostic WRAM fixture only; not character-creation or natural-scene proof."
+  },
+  "limitations": "Only FF708 viewed in initial-scene diagnostic with default and changed name. Other two restored streams verified structurally, original scenes not run. Battle name B069 remains unresolved."
+}

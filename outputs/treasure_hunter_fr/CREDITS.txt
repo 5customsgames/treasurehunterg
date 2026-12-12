@@ -1,0 +1,9 @@
+Treasure Hunter G — atelier de traduction française
+
+Jeu original : Treasure Hunter G, Super Famicom.
+Base anglaise fournie : Metalhawk & Obsolete Translations, v1.0b2.
+L’atelier et le patch de travail français se construisent à partir de cette base.
+Émulateur utilisé pour les diagnostics : Mesen 2.1.1.
+Aucun émulateur ni aucune ROM ne sont distribués avec le paquet.
+
+Crédit français affiché sur l’écran titre : 5CUSTOMS.

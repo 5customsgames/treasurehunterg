@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('work/check_editor.py');s=p.read_text(encoding='utf-8').replace("('menus',36)","('menus',37)").replace("==36,'Menus", "==37,'Menus");p.write_text(s,encoding='utf-8')
+p=Path('work/check_graphics.py');s=p.read_text(encoding='utf-8').replace('n==1476','n==1466').replace('Three French labels','Four French labels').replace('three paired text rows','four paired text rows').replace("'compressed_bytes':1476","'compressed_bytes':1466").replace("Native save title and saving status separately viewed. Load title still requires native loading-screen validation.","Native save title, saving status and empty-slot label viewed. Load title still requires native loading-screen validation.");p.write_text(s,encoding='utf-8')
+p=Path('work/check_project.py');s=p.read_text(encoding='utf-8');s=s.replace("record(f\"All {len(project['assets'])} inventory/battle/ability/menu fields", "record(f\"All {sum(e.get('family')!='menu_graphics' for e in project['assets'])} inventory/battle/ability/menu fields")
+p.write_text(s,encoding='utf-8')

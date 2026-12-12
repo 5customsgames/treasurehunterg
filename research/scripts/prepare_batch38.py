@@ -1,0 +1,45 @@
+from pathlib import Path
+base=Path('work/translate_dialogues37.py').read_text(encoding='utf-8');a=base.index('rows={');b=base.index("f=r/'projet_fr.json'",a)
+rows='''rows={
+'D1919E6':"Oooh ! Dans ma tête, tout est permis ! Tout !",
+'D191A13':"Oooh ! Que faire de ces fantasmes qui débordent sans jamais s'épuiser !?",
+'D191A41':"Ouf... Les fantasmes se sont calmés. Mais... Je me sens un peu seul...",
+'D191A7E':"Apportez une grenouille, je l'achète 40 Giv.",
+'D191AE0':"Je prends donc <F8:04015D0170> grenouilles et vous remets <F8:04035E0170> Giv. Voici.",
+'D191B11':"Alors, à bientôt.",
+'D191B83':"Bien, alors voici.",
+'D191B9F':"Pas assez d'argent ? Rien à faire, alors.",
+'D191BB9':"Vos sacs sont pleins. Faites de la place et revenez.",
+'D191BDF':"Une poupée si jolie, pourtant...",
+'D1928B1':"Nous sommes bien arrivés !",
+'D1928D8':"Regardez dans l'urne d'observation !",
+'D192909':"Il y a une urne d'observation ici aussi !?",
+'D192921':"Bien sûr. L'urne d'observation est mon invention !",
+'D19293F':"Quoi ? Alors, celle de chez Mio...",
+'D192960':"Hahaha ! Un cadeau offert de tout coeur à ma chère Mio !",
+'D1929A3':"Enfin breeef ! Regardez dans l'urne d'observation !",
+'D1929FC':"Papa ! Encore gravement blessé !",
+'D192A18':"Dr Hello ! Où est Papa ? Où s'est-il effondré ?",
+'D192A3B':"À l'ouest d'ici, à Rekur, sans doute.",
+'D192A52':"Allons à Rekur ! Papa est là-bas !",
+'D192A6C':"Dites à votre père que l'Oiseau de fer est réparé, sauf sa source d'énergie.",
+'D192AA7':"Quoi ! Vous l'avez déjà trouvé !? Impossible. Vous avez oublié quelque chose ? Rekur est à l'ouest.",
+'D192ADA':"Compris ?",
+'D192BEE':"Nous voilà donc revenus à la tour de Babel...",
+'D192C16':"Dr Hello ! L'Oiseau de fer est réparé, j'espère !",
+'D192C3B':"Pas de salutations ! L'Oiseau de fer ! J'ai <F8:1689> !",
+'D192C95':"Tiens, Brown, le petit égaré ! Tes fils t'ont enfin retrouvé ?",
+'D192CBD':"Suivez-moi.",
+'D192DCF':"Quoi !? C'est l'Oiseau de fer où Papa est monté !",
+}
+'''
+base=base[:a]+rows+base[b:];a=base.index('notes={');b=base.index('for ident,note in notes.items()',a);base=base[:a]+'''notes={
+'D1919E6':'JP imagination libre sans limites, pas simple agitation des pensées.',
+'D192921':'JP urne d’observation présentée comme son invention ; terme cohérent avec les dialogues antérieurs.',
+'D1929FC':'JP le père est ENCORE gravement blessé, répétition conservée.',
+'D192A6C':'JP tout sauf partie motrice réparé, objet/but inchangé.',
+'D192AA7':'Réplique répartie avec 192ADA.',
+'D192ADA':'Suite de 192AA7 ; source JP commune.',
+'D192BEE':'Tour de Babel, pas dôme.',
+'D192C3B':'JP absence de besoin de salutations, pas ironie ; commande de plume préservée.'}
+'''+base[b:];base=base.replace('batch37','batch38').replace('dialogue_batch_marchands_portraits','dialogue_batch_urne_babel');Path('work/translate_dialogues38.py').write_text(base,encoding='utf-8')
