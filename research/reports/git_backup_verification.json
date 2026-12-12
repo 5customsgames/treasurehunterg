@@ -1,0 +1,10 @@
+{
+  "tested_commit": "4935ccdd91eac095d6e7aec60931f504a3c99f24",
+  "checks": [
+    "43 release payload hashes match after Git clone",
+    "Git clone rebuilds identical published alpha24 IPS",
+    "Rebuilt ROM matches verified alpha24 SHA256"
+  ],
+  "built_rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+  "limits": "Checks the alpha24 backup/reproducibility, not completion of the full translation or alpha25 prototype."
+}
