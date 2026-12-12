@@ -391,6 +391,15 @@ for option in sys.argv[9:]:
   item=int(option.removeprefix('inventory_first_'),16)
   if not 1<=item<=138:raise ValueError('Inventory diagnostic item id out of range')
   script=script.replace('local items={0x02,',f'local items={{0x{item:02x},')
+if 'menu_phase_trace' in sys.argv:
+ script=script.replace('local seen={}',"local seen={}\nlocal phase=assert(io.open(root..'menu_phase.tsv','w'));local lastphase=''")
+ script=script.replace('frame=frame+1',r"""frame=frame+1
+ if frame>=24000 then
+  local p=read(0x7e1883)|(read(0x7e1884)<<8)
+  local key=string.format('%04X %02X %02X %02X %02X %02X',p,read(0x7e1880),read(0x7e189c),read(0x7e18a5),read(0x7e18ba),read(0x7e18c0))
+  if key~=lastphase then phase:write(tostring(frame)..' '..key..'\n');phase:flush();lastphase=key end
+ end
+""")
 if 'mainmenu_selection_trace' in sys.argv:
  script=script.replace('local seen={}',r"""local seen={}
 local mt=assert(io.open(root..'mainmenu_selection.tsv','w'))
@@ -398,6 +407,78 @@ emu.addMemoryCallback(function()
  mt:write(string.format('%d %02X %02X\n',frame,read(0x7e1800),read(0x7e189c)));mt:flush()
 end,emu.callbackType.exec,0x828d68)
 """)
+if 'font_enqueue_trace' in sys.argv:
+ report=json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text());h=report['inventory_command_details']['hooks'][0];rawrom=Path(sys.argv[2]).read_bytes();pc=(h['body_cpu']>>16&127)*32768+(h['body_cpu']&32767);body=rawrom[pc:pc+h['bytes']];post=h['body_cpu']+body.index(bytes.fromhex('22c9b580'))+4
+ code=r"""local seen={}
+local en=assert(io.open(root..'font_enqueue.tsv','w'))
+local function dump(stage)
+ if frame<53400 or frame>53430 then return end
+ local st=emu.getState();local p=read(0x3b)|(read(0x3c)<<8)|(read(0x3d)<<16)
+ en:write(string.format('%d %s D%04X P%02X PTR%06X Q%02X ',frame,stage,st['cpu.d'],st['cpu.ps'],p,read(0x6b)))
+ for i=0,10 do en:write(string.format('%02X',read(p+i))) end;en:write('\n')
+ for i=0,read(0x6b)-2,2 do en:write(string.format('Q%02X D%04X S%04X B%02X L%04X\n',i,read(0x460+i)|(read(0x461+i)<<8),read(0x4e0+i)|(read(0x4e1+i)<<8),read(0x520+i),read(0x560+i)|(read(0x561+i)<<8))) end;en:flush()
+end
+emu.addMemoryCallback(function() dump('B5C9') end,emu.callbackType.exec,0x80b5c9)
+"""
+ code+=f"emu.addMemoryCallback(function() dump('AFTER') end,emu.callbackType.exec,{post})\n"
+ script=script.replace('local seen={}',code)
+if 'font_dma_register_trace' in sys.argv:
+ script=script.replace('local seen={}',r"""local seen={}
+local dq=assert(io.open(root..'font_dma_registers.tsv','w'))
+local function transfer(address,value)
+ if frame<53400 or frame>53430 then return end
+ local st=emu.getState()
+ for ch=0,7 do
+  if value&(1<<ch)~=0 then
+   local p=0x4300+ch*16;local src=read(p+2)|(read(p+3)<<8)|(read(p+4)<<16);local size=read(p+5)|(read(p+6)<<8)
+   dq:write(string.format('%d PC%02X%04X CH%d SRC%06X SIZE%04X\n',frame,st['cpu.k'],st['cpu.pc'],ch,src,size));dq:flush()
+  end
+ end
+end
+for _,base in ipairs({0x000000,0x800000,0x820000}) do emu.addMemoryCallback(transfer,emu.callbackType.write,base+0x420b,base+0x420b) end
+""")
+if 'font_queue_trace' in sys.argv:
+ script=script.replace('local seen={}',r"""local seen={}
+local qt=assert(io.open(root..'font_queue.tsv','w'))
+emu.addMemoryCallback(function()
+ if frame<53400 or frame>53430 then return end
+ local n=read(0x6b)
+ for i=0,n-2,2 do
+  local dest=read(0x460+i)|(read(0x461+i)<<8);local size=read(0x560+i)|(read(0x561+i)<<8)
+  local src=read(0x4e0+i)|(read(0x4e1+i)<<8)|(read(0x520+i)<<16)
+  local mode=read(0x4a0+i)|(read(0x4a1+i)<<8)
+  qt:write(string.format('%d %02X DEST%04X SIZE%04X SRC%06X MODE%04X\n',frame,i,dest,size,src,mode));qt:flush()
+ end
+end,emu.callbackType.exec,0x80b65a)
+""")
+if 'inventory_exit_dp_trace' in sys.argv:
+ hooks=json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text())['inventory_command_details']['hooks'] if 'compiled_inventory_trace' in sys.argv else json.loads(Path('work/inventory_romdma_hooks27.json' if 'romdma_trace' in sys.argv else 'work/inventory_exit_hooks27.json').read_text())
+ code=r"""local seen={}
+local ef=assert(io.open(root..'inventory_exit_dp.jsonl','w'));local pending={}
+local function snapshot()
+ local st=emu.getState();local data='';for i=0x3b,0x4c do data=data..string.format('%02X',read(i)) end
+ return {sp=st['cpu.sp'],x=st['cpu.x'],y=st['cpu.y'],dbr=st['cpu.dbr'],a=st['cpu.a'],ps=st['cpu.ps'],dp=data}
+end
+local function leave(kind)
+ local before=pending[kind];if not before then return end;pending[kind]=nil;local after=snapshot()
+ local ok=before.sp==after.sp and before.x==after.x and before.y==after.y and before.dbr==after.dbr and before.a==after.a and before.ps==after.ps and before.dp==after.dp
+ ef:write(string.format('{"frame":%d,"hook":%d,"preserved":%s,"sp":%d}\n',frame,kind,tostring(ok),after.sp));ef:flush()
+end
+"""
+ for h in hooks:
+  code+=f"emu.addMemoryCallback(function() pending[{h['hook_cpu']}]=snapshot() end,emu.callbackType.exec,{h['hook_cpu']})\n"
+  code+=f"emu.addMemoryCallback(function() leave({h['hook_cpu']}) end,emu.callbackType.exec,{h['restored_cpu']})\n"
+ script=script.replace('local seen={}',code)
+for option in sys.argv[9:]:
+ if option.startswith('inventory_flow_'):
+  flow=option.removeprefix('inventory_flow_');gate=int(sys.argv[5]);events={'x':[(0,2)],'a':[(120,124),(240,244)],'b':[],'down':[],'right':[]}
+  if flow in ('cancel','cancel_all'):events['b']=[(360,364),(480,484)]+([(600,604)] if flow=='cancel_all' else [])
+  elif flow=='give_cancel':events['right']=[(360,364)];events['a']+=[(480,484)];events['b']=[(600,604),(720,724),(840,844)]
+  elif flow=='use':events['a']+=[(480,484),(600,604)];events['b']=[(840,844),(960,964),(1080,1084)]
+  elif flow=='discard_cancel':events['down']=[(360,364)];events['right']=[(420,424)];events['a']+=[(480,484)];events['b']=[(600,604),(720,724),(840,844),(960,964)]
+  else:raise ValueError('Unknown inventory flow')
+  presses=';'.join('buttons.'+key+'='+(' or '.join(f'(t>={lo} and t<{hi})' for lo,hi in ranges) if ranges else 'false') for key,ranges in events.items())
+  script=script.replace('emu.setInput(buttons,0)',f'if frame>={gate} then for key,_ in pairs(buttons) do buttons[key]=false end;local t=frame-{gate};{presses} end;emu.setInput(buttons,0)')
 if 'inventory_dp_trace' in sys.argv:
  script=script.replace('local seen={}',r"""local seen={}
 local tracefile=assert(io.open(root..'inventory_dp_trace.jsonl','w'));local entries={}

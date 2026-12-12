@@ -64,6 +64,24 @@ précèdent la correction des descripteurs : ne pas les certifier comme preuve d
 chargement de police actuel. Le prototype alpha26 utilisant les tampons WRAM et
 sa restauration limitée aux réglages sont également abandonnés.
 
+### Vérifications supplémentaires du 13 décembre
+
+Le candidat SHA-256 `cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852`
+a été testé dans sept scénarios natifs. Le vérificateur
+`research/scripts/verify_inventory_native27.py` réussit 38 assertions ; son rapport
+est `outputs/treasure_hunter_fr/verification_inventaire_native27.json`. Les images,
+manifestes et traces sont sous `research/evidence/alpha27_current_*` (les dumps
+complets restent locaux). BOIRE, retour vers personnalisation et traduction
+partielle anglaise sont inspectés. Utilisation/don/jeter et sortie combat ont
+un inventaire, une VRAM finale complète et une capture finale identiques aux
+contrôles alpha24 correspondants. Les quantités sont 7/8, 7/9, 7/8 et 8/8.
+La page finale de sortie combat est comparée au contrôle, pas supposée égale à
+la police normale : d'autres graphismes natifs réutilisent cette mémoire.
+Les quatre glyphes de repli DF8020 testés correspondent aux pixels natifs.
+Les contrôles structurels, éditeur et commandes ont été relancés avec succès
+(33, 45, 96). Ces résultats ne remplacent pas le test dédié de fusion DMA,
+les autres chemins d'interface ni la validation d'une nouvelle livraison.
+
 ### Prochaines actions, dans cet ordre
 
 1. Relancer `work/verify_fallback_primary_pixels27.py` avec une sortie courte :

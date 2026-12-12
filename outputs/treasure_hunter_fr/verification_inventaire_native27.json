@@ -1,0 +1,284 @@
+{
+  "candidate_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "checks": [
+    "world_potion: exact ROM and completed native run",
+    "world_potion: executed Lua hash",
+    "world_potion: observed hook registers and DP preserved",
+    "world_potion: exact expected native font page",
+    "world_custom: exact ROM and completed native run",
+    "world_custom: executed Lua hash",
+    "world_custom: observed hook registers and DP preserved",
+    "world_custom: exact expected native font page",
+    "use: exact ROM and completed native run",
+    "use: executed Lua hash",
+    "use: observed hook registers and DP preserved",
+    "use: exact expected native font page",
+    "give: exact ROM and completed native run",
+    "give: executed Lua hash",
+    "give: observed hook registers and DP preserved",
+    "give: exact expected native font page",
+    "discard: exact ROM and completed native run",
+    "discard: executed Lua hash",
+    "discard: observed hook registers and DP preserved",
+    "discard: exact expected native font page",
+    "battle_cancel: exact ROM and completed native run",
+    "battle_cancel: executed Lua hash",
+    "battle_cancel: observed hook registers and DP preserved",
+    "partial_frog: exact ROM and completed native run",
+    "partial_frog: executed Lua hash",
+    "partial_frog: observed hook registers and DP preserved",
+    "use: inventory block exactly matches control",
+    "use: full final VRAM equals control",
+    "use: final screenshot equals control",
+    "give: inventory block exactly matches control",
+    "give: full final VRAM equals control",
+    "give: final screenshot equals control",
+    "discard: inventory block exactly matches control",
+    "discard: full final VRAM equals control",
+    "discard: final screenshot equals control",
+    "battle_cancel: inventory block exactly matches control",
+    "battle_cancel: full final VRAM equals control",
+    "battle_cancel: final screenshot equals control"
+  ],
+  "count": 38,
+  "runs": [
+    {
+      "name": "world_potion",
+      "manifest": {
+        "rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+        "script_sha256": "d6a31e8bbcf5f12e0a187fd15ea13b342bfe9837f85e42f4d601efa6bc7b0588",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "observed_hooks": 1
+    },
+    {
+      "name": "world_custom",
+      "manifest": {
+        "rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+        "script_sha256": "9038e1dcb3d404c6499372549a9b525e2fbd22baaa86d3a7f879c008905946ff",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25420,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1430,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25420"
+      },
+      "observed_hooks": 3
+    },
+    {
+      "name": "use",
+      "manifest": {
+        "rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+        "script_sha256": "d57a17592cffdc995e714fca59e71cdb62f1a375814125038a6dadd1bb98c651",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25320,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1330,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25320"
+      },
+      "observed_hooks": 6
+    },
+    {
+      "name": "give",
+      "manifest": {
+        "rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+        "script_sha256": "a3afe5f9ecdaf9b9a3d1874354f6c55bd6536c7cc857721aaaae14eba5b7e147",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25420,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1430,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25420"
+      },
+      "observed_hooks": 4
+    },
+    {
+      "name": "discard",
+      "manifest": {
+        "rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+        "script_sha256": "cb2f0e2f8a45e38072321faba3ce5589e5748c1cffd51e18f2413ce4f5c93f92",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25420,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1430,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25420"
+      },
+      "observed_hooks": 4
+    },
+    {
+      "name": "battle_cancel",
+      "manifest": {
+        "rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+        "script_sha256": "53dec3464f84b57c21cc9e615630bdc0d83ceee67c11331b34167fe9f8cfe21a",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 54420,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 2080,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "54420"
+      },
+      "observed_hooks": 5
+    },
+    {
+      "name": "partial_frog",
+      "manifest": {
+        "rom_sha256": "0fd397aa4316ac30d653b54fdb700b2a7cdc504b1bba084a9eb72dd38246e848",
+        "script_sha256": "2b5ee226b49f489b97d9be9a1793d15fe0dd174e5b8e97ba46ce2019f2849785",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "53820"
+      },
+      "observed_hooks": 1
+    }
+  ],
+  "limits": [
+    "Diagnostic injected items, not natural acquisition",
+    "No complete playthrough or exhaustive text coverage",
+    "Queue coalescing still needs a dedicated native observation",
+    "Battle exit font compared with control; other native graphics reuse this page",
+    "Partial frog screenshot inspected: USE/HAND/TOSS/DROP preserved"
+  ]
+}

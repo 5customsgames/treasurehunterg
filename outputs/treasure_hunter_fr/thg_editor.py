@@ -2,6 +2,7 @@
 import json
 import hashlib
 import re
+import thg_inventory_commands
 from pathlib import Path
 import tkinter as tk
 from tkinter import ttk,filedialog,messagebox
@@ -160,8 +161,10 @@ class Editor:
         if not row['french']:self.validation.set('Vide : le texte anglais sera conservé.');return
         if self.rom is None:self.validation.set('Choisissez la ROM anglaise pour vérifier les glyphes et la largeur.');return
         try:
-            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics') else validate_translation
+            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands') else validate_translation
             raw,widths=validator(row,self.rom,self.font)
+            if row.get("family")=="inventory_commands":
+                self.validation.set(f"Action d’inventaire : {widths[0]} px / {thg_inventory_commands.maximum(row['id'])} · police contextuelle, capitales françaises.");return
             if row.get("family")=="interface_graphics":
                 detail=" Les 24 premiers pixels sont aussi affichés dans les lignes de personnalisation : TOUCHES y donne TOUCHE." if row['id']=='U009.message' else ""
                 self.validation.set(f"Menu : {widths[0]} px · capitales françaises. La construction vérifie la place après compression."+detail);return

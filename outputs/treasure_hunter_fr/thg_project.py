@@ -11,6 +11,7 @@ import thg_graphics
 import thg_places
 import thg_title
 import thg_interface
+import thg_inventory_commands
 from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
                        encode, special_tokens, french_font, FONT, FR_CODES,
                        pc_to_cpu, cpu_to_pc, glyph_width)
@@ -250,7 +251,7 @@ def extract_project(rom,jp=None,kanji=None,english_traces=(),japanese_traces=())
                 row.update(japanese=text,jp_raw_hex=jp[p:p+n].hex(),
                            jp_alignment='observed' if p in jp_observed else 'same_offset_candidate')
             except (ValueError,IndexError,KeyError):pass
-    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom)
+    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom,jp)
     return dict(format='thg-fr-dialogs-1',source_sha256=SOURCE_SHA256,
                 japanese_sha256=JP_SHA256 if jp is not None else None,
                 scope='Event-0F candidates; menus, graphics and other text paths are not complete.',
@@ -380,6 +381,7 @@ def encoded_widths(raw,rom,font):
 
 
 def validate_asset(row,rom,font):
+    if row.get("family")=="inventory_commands":return thg_inventory_commands.validate_text(row["id"],row["french"])
     if row.get("family")=="interface_graphics":return thg_interface.validate_text(row["id"],row["french"])
     if row.get("family")=="title_graphics":return thg_title.validate_text(row["id"],row["french"],rom)
     if row.get("family")=="place_labels":return thg_places.validate_text(row["id"],row["french"])
@@ -527,7 +529,7 @@ def build_project(rom,project):
         for field in ('offset','length','raw_hex','english','references','controls'):
             if row.get(field)!=ref[field]:raise ValueError(f"{row['id']} : métadonnée source modifiée ({field}).")
         if row.get('french'):selected.append(row)
-    asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)
+    asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom)
     asset_canonical={e['id']:e for e in asset_source};asset_rows=project.get('assets',[])
     if len(asset_rows)!=len(asset_canonical) or {e['id'] for e in asset_rows}!=set(asset_canonical):
         raise ValueError('Catalogue inventaire / bestiaire / compétences / menus / lieux incomplet ou dupliqué. Mettre à jour le projet avec conservation des retouches.')
@@ -548,6 +550,11 @@ def build_project(rom,project):
     near_items=NearAllocator(rom,0xe0000,source_spans);near_battle=NearAllocator(rom,0x160000,source_spans)
     near_menu=NearAllocator(rom,0x18000,source_spans)
     near_title=NearAllocator(rom,0x28000,source_spans+[(e['offset'],e['offset']+e['length']) for e in rows])
+    inventory_commands=[row for row in selected_assets if row.get('family')=='inventory_commands']
+    inventory_spans=source_spans+[(e['offset'],e['offset']+e['length']) for e in rows]+[(thg_inventory_commands.TABLE,thg_inventory_commands.SOURCE_END)]
+    near_inventory=NearAllocator(rom,0x10000,inventory_spans)
+    near_inventory_font=NearAllocator(rom,thg_inventory_commands.FONT_BANK,inventory_spans)
+    inventory_details=None
     compiled_assets={e['id']:validate_asset(e,rom,font) for e in selected_assets}
     groups=defaultdict(list)
     for row in asset_source:
@@ -561,7 +568,7 @@ def build_project(rom,project):
     selected_by_id={e['id']:e for e in selected_assets}
     original_stubs={};private_stubs={}
     for row in selected_assets:
-        if row.get('build_support') in ('choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface'):continue
+        if row.get('build_support') in ('choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','inventory_command_graphics'):continue
         raw,widths=compiled_assets[row['id']]
         if row['family']=='battle_units':
             body=near_battle.allocate(len(raw)+1)
@@ -597,7 +604,7 @@ def build_project(rom,project):
     for row in stream_rows:
         if 3<=row['length']<6:
             short[row['id']]=native.add(b'\x00'*5,deduplicate=False)
-    allocator=Allocator(rom,[(p,p+0x8000) for p in native.used_banks])
+    allocator=Allocator(rom,[(p,p+0x8000) for p in native.used_banks]+([(thg_inventory_commands.FONT_BANK,thg_inventory_commands.FONT_BANK+0x8000)] if inventory_commands else []))
     for row in stream_rows:
         if any(row['offset']<start+length and row['offset']+row['length']>start for start,length in protected_writes):
             raise ValueError(f"{row['id']} : la zone source chevauche une retouche de menu ; réexaminer cette racine candidate.")
@@ -640,7 +647,7 @@ def build_project(rom,project):
             changes.append(dict(id=row['id'],family=row['family'],resource=start,compressed_bytes=used_size,widths=compiled_assets[row['id']][1]))
             if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
     interface=[row for row in selected_assets if row.get('family')=='interface_graphics']
-    if interface:
+    if interface or inventory_commands:
         for stream_builder,operands in ((thg_interface.config_stream,thg_interface.CONFIG_OPERANDS),(thg_interface.custom_stream,thg_interface.CUSTOM_OPERANDS)):
             stream=stream_builder(rom,interface)
             if stream is None:continue
@@ -653,6 +660,15 @@ def build_project(rom,project):
                 result[operand]=value;protected_writes.append((operand,1))
             protected_writes.append((body,len(stream)))
         resources=thg_interface.build(rom,interface)
+        if inventory_commands:
+            resources,inventory_writes,inventory_details=thg_inventory_commands.build(rom,inventory_commands,resources,near_inventory_font,near_inventory)
+            for start,data,label in inventory_writes:
+                if any(start<p+n and start+len(data)>p for p,n in protected_writes):
+                    raise ValueError('Chevauchement des commandes graphiques d’inventaire : '+label)
+                result[start:start+len(data)]=data;protected_writes.append((start,len(data)))
+            for row in inventory_commands:
+                changes.append(dict(id=row['id'],family=row['family'],widths=compiled_assets[row['id']][1]))
+                if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
         for start,packed in resources:
             length=len(packed)
             if any(start<p+n and start+length>p for p,n in protected_writes):
@@ -694,7 +710,7 @@ def build_project(rom,project):
         for row in places:
             changes.append(dict(id=row['id'],family=row['family'],resource=body,compressed_bytes=len(packed),font_resource=font_body,font_compressed_bytes=len(font_packed),widths=compiled_assets[row['id']][1]))
             if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
-    used={v for row in selected+selected_assets if row.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics') for v in encode(row['french']) if v in font}
+    used={v for row in selected+selected_assets if row.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands') for v in encode(row['french']) if v in font}
     for code in used:
         start=FONT+(code-1)*22;result[start:start+22]=font[code]
         protected_writes.append((start,22))
@@ -705,10 +721,11 @@ def build_project(rom,project):
     protected_writes.extend(allocator.regions+native.regions+[(0x7fdc,4)])
     counts=Counter(e['family'] for e in selected_assets);category_counts=Counter(e['category'] for e in selected_assets)
     return bytes(result),dict(translated=len(selected)+len(selected_assets),dialog_translated=len(selected),
-                             inventory_translated=counts['inventory'],bestiary_translated=counts['battle_units'],ability_translated=counts['abilities'],menu_translated=category_counts['menus'],combat_message_translated=category_counts['combat_messages'],graphics_translated=counts['menu_graphics']+counts['title_graphics']+counts['interface_graphics'],interface_translated=counts['interface_graphics'],title_translated=counts['title_graphics'],places_translated=counts['place_labels'],
+                             inventory_translated=counts['inventory'],bestiary_translated=counts['battle_units'],ability_translated=counts['abilities'],menu_translated=category_counts['menus'],combat_message_translated=category_counts['combat_messages'],graphics_translated=counts['menu_graphics']+counts['title_graphics']+counts['interface_graphics']+counts['inventory_commands'],inventory_commands_translated=counts['inventory_commands'],interface_translated=counts['interface_graphics'],title_translated=counts['title_graphics'],places_translated=counts['place_labels'],
                              allocations=allocator.regions,near_item_allocations=near_items.regions,
                              near_battle_allocations=near_battle.regions,near_menu_allocations=near_menu.regions,native_table_banks=sorted(native.used_banks),
                              allowed_write_spans=protected_writes,
+                             inventory_command_details=inventory_details,near_inventory_allocations=near_inventory.regions,inventory_font_allocations=near_inventory_font.regions,
                              changes=changes,font_codes=sorted(used),warnings=warnings,
                              checksum=f'{checksum:04X}',sha256=hashlib.sha256(result).hexdigest(),
                              emulator_validation='not automatically certified by builder')
