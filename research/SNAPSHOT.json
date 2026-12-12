@@ -1,5 +1,5 @@
 {
-  "date_client": "2026-12-12",
+  "date_client": "2026-12-13",
   "files": [
     {
       "source": "work/SESSION_CHECKPOINT.txt",
@@ -108,6 +108,12 @@
       "path": "research/scripts/alpha09_names_final_contact.py",
       "bytes": 801,
       "sha256": "639922e5c892d617a2691ec7b20afde8ba90e7d1b4ff10690dac7468917e5d21"
+    },
+    {
+      "source": "work/alpha27_partial_equip.build.json",
+      "path": "research/catalog_history/alpha27_partial_equip.build.json",
+      "bytes": 1426690,
+      "sha256": "ba81e136452dcb97a7ff98ad7eef4d80cf3672a2afaf7084ab0fd4f1bb36887f"
     },
     {
       "source": "work/analyze_combat_reader.py",
@@ -242,16 +248,28 @@
       "sha256": "a8fd1dd634d5c0179be948be5db1a39d63004a198832321143ea7e348bb15002"
     },
     {
+      "source": "work/check_credits27.py",
+      "path": "research/scripts/check_credits27.py",
+      "bytes": 3453,
+      "sha256": "20a1b6845f3686a4da2ec364d38a698bace509e47ac9410621f76c00ccf42ba5"
+    },
+    {
       "source": "work/check_custom.py",
       "path": "research/scripts/check_custom.py",
       "bytes": 5299,
       "sha256": "37576a8885c199ec50c3b5d2f41f3e2700f0381c043a80a7753d95839331786b"
     },
     {
+      "source": "work/check_custom27.py",
+      "path": "research/scripts/check_custom27.py",
+      "bytes": 5351,
+      "sha256": "1badda48bc927585b831347694e1244e58e87b0b6bcdf53944618dddb0a6b8e2"
+    },
+    {
       "source": "work/check_editor.py",
       "path": "research/scripts/check_editor.py",
-      "bytes": 8587,
-      "sha256": "542e7dc93bf5458009df54be5c86cd277a573d53bbe932688dc2d05277ef2dc5"
+      "bytes": 9286,
+      "sha256": "f6c12d90859d33dc622fb767b9e351d1ac589bfe0a15760f06a5535856bcea0c"
     },
     {
       "source": "work/check_extended_title_oam20.py",
@@ -272,10 +290,22 @@
       "sha256": "f4896eebebf4f4c0a0d8aa5e3e141c2f5c8ae4de585bd782f614febc79e3f96a"
     },
     {
+      "source": "work/check_graphics27.py",
+      "path": "research/scripts/check_graphics27.py",
+      "bytes": 4447,
+      "sha256": "e3803a7e2280bd06b11d65ecb195dd7eeefff6122d4e645de444fc3b04886f70"
+    },
+    {
       "source": "work/check_interface.py",
       "path": "research/scripts/check_interface.py",
       "bytes": 3603,
       "sha256": "302c55ee15dfb52aebb8b4fe708b0d828e41955507a9fc9af7f6328a418922c1"
+    },
+    {
+      "source": "work/check_inventory_commands.py",
+      "path": "research/scripts/check_inventory_commands.py",
+      "bytes": 5481,
+      "sha256": "8d7f9b63a5f40c9fb619378a53aa4373bffc071d46baa78535c2e1d4089354e5"
     },
     {
       "source": "work/check_inventory_native.py",
@@ -304,8 +334,8 @@
     {
       "source": "work/check_project.py",
       "path": "research/scripts/check_project.py",
-      "bytes": 13400,
-      "sha256": "82f6c6971ff7282936eec1e6a0037c0d5a059d5ec61fd9df36329bcb95fd78d2"
+      "bytes": 13442,
+      "sha256": "3da3937a56aab813bd5acf163ad110581cdf6f9d3699a56e190f1b250007f4fe"
     },
     {
       "source": "work/check_reserved_ui_map_refs21.py",
@@ -324,6 +354,12 @@
       "path": "research/scripts/check_saved_locations.py",
       "bytes": 4706,
       "sha256": "058b70395efea79a08200f348b5529d1940a6854eccbcedabe5e4913853b5996"
+    },
+    {
+      "source": "work/check_saved_locations27.py",
+      "path": "research/scripts/check_saved_locations27.py",
+      "bytes": 4706,
+      "sha256": "b28d86911aa657e6e22ec4ab71934d495b2a5765198cffe5f2f849835e548d35"
     },
     {
       "source": "work/check_skills_native.py",
@@ -348,6 +384,12 @@
       "path": "research/scripts/check_title.py",
       "bytes": 4550,
       "sha256": "3edf0e5e02790b120d04c9f62ddce69a7ab5d65a96e7b5530cf4f0820a32a769"
+    },
+    {
+      "source": "work/check_title27.py",
+      "path": "research/scripts/check_title27.py",
+      "bytes": 4546,
+      "sha256": "fdc89f140a0f1d626c8a6a3fa8a0fb857c076baf501480f94ff776ed572ced95"
     },
     {
       "source": "work/check_title_descriptor_free_space.py",
@@ -1066,8 +1108,8 @@
     {
       "source": "work/editor_alpha03_test.json",
       "path": "research/catalog_history/editor_alpha03_test.json",
-      "bytes": 3501872,
-      "sha256": "0e05fd48562c06e6a01e88d45bee87d5b286cdc7b2c6228f3e496069be2b3004"
+      "bytes": 3519641,
+      "sha256": "cd53e9013e21f917d3366ec5f397b7e640423b2aa8b49494dfb12905e560ea1a"
     },
     {
       "source": "work/editor_manifest22.py",
@@ -1158,6 +1200,12 @@
       "path": "research/reports/fe_translations_batch.json",
       "bytes": 1043,
       "sha256": "c5e5e5718044647a59a8994de942f601d4c4de041eb780ba216d57222afedc61"
+    },
+    {
+      "source": "work/fill_inventory_source_signature27.py",
+      "path": "research/scripts/fill_inventory_source_signature27.py",
+      "bytes": 275,
+      "sha256": "cf687bb154508055b4c3d2138eefdb6f42933effe7cd46aeacdc18118989b302"
     },
     {
       "source": "work/final_git_handoff_checkpoint25.py",
@@ -1340,6 +1388,12 @@
       "sha256": "13d10e452931dacd61a954a5846b40ef167dbc8c02440a25a2a5f442318604b3"
     },
     {
+      "source": "work/fix_inventory_dma_banks27.py",
+      "path": "research/scripts/fix_inventory_dma_banks27.py",
+      "bytes": 3307,
+      "sha256": "34d9821ab6979427458af64f2bc22f44047e425b17fa72cdb1cedab0e3459b50"
+    },
+    {
       "source": "work/fix_inventory_name_width.py",
       "path": "research/scripts/fix_inventory_name_width.py",
       "bytes": 1304,
@@ -1418,10 +1472,28 @@
       "sha256": "7fb5139740453cf68befa7663ab37c0a815874486942cacb2168bb6491d4f605"
     },
     {
+      "source": "work/font_dma_register_driver27.py",
+      "path": "research/scripts/font_dma_register_driver27.py",
+      "bytes": 932,
+      "sha256": "d371cb75216a7da900cb74df57865c6504c00dec36455d27c319306a9e5280b1"
+    },
+    {
+      "source": "work/font_enqueue_trace_driver27.py",
+      "path": "research/scripts/font_enqueue_trace_driver27.py",
+      "bytes": 1445,
+      "sha256": "4176f30902fbdecca673a0702538c346e9299dc9bb87ea6cbd5d69da4d32eea0"
+    },
+    {
       "source": "work/font_loader_records25.py",
       "path": "research/scripts/font_loader_records25.py",
       "bytes": 216,
       "sha256": "7285dd5e0bb2a0b3ff35611ac925319801b97722e7f29715ea8c1ba7328ff957"
+    },
+    {
+      "source": "work/font_queue_trace_driver27.py",
+      "path": "research/scripts/font_queue_trace_driver27.py",
+      "bytes": 858,
+      "sha256": "95086a0c8e930b3581e47094a95f203b3d346f39073ef0a971dc7c78e0b168a2"
     },
     {
       "source": "work/font_upload_trace_driver25.py",
@@ -1508,6 +1580,18 @@
       "sha256": "68f2a0b31f25cac7c5effb6f2443ae92276fbaeed3f28550dc01ee45fa839c53"
     },
     {
+      "source": "work/inspect_compiled_descriptors27.py",
+      "path": "research/scripts/inspect_compiled_descriptors27.py",
+      "bytes": 412,
+      "sha256": "9afc4374e6da6a06cb6d3c92fc7e5c5bbd3db8e307111c2c6c0940b331abfb8f"
+    },
+    {
+      "source": "work/inspect_compiled_font27.py",
+      "path": "research/scripts/inspect_compiled_font27.py",
+      "bytes": 944,
+      "sha256": "6c81cbb828f8b2c24202ec7357a9d7c7a22506651dc7fed1eb53dc184d6fd6d2"
+    },
+    {
       "source": "work/inspect_credit_text_style.py",
       "path": "research/scripts/inspect_credit_text_style.py",
       "bytes": 277,
@@ -1518,6 +1602,12 @@
       "path": "research/scripts/inspect_custom_guard24.py",
       "bytes": 343,
       "sha256": "aae29e7fa416f9cacdc8e6d24811ba568cb550b789b3a5d94d0fe27b1d97bb69"
+    },
+    {
+      "source": "work/inspect_dma_descriptor_table27.py",
+      "path": "research/scripts/inspect_dma_descriptor_table27.py",
+      "bytes": 140,
+      "sha256": "ce302350e62e1bf68db0a69160cc8bbe5c8fe684817172239e73c6c1253eb9c8"
     },
     {
       "source": "work/inspect_font_conversion25.py",
@@ -1580,6 +1670,24 @@
       "sha256": "e214c86e3525020e56bb52ba313e4f17fb3084d51d328e47b6b78dc8726195e0"
     },
     {
+      "source": "work/inspect_menu_state_pop27.py",
+      "path": "research/scripts/inspect_menu_state_pop27.py",
+      "bytes": 142,
+      "sha256": "1aadf4f07c9cae7f1f6609c56292ccb9ddd5152a71ec727b4cfcce65a0a37569"
+    },
+    {
+      "source": "work/inspect_menu_state_stack27.py",
+      "path": "research/scripts/inspect_menu_state_stack27.py",
+      "bytes": 142,
+      "sha256": "2f857dad914ab7907f0cbca3b8c21872f46994e4475a1df180fe093f41d1e7a3"
+    },
+    {
+      "source": "work/inspect_menu_transition27.py",
+      "path": "research/scripts/inspect_menu_transition27.py",
+      "bytes": 142,
+      "sha256": "7dd0001ab6fe9c3a96cba7fc07c2076dc03b6c376c1d70c6ede522235a677000"
+    },
+    {
       "source": "work/inspect_name_glyph_encoding21.py",
       "path": "research/scripts/inspect_name_glyph_encoding21.py",
       "bytes": 653,
@@ -1590,6 +1698,24 @@
       "path": "research/scripts/inspect_name_map21.py",
       "bytes": 430,
       "sha256": "21de85349931946cf66c5f3436ff55416647646ae5da0bd313f5599c60c6852c"
+    },
+    {
+      "source": "work/inspect_nmi_dma27.py",
+      "path": "research/scripts/inspect_nmi_dma27.py",
+      "bytes": 140,
+      "sha256": "71d41161d4520088c51a9d62f9e31465034a8d61e5a81e2f6c6bb457efe0aa45"
+    },
+    {
+      "source": "work/inspect_nmi_font_queue27.py",
+      "path": "research/scripts/inspect_nmi_font_queue27.py",
+      "bytes": 138,
+      "sha256": "17ca3c4025aca1c7e78032911b27dd24abd1dd2d64dcc6523df2d30be1119831"
+    },
+    {
+      "source": "work/inspect_root_cleanup27.py",
+      "path": "research/scripts/inspect_root_cleanup27.py",
+      "bytes": 142,
+      "sha256": "1f4f1b9f4646569ac9ded417d41241c01cb6edb34df7c149e929384024ba10f4"
     },
     {
       "source": "work/inspect_save_layer1.py",
@@ -1712,6 +1838,12 @@
       "sha256": "03368aba695496d5cb70c3163cf23c801ffe2099b4a085bb390dc90bec83c992"
     },
     {
+      "source": "work/integrate_inventory_commands27.py",
+      "path": "research/scripts/integrate_inventory_commands27.py",
+      "bytes": 4966,
+      "sha256": "fd735fb4257702e26b88c7ec0b4f4d43058ce899c9a6651d85c3c0f4f71d889e"
+    },
+    {
       "source": "work/integrate_save_locations.py",
       "path": "research/scripts/integrate_save_locations.py",
       "bytes": 2824,
@@ -1802,6 +1934,18 @@
       "sha256": "d282ca932ed596e801cede9aa9312a676ba0dbb02914b26836a5c01f481472ad"
     },
     {
+      "source": "work/inventory_exit_flow_driver27.py",
+      "path": "research/scripts/inventory_exit_flow_driver27.py",
+      "bytes": 2468,
+      "sha256": "102df0ce862f32fd3958531fe3ddce1dceb5c035d1c7d89ba214cb1a45b6b445"
+    },
+    {
+      "source": "work/inventory_exit_hooks27.json",
+      "path": "research/reports/inventory_exit_hooks27.json",
+      "bytes": 447,
+      "sha256": "2deef1cf14489439400be8222c32c1293b584e2bf21b91e89dc7b934a0456da4"
+    },
+    {
       "source": "work/inventory_extended_font25.json",
       "path": "research/reports/inventory_extended_font25.json",
       "bytes": 16898,
@@ -1836,6 +1980,12 @@
       "path": "research/scripts/inventory_restore_driver26.py",
       "bytes": 948,
       "sha256": "5af1286fd2ccdce665741b7b063d3457579738cbd2e2277c3c18a3cedf0e0f0d"
+    },
+    {
+      "source": "work/inventory_romdma_hooks27.json",
+      "path": "research/reports/inventory_romdma_hooks27.json",
+      "bytes": 592,
+      "sha256": "d51c7756ffe483516b63493b697003da72bca72279927a51318adf3c8cf9c1e5"
     },
     {
       "source": "work/inventory_source25.py",
@@ -1890,6 +2040,12 @@
       "path": "research/scripts/measure_title_text20.py",
       "bytes": 578,
       "sha256": "77eda148e0b07d146242b1467d580171df92aac73d3a040809475aaa09fca091"
+    },
+    {
+      "source": "work/menu_phase_trace_driver27.py",
+      "path": "research/scripts/menu_phase_trace_driver27.py",
+      "bytes": 777,
+      "sha256": "cc21f83b5aa6403bbe4cd180095a2b94f58e0904e1846f3e0b3df8e222dd536b"
     },
     {
       "source": "work/naming_audit21.json",
@@ -2190,6 +2346,18 @@
       "path": "research/catalog_history/package_alpha24_rebuilt.build.json",
       "bytes": 1421316,
       "sha256": "99c06552f15db3f75b47de92c58d8d4d8565602a2284d2983339bd601caaf409"
+    },
+    {
+      "source": "work/package_alpha27.py",
+      "path": "research/scripts/package_alpha27.py",
+      "bytes": 8622,
+      "sha256": "166af96b367c1f90f260338b5bf5b6f31eed46b29ce5f9afc93af830802a69e9"
+    },
+    {
+      "source": "work/package_alpha27_rebuilt.build.json",
+      "path": "research/catalog_history/package_alpha27_rebuilt.build.json",
+      "bytes": 1428815,
+      "sha256": "d16957836c571df1e99b9a626e4d798e7447b26d49b5a3bfa66d7315a06dbf67"
     },
     {
       "source": "work/package_rebuilt.build.json",
@@ -2618,6 +2786,12 @@
       "sha256": "31b6124409889ab5565f7366fd1764ebead68665cc9fea67dc273ea12f154aa1"
     },
     {
+      "source": "work/prepare_compiled_inventory_trace27.py",
+      "path": "research/scripts/prepare_compiled_inventory_trace27.py",
+      "bytes": 609,
+      "sha256": "bc1ee7f8d3e9374acdffc22a955a2fc951e0fc7b54a959f2cbfdef1a630dd7f6"
+    },
+    {
       "source": "work/prepare_confirmation_cancel_and_title20.py",
       "path": "research/scripts/prepare_confirmation_cancel_and_title20.py",
       "bytes": 1252,
@@ -2652,6 +2826,12 @@
       "path": "research/scripts/prepare_git_docs25.py",
       "bytes": 4701,
       "sha256": "a167132ed338affcbd8d95126439eb13600e59e89b635b07f27087a7495e7899"
+    },
+    {
+      "source": "work/prepare_inventory_tests27.py",
+      "path": "research/scripts/prepare_inventory_tests27.py",
+      "bytes": 1371,
+      "sha256": "95c9a4e396121da0ba2c8e674421e01ff63e12ec5f9bf9c8d6802967b010196b"
     },
     {
       "source": "work/prepare_logo_probe21.py",
@@ -2712,6 +2892,12 @@
       "path": "research/scripts/prepare_package18.py",
       "bytes": 3227,
       "sha256": "c74f03ae7d48d278f5e667f6f12f25ec6dfd8390f643e89ed68d65b244987155"
+    },
+    {
+      "source": "work/prepare_romdma_tests27.py",
+      "path": "research/scripts/prepare_romdma_tests27.py",
+      "bytes": 530,
+      "sha256": "868c0e5c0bc99262bc8fd8c17b10ba067b0fc3fa5cd1741e6b5f264e2689481b"
     },
     {
       "source": "work/prepare_save_header_fr.py",
@@ -3206,6 +3392,12 @@
       "sha256": "a8fdcff2a78fb69bc5c35d55ebd7ca382e1c54b3afbcfaeb00bf5560dd00b260"
     },
     {
+      "source": "work/projet_fr_before_inventory_commands27.json",
+      "path": "research/catalog_history/projet_fr_before_inventory_commands27.json",
+      "bytes": 3501805,
+      "sha256": "6a17c35332c796a831f26f372a7c20fb1d4f40dd52b2e1f16aba7994813562be"
+    },
+    {
       "source": "work/projet_fr_before_inventory_width_fix.json",
       "path": "research/catalog_history/projet_fr_before_inventory_width_fix.json",
       "bytes": 2917684,
@@ -3278,10 +3470,22 @@
       "sha256": "0271207870225b193f5bece24879f4a4a63d712762116daa6f437e28f4b27a45"
     },
     {
+      "source": "work/prototype_inventory_exit27.py",
+      "path": "research/scripts/prototype_inventory_exit27.py",
+      "bytes": 2402,
+      "sha256": "7ad0a9e510f3e8753966710722808aaebc1d73d3a37a224b6541a6258de60575"
+    },
+    {
       "source": "work/prototype_inventory_extended25.py",
       "path": "research/scripts/prototype_inventory_extended25.py",
       "bytes": 1748,
       "sha256": "a60be6fa79054f0c622b7d4c44936b810fdadf0c774b930b76bb216448497b79"
+    },
+    {
+      "source": "work/prototype_inventory_romdma27.py",
+      "path": "research/scripts/prototype_inventory_romdma27.py",
+      "bytes": 3040,
+      "sha256": "681dabb0cf9340660160883922b4c076c3d58307148610aa26630cb242dd0ae7"
     },
     {
       "source": "work/prototype_inventory_switch26.py",
@@ -3610,8 +3814,8 @@
     {
       "source": "work/run_mesen.py",
       "path": "research/scripts/run_mesen.py",
-      "bytes": 40125,
-      "sha256": "de39d528f9272d7e3b5f18d88728d8177f10a9c7856a09bb056280ba6d7b3a9a"
+      "bytes": 48610,
+      "sha256": "ed07ebc2ed459f660d3370ada66767b148233d6ae89c67af4bd127c1b6ea4dc9"
     },
     {
       "source": "work/save_header_native_evidence.json",
@@ -4388,6 +4592,12 @@
       "sha256": "99c06552f15db3f75b47de92c58d8d4d8565602a2284d2983339bd601caaf409"
     },
     {
+      "source": "work/treasure_hunter_fr_alpha27_candidate.build.json",
+      "path": "research/catalog_history/treasure_hunter_fr_alpha27_candidate.build.json",
+      "bytes": 1428815,
+      "sha256": "d16957836c571df1e99b9a626e4d798e7447b26d49b5a3bfa66d7315a06dbf67"
+    },
+    {
       "source": "work/update_ability_jp.py",
       "path": "research/scripts/update_ability_jp.py",
       "bytes": 1313,
@@ -4514,16 +4724,34 @@
       "sha256": "d597b6fda46346f7a4d67f6a71576af49eef89a5a8c803e82499acd5ada22ede"
     },
     {
+      "source": "work/verify_fallback_primary_pixels27.py",
+      "path": "research/scripts/verify_fallback_primary_pixels27.py",
+      "bytes": 505,
+      "sha256": "3180c619e697ffa3a97ee6a2084bf1c75322e9ffccf341ac967b727b3f3ffeb8"
+    },
+    {
       "source": "work/verify_inplace_probe25.py",
       "path": "research/scripts/verify_inplace_probe25.py",
       "bytes": 387,
       "sha256": "f170eb811078091cea92ebd02e9cc4066f343bda6b73de670a3e2110b4c4e304"
     },
     {
+      "source": "work/verify_inventory_native27.py",
+      "path": "research/scripts/verify_inventory_native27.py",
+      "bytes": 2955,
+      "sha256": "b51dd0eac09a6795fb0bbf352e23b634028d4edac9aad44af4298d6770bb7711"
+    },
+    {
       "source": "work/verify_inventory_prototype25.py",
       "path": "research/scripts/verify_inventory_prototype25.py",
       "bytes": 4537,
       "sha256": "1ab5981fd245b33a89cfe0e7ce302634800ecceed1c354acdfb5079f3bcec574"
+    },
+    {
+      "source": "work/verify_inventory_queue27.py",
+      "path": "research/scripts/verify_inventory_queue27.py",
+      "bytes": 4394,
+      "sha256": "0f595bf1302d376eb160a03ed3a65ed03057d28a23fbf42f160a7e1cda1cd72a"
     },
     {
       "source": "work/verify_inventory_switch26.py",

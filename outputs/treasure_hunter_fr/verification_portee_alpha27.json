@@ -1,0 +1,42 @@
+{
+  "version": "alpha27",
+  "candidate_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "current_reports": [
+    "verification_construction.json",
+    "verification_graphismes.json",
+    "verification_lieux.json",
+    "verification_titre.json",
+    "verification_credits.json",
+    "verification_personnalisation.json",
+    "verification_editeur.json",
+    "verification_commandes_inventaire.json",
+    "verification_inventaire_native27.json",
+    "verification_file_dma27.json",
+    "verification_emulation.json"
+  ],
+  "historical_reports": {
+    "verification_interface.json": {
+      "scope": "Retained historical evidence, does not certify current ROM",
+      "original_identification": {
+        "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30"
+      }
+    },
+    "verification_reglages.json": {
+      "scope": "Retained historical evidence, does not certify current ROM",
+      "original_identification": {
+        "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30"
+      }
+    },
+    "verification_confirmation.json": {
+      "scope": "Retained historical evidence, does not certify current ROM",
+      "original_identification": {
+        "built_sha256": "84a7a9a4e73110dd18940826ae70104741ddb559599696dd6bf1f7c12c2ea6b6"
+      }
+    }
+  },
+  "limits": [
+    "Translation incomplete, all French drafts require context review",
+    "Save/location tests include explicitly historical native fixtures",
+    "No exhaustive race interleaving or full-game validation"
+  ]
+}

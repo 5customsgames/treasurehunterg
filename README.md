@@ -4,7 +4,7 @@ Projet de traduction SNES / Super Famicom en cours, accompagné d'un éditeur Py
 Le jeu n'est **pas encore entièrement traduit ni validé**.
 
 - [Guide de reprise pour un autre LLM](HANDOFF.md)
-- [Atelier alpha24, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha24.zip)
+- [Atelier alpha27, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha27.zip)
 - [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
 
@@ -42,6 +42,10 @@ et diagnostics. Sur la machine d'origine, c'est une jonction vers l'ancien dossi
 de recherche. Les tests natifs nécessitent ces ressources locales ; ils ne sont pas
 entièrement exécutables sur un clone vierge sans reconstruire leurs préconditions.
 
-Les archives alpha20 à alpha24 sont conservées comme livraisons historiques.
+Les archives alpha20 à alpha27 sont conservées comme livraisons historiques.
 Les recherches alpha25 ne sont pas une livraison : l'extension globale de police
 fonctionne dans certains menus mais corrompt l'affichage en combat.
+
+L’alpha27 ajoute treize commandes d’inventaire retouchables, avec police française
+et restauration testées dans le monde et en combat. Le ZIP extrait reconstruit
+le patch à l’octet près. Les versions alpha25/26 sont des recherches non distribuées.

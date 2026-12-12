@@ -1,5 +1,5 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.24
-État du 7 décembre 2026. Le jeu n'est pas encore entièrement traduit.
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.27
+État du 13 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
 1. Décompresser l'archive dans un dossier de travail.
@@ -16,7 +16,7 @@ incluse. Le patch vise la ROM ANGLAISE sans en-tête copieur, 4 194 304 octets :
 Le japonais sert de référence éditoriale ; ce patch ne s'applique pas à la ROM JP.
 
 CATÉGORIES ET BROUILLONS
-3 516 champs ont un brouillon français, séparés dans l'éditeur :
+3 529 champs ont un brouillon français, séparés dans l'éditeur :
 - Dialogues : 2 774 répliques retenues, dont 136 dans Tutoriels.
   Ce catalogue n'est pas un script exhaustif certifié.
 - Objets : 45 fiches ; équipements : 81 ; objets clés : 12.
@@ -25,10 +25,11 @@ CATÉGORIES ET BROUILLONS
   Les trois emplacements réservés sont conservés sans traduction.
 - Compétences : 80 champs, nom et description ; techniques, pièges et sorts.
   40 emplacements, dont six paires dupliquées.
-- Menus : 32 messages natifs et 31 champs graphiques : sept pour les
+- Menus : 32 messages natifs et 44 champs graphiques : sept pour les
   sauvegardes/confirmation, quatre pour le titre et ses crédits, quatre pour
   les commandes principales, onze pour les réglages et cinq pour la
-  personnalisation des touches. Le message zéro reste intact.
+  personnalisation des touches, plus treize commandes d’inventaire.
+  Le message zéro reste intact.
 - Messages de combat : 66 textes séparés des noms du bestiaire.
 - Lieux : 28 noms de sauvegarde, chacun sur deux lignes de huit caractères.
   Ils ne renomment pas les lieux cités dans les dialogues ni tous les autres
@@ -100,7 +101,7 @@ Lancer_editeur.cmd / thg_editor.py : interface de retouche.
 projet_fr.json : travail éditorial à sauvegarder régulièrement.
 thg_project.py / thg_codec.py / thg_tool.py : construction et extraction.
 thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : ressources graphiques éditables.
-treasure_hunter_fr_alpha24.ips : patch de cette version de travail.
+treasure_hunter_fr_alpha27.ips : patch de cette version de travail.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
@@ -163,3 +164,19 @@ TERMINER se retouche séparément de MÉMOIRE dans les réglages.
 Une réaffectation de touche puis TERMINER ont été contrôlés en émulation :
 les affectations et l'état final correspondent au même essai sur l'alpha23.
 La persistance après redémarrage et tous les effets en jeu restent à vérifier.
+
+ALPHA 0.27 — COMMANDES D’INVENTAIRE
+Treize champs V000 à V012 dans Menus / Messages : ÉQUIPER, RETIRER,
+ENFILER, ENLEVER, REVÊTIR, BOIRE, UTILISER, MANGER, RELÂCHER, OUVRIR,
+DONNER, LANCER et JETER. Le japonais distingue les verbes souvent regroupés
+sous USE dans la version anglaise. Les dix premiers sont limités à 32 pixels,
+les trois derniers à 24 pixels. La police accepte les capitales accentuées.
+Un champ vide conserve ses pixels anglais, même avec les autres champs traduits.
+Les tests ciblés couvrent la police en combat et dans le monde, sa restauration,
+la traduction partielle, l’utilisation, le don et la suppression d’objets.
+Les objets de ces essais sont injectés pour le diagnostic. Ce n’est ni une
+validation de tous les types d’objets ni un parcours complet du jeu.
+Des textes de transition de combat et d’autres mots graphiques restent anglais.
+Les rapports portent chacun un hash/version ; verification_portee_alpha27.json
+distingue les contrôles actuels des rapports historiques conservés. Les aperçus
+d’introduction et de sauvegarde proviennent également des versions antérieures.

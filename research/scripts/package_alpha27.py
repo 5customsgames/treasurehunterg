@@ -1,0 +1,42 @@
+from pathlib import Path
+import hashlib,json,shutil,zipfile,subprocess,sys
+r=Path('outputs/treasure_hunter_fr');sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+rom=Path('work/treasure_hunter_fr_alpha27_candidate.sfc');h=sha(rom)
+assert h=='cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852'
+archive=r/'Atelier_Treasure_Hunter_FR_alpha27.zip';assert not archive.exists()
+manifest=json.loads((r/'manifest_files.json').read_text(encoding='utf-8'));files=[n.replace('alpha24.','alpha27.') for n in manifest]
+current=['verification_construction.json','verification_graphismes.json','verification_lieux.json','verification_titre.json','verification_credits.json','verification_personnalisation.json']
+for n in current:assert json.loads((r/n).read_text(encoding='utf-8'))['built_sha256']==h,n
+for n in ['verification_commandes_inventaire.json','verification_inventaire_native27.json','verification_file_dma27.json']:
+ d=json.loads((r/n).read_text(encoding='utf-8'));assert h in d.values(),n
+editor=json.loads((r/'verification_editeur.json').read_text(encoding='utf-8'));assert len(editor['checks'])==45 and all(sha(r/n)==v for n,v in editor['files_sha256'].items())
+p=r/'LIRE_MOI.txt';s=p.read_text(encoding='utf-8');assert 'ALPHA 0.27' not in s
+s=s.replace('ALPHA 0.24','ALPHA 0.27',1).replace('État du 7 décembre 2026','État du 13 décembre 2026').replace('3 516 champs','3 529 champs').replace('treasure_hunter_fr_alpha24.ips','treasure_hunter_fr_alpha27.ips').replace('32 messages natifs et 31 champs graphiques','32 messages natifs et 44 champs graphiques').replace('personnalisation des touches. Le message zéro reste intact.','personnalisation des touches, plus treize commandes d’inventaire.\n  Le message zéro reste intact.')
+s+='\nALPHA 0.27 — COMMANDES D’INVENTAIRE\nTreize champs V000 à V012 dans Menus / Messages : ÉQUIPER, RETIRER,\nENFILER, ENLEVER, REVÊTIR, BOIRE, UTILISER, MANGER, RELÂCHER, OUVRIR,\nDONNER, LANCER et JETER. Le japonais distingue les verbes souvent regroupés\nsous USE dans la version anglaise. Les dix premiers sont limités à 32 pixels,\nles trois derniers à 24 pixels. La police accepte les capitales accentuées.\nUn champ vide conserve ses pixels anglais, même avec les autres champs traduits.\nLes tests ciblés couvrent la police en combat et dans le monde, sa restauration,\nla traduction partielle, l’utilisation, le don et la suppression d’objets.\nLes objets de ces essais sont injectés pour le diagnostic. Ce n’est ni une\nvalidation de tous les types d’objets ni un parcours complet du jeu.\nDes textes de transition de combat et d’autres mots graphiques restent anglais.\nLes rapports portent chacun un hash/version ; verification_portee_alpha27.json\ndistingue les contrôles actuels des rapports historiques conservés. Les aperçus\nd’introduction et de sauvegarde proviennent également des versions antérieures.\n'
+p.write_text(s,encoding='utf-8')
+p=r/'etat_projet.json';d=json.loads(p.read_text(encoding='utf-8'));d.update(version='alpha 0.27',date_client='2026-12-13',built_rom_sha256=h,total_french_drafts=3529);d['menus'].update(extracted_entries=77,records=77,french_drafts=76);d['inventory_commands']={'fields':13,'french_drafts':13,'strategy':'Native 4KiB font page, immutable ROM raw/world-converted sources; restore on native modal paths','native_targeted_checks':True,'all_contexts_verified':False};d['unextracted_categories']=['Additional battle transition text paths and bitmap labels; coverage audit ongoing'];p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+p=r/'notes_techniques.txt';p.write_text(p.read_text(encoding='utf-8')+'\nAlpha27 : thg_inventory_commands.py ajoute V000..V012 et des pages de4096 octets\nen ROM FF. Descripteurs en banque82 à miroir WRAM bas ; ne pas les déplacer\nen FF. Aucun tampon WRAM supplémentaire. File DMA native en ordre inverse :\nfusion des travaux de même page, dernière source demandée conservée.\nHooks PC0169A4/010096/01024A, registres et DP3B..4C sauvegardés.\nLes prototypes alpha25 à8192 octets et alpha26 à tampons WRAM sont abandonnés.\nVoir les trois rapports inventaire et HANDOFF.md dans le dépôt pour les limites.\n',encoding='utf-8')
+for ext in ['ips','build.json']:shutil.copy2(Path('work/treasure_hunter_fr_alpha27_candidate.'+ext),r/('treasure_hunter_fr_alpha27.'+ext))
+for dest,run,frame in [('apercu_titre_fr.png','alpha27_release_title','frame02400.png'),('apercu_menu_fr.png','alpha27_release_main','frame25200.png'),('apercu_personnalisation_fr.png','alpha27_current_world_custom','frame25400.png'),('apercu_reglages_fr.png','alpha27_release_rebind','frame25200.png'),('apercu_commandes_inventaire_fr.png','alpha27_current_world_potion','frame25200.png')]:shutil.copy2(Path('work/emulation')/run/frame,r/dest)
+native=[]
+for name in ['alpha27_release_title','alpha27_release_title_up','alpha27_release_main','alpha27_release_rebind','alpha27_current_world_potion','alpha27_current_world_custom','alpha27_current_use','alpha27_current_give','alpha27_current_discard','alpha27_current_battle_cancel','alpha27_queue_normal','alpha27_queue_seeded_all','alpha27_queue_root_seeded','alpha27_queue_battle_seeded']:
+ m=json.loads((Path('work/emulation')/name/'run_manifest.json').read_text());assert m['rom_sha256']==h and m['exit_code']==0 and int(m['completed_frames'])==m['expected_frames'];native.append(dict(run=name,manifest=m))
+(r/'verification_emulation.json').write_text(json.dumps(dict(version='alpha27',base_build_sha256=h,native_runs=native,limitations=['Targeted diagnostic fixtures only; no full playthrough.','Injected inventory is not natural acquisition.','Seeded queue combat screenshot has one typewriter glyph timing difference; final VRAM/OAM/palette match.','Additional battle transition texts remain English.']),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+historical=['verification_interface.json','verification_reglages.json','verification_confirmation.json'];scope={'version':'alpha27','candidate_sha256':h,'current_reports':current+['verification_editeur.json','verification_commandes_inventaire.json','verification_inventaire_native27.json','verification_file_dma27.json','verification_emulation.json'],'historical_reports':{n:{'scope':'Retained historical evidence, does not certify current ROM','original_identification':{k:v for k,v in json.loads((r/n).read_text(encoding='utf-8')).items() if 'sha256' in k or k=='version'}} for n in historical},'limits':['Translation incomplete, all French drafts require context review','Save/location tests include explicitly historical native fixtures','No exhaustive race interleaving or full-game validation']}
+(r/'verification_portee_alpha27.json').write_text(json.dumps(scope,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+for n in ['thg_inventory_commands.py','verification_commandes_inventaire.json','verification_inventaire_native27.json','verification_file_dma27.json','verification_portee_alpha27.json','apercu_commandes_inventaire_fr.png']:
+ if n not in files:files.append(n)
+m={n:sha(r/n) for n in files};(r/'manifest_files.json').write_text(json.dumps(m,indent=2)+'\n',encoding='utf-8')
+with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
+ for n in files+['manifest_files.json']:z.write(r/n,n)
+folder=Path('work/package_check_alpha27');assert not folder.exists()
+with zipfile.ZipFile(archive) as z:
+ assert set(z.namelist())==set(m)|{'manifest_files.json'}
+ assert not any(Path(n).suffix.lower() in ('.sfc','.smc','.rom','.srm','.sav','.state') for n in z.namelist())
+ z.extractall(folder)
+assert all(sha(folder/n)==v for n,v in m.items())
+subprocess.run([sys.executable,'-X','utf8',str(folder/'thg_project.py'),'build','work/roms/en.sfc',str(folder/'projet_fr.json'),'work/package_alpha27_rebuilt.ips','--rom-output','work/package_alpha27_rebuilt.sfc'],check=True,stdout=subprocess.DEVNULL)
+assert Path('work/package_alpha27_rebuilt.ips').read_bytes()==(r/'treasure_hunter_fr_alpha27.ips').read_bytes()
+assert sha(Path('work/package_alpha27_rebuilt.sfc'))==h
+report={'version':'alpha27','payload_files':len(m),'checks':['All extracted payload SHA256 hashes match','No ROM/save/emulator in archive','Extracted toolkit reproduces published IPS and native-tested ROM byte-for-byte'],'zip_sha256':sha(archive),'built_rom_sha256':h,'limits':'Reproducible alpha, not full translation completion'}
+(r/'verification_paquet_alpha27.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print('PASS alpha27 package',len(m),'files',archive.stat().st_size,'bytes')

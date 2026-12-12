@@ -4,11 +4,10 @@ Lire `HANDOFF.md` avant de poursuivre, puis les sources actuelles concernées.
 L'objectif reste la traduction française complète de Treasure Hunter G et un
 éditeur exploitable, avec catégories distinctes. Il n'est pas atteint.
 
-- La référence distribuée est l'alpha24 dans `outputs/treasure_hunter_fr/`.
-- Les sources courantes intègrent un candidat alpha27 non livré (13 commandes
-  d'inventaire). Lire le point de reprise prioritaire dans HANDOFF.md : les rapports
-  alpha24 ne certifient pas ces changements. Les anciens prototypes alpha25/26
-  et DMA à descripteurs en banque FF sont invalidés.
+- La référence distribuée est l'alpha27 dans `outputs/treasure_hunter_fr/`.
+  Elle ajoute 13 commandes d'inventaire retouchables et reste une alpha incomplète.
+  Lire HANDOFF.md pour les preuves et les prochaines actions. Les prototypes
+  alpha25/26 et DMA à descripteurs en banque FF sont invalidés.
 - Utiliser le japonais pour vérifier le sens ; l'anglais est la base technique.
 - Conserver CONTINUE, NOUVEAU JEU, leur police harmonisée, et les crédits
   « Traduction Française » / « 5CUSTOMS » dans la petite police originale. Aucun logo.

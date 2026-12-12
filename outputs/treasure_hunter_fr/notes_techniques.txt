@@ -397,3 +397,11 @@ de TERMINER redirige les curseurs sur la zone MEMORY existante, préservée.
 Le flux conserve les coordonnées des actions et remplit les cellules libres.
 Les autres consommateurs des fragments graphiques nécessitent une couverture
 plus large ; ces contrôles ne constituent pas une certification du jeu complet.
+
+Alpha27 : thg_inventory_commands.py ajoute V000..V012 et des pages de4096 octets
+en ROM FF. Descripteurs en banque82 à miroir WRAM bas ; ne pas les déplacer
+en FF. Aucun tampon WRAM supplémentaire. File DMA native en ordre inverse :
+fusion des travaux de même page, dernière source demandée conservée.
+Hooks PC0169A4/010096/01024A, registres et DP3B..4C sauvegardés.
+Les prototypes alpha25 à8192 octets et alpha26 à tampons WRAM sont abandonnés.
+Voir les trois rapports inventaire et HANDOFF.md dans le dépôt pour les limites.

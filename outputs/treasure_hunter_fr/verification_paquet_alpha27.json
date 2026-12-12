@@ -1,0 +1,12 @@
+{
+  "version": "alpha27",
+  "payload_files": 49,
+  "checks": [
+    "All extracted payload SHA256 hashes match",
+    "No ROM/save/emulator in archive",
+    "Extracted toolkit reproduces published IPS and native-tested ROM byte-for-byte"
+  ],
+  "zip_sha256": "625061d2e0349854af6564cc8528a59b6c8fc4e09a26dcab8fe6d94e943d03d3",
+  "built_rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "limits": "Reproducible alpha, not full translation completion"
+}

@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/run_mesen.py');s=p.read_text(encoding='utf-8').replace("hooks=json.loads(Path('work/inventory_exit_hooks27.json').read_text())", "hooks=json.loads(Path('work/inventory_romdma_hooks27.json' if 'romdma_trace' in sys.argv else 'work/inventory_exit_hooks27.json').read_text())");s=s.replace("if flow=='cancel':events['b']=[(360,364),(480,484)]", "if flow in ('cancel','cancel_all'):events['b']=[(360,364),(480,484)]+([(600,604)] if flow=='cancel_all' else [])");p.write_text(s,encoding='utf-8')

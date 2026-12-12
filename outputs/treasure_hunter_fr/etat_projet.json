@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.24",
-  "date_client": "2026-12-07",
+  "version": "alpha 0.27",
+  "date_client": "2026-12-13",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30",
+  "built_rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
   "dialog_candidates": 2774,
   "inventory": {
     "records": 138,
@@ -30,7 +30,9 @@
     "restored_dynamic_names": 6,
     "manually_reviewed_short_entries": 1
   },
-  "unextracted_categories": [],
+  "unextracted_categories": [
+    "Additional battle transition text paths and bitmap labels; coverage audit ongoing"
+  ],
   "remaining_work": [
     "Prove complete extraction across all text engines",
     "Translate remaining graphics and text paths",
@@ -45,15 +47,15 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3516,
+  "total_french_drafts": 3529,
   "menus": {
-    "extracted_entries": 64,
-    "french_drafts": 63,
+    "extracted_entries": 77,
+    "french_drafts": 76,
     "held_for_analysis": [
       "M000.message"
     ],
     "graphic_labels_translated": true,
-    "records": 64,
+    "records": 77,
     "graphic_labels_complete": false
   },
   "choice_messages": {
@@ -163,5 +165,12 @@
     "native_binding_swap_and_exit_verified": true,
     "persistence_after_restart_verified": false,
     "full_gameplay_effects_verified": false
+  },
+  "inventory_commands": {
+    "fields": 13,
+    "french_drafts": 13,
+    "strategy": "Native 4KiB font page, immutable ROM raw/world-converted sources; restore on native modal paths",
+    "native_targeted_checks": true,
+    "all_contexts_verified": false
   }
 }

@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('work/check_project.py');s=p.read_text(encoding='utf-8').replace("('menu_graphics','place_labels','title_graphics','interface_graphics')", "('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands')");p.write_text(s,encoding='utf-8')
+p=Path('work/check_editor.py');s=p.read_text(encoding='utf-8').replace("('menus',64)","('menus',77)").replace("==64,'Menus have","==77,'Menus have");s=s.replace("'thg_interface.py','thg_credits.py'", "'thg_interface.py','thg_inventory_commands.py','thg_credits.py'");needle="app.tree.selection_set('G001.message');app.select();app.check()";s=s.replace(needle,"""app.tree.selection_set('V000.message');app.select();app.check()
+check(app.fr.get('1.0','end-1c')=='ÉQUIPER' and 'Action d’inventaire' in app.validation.get(),'Contextual equip command is editable separately from inventory names')
+app.tree.selection_set('V005.message');app.select();app.check()
+check(app.fr.get('1.0','end-1c')=='BOIRE' and 'のむ' in app.meta.cget('text'),'Drinking command retains its Japanese context')
+app.tree.selection_set('V010.message');app.select();app.set_text(app.fr,'W'*12);app.check()
+check('maximum 24' in app.validation.get(),'Three-cell inventory command enforces its width in editor')
+app.set_text(app.fr,'DONNER');app.stash()
+"""+needle);p.write_text(s,encoding='utf-8')

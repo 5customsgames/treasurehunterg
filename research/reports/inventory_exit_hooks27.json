@@ -1,0 +1,22 @@
+[
+  {
+    "hook_pc": 65686,
+    "hook_cpu": 8552598,
+    "body_pc": 4170240,
+    "body_cpu": 16753152,
+    "restored_cpu": 16753364,
+    "bytes": 222,
+    "original": "a90522188088",
+    "return_cpu": 8552604
+  },
+  {
+    "hook_pc": 66122,
+    "hook_cpu": 8553034,
+    "body_pc": 4170752,
+    "body_cpu": 16753664,
+    "restored_cpu": 16753876,
+    "bytes": 222,
+    "original": "641d641f6425",
+    "return_cpu": 8553040
+  }
+]

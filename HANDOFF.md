@@ -9,13 +9,39 @@ puis fournir un outil exploitable pour retoucher les textes. Garder les catégor
 séparées : bestiaire, objets, équipements, objets clés, compétences, dialogues,
 tutoriels, messages de combat, menus et lieux.
 
-L'objectif reste actif et **n'est pas achevé**. L'alpha24 est la dernière livraison
-vérifiée. Elle contient 3 516 brouillons français, 2 774 candidats de dialogues et
-757 champs d'autres catégories. Ces nombres ne prouvent ni une extraction complète,
-ni une traduction relue, ni la validation de tous les chemins du jeu.
+L'objectif reste actif et **n'est pas achevé**. L'alpha27 est la dernière livraison
+vérifiée : 3 529 brouillons français, 2 774 candidats de dialogues et 770 champs
+d'autres catégories. Ces nombres ne prouvent ni une extraction complète, ni une
+traduction relue, ni la validation de tous les chemins du jeu.
 
-La recherche alpha25 apporte 13 libellés d'inventaire, mais son extension globale
-de police échoue en combat. **Ne pas publier ce prototype comme version correcte.**
+## Livraison alpha27 du 13 décembre 2026
+
+`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha27.zip` : 1 152 838 octets,
+49 fichiers de contenu et leur manifeste. Le paquet extrait reconstruit IPS et ROM
+à l'octet près ; voir `verification_paquet_alpha27.json`. SHA256 de la ROM :
+`cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852`.
+Aucune ROM ni donnée de sauvegarde n'est incluse. Les archives antérieures restent
+intactes. La portée de chaque rapport est indiquée dans
+`verification_portee_alpha27.json` : interface/réglages/confirmation historiques,
+contrôles actuels des autres composants, preuves natives ciblées et leurs limites.
+
+Les 13 commandes V000..V012 sont maintenant dans l'éditeur et le compilateur.
+Le titre, les crédits et les touches ont été revérifiés sur cette ROM, y compris
+la réaffectation et la sortie par TERMINER. Reconstruction du ZIP vérifiée.
+Les scripts de création ne sont pas idempotents : ne pas relancer
+`package_alpha27.py` sur des fichiers déjà préparés.
+
+**Prochaine action utile :** poursuivre l'extraction des textes encore anglais de
+transition de combat (`BATTLE!!`, `Grid level`, etc.), les autres mots graphiques
+ALLIES/STATS/END TURN et le dialogue observé après sortie de menu. Examiner les
+traces et lecteurs réellement actifs : ne pas supposer que les 2 774 racines
+couvrent ces chemins. Puis intégrer ces nouveaux champs et leurs contraintes
+dans l'éditeur, vérifier le japonais et tester les contextes natifs.
+L'extraction exhaustive, la relecture et le parcours complet restent à faire.
+
+Les sections suivantes conservent le détail chronologique de la préparation
+alpha27. Les mentions « non livrée » et actions déjà réalisées y sont historiques ;
+la présente section définit l'état de livraison actuel.
 
 ## Point de reprise prioritaire : alpha27 en cours, non livrée
 
@@ -150,8 +176,8 @@ actuels ne garantissent pas la couverture de tout le jeu.
 | Fichier | Rôle |
 |---|---|
 | `outputs/treasure_hunter_fr/projet_fr.json` | Catalogue éditable actuel ; conserver les retouches |
-| `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha24.zip` | Dernier paquet distribué |
-| `outputs/treasure_hunter_fr/manifest_files.json` | SHA-256 des 43 fichiers du paquet |
+| `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha27.zip` | Dernier paquet distribué |
+| `outputs/treasure_hunter_fr/manifest_files.json` | SHA-256 des 49 fichiers du paquet |
 | `outputs/treasure_hunter_fr/thg_project.py` | Extraction, validation, compilation et IPS |
 | `outputs/treasure_hunter_fr/thg_editor.py` | Interface tkinter de retouche |
 | `outputs/treasure_hunter_fr/thg_codec.py` | Glyphes, commandes, ROM source et encodage |

@@ -1,0 +1,29 @@
+[
+  {
+    "hook_pc": 92580,
+    "hook_cpu": 8579492,
+    "body_cpu": 16761600,
+    "restored_cpu": 16761757,
+    "bytes": 166,
+    "original": "ade3188980",
+    "return_cpu": 8579497
+  },
+  {
+    "hook_pc": 65686,
+    "hook_cpu": 8552598,
+    "body_cpu": 16762112,
+    "restored_cpu": 16762308,
+    "bytes": 206,
+    "original": "a90522188088",
+    "return_cpu": 8552604
+  },
+  {
+    "hook_pc": 66122,
+    "hook_cpu": 8553034,
+    "body_cpu": 16762624,
+    "restored_cpu": 16762820,
+    "bytes": 206,
+    "original": "641d641f6425",
+    "return_cpu": 8553040
+  }
+]

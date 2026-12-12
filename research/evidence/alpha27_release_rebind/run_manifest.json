@@ -1,0 +1,10 @@
+{
+  "rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "script_sha256": "084f0e031debed62966cd2d296763e77215e5172d907f5975852c613a2e64b0d",
+  "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "expected_frames": 25220,
+  "mode": "config",
+  "timeout_seconds": 178,
+  "exit_code": 0,
+  "completed_frames": "25220"
+}

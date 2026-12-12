@@ -20,11 +20,11 @@ def main():
    if not path.exists():continue
    dest=target/'evidence'/name/filename;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,dest)
    files.append(dict(source=path.relative_to(ROOT).as_posix(),path=dest.relative_to(ROOT).as_posix(),bytes=dest.stat().st_size,sha256=sha(dest)))
- (target/'SNAPSHOT.json').write_text(json.dumps(dict(date_client='2026-12-12',files=files,exclusions=['ROMs, SRAM, savestates, emulator, binary/intermediate files and recursive work subdirectories.'],warning='Historical research includes invalidated and non-idempotent experiments. See HANDOFF.md.'),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
- product=ROOT/'outputs/treasure_hunter_fr';manifest=json.loads((product/'manifest_files.json').read_text(encoding='utf-8'));assert len(manifest)==43 and all(sha(product/n)==h for n,h in manifest.items())
+ (target/'SNAPSHOT.json').write_text(json.dumps(dict(date_client='2026-12-13',files=files,exclusions=['ROMs, SRAM, savestates, emulator, binary/intermediate files and recursive work subdirectories.'],warning='Historical research includes invalidated and non-idempotent experiments. See HANDOFF.md.'),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ product=ROOT/'outputs/treasure_hunter_fr';manifest=json.loads((product/'manifest_files.json').read_text(encoding='utf-8'));assert manifest and all(sha(product/n)==h for n,h in manifest.items())
  for archive in product.glob('Atelier*.zip'):
   with zipfile.ZipFile(archive) as z:
    assert not any(Path(n).suffix.lower() in ('.sfc','.smc','.rom','.srm','.sav','.state') for n in z.namelist()),archive.name
- print('Copied',len(files),'research/evidence files;',sum(f['bytes'] for f in files),'bytes;43 product hashes match; released ZIPs contain no ROM/save files')
+ print('Copied',len(files),'research/evidence files;',sum(f['bytes'] for f in files),'bytes;',len(manifest),'product hashes match; released ZIPs contain no ROM/save files')
 
 if __name__=='__main__':main()
