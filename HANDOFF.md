@@ -39,6 +39,40 @@ couvrent ces chemins. Puis intégrer ces nouveaux champs et leurs contraintes
 dans l'éditeur, vérifier le japonais et tester les contextes natifs.
 L'extraction exhaustive, la relecture et le parcours complet restent à faire.
 
+## Recherche alpha28 : 30 conseils de combat supplémentaires
+
+Le catalogue `research/reports/battle_tutorials_audit28.json` contient 30 textes
+anglais/japonais/français alignés par adresse ET en-tête de script identique.
+Sources PC02FAA0..02FF15, scripts `8A010D30440E00` (un cas `0D90040E00`).
+Ils utilisent événement0E00, pas le marqueur0F de l'extraction actuelle : aucun
+ne chevauche les 2774 candidats existants. Voir `audit_battle_tutorials28.py`.
+Les 30 traductions sont des brouillons de recherche, PAS encore dans le projet.
+Le japonais diffère notablement de l'anglais : ordre de vitesse (02FBC5), coût
+des cases sans grille (02FDDC), attaque derrière une BGUARD faible (02FCBE),
+priorité aux attaques multiples/invocations (02FEEA), etc. Les kanji non identifiés
+restent explicites dans la référence ; ne pas prétendre avoir une table complète.
+
+Le prototype `prototype_battle_tutorials28.py` redirige deux textes via F806,
+retour au FF original, sur la base alpha27. ROM locale
+`work/diagnostics/alpha28_tutorial_probe_2lines.sfc`, SHA256
+`e9bb08839d51b924463c8253263cdf4cf8c6e15bf5633976ef1021dd05d47a23`.
+Le trajet naturel depuis52340, menu/inventaire puis fermeture, affiche correctement
+« À toi de jouer ! Tu peux agir / tant qu'il te reste assez d'ACT ! ».
+Les traces montrent lecture des deux flux relocalisés et retour aux FF originaux.
+Preuve : `research/evidence/alpha28_tutorial_reader_2lines`, frame54800, sortie0.
+**Limite native découverte : seulement DEUX lignes visibles.** Le premier essai
+à trois lignes lit tout mais masque la troisième : conserver son contre-exemple
+`alpha28_tutorial_reader_probe`. Ne pas appliquer la limite des dialogues standard.
+Les brouillons sont bornés à216 pixels par ligne et deux lignes.
+
+Prochaine étape : intégrer ces 30 racines supplémentaires au catalogue/compilateur
+avec garde de source et limite2lignes, catégorie Tutoriels, sans rescanner tout0E
+comme du texte. Préserver toutes les retouches existantes via refresh_project.
+Réutiliser les allocations et la redirection de flux du compilateur (l'adresse
+fixe3E0000 du prototype est réservée au diagnostic). Tester compilation vide,
+retouche partielle, traduction complète, bornes et affichage naturel avant paquet.
+L'annonce de combat et les autres mots graphiques restent à cartographier.
+
 Les sections suivantes conservent le détail chronologique de la préparation
 alpha27. Les mentions « non livrée » et actions déjà réalisées y sont historiques ;
 la présente section définit l'état de livraison actuel.

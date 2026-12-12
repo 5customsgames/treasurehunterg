@@ -1,0 +1,31 @@
+{
+  "sha256": "e9bb08839d51b924463c8253263cdf4cf8c6e15bf5633976ef1021dd05d47a23",
+  "changes": [
+    {
+      "source": 195431,
+      "body": 4063232,
+      "original": "Are you gonna do something?\nIf not, they'll kick our asses!",
+      "french": "À toi de jouer ! Tu peux agir\ntant qu'il te reste assez d'ACT !",
+      "widths": [
+        179,
+        196
+      ],
+      "end": 195474
+    },
+    {
+      "source": 195525,
+      "body": 4063312,
+      "original": "You can act often in a round.",
+      "french": "Les plus rapides agissent\nen premier !",
+      "widths": [
+        157,
+        74
+      ],
+      "end": 195546
+    }
+  ],
+  "limits": [
+    "Diagnostic hardcoded free-space allocation; integrate compiler allocator before delivery",
+    "Three-line earlier prototype clipped: battle tutorial window has only two visible lines"
+  ]
+}

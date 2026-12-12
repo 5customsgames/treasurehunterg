@@ -1,0 +1,28 @@
+{
+  "sha256": "cdafcb457f04106bfc52647f24f64baf6f02ec840c232b2c32e3dee25269f4bd",
+  "changes": [
+    {
+      "source": 195431,
+      "body": 4063232,
+      "original": "Are you gonna do something?\nIf not, they'll kick our asses!",
+      "french": "Ne reste pas là à rêvasser !\nC'est ton tour ! Agis tant\nqu'il te reste assez d'ACT !",
+      "widths": [
+        170,
+        159,
+        164
+      ],
+      "end": 195474
+    },
+    {
+      "source": 195525,
+      "body": 4063328,
+      "original": "You can act often in a round.",
+      "french": "Les plus rapides agissent\nen premier !",
+      "widths": [
+        157,
+        74
+      ],
+      "end": 195546
+    }
+  ]
+}
