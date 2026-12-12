@@ -5,9 +5,10 @@ L'objectif reste la traduction française complète de Treasure Hunter G et un
 éditeur exploitable, avec catégories distinctes. Il n'est pas atteint.
 
 - La référence distribuée est l'alpha24 dans `outputs/treasure_hunter_fr/`.
-- Le prototype alpha25 à8192 octets est rejeté en combat. Le nouvel essai alpha26
-  contextuel4K fonctionne sur les cas testés mais reste non livrable : restauration
-  complète, allocations et intégration à l’éditeur sont encore à faire.
+- Les sources courantes intègrent un candidat alpha27 non livré (13 commandes
+  d'inventaire). Lire le point de reprise prioritaire dans HANDOFF.md : les rapports
+  alpha24 ne certifient pas ces changements. Les anciens prototypes alpha25/26
+  et DMA à descripteurs en banque FF sont invalidés.
 - Utiliser le japonais pour vérifier le sens ; l'anglais est la base technique.
 - Conserver CONTINUE, NOUVEAU JEU, leur police harmonisée, et les crédits
   « Traduction Française » / « 5CUSTOMS » dans la petite police originale. Aucun logo.

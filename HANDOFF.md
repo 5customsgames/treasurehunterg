@@ -1,6 +1,6 @@
 # Reprise du projet Treasure Hunter G FR
 
-État du 12 décembre 2026. Lire ce guide avant les anciens checkpoints.
+État du 13 décembre 2026. Lire ce guide avant les anciens checkpoints.
 
 ## Objectif et état réel
 
@@ -17,31 +17,85 @@ ni une traduction relue, ni la validation de tous les chemins du jeu.
 La recherche alpha25 apporte 13 libellés d'inventaire, mais son extension globale
 de police échoue en combat. **Ne pas publier ce prototype comme version correcte.**
 
-## Dernier progrès : prototype contextuel 4K (alpha26, non livré)
+## Point de reprise prioritaire : alpha27 en cours, non livrée
 
-Le nouvel essai conserve la police standard de4096 octets et charge une variante
-de4096 octets seulement à l'ouverture des actions d'inventaire. Les treize verbes
-restent stockés en ROM. Les captures montrent BOIRE dans le monde et RELÂCHER en
-combat, avec DONNER/LANCER/JETER, sans la corruption de l'essai8192.
+Cette section remplace les anciennes conclusions alpha26 ci-dessous. La dernière
+livraison reste **alpha24**, mais les sources de travail ont évolué : ne pas les
+présenter comme le contenu exact de son ZIP. Le catalogue courant contient 3 529
+brouillons, 770 champs hors dialogues et 77 champs de menus (76 renseignés).
 
-La variante est chargée par le lecteur natif depuis une table supplémentaire en
-banqueFF. Le trajet brut du combat et le trajet converti du monde restent distincts.
-Les registres, la pile, DP3B..4C et les flags de contrôle sont préservés dans les
-observations natives. Les zones vidéo0000..7FFF,C000..DFFF,F000..FFFF sont identiques
-au contrôle alpha24 du combat testé. La police habituelle revient correctement en
-entrant dans les réglages, puis dans la personnalisation des touches.
+L'intégration de 13 commandes d'inventaire dans le compilateur et l'éditeur est
+présente dans `outputs/treasure_hunter_fr/thg_inventory_commands.py`,
+`thg_project.py`, `thg_editor.py` et `projet_fr.json`. Identifiants V000..V012,
+famille `inventory_commands`, catégorie menus. Les dix premiers verbes occupent
+au maximum 32 pixels, DONNER/LANCER/JETER 24 pixels.
 
-**Ce n'est pas encore une livraison.** La restauration est pour l'instant liée au
-dessin des réglages, pas à tous les chemins de sortie d'inventaire. Il reste à
-sécuriser les autres menus/choix de cible, remplacer les adresses libres codées en
-dur par des allocations du compilateur et ajouter les treize champs dans l'éditeur.
+Le candidat local est `work/treasure_hunter_fr_alpha27_candidate.sfc`, avec son
+`.build.json` et son IPS. Ce candidat n'est **pas** une livraison validée.
+`work/check_inventory_commands.py` a réussi 96 assertions sur sa dernière version ;
+le rapport est `outputs/treasure_hunter_fr/verification_commandes_inventaire.json`.
+Les derniers contrôles structurels (33) et éditeur (45) précèdent la dernière
+correction du module : les relancer. Aucun ZIP alpha27 n'a été publié.
 
-Lire d'abord `research/reports/inventory_context_switch26.json`, puis les scripts
-`prototype_inventory_variant26.py`, `prototype_inventory_switch26.py` et
-`verify_inventory_switch26.py`. Les preuves actuelles sont dans
-`research/evidence/alpha26_switch_*`. Le journal détaille les hooks et les pièges.
-Le code des réglages est en banqueCPU82, alors que ses données sont en banque83 :
-un premier essai avait une mauvaise banque de retour et doit être ignoré.
+### Architecture actuelle et erreurs à ne pas réintroduire
+
+Conserver la police native de 4 096 octets. Quatre pages immuables sont stockées
+en ROM banque FF : variante brute/convertie et normale brute/convertie.
+Aucun tampon supplémentaire de décompression en WRAM : ces zones servent aussi
+au terrain et aux modèles en combat. Les descripteurs DMA sont en **banque 82**.
+Le lecteur natif 80:B5C9 utilise la banque du descripteur pour ses écritures dans
+la file DMA : une banque FF ne possède pas les miroirs WRAM bas requis. Un tel
+prototype incrémentait la file sans écrire les bons transferts ; ses captures
+partielles ne prouvent donc pas que la police avait réellement été chargée.
+La source bitmap peut, elle, rester en FF.
+
+La file DMA s'exécute en ordre inverse. Le module fusionne les transferts de la
+même page pour conserver le dernier contexte et éviter deux transferts de 4 Ko
+pendant la même interruption. Il vérifie le compteur de génération de la file.
+Les hooks sont aux PC 0169A4 (entrée), 010096 (sortie modale), 01024A (sortie racine).
+Les helpers conservent registres, pile et DP 3B..4C. La restauration s'appuie sur
+les modules natifs 0A/0C et la pile d'états, sans nouveau drapeau global.
+
+La dernière preuve native pertinente est
+`work/emulation/alpha27_compiled_battle_frog_fixed` : menu RELÂCHER / DONNER /
+LANCER / JETER correct, terrain et HUD visibles, trace de préservation des registres.
+Les dossiers similaires sans suffixe `_fixed`, et les anciens `alpha27_romdma_*`,
+précèdent la correction des descripteurs : ne pas les certifier comme preuve du
+chargement de police actuel. Le prototype alpha26 utilisant les tampons WRAM et
+sa restauration limitée aux réglages sont également abandonnés.
+
+### Prochaines actions, dans cet ordre
+
+1. Relancer `work/verify_fallback_primary_pixels27.py` avec une sortie courte :
+   vérifier que les glyphes originaux Go/AIo prélevés dans DF8020 correspondent aux
+   pixels natifs. Le résultat de la dernière exécution n'a pas été exploité.
+2. Tester nativement le candidat actuel : BOIRE dans le monde, sortie vers réglages
+   et personnalisation, utilisation/don/jeter, annulation en combat et traduction
+   partielle (`work/alpha27_partial_equip.sfc`). Comparer la VRAM à la page attendue,
+   les quantités d'objets au contrôle alpha24, puis vérifier la restauration.
+3. Utiliser `compiled_inventory_trace` avec `inventory_exit_dp_trace` : les adresses
+   des hooks viennent du `.build.json`. Les anciennes traces `romdma_trace` ciblent
+   un autre prototype. Vérifier aussi la fusion des transferts et leurs tailles.
+4. Relancer les contrôles structurels/éditeur et les contrôles pertinents du produit.
+   Inspecter les images ; conserver les hashes exacts des ROMs testées.
+5. Seulement après validation, produire un nouveau paquet incluant le nouveau module,
+   régénérer son manifeste, extraire le ZIP puis reconstruire IPS/ROM à l'octet près.
+6. Actualiser les copies de recherche et ce guide, committer puis pousser sur main.
+   `tools/snapshot_research.py` attend actuellement le manifeste alpha24 : ne pas
+   l'exécuter aveuglément pendant que les sources diffèrent de ce manifeste.
+
+Les modes de test nommés `inventory_flow_give_cancel` et
+`inventory_flow_discard_cancel` peuvent effectuer réellement le don/la suppression
+avant B. Comparer les quantités ; leur nom ne prouve pas une annulation.
+
+Pour le combat avec une nouvelle initialisation de police, charger le point
+**avant combat** frame 52340 (`alpha25_cave_center_up/route.state`). Le point prêt
+frame 53150 contient déjà une ancienne carte en cache. Les objets des fixtures
+sont injectés : ne pas présenter cela comme une acquisition naturelle.
+
+Des textes anglais de transition de combat et un dialogue après fermeture du
+menu ont été constatés. Ils restent à extraire/traduire ; les 2 774 candidats
+actuels ne garantissent pas la couverture de tout le jeu.
 
 ## Demandes explicites à préserver
 
@@ -111,7 +165,7 @@ Exemple de reconstruction, depuis la racine, avec une ROM locale autorisée :
 python outputs/treasure_hunter_fr/thg_project.py build <ROM_EN> outputs/treasure_hunter_fr/projet_fr.json work/rebuild.ips --rom-output work/rebuild.sfc
 ```
 
-## Point de reprise concret : l'inventaire
+## Historique technique : l'inventaire
 
 Le japonais distingue dix verbes contextuels que l'anglais a largement remplacés
 par USE. Le prototype les rétablit : ÉQUIPER, RETIRER, ENFILER, ENLEVER, REVÊTIR,
@@ -150,7 +204,7 @@ le menu d'inventaire d'un combat réel. Le contrôle alpha24 avec les mêmes ent
 correct. Le conflit exact entre cache WRAM et propriété de VRAM F000 reste à isoler.
 Ne pas qualifier F000 de mémoire libre.
 
-Piste suivante : conserver une police de4096 octets et charger une variante d'inventaire
+Piste historique (désormais remplacée par alpha27 ci-dessus) : conserver une police de4096 octets et charger une variante d'inventaire
 ou seulement le mot actif dans des cases graphiques compatibles, avec restauration
 à la sortie. Un seul des dix verbes contextuels est visible à la fois : il n'est pas
 nécessaire de conserver les treize mots simultanément en VRAM. Stocker leurs bitmaps
