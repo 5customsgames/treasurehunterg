@@ -17,6 +17,32 @@ ni une traduction relue, ni la validation de tous les chemins du jeu.
 La recherche alpha25 apporte 13 libellés d'inventaire, mais son extension globale
 de police échoue en combat. **Ne pas publier ce prototype comme version correcte.**
 
+## Dernier progrès : prototype contextuel 4K (alpha26, non livré)
+
+Le nouvel essai conserve la police standard de4096 octets et charge une variante
+de4096 octets seulement à l'ouverture des actions d'inventaire. Les treize verbes
+restent stockés en ROM. Les captures montrent BOIRE dans le monde et RELÂCHER en
+combat, avec DONNER/LANCER/JETER, sans la corruption de l'essai8192.
+
+La variante est chargée par le lecteur natif depuis une table supplémentaire en
+banqueFF. Le trajet brut du combat et le trajet converti du monde restent distincts.
+Les registres, la pile, DP3B..4C et les flags de contrôle sont préservés dans les
+observations natives. Les zones vidéo0000..7FFF,C000..DFFF,F000..FFFF sont identiques
+au contrôle alpha24 du combat testé. La police habituelle revient correctement en
+entrant dans les réglages, puis dans la personnalisation des touches.
+
+**Ce n'est pas encore une livraison.** La restauration est pour l'instant liée au
+dessin des réglages, pas à tous les chemins de sortie d'inventaire. Il reste à
+sécuriser les autres menus/choix de cible, remplacer les adresses libres codées en
+dur par des allocations du compilateur et ajouter les treize champs dans l'éditeur.
+
+Lire d'abord `research/reports/inventory_context_switch26.json`, puis les scripts
+`prototype_inventory_variant26.py`, `prototype_inventory_switch26.py` et
+`verify_inventory_switch26.py`. Les preuves actuelles sont dans
+`research/evidence/alpha26_switch_*`. Le journal détaille les hooks et les pièges.
+Le code des réglages est en banqueCPU82, alors que ses données sont en banque83 :
+un premier essai avait une mauvaise banque de retour et doit être ignoré.
+
 ## Demandes explicites à préserver
 
 - Conserver exactement **CONTINUE**, pas CHARGER.

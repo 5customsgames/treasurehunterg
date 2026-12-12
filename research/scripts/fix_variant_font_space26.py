@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/prototype_inventory_switch26.py');s=p.read_text(encoding='utf-8');s=s.replace("assert r[0x3f8000:0x3f8800]==b'\\xff'*0x800;b[0x3f8000:0x3f8002]=bytes.fromhex('4080');b[0x3f8040:0x3f8040+len(packed)]=packed", "assert r[0x3f8000:0x3f8002]==b'\\xff'*2;assert r[0x3f8240:0x3f8240+len(packed)]==b'\\xff'*len(packed);b[0x3f8000:0x3f8002]=bytes.fromhex('4082');b[0x3f8240:0x3f8240+len(packed)]=packed");p.write_text(s,encoding='utf-8')

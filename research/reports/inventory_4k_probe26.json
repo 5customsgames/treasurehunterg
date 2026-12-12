@@ -1,0 +1,45 @@
+{
+  "fields": [
+    [
+      "RELÂCHER",
+      [
+        128,
+        129,
+        132,
+        135
+      ]
+    ],
+    [
+      "DONNER",
+      [
+        130,
+        131,
+        138
+      ]
+    ],
+    [
+      "LANCER",
+      [
+        136,
+        137,
+        108
+      ]
+    ],
+    [
+      "JETER",
+      [
+        133,
+        134,
+        224
+      ]
+    ]
+  ],
+  "font_decoded": 4096,
+  "font_compressed": 2049,
+  "map_compressed": 1546,
+  "limitations": [
+    "Diagnostic single active verb only.",
+    "Borrowed custom-settings glyphs require restore on inventory exit before production.",
+    "Start battle tests before battle font/map cache initialization, not from stale post-init state."
+  ]
+}

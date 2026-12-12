@@ -13,9 +13,9 @@ def main():
   kind='scripts' if path.suffix.lower() in ('.py','.lua') else 'notes' if path.suffix.lower()=='.txt' else 'catalog_history' if path.stat().st_size>1000000 else 'reports'
   dest=target/kind/path.name;dest.parent.mkdir(exist_ok=True);shutil.copy2(path,dest)
   files.append(dict(source='work/'+path.name,path=dest.relative_to(ROOT).as_posix(),bytes=dest.stat().st_size,sha256=sha(dest)))
- evidence=[('alpha25_cave_center_up','frame52330.png'),('alpha25_first_battle','frame53140.png'),('alpha25_battle_menu_hold','frame53500.png'),('alpha25_battle_frog_fr','frame53800.png'),('alpha25_battle_frog_control24','frame53800.png'),('alpha25_all_inventory_fr_probe','frame25200.png'),('alpha25_potion_fr_probe','frame25200.png'),('alpha25_boots_fr_probe','frame25200.png')]
+ evidence=[('alpha26_switch_battle_frog_final','frame53800.png'),('alpha26_battle_frog_control24','frame53800.png'),('alpha26_switch_world_potion_final','frame25200.png'),('alpha26_switch_to_custom_final','frame25200.png'),('alpha26_switch_to_config_fixed','frame25200.png'),('alpha25_cave_center_up','frame52330.png'),('alpha25_first_battle','frame53140.png'),('alpha25_battle_menu_hold','frame53500.png'),('alpha25_battle_frog_fr','frame53800.png'),('alpha25_battle_frog_control24','frame53800.png'),('alpha25_all_inventory_fr_probe','frame25200.png'),('alpha25_potion_fr_probe','frame25200.png'),('alpha25_boots_fr_probe','frame25200.png')]
  for name,frame in evidence:
-  for filename in (frame,'run_manifest.json','run.lua','route_frame.txt'):
+  for filename in (frame,'run_manifest.json','run.lua','route_frame.txt','inventory_dp_trace.jsonl','codec_calls.tsv'):
    path=source/'emulation'/name/filename
    if not path.exists():continue
    dest=target/'evidence'/name/filename;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,dest)

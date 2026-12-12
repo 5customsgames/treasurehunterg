@@ -1,0 +1,311 @@
+{
+  "date_client": "2026-12-12",
+  "status": "Promising4096-byte context-switch prototype; not integrated or released",
+  "checks": [
+    "Variant remains4096 bytes and is stored separately from standard font",
+    "Both original compressed font resources and pointer table remain byte-exact",
+    "World and battle transfer descriptors retain4096-byte lengths and native source addresses",
+    "Native conversion routine is unchanged",
+    "Original bankFF author/metadata bytes are not reused",
+    "Completed current prototype alpha26_switch_battle_frog_final",
+    "Exact correct font page in native VRAM alpha26_switch_battle_frog_final",
+    "DP3B..4C, X/Y/DBR/SP and control flags preserved alpha26_switch_battle_frog_final",
+    "Completed current prototype alpha26_switch_world_potion_final",
+    "Exact correct font page in native VRAM alpha26_switch_world_potion_final",
+    "DP3B..4C, X/Y/DBR/SP and control flags preserved alpha26_switch_world_potion_final",
+    "Completed current prototype alpha26_switch_to_custom_final",
+    "Exact correct font page in native VRAM alpha26_switch_to_custom_final",
+    "DP3B..4C, X/Y/DBR/SP and control flags preserved alpha26_switch_to_custom_final",
+    "Completed current prototype alpha26_switch_to_config_fixed",
+    "Exact correct font page in native VRAM alpha26_switch_to_config_fixed",
+    "Battle VRAM outside word/map page unchanged 0x0..0x8000",
+    "Battle VRAM outside word/map page unchanged 0xc000..0xe000",
+    "Battle VRAM outside word/map page unchanged 0xf000..0x10000",
+    "Inventory variant loads once for one popup",
+    "Standard font reloads before settings/customization"
+  ],
+  "prototype_sha256": "65cd19df497eb5faf2ef3f35e303eab2b56d3e4f8fbd25cba5048791c2d778bc",
+  "words": [
+    "ÉQUIPER",
+    "RETIRER",
+    "ENFILER",
+    "ENLEVER",
+    "REVÊTIR",
+    "BOIRE",
+    "UTILISER",
+    "MANGER",
+    "RELÂCHER",
+    "OUVRIR",
+    "DONNER",
+    "LANCER",
+    "JETER"
+  ],
+  "columns": [
+    [
+      68,
+      69,
+      70,
+      71
+    ],
+    [
+      72,
+      73,
+      74,
+      75
+    ],
+    [
+      76,
+      77,
+      78,
+      79
+    ],
+    [
+      96,
+      97,
+      98,
+      99
+    ],
+    [
+      100,
+      101,
+      102,
+      103
+    ],
+    [
+      104,
+      105,
+      106,
+      107
+    ],
+    [
+      108,
+      109,
+      110,
+      111
+    ],
+    [
+      128,
+      129,
+      130,
+      131
+    ],
+    [
+      132,
+      133,
+      134,
+      135
+    ],
+    [
+      136,
+      137,
+      138,
+      139
+    ],
+    [
+      140,
+      141,
+      142,
+      143
+    ],
+    [
+      160,
+      161,
+      162,
+      163
+    ],
+    [
+      164,
+      165,
+      166,
+      167
+    ]
+  ],
+  "native_runs": [
+    {
+      "name": "alpha26_switch_battle_frog_final",
+      "manifest": {
+        "rom_sha256": "65cd19df497eb5faf2ef3f35e303eab2b56d3e4f8fbd25cba5048791c2d778bc",
+        "script_sha256": "ad929301c53bb9b84a9c05f9822bad16d65ed581d708e3638e9ba0319720cb8d",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "53820"
+      },
+      "register_observations": [
+        {
+          "frame": 53414,
+          "kind": "inventory",
+          "same_dp": true,
+          "same_registers": true,
+          "same_control_flags": true,
+          "sp_before": 7658,
+          "sp_after": 7658
+        }
+      ]
+    },
+    {
+      "name": "alpha26_switch_world_potion_final",
+      "manifest": {
+        "rom_sha256": "65cd19df497eb5faf2ef3f35e303eab2b56d3e4f8fbd25cba5048791c2d778bc",
+        "script_sha256": "3fe741bf533c214cf71d5d0e37802c6a60279a4b74b7d7c4073c1aea96022b8d",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "register_observations": [
+        {
+          "frame": 24245,
+          "kind": "inventory",
+          "same_dp": true,
+          "same_registers": true,
+          "same_control_flags": true,
+          "sp_before": 7658,
+          "sp_after": 7658
+        }
+      ]
+    },
+    {
+      "name": "alpha26_switch_to_custom_final",
+      "manifest": {
+        "rom_sha256": "65cd19df497eb5faf2ef3f35e303eab2b56d3e4f8fbd25cba5048791c2d778bc",
+        "script_sha256": "127a7426c783c93a0afd35204ff1aecce6d04dc59ac40dabab6691930ce10a31",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "register_observations": [
+        {
+          "frame": 24245,
+          "kind": "inventory",
+          "same_dp": true,
+          "same_registers": true,
+          "same_control_flags": true,
+          "sp_before": 7658,
+          "sp_after": 7658
+        },
+        {
+          "frame": 24725,
+          "kind": "config",
+          "same_dp": true,
+          "same_registers": true,
+          "same_control_flags": true,
+          "sp_before": 7660,
+          "sp_after": 7660
+        },
+        {
+          "frame": 24964,
+          "kind": "config",
+          "same_dp": true,
+          "same_registers": true,
+          "same_control_flags": true,
+          "sp_before": 7660,
+          "sp_after": 7660
+        }
+      ]
+    },
+    {
+      "name": "alpha26_switch_to_config_fixed",
+      "manifest": {
+        "rom_sha256": "65cd19df497eb5faf2ef3f35e303eab2b56d3e4f8fbd25cba5048791c2d778bc",
+        "script_sha256": "97b0eac534b7a1be3f5d35d86508b024408690f7498b65e3190bda5c7a731447",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 25220,
+        "mode": "inventory_action",
+        "timeout_seconds": 50,
+        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+        "load_state_frame": 23990,
+        "simulated_frames": 1230,
+        "diagnostic_fixture": {
+          "character": 0,
+          "inventory_count_address": "7E1C30",
+          "item_ids": [
+            2,
+            82,
+            83,
+            97,
+            101,
+            112,
+            114,
+            120
+          ],
+          "item_statuses": 0,
+          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+        },
+        "exit_code": 0,
+        "completed_frames": "25220"
+      },
+      "register_observations": []
+    }
+  ],
+  "limitations": [
+    "Hardcoded verified free addresses must become compiler allocations.",
+    "Font restore currently occurs on settings drawing, not every inventory-exit path.",
+    "Other menus, target-selection and use/give/throw/discard effects still need coverage.",
+    "Editor fields and production compilation not yet integrated."
+  ]
+}

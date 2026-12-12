@@ -391,6 +391,39 @@ for option in sys.argv[9:]:
   item=int(option.removeprefix('inventory_first_'),16)
   if not 1<=item<=138:raise ValueError('Inventory diagnostic item id out of range')
   script=script.replace('local items={0x02,',f'local items={{0x{item:02x},')
+if 'mainmenu_selection_trace' in sys.argv:
+ script=script.replace('local seen={}',r"""local seen={}
+local mt=assert(io.open(root..'mainmenu_selection.tsv','w'))
+emu.addMemoryCallback(function()
+ mt:write(string.format('%d %02X %02X\n',frame,read(0x7e1800),read(0x7e189c)));mt:flush()
+end,emu.callbackType.exec,0x828d68)
+""")
+if 'inventory_dp_trace' in sys.argv:
+ script=script.replace('local seen={}',r"""local seen={}
+local tracefile=assert(io.open(root..'inventory_dp_trace.jsonl','w'));local entries={}
+local function snapshot()
+ local st=emu.getState();local data=''
+ for i=0x3b,0x4c do data=data..string.format('%02X',read(i)) end
+ return {sp=st['cpu.sp'],x=st['cpu.x'],y=st['cpu.y'],dbr=st['cpu.dbr'],a=st['cpu.a'],ps=st['cpu.ps'],dp=data}
+end
+local function enter(kind) entries[kind]=snapshot() end
+local function leave(kind)
+ local before=entries[kind];if not before then return end;entries[kind]=nil
+ local after=snapshot();local regs=before.sp==after.sp and before.x==after.x and before.y==after.y and before.dbr==after.dbr
+ local flags=(before.ps&0x7d)==(after.ps&0x7d)
+ tracefile:write(string.format('{"frame":%d,"kind":"%s","same_dp":%s,"same_registers":%s,"same_control_flags":%s,"sp_before":%d,"sp_after":%d}\n',frame,kind,tostring(before.dp==after.dp),tostring(regs),tostring(flags),before.sp,after.sp));tracefile:flush()
+end
+emu.addMemoryCallback(function() enter('inventory') end,emu.callbackType.exec,0x82e9a4)
+emu.addMemoryCallback(function() leave('inventory') end,emu.callbackType.exec,0x82e9a9)
+emu.addMemoryCallback(function() enter('config') end,emu.callbackType.exec,0x82d5d8)
+emu.addMemoryCallback(function() leave('config') end,emu.callbackType.exec,0x82d5dd)
+""")
+if 'inventory_to_config' in sys.argv or 'inventory_to_custom' in sys.argv:
+ gate=int(sys.argv[5]);custom='inventory_to_custom' in sys.argv
+ extra=" or (t>=840 and t<844) or (t>=900 and t<904)" if custom else ""
+ right="t>=960 and t<964" if custom else "false"
+ confirm=" or (t>=1020 and t<1024)" if custom else ""
+ script=script.replace('emu.setInput(buttons,0)',f"if frame>={gate} then for key,_ in pairs(buttons) do buttons[key]=false end;local t=frame-{gate};buttons.x=t<2;buttons.a=(t>=120 and t<124) or (t>=240 and t<244) or (t>=720 and t<724){confirm};buttons.b=(t>=360 and t<364) or (t>=480 and t<484);buttons.down=(t>=600 and t<604) or (t>=660 and t<664){extra};buttons.right={right} end;emu.setInput(buttons,0)")
 if 'inventory_both' in sys.argv:
  script=script.replace('emu.write(0x7e1cae+i-1,0,emu.memType.snesDebug)',"emu.write(0x7e1cae+i-1,0,emu.memType.snesDebug);emu.write(0x7e1c4a+i-1,item,emu.memType.snesDebug);emu.write(0x7e1cc2+i-1,0,emu.memType.snesDebug)")
  script=script.replace('emu.write(0x7e1c30,#items,emu.memType.snesDebug)',"emu.write(0x7e1c30,#items,emu.memType.snesDebug);emu.write(0x7e1c31,#items,emu.memType.snesDebug)")

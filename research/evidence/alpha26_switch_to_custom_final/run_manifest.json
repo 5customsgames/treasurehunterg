@@ -1,0 +1,29 @@
+{
+  "rom_sha256": "65cd19df497eb5faf2ef3f35e303eab2b56d3e4f8fbd25cba5048791c2d778bc",
+  "script_sha256": "127a7426c783c93a0afd35204ff1aecce6d04dc59ac40dabab6691930ce10a31",
+  "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "expected_frames": 25220,
+  "mode": "inventory_action",
+  "timeout_seconds": 50,
+  "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
+  "load_state_frame": 23990,
+  "simulated_frames": 1230,
+  "diagnostic_fixture": {
+    "character": 0,
+    "inventory_count_address": "7E1C30",
+    "item_ids": [
+      2,
+      82,
+      83,
+      97,
+      101,
+      112,
+      114,
+      120
+    ],
+    "item_statuses": 0,
+    "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
+  },
+  "exit_code": 0,
+  "completed_frames": "25220"
+}

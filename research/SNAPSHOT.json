@@ -4,8 +4,8 @@
     {
       "source": "work/SESSION_CHECKPOINT.txt",
       "path": "research/notes/SESSION_CHECKPOINT.txt",
-      "bytes": 238074,
-      "sha256": "ca9cec2f06320efab9d8c1deb27633a0843b0f8701c6b48376e48a9fbbfaf41e"
+      "bytes": 245953,
+      "sha256": "e96758a33bd184a005ccffbe352d4d63d99e4245852e89b513eada3e1980a60c"
     },
     {
       "source": "work/add_combat_messages.py",
@@ -338,6 +338,12 @@
       "sha256": "a8b87196cf8972c343ef221b82e644ace8add92141f7d9b22fedd0062119eb2a"
     },
     {
+      "source": "work/check_staged_git25.py",
+      "path": "research/scripts/check_staged_git25.py",
+      "bytes": 776,
+      "sha256": "3139e6862dab23f72f57df561e5c36df6f27976181ab42867ca3b506339e4a62"
+    },
+    {
       "source": "work/check_title.py",
       "path": "research/scripts/check_title.py",
       "bytes": 4550,
@@ -356,6 +362,12 @@
       "sha256": "7aa4b3bf4344243035ebcfbfced8af86640f56646752a7e6e73eda0a89579f2b"
     },
     {
+      "source": "work/check_variant_rom_space26.py",
+      "path": "research/scripts/check_variant_rom_space26.py",
+      "bytes": 163,
+      "sha256": "28bd1b0acb03c6cefb5ccdb40dd9b8646529a36ce817004657faa84db4f722e3"
+    },
+    {
       "source": "work/checkpoint_alpha08.py",
       "path": "research/scripts/checkpoint_alpha08.py",
       "bytes": 5704,
@@ -372,6 +384,12 @@
       "path": "research/scripts/checkpoint_config23.py",
       "bytes": 6818,
       "sha256": "378c71b3804c9a1b387892a65cfb3940175222624b2606c0e0f7f49a5ffcce13"
+    },
+    {
+      "source": "work/checkpoint_context_font26.py",
+      "path": "research/scripts/checkpoint_context_font26.py",
+      "bytes": 11136,
+      "sha256": "420fec5ded6b4a08974e9b33b10a31e7852e9c9674dab442f853ca3355eca0b7"
     },
     {
       "source": "work/checkpoint_inventory25.py",
@@ -414,6 +432,12 @@
       "path": "research/reports/combat_window_isolated_evidence.json",
       "bytes": 1140,
       "sha256": "2b2eda064006f41653f919c8f66d27d6852b5ceec8036c01faef659ae968b52c"
+    },
+    {
+      "source": "work/compare_context_font_memory26.py",
+      "path": "research/scripts/compare_context_font_memory26.py",
+      "bytes": 565,
+      "sha256": "b70a777ea2bcced155d2d02d30f4873b3711ec37a5668f29c2b7267896c3173f"
     },
     {
       "source": "work/compare_main_font_planes21.py",
@@ -1136,6 +1160,12 @@
       "sha256": "c5e5e5718044647a59a8994de942f601d4c4de041eb780ba216d57222afedc61"
     },
     {
+      "source": "work/final_git_handoff_checkpoint25.py",
+      "path": "research/scripts/final_git_handoff_checkpoint25.py",
+      "bytes": 2367,
+      "sha256": "c40b8b533d63ea27a90ea2028f6b3a0a26fae8ce0d72fdafb40b8d7f688b069c"
+    },
+    {
       "source": "work/finalize_package18.py",
       "path": "research/scripts/finalize_package18.py",
       "bytes": 1281,
@@ -1146,6 +1176,18 @@
       "path": "research/scripts/find_battle_legacy_font25.py",
       "bytes": 871,
       "sha256": "33b821c257042d606d18bc0add327360ce03d1a93105dfb486e649d71de4154b"
+    },
+    {
+      "source": "work/find_inventory_parent_calls26.py",
+      "path": "research/scripts/find_inventory_parent_calls26.py",
+      "bytes": 267,
+      "sha256": "05fbec3a3e79d2c7385d43b2892b69404ffdff027cac3be49266356c66fc0cde"
+    },
+    {
+      "source": "work/find_inventory_selection_calls26.py",
+      "path": "research/scripts/find_inventory_selection_calls26.py",
+      "bytes": 191,
+      "sha256": "ad5d670ae1fa18ec7083d88b8cd98e43afdd4cbe5f8767b8d0c4a57fc6fdbcff"
     },
     {
       "source": "work/find_main_menu_label_pixels21.py",
@@ -1328,6 +1370,12 @@
       "sha256": "626aa5c3447fc08a268f15a1d9ff95910389aaec30408a1fad3ffe48308b9ebd"
     },
     {
+      "source": "work/fix_restore_return_bank26.py",
+      "path": "research/scripts/fix_restore_return_bank26.py",
+      "bytes": 169,
+      "sha256": "41afe7a02056689eec98505b969a5310d15ecf45a55e2c247c66747bb32f651a"
+    },
+    {
       "source": "work/fix_save_header_probe.py",
       "path": "research/scripts/fix_save_header_probe.py",
       "bytes": 385,
@@ -1344,6 +1392,18 @@
       "path": "research/scripts/fix_title_metric_check.py",
       "bytes": 161,
       "sha256": "aa20229c84faa3abe5df91bc707dd7a6bd1bbb82541c76984b2120fc207bd54a"
+    },
+    {
+      "source": "work/fix_variant_config_signature26.py",
+      "path": "research/scripts/fix_variant_config_signature26.py",
+      "bytes": 222,
+      "sha256": "2fbea3c4d1e7a03bbb50e03b3c557bdfe5a71dbcc3e6811d0372dcc825cce8d3"
+    },
+    {
+      "source": "work/fix_variant_font_space26.py",
+      "path": "research/scripts/fix_variant_font_space26.py",
+      "bytes": 468,
+      "sha256": "91601fdebdf54748ebe95c049acda926b3a12c328ab665ff2c6fb8be8f9bb899"
     },
     {
       "source": "work/fix_world_capture25.py",
@@ -1374,6 +1434,12 @@
       "path": "research/reports/garbled_roots_resource_analysis.json",
       "bytes": 1692,
       "sha256": "ecb71ea12a0ee1ae170260689992dae2c170b46249a9435b02d42fb8909dc2b2"
+    },
+    {
+      "source": "work/git_alpha24_rebuilt.build.json",
+      "path": "research/catalog_history/git_alpha24_rebuilt.build.json",
+      "bytes": 1421316,
+      "sha256": "99c06552f15db3f75b47de92c58d8d4d8565602a2284d2983339bd601caaf409"
     },
     {
       "source": "work/graphic_callers23.py",
@@ -1430,6 +1496,12 @@
       "sha256": "ebb9cb279dd694aa7798abdd43736f1708f2ee10f11e579f943dd45e5cbdc42c"
     },
     {
+      "source": "work/inspect_battle_inventory_map26.py",
+      "path": "research/scripts/inspect_battle_inventory_map26.py",
+      "bytes": 532,
+      "sha256": "b586d586fcc93a1cbce0e5829ed4f0808f90a0813c378c2216fec850c24549d1"
+    },
+    {
       "source": "work/inspect_caption_resource_bytes20.py",
       "path": "research/scripts/inspect_caption_resource_bytes20.py",
       "bytes": 153,
@@ -1458,6 +1530,24 @@
       "path": "research/scripts/inspect_font_loader25.py",
       "bytes": 223,
       "sha256": "88d00279e766013a18c01ef9c1d72ebbe0984c7c6e2a233279086bd28835786f"
+    },
+    {
+      "source": "work/inspect_inventory_exit26.py",
+      "path": "research/scripts/inspect_inventory_exit26.py",
+      "bytes": 218,
+      "sha256": "b5a01405949306101aaf38f4303cb445199a6dcd715e48a2240c494a36f5e0a0"
+    },
+    {
+      "source": "work/inspect_inventory_loader_hook26.py",
+      "path": "research/scripts/inspect_inventory_loader_hook26.py",
+      "bytes": 216,
+      "sha256": "2b2cbb16b3ff5b8ef3a86d85d3eabeda0e9027032e699ab6fac718fe244568cb"
+    },
+    {
+      "source": "work/inspect_inventory_mainloop26.py",
+      "path": "research/scripts/inspect_inventory_mainloop26.py",
+      "bytes": 142,
+      "sha256": "bcd920c8e3cb4827c1553ee08f01d1f1d21f33a81b7d3c1ca46df8c6dee19b39"
     },
     {
       "source": "work/inspect_large_font_symbols.py",
@@ -1586,6 +1676,18 @@
       "sha256": "b6f96eae2fc57f3d13b56c05b7bd33fb01ec8a74e4639243bb4426a007a0f486"
     },
     {
+      "source": "work/inspect_world_group_selection26.py",
+      "path": "research/scripts/inspect_world_group_selection26.py",
+      "bytes": 142,
+      "sha256": "ac860448f7f66a9976d096568bcef49f41db5b29b7b38de9076f3775b3815e5a"
+    },
+    {
+      "source": "work/inspect_world_main_selection26.py",
+      "path": "research/scripts/inspect_world_main_selection26.py",
+      "bytes": 142,
+      "sha256": "15e2101e3f041cc8ec46c777de7fd83e5c223a3b32ea21ff48fd937bf5d1756c"
+    },
+    {
       "source": "work/integrate_config23.py",
       "path": "research/scripts/integrate_config23.py",
       "bytes": 5681,
@@ -1670,6 +1772,12 @@
       "sha256": "9124544bcf40da7bb8a60be69cc0ebd6ba4890cd63d43a88815305bfe502a205"
     },
     {
+      "source": "work/inventory_4k_probe26.json",
+      "path": "research/reports/inventory_4k_probe26.json",
+      "bytes": 749,
+      "sha256": "de09debe3fbff64c7681309f0b1cb360cfb0a7e7ce121bcecb12361a833e5842"
+    },
+    {
       "source": "work/inventory_actions_audit25.json",
       "path": "research/reports/inventory_actions_audit25.json",
       "bytes": 12477,
@@ -1680,6 +1788,18 @@
       "path": "research/scripts/inventory_actions_audit25.py",
       "bytes": 584,
       "sha256": "cf7387d0ae2dbd508e355d1a71e8636b0b2c53a7b1871df5a9a138b621cc9fe8"
+    },
+    {
+      "source": "work/inventory_context_switch26.json",
+      "path": "research/reports/inventory_context_switch26.json",
+      "bytes": 9093,
+      "sha256": "1cc2dedb0b1852abdd6254b05f391aaebc9c9659f01b35f09b77e6791bb311df"
+    },
+    {
+      "source": "work/inventory_dp_trace_driver26.py",
+      "path": "research/scripts/inventory_dp_trace_driver26.py",
+      "bytes": 1637,
+      "sha256": "d282ca932ed596e801cede9aa9312a676ba0dbb02914b26836a5c01f481472ad"
     },
     {
       "source": "work/inventory_extended_font25.json",
@@ -1712,6 +1832,12 @@
       "sha256": "ef6b1add09c9781851f2fa2d1388ed0f7c769f4217efd4509d0de2babc7ba2b6"
     },
     {
+      "source": "work/inventory_restore_driver26.py",
+      "path": "research/scripts/inventory_restore_driver26.py",
+      "bytes": 948,
+      "sha256": "5af1286fd2ccdce665741b7b063d3457579738cbd2e2277c3c18a3cedf0e0f0d"
+    },
+    {
       "source": "work/inventory_source25.py",
       "path": "research/scripts/inventory_source25.py",
       "bytes": 299,
@@ -1722,6 +1848,12 @@
       "path": "research/reports/inventory_translation_pending.json",
       "bytes": 7253,
       "sha256": "bfb2da5a0c71ef355903c93023e96673126baa2666b40fa41280f96ce928c091"
+    },
+    {
+      "source": "work/inventory_variant_all26.json",
+      "path": "research/reports/inventory_variant_all26.json",
+      "bytes": 9572,
+      "sha256": "0f2a6e87a9ca3b785333d695a6e514d7680dbcfce56ff3516e6287a6a31cee88"
     },
     {
       "source": "work/list_inventory_names25.py",
@@ -1740,6 +1872,12 @@
       "path": "research/reports/main_ui_font_analysis21.json",
       "bytes": 310,
       "sha256": "8d7fe6050068d577b693cab2da979909e2fc56005f9be95082b771dc8ac034be"
+    },
+    {
+      "source": "work/mainmenu_trace_driver26.py",
+      "path": "research/scripts/mainmenu_trace_driver26.py",
+      "bytes": 556,
+      "sha256": "efce91687b8b23f62fe84767d7bab3522f9a3faaed697c54537694cea9820633"
     },
     {
       "source": "work/match_saved_kanji.py",
@@ -3134,10 +3272,28 @@
       "sha256": "fbe13443df508e0ecedffbdc7cc4cbd37594a728d1ee5bc6dc0a490b2807ee40"
     },
     {
+      "source": "work/prototype_inventory_4k26.py",
+      "path": "research/scripts/prototype_inventory_4k26.py",
+      "bytes": 1761,
+      "sha256": "0271207870225b193f5bece24879f4a4a63d712762116daa6f437e28f4b27a45"
+    },
+    {
       "source": "work/prototype_inventory_extended25.py",
       "path": "research/scripts/prototype_inventory_extended25.py",
       "bytes": 1748,
       "sha256": "a60be6fa79054f0c622b7d4c44936b810fdadf0c774b930b76bb216448497b79"
+    },
+    {
+      "source": "work/prototype_inventory_switch26.py",
+      "path": "research/scripts/prototype_inventory_switch26.py",
+      "bytes": 2206,
+      "sha256": "f4eadebd04a58e3046e3c77f6fdfbd93a91c89766cba5a04fb5ce2a9397a574f"
+    },
+    {
+      "source": "work/prototype_inventory_variant26.py",
+      "path": "research/scripts/prototype_inventory_variant26.py",
+      "bytes": 2243,
+      "sha256": "346117178ec419e8059e55e4cb863aea2e3b673027bc5ef2f68670ffb41d7426"
     },
     {
       "source": "work/prototype_main_ui_fr21.py",
@@ -3454,8 +3610,8 @@
     {
       "source": "work/run_mesen.py",
       "path": "research/scripts/run_mesen.py",
-      "bytes": 37677,
-      "sha256": "421cc1e43de9ab69eb2d261ee2a5448aa5ca3cbc7392389181ccfabc94a3e884"
+      "bytes": 40125,
+      "sha256": "de39d528f9272d7e3b5f18d88728d8177f10a9c7856a09bb056280ba6d7b3a9a"
     },
     {
       "source": "work/save_header_native_evidence.json",
@@ -4298,6 +4454,12 @@
       "sha256": "3132b05eedfa05b20100947196b9b0bc02833c3c3e7b531e8cf2dc5a3f86952b"
     },
     {
+      "source": "work/variant_space_runs26.py",
+      "path": "research/scripts/variant_space_runs26.py",
+      "bytes": 353,
+      "sha256": "9b9c77df57f70dcee37b1c44c7e924c9ff2b4324aab553a42e9b4cc7a37bc33c"
+    },
+    {
       "source": "work/verification.json",
       "path": "research/reports/verification.json",
       "bytes": 404,
@@ -4334,6 +4496,12 @@
       "sha256": "a0e751cb88d584885421825b01706ba72454146d2a5074adf142d6bf05eb5b8e"
     },
     {
+      "source": "work/verify_context_font_page26.py",
+      "path": "research/scripts/verify_context_font_page26.py",
+      "bytes": 744,
+      "sha256": "b39cf5203cef738fccdfd529247fd7c46178cbea401d1a24381a19787c5f84bb"
+    },
+    {
       "source": "work/verify_dma_probe25.py",
       "path": "research/scripts/verify_dma_probe25.py",
       "bytes": 387,
@@ -4356,6 +4524,12 @@
       "path": "research/scripts/verify_inventory_prototype25.py",
       "bytes": 4537,
       "sha256": "1ab5981fd245b33a89cfe0e7ce302634800ecceed1c354acdfb5079f3bcec574"
+    },
+    {
+      "source": "work/verify_inventory_switch26.py",
+      "path": "research/scripts/verify_inventory_switch26.py",
+      "bytes": 3620,
+      "sha256": "ac2b11f88b0ef5ff52186e0f1484e2f58cde36f2cac951560999c240463c85e5"
     },
     {
       "source": "work/verify_irony_reading.py",
@@ -4574,6 +4748,156 @@
       "sha256": "185d43200590a3b9a45adee147577a55b98b448b7c0773f611c84b9158c19bdd"
     },
     {
+      "source": "work/emulation/alpha26_switch_battle_frog_final/frame53800.png",
+      "path": "research/evidence/alpha26_switch_battle_frog_final/frame53800.png",
+      "bytes": 19234,
+      "sha256": "8b60362c867e26daf55d14d8028e25f1b553c5a57cdd0a3745b8af6ae74136e2"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_battle_frog_final/run_manifest.json",
+      "path": "research/evidence/alpha26_switch_battle_frog_final/run_manifest.json",
+      "bytes": 881,
+      "sha256": "142b3b94f41abf306835a3e8c1d98909774680d2ef5808887d2f284868a0c118"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_battle_frog_final/run.lua",
+      "path": "research/evidence/alpha26_switch_battle_frog_final/run.lua",
+      "bytes": 7764,
+      "sha256": "ad929301c53bb9b84a9c05f9822bad16d65ed581d708e3638e9ba0319720cb8d"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_battle_frog_final/route_frame.txt",
+      "path": "research/evidence/alpha26_switch_battle_frog_final/route_frame.txt",
+      "bytes": 5,
+      "sha256": "1631aae64aaff4013114a97fe5340772e80a939ce19771eba8f9483e91069473"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_battle_frog_final/inventory_dp_trace.jsonl",
+      "path": "research/evidence/alpha26_switch_battle_frog_final/inventory_dp_trace.jsonl",
+      "bytes": 132,
+      "sha256": "604c6a51db8be1061645c917bb2d2ebb3e5ab13ee5c14ad12c06415712a8dccb"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_battle_frog_final/codec_calls.tsv",
+      "path": "research/evidence/alpha26_switch_battle_frog_final/codec_calls.tsv",
+      "bytes": 905,
+      "sha256": "3c3dc83b999eba7b9e8d7c7e026ecadc2667125e0e3d51cc0ed4357a72eda305"
+    },
+    {
+      "source": "work/emulation/alpha26_battle_frog_control24/frame53800.png",
+      "path": "research/evidence/alpha26_battle_frog_control24/frame53800.png",
+      "bytes": 19259,
+      "sha256": "95a42df1a33de044cfccfa38164316f3906aaef6c2be34a72dc674d82180b772"
+    },
+    {
+      "source": "work/emulation/alpha26_battle_frog_control24/run_manifest.json",
+      "path": "research/evidence/alpha26_battle_frog_control24/run_manifest.json",
+      "bytes": 881,
+      "sha256": "daec746e394cfbe0002fbec733ceed1af3802f4dd86f875ee935a4b31208c422"
+    },
+    {
+      "source": "work/emulation/alpha26_battle_frog_control24/run.lua",
+      "path": "research/evidence/alpha26_battle_frog_control24/run.lua",
+      "bytes": 6473,
+      "sha256": "b0dc77c9956027290b6200ff809488ade90cf666298958c6320e371d160a13f8"
+    },
+    {
+      "source": "work/emulation/alpha26_battle_frog_control24/route_frame.txt",
+      "path": "research/evidence/alpha26_battle_frog_control24/route_frame.txt",
+      "bytes": 5,
+      "sha256": "1631aae64aaff4013114a97fe5340772e80a939ce19771eba8f9483e91069473"
+    },
+    {
+      "source": "work/emulation/alpha26_battle_frog_control24/codec_calls.tsv",
+      "path": "research/evidence/alpha26_battle_frog_control24/codec_calls.tsv",
+      "bytes": 848,
+      "sha256": "14eb021a46d8afbd267b5ef1398ea4526d54bfc6d6a905595a30d6ac872bb8f1"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_world_potion_final/frame25200.png",
+      "path": "research/evidence/alpha26_switch_world_potion_final/frame25200.png",
+      "bytes": 8356,
+      "sha256": "72761648b3c83fd37f2235e10ed1a7ae88596fc99b12faaa68654904504404dc"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_world_potion_final/run_manifest.json",
+      "path": "research/evidence/alpha26_switch_world_potion_final/run_manifest.json",
+      "bytes": 881,
+      "sha256": "8673e5c706c069885965b95cc1da47f86bc72f22869c1f49e14bff5e922d49c9"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_world_potion_final/run.lua",
+      "path": "research/evidence/alpha26_switch_world_potion_final/run.lua",
+      "bytes": 6957,
+      "sha256": "3fe741bf533c214cf71d5d0e37802c6a60279a4b74b7d7c4073c1aea96022b8d"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_world_potion_final/inventory_dp_trace.jsonl",
+      "path": "research/evidence/alpha26_switch_world_potion_final/inventory_dp_trace.jsonl",
+      "bytes": 132,
+      "sha256": "a255e232f06e587351bb0b8d7aa68899dc5f90a7af103ce973527ec34748ac2e"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_world_potion_final/codec_calls.tsv",
+      "path": "research/evidence/alpha26_switch_world_potion_final/codec_calls.tsv",
+      "bytes": 450,
+      "sha256": "9aadc60f3956579b0cbdd7a3f739ca48099a787591878800fb9d814673e2de1f"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_custom_final/frame25200.png",
+      "path": "research/evidence/alpha26_switch_to_custom_final/frame25200.png",
+      "bytes": 5897,
+      "sha256": "625dc18362012c2bf9d1ece120efba15f2adf6c287605162b4a3771c56ec69d4"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_custom_final/run_manifest.json",
+      "path": "research/evidence/alpha26_switch_to_custom_final/run_manifest.json",
+      "bytes": 881,
+      "sha256": "2391e429edc53e219459041c366d98804ccb7e862885df6c6393567ec27c00a5"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_custom_final/run.lua",
+      "path": "research/evidence/alpha26_switch_to_custom_final/run.lua",
+      "bytes": 7344,
+      "sha256": "127a7426c783c93a0afd35204ff1aecce6d04dc59ac40dabab6691930ce10a31"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_custom_final/inventory_dp_trace.jsonl",
+      "path": "research/evidence/alpha26_switch_to_custom_final/inventory_dp_trace.jsonl",
+      "bytes": 390,
+      "sha256": "4bd3d8ddf4cbc887becb1c3540c17d95f019833c66c9cc5f6d28835bc8a28033"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_custom_final/codec_calls.tsv",
+      "path": "research/evidence/alpha26_switch_to_custom_final/codec_calls.tsv",
+      "bytes": 564,
+      "sha256": "68ec8c3cf4ba0b924e62c2d52ae28b272900763278aec8a68a6138a8007040f1"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_config_fixed/frame25200.png",
+      "path": "research/evidence/alpha26_switch_to_config_fixed/frame25200.png",
+      "bytes": 5859,
+      "sha256": "faa526c24eba3615fb3c5cfa248e5d7f5153507592011ede98d567ecccfb5136"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_config_fixed/run_manifest.json",
+      "path": "research/evidence/alpha26_switch_to_config_fixed/run_manifest.json",
+      "bytes": 881,
+      "sha256": "3d1fb1e226741eee1459db0f7c6daae9fa2fe8547196e864c15512c1e3bff8bd"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_config_fixed/run.lua",
+      "path": "research/evidence/alpha26_switch_to_config_fixed/run.lua",
+      "bytes": 5977,
+      "sha256": "97b0eac534b7a1be3f5d35d86508b024408690f7498b65e3190bda5c7a731447"
+    },
+    {
+      "source": "work/emulation/alpha26_switch_to_config_fixed/codec_calls.tsv",
+      "path": "research/evidence/alpha26_switch_to_config_fixed/codec_calls.tsv",
+      "bytes": 507,
+      "sha256": "c3ac19eafc4e4507fb34768fee25b68575eeac047dd993149bcec3d4ceb9ee32"
+    },
+    {
       "source": "work/emulation/alpha25_cave_center_up/frame52330.png",
       "path": "research/evidence/alpha25_cave_center_up/frame52330.png",
       "bytes": 1292,
@@ -4596,6 +4920,12 @@
       "path": "research/evidence/alpha25_cave_center_up/route_frame.txt",
       "bytes": 5,
       "sha256": "e5a12c419620e5d3736b1fa59092c58e6ae4750fda71564def88898293efb3b1"
+    },
+    {
+      "source": "work/emulation/alpha25_cave_center_up/codec_calls.tsv",
+      "path": "research/evidence/alpha25_cave_center_up/codec_calls.tsv",
+      "bytes": 335,
+      "sha256": "bbbe236fd1c0a266cd5837a25293c234dd16d7ca912d9978679dd1d06fae8aa2"
     },
     {
       "source": "work/emulation/alpha25_first_battle/frame53140.png",
@@ -4622,6 +4952,12 @@
       "sha256": "1fe41f320f8129948458fea8e28ee7e4a6943df27c27dbb1ff68ea6dba059111"
     },
     {
+      "source": "work/emulation/alpha25_first_battle/codec_calls.tsv",
+      "path": "research/evidence/alpha25_first_battle/codec_calls.tsv",
+      "bytes": 791,
+      "sha256": "2498a8c720f78808fb526fe1cee740a90cf41d55f52bde0b59b79a9f3b13c51b"
+    },
+    {
       "source": "work/emulation/alpha25_battle_menu_hold/frame53500.png",
       "path": "research/evidence/alpha25_battle_menu_hold/frame53500.png",
       "bytes": 16220,
@@ -4638,6 +4974,12 @@
       "path": "research/evidence/alpha25_battle_menu_hold/run.lua",
       "bytes": 4565,
       "sha256": "10713c1b7038dfe3a79209f2b9de1da2d0948ceb37105deed8f70dd321dbe95b"
+    },
+    {
+      "source": "work/emulation/alpha25_battle_menu_hold/codec_calls.tsv",
+      "path": "research/evidence/alpha25_battle_menu_hold/codec_calls.tsv",
+      "bytes": 108,
+      "sha256": "c45ae97e3e668121dfca44cf470a19b342229b05abc6ba5b76f1a128d0031a25"
     },
     {
       "source": "work/emulation/alpha25_battle_frog_fr/frame53800.png",
@@ -4658,6 +5000,12 @@
       "sha256": "ca8aaafd775bc3ae6ffa82fa855c98bc679b7675dd8583247458c50e76f45722"
     },
     {
+      "source": "work/emulation/alpha25_battle_frog_fr/codec_calls.tsv",
+      "path": "research/evidence/alpha25_battle_frog_fr/codec_calls.tsv",
+      "bytes": 107,
+      "sha256": "ed87a18fccb8e49d2c37c5efe8b57e734a65bed8a4e9b246518cb4f9f6541508"
+    },
+    {
       "source": "work/emulation/alpha25_battle_frog_control24/frame53800.png",
       "path": "research/evidence/alpha25_battle_frog_control24/frame53800.png",
       "bytes": 19259,
@@ -4674,6 +5022,12 @@
       "path": "research/evidence/alpha25_battle_frog_control24/run.lua",
       "bytes": 5981,
       "sha256": "362e16fe8032535b377cdb2908e4d8ece499783a0d0366fb5fc5d5031f40e9d7"
+    },
+    {
+      "source": "work/emulation/alpha25_battle_frog_control24/codec_calls.tsv",
+      "path": "research/evidence/alpha25_battle_frog_control24/codec_calls.tsv",
+      "bytes": 108,
+      "sha256": "c45ae97e3e668121dfca44cf470a19b342229b05abc6ba5b76f1a128d0031a25"
     },
     {
       "source": "work/emulation/alpha25_all_inventory_fr_probe/frame25200.png",
@@ -4694,6 +5048,12 @@
       "sha256": "296ed7522d1a739db35286aecc0fb4273e0c64a97df89d02f37903b78cb28fa9"
     },
     {
+      "source": "work/emulation/alpha25_all_inventory_fr_probe/codec_calls.tsv",
+      "path": "research/evidence/alpha25_all_inventory_fr_probe/codec_calls.tsv",
+      "bytes": 392,
+      "sha256": "d0eac6f01a02e0325146c54eb3e7faa9f3a9689ac849ce1b3b14915d74d3da00"
+    },
+    {
       "source": "work/emulation/alpha25_potion_fr_probe/frame25200.png",
       "path": "research/evidence/alpha25_potion_fr_probe/frame25200.png",
       "bytes": 8286,
@@ -4712,6 +5072,12 @@
       "sha256": "68b8393ac4dd60081bb29c3632365229c04a45c695e595c3ff4c228aafcfed7e"
     },
     {
+      "source": "work/emulation/alpha25_potion_fr_probe/codec_calls.tsv",
+      "path": "research/evidence/alpha25_potion_fr_probe/codec_calls.tsv",
+      "bytes": 393,
+      "sha256": "427c9224527ce75b8e393203a11fab62f9bdd67ee38fb81b529875b20da47b91"
+    },
+    {
       "source": "work/emulation/alpha25_boots_fr_probe/frame25200.png",
       "path": "research/evidence/alpha25_boots_fr_probe/frame25200.png",
       "bytes": 8285,
@@ -4728,6 +5094,12 @@
       "path": "research/evidence/alpha25_boots_fr_probe/run.lua",
       "bytes": 5658,
       "sha256": "62d35c282ca6e825a133c00caf524e00e12aa064d814dc9923417abfaaab0e1a"
+    },
+    {
+      "source": "work/emulation/alpha25_boots_fr_probe/codec_calls.tsv",
+      "path": "research/evidence/alpha25_boots_fr_probe/codec_calls.tsv",
+      "bytes": 393,
+      "sha256": "427c9224527ce75b8e393203a11fab62f9bdd67ee38fb81b529875b20da47b91"
     }
   ],
   "exclusions": [
