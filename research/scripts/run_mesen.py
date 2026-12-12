@@ -451,6 +451,48 @@ emu.addMemoryCallback(function()
  end
 end,emu.callbackType.exec,0x80b65a)
 """)
+if 'inventory_queue_trace' in sys.argv:
+ details=json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text())['inventory_command_details'];gate=int(sys.argv[5])
+ code=r'''local seen={}
+local qlog=assert(io.open(root..'inventory_queue.jsonl','w'));local seeded={}
+local function word(a) return read(a)|(read(a+1)<<8) end
+local function queue(stage,hook)
+ if frame<GATE then return end
+ local jobs={};for i=0,math.min(read(0x6b),64)-2,2 do
+ jobs[#jobs+1]=string.format('{"slot":%d,"dest":%d,"size":%d,"mode":%d,"source":%d,"bank_word":%d}',i,word(0x460+i),word(0x560+i),word(0x4a0+i),word(0x4e0+i)|((read(0x520+i))<<16),word(0x520+i))
+ end
+ qlog:write(string.format('{"frame":%d,"stage":"%s","hook":%d,"generation":%d,"count":%d,"jobs":[%s]}\n',frame,stage,hook,read(0x0e),read(0x6b),table.concat(jobs,',')));qlog:flush()
+end
+local function seed(kind)
+ if seeded[kind] or frame<GATE then return end
+ if kind>0 then
+  local active=read(0x187f)==0x0a or read(0x187f)==0x0c
+  for i=0,math.min(read(0x1888),16)-1 do local m=read(0x1889+i);active=active or m==0x0a or m==0x0c end
+  if not active then return end
+ end
+ seeded[kind]=true
+ local old=(kind==0) and BASE_SOURCE or VARIANT_SOURCE
+ if read(0x1800)&1~=0 then old=old-4096 end
+ local n=read(0x6b);assert(n<=62,'No room for diagnostic font queue fixture')
+ local function put(a,v) emu.write(a,v&255,emu.memType.snesDebug);emu.write(a+1,(v>>8)&255,emu.memType.snesDebug) end
+ put(0x460+n,0x7000);put(0x560+n,0x1000);put(0x4a0+n,0x1801);put(0x4e0+n,old&65535);put(0x520+n,0x8000|(old>>16));emu.write(0x6b,n+2,emu.memType.snesDebug)
+ queue('seed',0)
+end
+local function dma(address,value)
+ if frame<GATE then return end
+ for ch=0,7 do if value&(1<<ch)~=0 then
+ local p=0x4300+ch*16;local src=word(p+2)|(read(p+4)<<16);local size=word(p+5)
+ if src>>16==0xff and size==0x1000 then
+ qlog:write(string.format('{"frame":%d,"stage":"dma","source":%d,"size":%d}\n',frame,src,size));qlog:flush()
+ end end end
+end
+for _,base in ipairs({0x000000,0x800000,0x820000}) do emu.addMemoryCallback(dma,emu.callbackType.write,base+0x420b,base+0x420b) end
+'''.replace('GATE',str(gate)).replace('BASE_SOURCE',str(((0x80+details['data_addresses'][3]//32768)<<16)|0x8000|(details['data_addresses'][3]%32768))).replace('VARIANT_SOURCE',str(((0x80+details['data_addresses'][1]//32768)<<16)|0x8000|(details['data_addresses'][1]%32768)))
+ for n,h in enumerate(details['hooks']):
+  seed=f"seed({n});" if 'inventory_queue_seed' in sys.argv else ''
+  code+=f"emu.addMemoryCallback(function() {seed}queue('enter',{h['hook_cpu']}) end,emu.callbackType.exec,{h['hook_cpu']})\n"
+  code+=f"emu.addMemoryCallback(function() queue('leave',{h['hook_cpu']}) end,emu.callbackType.exec,{h['restored_cpu']})\n"
+ script=script.replace('local seen={}',code)
 if 'inventory_exit_dp_trace' in sys.argv:
  hooks=json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text())['inventory_command_details']['hooks'] if 'compiled_inventory_trace' in sys.argv else json.loads(Path('work/inventory_romdma_hooks27.json' if 'romdma_trace' in sys.argv else 'work/inventory_exit_hooks27.json').read_text())
  code=r"""local seen={}

@@ -1,0 +1,11 @@
+{"frame":24241,"stage":"seed","hook":0,"generation":129,"count":2,"jobs":[{"slot":0,"dest":28672,"size":4096,"mode":6145,"source":16757265,"bank_word":33023}]}
+{"frame":24241,"stage":"enter","hook":8579492,"generation":129,"count":2,"jobs":[{"slot":0,"dest":28672,"size":4096,"mode":6145,"source":16757265,"bank_word":33023}]}
+{"frame":24241,"stage":"leave","hook":8579492,"generation":129,"count":2,"jobs":[{"slot":0,"dest":28672,"size":4096,"mode":6145,"source":16749073,"bank_word":33023}]}
+{"frame":24242,"stage":"dma","source":16749073,"size":4096}
+{"frame":24360,"stage":"seed","hook":0,"generation":248,"count":2,"jobs":[{"slot":0,"dest":28672,"size":4096,"mode":6145,"source":16749073,"bank_word":33023}]}
+{"frame":24360,"stage":"enter","hook":8552598,"generation":248,"count":2,"jobs":[{"slot":0,"dest":28672,"size":4096,"mode":6145,"source":16749073,"bank_word":33023}]}
+{"frame":24360,"stage":"leave","hook":8552598,"generation":248,"count":2,"jobs":[{"slot":0,"dest":28672,"size":4096,"mode":6145,"source":16757265,"bank_word":33023}]}
+{"frame":24362,"stage":"dma","source":16757265,"size":4096}
+{"frame":24480,"stage":"enter","hook":8552598,"generation":112,"count":0,"jobs":[]}
+{"frame":24480,"stage":"leave","hook":8552598,"generation":112,"count":2,"jobs":[{"slot":0,"dest":28672,"size":4096,"mode":6145,"source":16757265,"bank_word":33023}]}
+{"frame":24482,"stage":"dma","source":16757265,"size":4096}

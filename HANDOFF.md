@@ -82,6 +82,26 @@ Les contrôles structurels, éditeur et commandes ont été relancés avec succ�
 (33, 45, 96). Ces résultats ne remplacent pas le test dédié de fusion DMA,
 les autres chemins d'interface ni la validation d'une nouvelle livraison.
 
+### Contrôle dédié de la file DMA, 13 décembre
+
+`research/scripts/verify_inventory_queue27.py` réussit 51 assertions sur quatre
+exécutions natives du même candidat. Rapport :
+`outputs/treasure_hunter_fr/verification_file_dma27.json` ; traces, Lua exécuté et
+manifestes : `research/evidence/alpha27_queue_*`.
+La fixture ajoute un transfert valide d'ancienne police juste avant l'exécution
+réelle du helper : le helper le remplace sans augmenter le nombre d'entrées,
+pour le chargement ET la restauration, dans le monde et en combat. Les trois
+transferts matériels observés suivent l'ordre variante/normale/normale, chacun
+de 4096 octets, sans doublon par frame. Les fermetures inactives sont sans effet.
+Le test ne force pas une NMI à chaque instruction et ne certifie pas tous les
+entrelacements possibles. En combat provoqué, une lettre est affichée plus tôt
+(différence de 22 pixels) ; VRAM finale complète, OAM et palette sont identiques
+au trajet non provoqué. Ne pas annoncer une identité de capture dans ce cas.
+La lecture de 2116/2117 n'est pas utilisée comme preuve de destination : ce sont
+des registres d'écriture. La destination est prouvée par la file et le dump VRAM.
+Les trois premiers points ci-dessous sont désormais réalisés pour les scénarios
+mentionnés ; poursuivre l'audit des autres chemins et la préparation du paquet.
+
 ### Prochaines actions, dans cet ordre
 
 1. Relancer `work/verify_fallback_primary_pixels27.py` avec une sortie courte :
