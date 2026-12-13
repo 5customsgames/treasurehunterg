@@ -254,7 +254,7 @@ def extract_project(rom,jp=None,kanji=None,english_traces=(),japanese_traces=())
                 row.update(japanese=text,jp_raw_hex=jp[p:p+n].hex(),
                            jp_alignment='observed' if p in jp_observed else 'same_offset_identical_header' if p in thg_battle_tutorials.OFFSETS else 'same_offset_candidate')
             except (ValueError,IndexError,KeyError):pass
-    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom,jp)+thg_battle_announcements.entries(rom,jp,kanji)+thg_battle_banner.entries(rom,jp)
+    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom,jp)+thg_inventory_commands.entries(rom,jp)+thg_battle_announcements.entries(rom,jp,kanji)+thg_battle_banner.entries(rom,jp)
     return dict(format='thg-fr-dialogs-1',source_sha256=SOURCE_SHA256,
                 japanese_sha256=JP_SHA256 if jp is not None else None,
                 scope='Event-0F candidates plus guarded event-0E00 battle tutorials; complete text coverage remains unproven.',

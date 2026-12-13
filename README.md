@@ -3,8 +3,9 @@
 Projet de traduction SNES / Super Famicom en cours, accompagné d'un éditeur Python.
 Le jeu n'est **pas encore entièrement traduit ni validé**.
 
-- [Guide de reprise pour un autre LLM](HANDOFF.md)
-- [Atelier alpha29, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha29.zip)
+- [État actuel et pièges](HANDOFF.md)
+- [Procédure précise pour un autre LLM](REPRISE_LLM.md)
+- [Atelier alpha30, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha30.zip)
 - [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
 
@@ -42,7 +43,7 @@ et diagnostics. Sur la machine d'origine, c'est une jonction vers l'ancien dossi
 de recherche. Les tests natifs nécessitent ces ressources locales ; ils ne sont pas
 entièrement exécutables sur un clone vierge sans reconstruire leurs préconditions.
 
-Les archives alpha20 à alpha29 sont conservées comme livraisons historiques.
+Les archives alpha20 à alpha30 sont conservées comme livraisons historiques.
 Les recherches alpha25 ne sont pas une livraison : l'extension globale de police
 fonctionne dans certains menus mais corrompt l'affichage en combat.
 
@@ -56,3 +57,7 @@ brouillons ; leurs déclencheurs et le jeu complet ne sont pas tous validés.
 
 L’alpha29 ajoute le bandeau COMBAT ! retouchable, avec police bitmap française
 embarquée. Le paquet extrait reconstruit exactement le patch distribué.
+
+L’alpha30 ajoute ALLIÉS, EXAMINER et FIN TOUR dans Menus. Les variantes de
+police d’inventaire conservent ces commandes après fermeture. Les 69 contrôles
+dédiés couvrent le premier combat et certains menus ; le jeu reste incomplet.

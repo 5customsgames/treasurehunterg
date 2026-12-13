@@ -8,7 +8,7 @@ def check(value,label):
  assert value,label
  checks.append(label)
 check(not app.dirty and app.rom is not None,'Startup loads project and exact ROM without unsaved changes')
-for key,count in [('bestiary',105),('items',135),('equipment',243),('key_items',36),('skills',80),('tutorials',166),('menus',77),('combat_messages',69),('places',28)]:
+for key,count in [('bestiary',105),('items',135),('equipment',243),('key_items',36),('skills',80),('tutorials',166),('menus',80),('combat_messages',69),('places',28)]:
  app.category.set(e.CATEGORIES[key]);app.category_changed()
  check(len(app.tree.get_children())==count,f'{key}: {count} separate fields')
 app.category.set(e.CATEGORIES['combat_messages']);app.category_changed();app.field_filter.set('Messages');app.refresh()
@@ -46,7 +46,15 @@ app.category.set(e.CATEGORIES['bestiary']);app.category_changed();app.role_filte
 app.category.set(e.CATEGORIES['items']);app.category_changed()
 check(app.role_filter.get()=='Tous les rôles' and len(app.tree.get_children())==135,'Category switch clears incompatible battle role')
 app.category.set(e.CATEGORIES['menus']);app.category_changed();app.field_filter.set('Messages');app.refresh()
-check(len(app.tree.get_children())==77,'Menus have a dedicated Messages filter')
+check(len(app.tree.get_children())==80,'Menus have a dedicated Messages filter')
+app.tree.selection_set('U020.message');app.select();app.check()
+check(app.fr.get('1.0','end-1c')=='ALLIÉS' and 'なかま' in app.jp.get('1.0','end-1c'),'Battle allies command retains its actual Japanese bitmap reference')
+app.tree.selection_set('U021.message');app.select();app.check()
+check(app.fr.get('1.0','end-1c')=='EXAMINER' and '30 px' in app.validation.get(),'Full EXAMINER command is editable within the extended32px field')
+app.set_text(app.fr,'EXAMINER TOUT');app.check();check('maximum32' in app.validation.get(),'Overwide battle-command edit rejected')
+app.set_text(app.fr,'EXAMINER');app.stash()
+app.tree.selection_set('U022.message');app.select();app.check()
+check(app.fr.get('1.0','end-1c')=='FIN TOUR','Active-actor end-turn command is separately editable')
 app.tree.selection_set('U002.message');app.select();app.check()
 check(app.fr.get('1.0','end-1c')=='RÉGLER' and 'capitales françaises' in app.validation.get(),'Main-menu bitmap label is editable with its French capital font validation')
 app.set_text(app.fr,'W'*20);app.check()

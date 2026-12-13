@@ -33,6 +33,9 @@ FIELDS = (
     ('U017.message', 'DASH', (0x2E,0x2F), (0x2E,0x2F,0x68), (), 'Courir : action de la touche B'),
     ('U018.message', 'CANCEL', (0x69,0x6A,0x6B), (0x69,0x6A,0x6B,0x6C), (), 'Annuler : action de la touche B'),
     ('U019.message', 'SAVE', (0x8E,0x8F), (0x8E,0x8F,0x8A,0xE0), (), 'Terminer la personnalisation des touches'),
+    ('U020.message', 'ALLIES', (0xC3,0xC4,0xC5), (0xC3,0xC4,0xC5), (0x244,), 'Combat : liste des alliés'),
+    ('U021.message', 'STATS', (0xC6,0xC7,0xC8), (0x0C,0xC7,0xC8,0x09), (0x2C4,), 'Combat : examiner une unité'),
+    ('U022.message', 'END TURN', (0xC9,0xCA,0xCB,0xCC), (0xC9,0xCA,0xCB,0xCC), (0x344,), 'Combat : terminer le tour du personnage actif'),
 )
 PATTERNS = {
     'A': ('111','101','101','111','101','101','101'),
@@ -126,11 +129,11 @@ def source_resources(rom):
     tilemap, mn = decompress(rom, MAP)
     if (len(font),fn,len(tilemap),mn) != (4096,1979,4080,1540):
         raise ValueError('Ressources d’interface source incompatibles.')
-    for tile in (0x22,0x27,0x2B,0x32,0x37,0x3B,0x4F,0x5F,0x64,0x74,0x4B,0x5B,0x84,0x94,0x87,0x97,0x68,0x78,0x6C,0x7C,0x8A,0x9A,0xE0,0xF0):
+    for tile in (0x09,0x19,0x0C,0x1C,0x22,0x27,0x2B,0x32,0x37,0x3B,0x4F,0x5F,0x64,0x74,0x4B,0x5B,0x84,0x94,0x87,0x97,0x68,0x78,0x6C,0x7C,0x8A,0x9A,0xE0,0xF0):
         if any(font[tile*16:(tile+1)*16]):
             raise ValueError('Une case de police réservée à l’extension est occupée.')
     words = struct.unpack('<2040H', tilemap)
-    if any(word & 1023 in (0x222,0x227,0x22B,0x232,0x237,0x23B) for word in words):
+    if any(word & 1023 in (0x209,0x219,0x20C,0x21C,0x222,0x227,0x22B,0x232,0x237,0x23B) for word in words):
         raise ValueError('Une case de police réservée possède déjà une référence.')
     for _, _, old, _, refs, _ in FIELDS:
         for offset in refs:
@@ -141,10 +144,10 @@ def source_resources(rom):
     return font, tilemap
 
 
-def entries(rom):
+def entries(rom,jp=None):
     source_resources(rom)
     raw = rom[FONT:FONT+1979].hex()
-    return [dict(id=identifier, family='interface_graphics', category='menus', kind='message',
+    result = [dict(id=identifier, family='interface_graphics', category='menus', kind='message',
                  record_id=index, game_id=None, pointer_offset=None, offset=FONT,
                  length=1979, raw_hex=raw, english=english, subject=subject,
                  japanese='', jp_raw_hex='', jp_alignment='none', references=[], controls=[],
@@ -152,6 +155,16 @@ def entries(rom):
                  french='', status='todo',
                  note=f'Commande graphique : maximum {len(columns)*8} pixels, lettres françaises et espaces. Affichage en capitales. '+('Les 24 premiers pixels sont aussi affichés au singulier dans la personnalisation ; TOUCHES y donne TOUCHE.' if identifier=='U009.message' else 'Libellé partagé entre les deux lignes du curseur.' if identifier in ('U004.message','U007.message','U008.message') else 'Les deux en-têtes connus des objets sont retouchés ensemble.' if identifier=='U000.message' else 'Les autres libellés système se retouchent séparément.'))
             for index, (identifier, english, _, columns, _, subject) in enumerate(FIELDS)]
+    if jp is not None:
+        jpmap,_=decompress(jp,MAP)
+        references={'U020.message':('なかま',0x244),'U021.message':('しらべる',0x2C4),'U022.message':('おわり',0x344)}
+        for row in result:
+            if row['id'] in references:
+                text,offset=references[row['id']]
+                row.update(japanese=text,jp_raw_hex=(jpmap[offset:offset+8]+jpmap[offset+64:offset+72]).hex(),jp_alignment='native_template_bitmap')
+                row['note']+=' Japonais vérifié sur les glyphes réellement référencés par la carte, pas sur les mêmes indices de police anglais.'
+    return result
+
 
 
 def paint(font, text, columns, compact=False):
@@ -217,7 +230,7 @@ CONFIG_ORIGINAL = bytes.fromhex('a1a2a311aeafb011116d6e6f11118f9000a1a2a31195969
 
 
 def config_stream(rom, selected):
-    rows={r['id']:r for r in selected if r['id'] in COMPACT_IDS}
+    rows={r['id']:r for r in selected if r['id'] in CONFIG_IDS|CUSTOM_IDS}
     if not rows:return None
     if rom[0x155D8:0x155E7]!=CONFIG_SIGNATURE or rom[CONFIG_SOURCE:CONFIG_END]!=CONFIG_ORIGINAL:
         raise ValueError('Flux ou pointeur des réglages incompatible.')
@@ -231,7 +244,8 @@ def config_stream(rom, selected):
 
 
 CUSTOM_IDS=frozenset(f'U{i:03d}.message' for i in range(15,20))
-COMPACT_IDS=CONFIG_IDS|CUSTOM_IDS
+BATTLE_IDS=frozenset(f'U{i:03d}.message' for i in range(20,23))
+COMPACT_IDS=CONFIG_IDS|CUSTOM_IDS|BATTLE_IDS
 CUSTOM_SOURCE=0x1D43F
 CUSTOM_END=0x1D476
 CUSTOM_OPERANDS=(0x15518,0x1551D)

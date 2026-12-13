@@ -1,110 +1,86 @@
 # Reprise du projet Treasure Hunter G FR
 
-État du 13 décembre 2026. Lire ce guide avant les anciens checkpoints.
+État du 13 décembre 2026. **Lire ce guide, puis REPRISE_LLM.md avant toute action.**
 
 ## Objectif et état réel
 
-Traduire **tout le jeu** Treasure Hunter G en français avec fidélité au japonais,
-puis fournir un outil exploitable pour retoucher les textes. Garder les catégories
-séparées : bestiaire, objets, équipements, objets clés, compétences, dialogues,
-tutoriels, messages de combat, menus et lieux.
+Traduire tout Treasure Hunter G en français et fournir un éditeur exploitable avec
+catégories distinctes. Cet objectif n’est PAS atteint. Anglais : base technique ;
+japonais : vérification du sens. Conserver CONTINUE, NOUVEAU JEU et leur police
+harmonisée, les crédits « Traduction Française » / « 5CUSTOMS » dans la petite
+police originale. Aucun logo.
 
-L'objectif reste actif et **n'est pas achevé**. L'alpha29 est la dernière livraison
-vérifiée : 3 562 brouillons français, 2 804 candidats de dialogues et 773 champs
-d'autres catégories. Ces nombres ne prouvent ni une extraction complète, ni une
-traduction relue, ni la validation de tous les chemins du jeu.
+## Livraison actuelle : alpha30
 
-## Recherche alpha30 : commandes de combat, prototype non intégré
+`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha30.zip` :
+1 230 337 octets ; 62 fichiers de contenu + manifeste. Le ZIP extrait reconstruit
+exactement IPS et ROM. SHA256 ROM :
+`8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1`.
+Sources courantes et manifeste correspondent à cette livraison. Alpha29 conservée.
+Catalogue : 2804 candidats de dialogues, 776 autres champs, 3565 brouillons FR ;
+Menus : 80 champs dont 79 brouillons ; Messages de combat : 69 champs.
+Ces nombres ne prouvent ni exhaustivité, ni relecture, ni validation en contexte.
 
-L'alpha29 reste la livraison officielle. Les sources du produit et leur manifeste
-restent inchangés à ce stade ; seuls des scripts/prototypes de recherche sont ajoutés.
-Trois libellés sont localisés dans FONT DF89BE / MAP DF9BB2 :
-- ALLIES : casesC3/C4/C5, référence carte0244 (+0040 pour le bas) ; japonaisなかま.
-- STATS : C6/C7/C8, référence02C4 ; japonaisしらべる.
-- END TURN : C9/CA/CB/CC, référence0344 ; japonaisおわり.
+## Intégration alpha30 achevée : commandes de combat
 
-**Alignement japonais important :** les mêmes indices de police EN/JP donnent
-des glyphes différents et ne constituent PAS une référence. Les mots japonais
-ci-dessus sont reconstruits depuis les mêmes lignes de CARTE avec leurs vrais
-indices de police primaire DF8020 ou secondaire DF89BE. Lire
-`research/reports/battle_commands_template_audit30.json` et regarder
-`research/evidence/battle_commands_jp_actual30.png` avant toute traduction.
+Dans Menus, trois nouveaux champs indépendants :
+- U020.message : ALLIES → ALLIÉS, japonais なかま ; 20px sur24.
+- U021.message : STATS → EXAMINER, japonais しらべる ; 30px sur32.
+- U022.message : END TURN → FIN TOUR, japonais おわり ; 29px sur32.
 
-Prototype : ALLIÉS20px (24 disponibles), EXAMINER30px (extension à32), FIN TOUR29px
-(32 disponibles). Script `prototype_battle_commands30.py` ; ROM locale
-`work/diagnostics/alpha30_battle_commands.sfc`, hash dans
-`research/reports/battle_commands_probe30.json`. Police normale compressée2098,
-carte1547, sous les capacités2656/1585. Le bord du menu reste intact.
+Sources : `thg_interface.py`, extraction `thg_project.py`, `projet_fr.json`.
+Les sources japonaises sont reconstruites depuis les références de CARTE avec
+leurs véritables indices de police ; ne jamais aligner simplement les indices EN/JP.
+Voir `research/reports/battle_commands_template_audit30.json` et
+`research/evidence/battle_commands_jp_actual30.png`.
 
-EXAMINER utilise les cases0C/C7/C8/09. Les paires09/19 et0C/1C sont vides dans
-la source et l'alpha29 ; aucune référence statique source ne les utilise. C6/D6
-reste ORIGINAL : la carte possède aussi un mot22C6 à0FB6, d'usage ambigu. Ne pas
-le remapper ni écraser son image. Les autres cases du prototype sont C3..C5 et
-C9..CC. Il reste à auditer les consommateurs DYNAMIQUES des nouvelles cases et
-les autres écrans (menus du monde, réglages, personnalisation, inventaire).
+Ressources PC2F89BE / PC2F9BB2 : 4096/4080 octets décodés, 2098/1547 compressés,
+capacités2656/1585. ALLIÉS C3/C4/C5 (carte0244), EXAMINER0C/C7/C8/09 (02C4),
+FIN TOUR C9/CA/CB/CC (0344), ligne basse +0040. Paires09/19 et0C/1C vides et
+sans référence statique dans la source : gardes obligatoires. **C6/D6 et mot22C6
+à0FB6 restent intacts**, usage partagé ambigu. Aucun de ces glyphes n’est dans
+le pool emprunté de l’inventaire. Les variantes d’inventaire sont régénérées depuis
+la police normale : ne pas livrer l’ancien prototype qui ne modifiait que celle-ci.
+`COMPACT_IDS` inclut les commandes ; `config_stream` doit filtrer seulement
+`CONFIG_IDS|CUSTOM_IDS`, sinon une commande seule crée un flux de réglages parasite.
 
-Natif : `alpha30_battle_commands_hold`53520 montre les trois mots complets.
-Le nouveau pilote `battle_select_2/3/4` ouvre respectivement ALLIÉS/EXAMINER/
-FIN TOUR depuis X53170, sans injection d'objets. Les panneaux après2/3 sont
-identiques pixel par pixel à leurs contrôles alpha29. Fin de tour passe de Blue
-à Red ; son HUD est identique au contrôle, mais un acteur présente une différence
-transitoire d'animation ailleurs. Ne pas annoncer une identité de capture complète.
-Voir `battle_command_actions30.png` et `battle_commands_verification30.json` :
-38 assertions, contrôles et hashes des sept exécutions natives.
+## Tests actuels et limites
 
-**Ce prototype n'est PAS livrable :** il ne modifie que la police normale ; les
-pages d'inventaire en banqueFF appartiennent encore à l'alpha29. L'intégration au
-compilateur devra régénérer les variantes depuis la nouvelle police normale.
-Les cases09/0C/C3..CC sont hors du pool emprunté par l'inventaire : la variante
-peut conserver ces mots une fois reconstruite, mais il faut le vérifier nativement.
+- 33 contrôles structurels ; 61 contrôles éditeur ; 69 d’intégration commandes.
+- Toutes les retouches antérieures conservées ; vider les trois nouveaux champs
+  reproduit alpha29 à l’octet près ; retouches isolées et dépassements testés.
+- Six exécutions natives sur le SHA alpha30 : menu de combat, popup inventaire,
+  retour au combat, menu principal, personnalisation/réglages, potion du monde.
+  Pages4K VRAM normales/variantes exactes ; registres/DP des helpers préservés.
+- Quatre captures de menus du monde identiques à leurs contrôles historiques.
+- Les actions ALLIÉS/EXAMINER/FIN TOUR ont été testées sur le prototype aux mêmes
+  ressources décodées, mais SHA ROM différent. Ne pas les décrire comme des tests
+  d’action natifs sur le binaire alpha30 compilé. Fin de tour : HUD identique,
+  animation transitoire différente ailleurs.
+- Paquet extrait : tous les hashes exacts, IPS et ROM reconstruits à l’octet près.
 
-Prochaine étape : ajouter U020/U021/U022 à thg_interface.FIELDS avec les anciennes
-colonnes pour les gardes et les nouvelles pour le dessin, références0244/02C4/0344,
-texte compact et sources japonaises correctes. Les champs sont des commandes de
-Menus (pas des noms du bestiaire ni des messages de combat). Ajouter les gardes
-sur les deux paires vides et conserver C6/0FB6. Attention : config_stream filtre
-actuellement COMPACT_IDS ; si cet ensemble est étendu aux trois nouveaux mots,
-limiter ce filtre à CONFIG_IDS|CUSTOM_IDS pour ne pas créer un flux de réglages
-quand seule une commande de combat est traduite. Puis rafraîchir le projet avec
-conservation des retouches, tester les retouches partielles et les passages
-inventaire/réglages, et seulement ensuite préparer une nouvelle livraison.
+Rapports : `verification_commandes_combat30.json`, `verification_construction.json`,
+`verification_editeur.json`, `verification_paquet_alpha30.json`,
+`verification_portee_alpha30.json`. Ce dernier sépare actuel et historique.
+Les 49 contrôles du bandeau alpha29 ne sont PAS une nouvelle exécution alpha30.
+Pas de parcours complet, pas d’audit exhaustif des consommateurs dynamiques des
+cases09/0C, pas de certification de tous les combats, ni du vrai chargement CONTINUE.
+Aucune régression observée dans les scénarios explicitement testés.
 
-## Livraison actuelle alpha29 du 13 décembre 2026
+## Prochaine action utile
 
-`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha29.zip` :1 210 401 octets,
-60 fichiers de contenu et leur manifeste. Le module du bandeau ET son JSON de
-police sont inclus. Aucune dépendance Pillow ou police Windows pour l'atelier.
-Le ZIP extrait reconstruit exactement IPS et ROM ; voir
-`verification_paquet_alpha29.json`. ROM SHA256 :
-`d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341`.
-Le manifeste courant correspond aux sources livrées. Les anciens ZIPs sont intacts.
-Ne pas relancer `package_alpha29.py` en place : il modifie docs et manifeste et
-refuse une archive existante. Les prototypes restent uniquement de la recherche.
+Commencer par REPRISE_LLM.md : reconstruction et état Git. Puis, soit tester les
+actions2/3/4 sur le binaire alpha30 compilé avec leurs contrôles, soit poursuivre
+l’audit des libellés de HUD encore anglais (ATTAK/POWER/GUARD, etc.). Rechercher
+leurs véritables ressources et références japonaises avant d’ajouter des champs.
+Ne pas recommencer les trois commandes déjà intégrées. Continuer ensuite les
+lecteurs manquants, la relecture en contexte, les zones et le parcours complet.
 
-Catalogue :2804 répliques,773 autres champs,3562 brouillons français,
-69 Messages de combat. W000.message permet de retoucher COMBAT !,96px maximum,
-avec capitales françaises. Le champ vide ou BATTLE!! restitue exactement le bitmap
-original et la ROM alpha28 correspondante. Toutes les retouches antérieures sont
-conservées. Les capacités compressées sont gardées avant export.
+## Historique ci-dessous
 
-Contrôles nouveaux/actuels :33 structurels,57 éditeur,49 bandeau. Leurs hashes,
-et ceux des rapports historiques conservés, sont distingués dans
-`verification_portee_alpha29.json`. Le delta avec la ROM alpha28 est limité aux
-deux ressources de bandeau et au checksum, indépendamment vérifié. Les autres
-preuves natives conservent leur portée de version ; ne pas les présenter comme
-un parcours complet de l'alpha29. Natif : annonce du premier combat, retouche
-isolée avec cédille, annonces/inventaire/conseil après initialisation du combat.
-Les autres rencontres, le vrai chargement CONTINUE, la persistance des touches
-et le parcours complet ne sont toujours pas certifiés.
-
-**Prochaine action utile :** identifier ALLIES, STATS et END TURN dans leurs
-contextes de combat, vérifier le japonais et les usages partagés avant traduction.
-Puis continuer l'audit des autres lecteurs, la relecture des brouillons et les
-scénarios complets. La traduction de l'ensemble du jeu reste l'objectif inchangé.
-
-Les sections suivantes conservent la chronologie d'intégration. Les mentions
-« non livré »/« manifeste périmé » dans ces sections sont historiques : la présente
-section définit la livraison courante et sa portée.
+Les sections suivantes sont des archives : leurs « livraison actuelle »,
+« non livré », compteurs et prochaines actions ne remplacent PAS l’état alpha30
+ci-dessus. Les prototypes alpha25/26 et descripteurs DMA en banqueFF sont invalidés.
 
 ## Historique : préparation du bandeau alpha29
 

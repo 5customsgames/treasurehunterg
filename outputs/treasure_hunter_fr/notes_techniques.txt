@@ -423,3 +423,10 @@ lignes3..6 et colonnes10..21. Palette et16 pointeurs du répertoire inchangés.
 COMBAT ! fait90 pixels et compresse592+114 ; aucune extension mémoire/code.
 La cédille bitmap se limite àY29 pour rester visible devant les acteurs testés.
 Les49 contrôles dédiés ne certifient pas tous les types de rencontre.
+
+Alpha30 : U020/U021/U022 dans thg_interface.py, catégorie Menus.
+FONT PC2F89BE / MAP PC2F9BB2 ; 2098/1547 octets compressés, capacités2656/1585.
+EXAMINER emploie0C/C7/C8/09 ; garder C6/D6 et carte0FB6 intacts.
+Les paires09/19 et0C/1C doivent être vides et sans référence statique source.
+config_stream filtre CONFIG_IDS|CUSTOM_IDS, jamais tous les COMPACT_IDS.
+Les variantes inventaire sont régénérées depuis la police normale modifiée.

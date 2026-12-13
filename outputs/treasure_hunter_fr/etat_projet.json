@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.29",
+  "version": "alpha 0.30",
   "date_client": "2026-12-13",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+  "built_rom_sha256": "8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1",
   "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
@@ -31,7 +31,7 @@
     "manually_reviewed_short_entries": 1
   },
   "unextracted_categories": [
-    "ALLIES / STATS / END TURN bitmap labels and other text engines; exhaustive coverage unproven"
+    "Other bitmap/HUD labels and text engines; exhaustive coverage unproven"
   ],
   "remaining_work": [
     "Prove complete extraction across all text engines",
@@ -47,15 +47,15 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3562,
+  "total_french_drafts": 3565,
   "menus": {
-    "extracted_entries": 77,
-    "french_drafts": 76,
+    "extracted_entries": 80,
+    "french_drafts": 79,
     "held_for_analysis": [
       "M000.message"
     ],
     "graphic_labels_translated": true,
-    "records": 77,
+    "records": 80,
     "graphic_labels_complete": false
   },
   "choice_messages": {
@@ -198,5 +198,19 @@
     "palette_unchanged": true,
     "first_encounter_verified": true,
     "all_encounter_types_verified": false
+  },
+  "battle_commands": {
+    "fields": [
+      "U020.message",
+      "U021.message",
+      "U022.message"
+    ],
+    "texts": [
+      "ALLIÉS",
+      "EXAMINER",
+      "FIN TOUR"
+    ],
+    "checks": 69,
+    "all_dynamic_consumers_verified": false
   }
 }

@@ -1,0 +1,135 @@
+{
+  "version": "alpha30",
+  "candidate_sha256": "8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1",
+  "current_reports": {
+    "verification_construction.json": {
+      "identification": {
+        "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+        "built_sha256": "8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1",
+        "patch_sha256": "43c7db9164f417b6156bda2b8a33f531c59fc5b4d468e051c933f3b28a72c183"
+      },
+      "scope": "Current source/candidate checks"
+    },
+    "verification_editeur.json": {
+      "identification": {},
+      "scope": "Current source/candidate checks"
+    },
+    "verification_commandes_combat30.json": {
+      "identification": {
+        "candidate_sha256": "8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1"
+      },
+      "scope": "Current source/candidate checks"
+    }
+  },
+  "historical_or_prior_candidate_reports": {
+    "verification_graphismes.json": {
+      "identification": {
+        "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_lieux.json": {
+      "identification": {
+        "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_titre.json": {
+      "identification": {
+        "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_confirmation.json": {
+      "identification": {
+        "built_sha256": "84a7a9a4e73110dd18940826ae70104741ddb559599696dd6bf1f7c12c2ea6b6"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_emulation.json": {
+      "identification": {
+        "base_build_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_credits.json": {
+      "identification": {
+        "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_interface.json": {
+      "identification": {
+        "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_reglages.json": {
+      "identification": {
+        "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_personnalisation.json": {
+      "identification": {
+        "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_commandes_inventaire.json": {
+      "identification": {
+        "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_inventaire_native27.json": {
+      "identification": {
+        "candidate_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_file_dma27.json": {
+      "identification": {
+        "candidate_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_conseils_combat28.json": {
+      "identification": {
+        "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_rendu_conseils28.json": {
+      "identification": {
+        "base_candidate_sha256": "c011da7138be35474b562794dd058259901d6f1a0fe46eac770ee6e8e0c89b65",
+        "contact_sheet_sha256": "9b4283c2515954632374465f7200e74b25e5a69fb4a052661c8828445064f8d7"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_annonces_combat28.json": {
+      "identification": {
+        "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_retouches_annonces28.json": {
+      "identification": {
+        "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    },
+    "verification_bandeau_combat29.json": {
+      "identification": {
+        "candidate_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+        "font_sha256": "ee5d24d26ef203eabc312fa177f2475c63567c06dc3a6adfbcc50bc58cfd3f21"
+      },
+      "scope": "Earlier evidence only; not rerun on alpha30"
+    }
+  },
+  "limits": [
+    "First encounter and selected world/menu contexts only",
+    "No exhaustive dynamic consumers or full-game playthrough verified",
+    "Action semantics/control comparisons were also tested on byte-identical decoded prototype resources; prototype ROM hash differs due padding/variant pages"
+  ]
+}

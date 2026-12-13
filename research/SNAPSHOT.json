@@ -164,6 +164,12 @@
       "sha256": "0ce52476bf23f3a5ca99f33ce12fdae2de258f8793a9abdd6b91fce5c8ec9f44"
     },
     {
+      "source": "work/audit_battle_command_templates30.py",
+      "path": "research/scripts/audit_battle_command_templates30.py",
+      "bytes": 2055,
+      "sha256": "7250b58c5579232c8d30e79b8bd81dc69b197ffc68189eede8a786c7e02ff7b4"
+    },
+    {
       "source": "work/audit_battle_tutorials28.py",
       "path": "research/scripts/audit_battle_tutorials28.py",
       "bytes": 4749,
@@ -228,6 +234,24 @@
       "path": "research/reports/battle_center_verification28.json",
       "bytes": 3394,
       "sha256": "89daee816be7ec25f5a93cfe5630cc31366ae7830680b9428ca6b51111f934b8"
+    },
+    {
+      "source": "work/battle_commands_probe30.json",
+      "path": "research/reports/battle_commands_probe30.json",
+      "bytes": 1157,
+      "sha256": "78954f9534a210e611a63456a7618827f6890c5d27eb596769ef57e096db4110"
+    },
+    {
+      "source": "work/battle_commands_template_audit30.json",
+      "path": "research/reports/battle_commands_template_audit30.json",
+      "bytes": 2364,
+      "sha256": "4543ff493bb6f53d10edbf3e816439a70ed89e1748e6a9f11c6194e790aa228c"
+    },
+    {
+      "source": "work/battle_commands_verification30.json",
+      "path": "research/reports/battle_commands_verification30.json",
+      "bytes": 9059,
+      "sha256": "f91a27e0261b15d34c901f336923d9783a4a46eaa0e1ebb1d941a5e20680acb4"
     },
     {
       "source": "work/battle_font_ownership25.py",
@@ -338,6 +362,12 @@
       "sha256": "c62ae4494d7b8560b663e5a75cdbcc19b012a2d25b9f215c48ce48054cf802de"
     },
     {
+      "source": "work/check_battle_commands30.py",
+      "path": "research/scripts/check_battle_commands30.py",
+      "bytes": 6840,
+      "sha256": "b0800443290fe37a4cbc5ac710efa7dbfbea504d2e9450f78b035b518b2a1696"
+    },
+    {
       "source": "work/check_battle_tutorials28.py",
       "path": "research/scripts/check_battle_tutorials28.py",
       "bytes": 5183,
@@ -406,8 +436,8 @@
     {
       "source": "work/check_editor.py",
       "path": "research/scripts/check_editor.py",
-      "bytes": 11932,
-      "sha256": "051bd073a3a111fccaee429156d3cd4cba51258fd181398d25f3af6708163f09"
+      "bytes": 12717,
+      "sha256": "cc9c5971ff8a130550cf1fe5276b586eaf6fd6f09f0de8f76dcf18a2d19d8ea2"
     },
     {
       "source": "work/check_extended_title_oam20.py",
@@ -1270,8 +1300,8 @@
     {
       "source": "work/editor_alpha03_test.json",
       "path": "research/catalog_history/editor_alpha03_test.json",
-      "bytes": 3555305,
-      "sha256": "82215c323e7de560e474df5e7d09d36f6b82c56cf9c548be9ff0914b918b49e2"
+      "bytes": 3570203,
+      "sha256": "e5e46547dde5b2a5a42f3f03c440afba25bd2b7908eb56c943dcdef900315e02"
     },
     {
       "source": "work/editor_manifest22.py",
@@ -1686,6 +1716,12 @@
       "path": "research/catalog_history/git_alpha28_rebuilt.build.json",
       "bytes": 1442949,
       "sha256": "56cf5e90e3b63585590d74f8840e5e1455eed3f41a7312af4dac600351f97098"
+    },
+    {
+      "source": "work/git_alpha29_rebuilt.build.json",
+      "path": "research/catalog_history/git_alpha29_rebuilt.build.json",
+      "bytes": 1443464,
+      "sha256": "1ecb28d7fe6f368db24ab446d3f102e761686ad27372c24615dfb31ea089bc06"
     },
     {
       "source": "work/graphic_callers23.py",
@@ -2558,6 +2594,18 @@
       "sha256": "1ecb28d7fe6f368db24ab446d3f102e761686ad27372c24615dfb31ea089bc06"
     },
     {
+      "source": "work/package_alpha30.py",
+      "path": "research/scripts/package_alpha30.py",
+      "bytes": 5501,
+      "sha256": "4a7c0fa0b3c24086cd359726df87eabaedd08d66504e491e48f0a3046ed5a5a9"
+    },
+    {
+      "source": "work/package_alpha30_rebuilt.build.json",
+      "path": "research/catalog_history/package_alpha30_rebuilt.build.json",
+      "bytes": 1444622,
+      "sha256": "d0c05e22ce91b03a8de786cd62d76df27d5554a57886fec3f7ce323e3b5dc7c6"
+    },
+    {
       "source": "work/package_rebuilt.build.json",
       "path": "research/reports/package_rebuilt.build.json",
       "bytes": 173956,
@@ -3194,6 +3242,12 @@
       "sha256": "95a6737a3622aec73fdf093fbf3917beebe4732e551f0bdcad5b3603631d45b9"
     },
     {
+      "source": "work/projet_fr_before_battle_commands30.json",
+      "path": "research/catalog_history/projet_fr_before_battle_commands30.json",
+      "bytes": 3555238,
+      "sha256": "96b516ca0daec871e0d0c45fd1fb81225856d87d2692385c673c40e4ad691be5"
+    },
+    {
       "source": "work/projet_fr_before_bestiary.json",
       "path": "research/catalog_history/projet_fr_before_bestiary.json",
       "bytes": 2713830,
@@ -3692,6 +3746,12 @@
       "sha256": "310a573c0de9bb66c85e29f4793fbb4cc80beeffdd85a09e9288f8767ecb9e04"
     },
     {
+      "source": "work/prototype_battle_commands30.py",
+      "path": "research/scripts/prototype_battle_commands30.py",
+      "bytes": 2282,
+      "sha256": "b2ecb49813e7cba328dff98e6b645f78d927eaef00dc43bddbdc1c6fd7ddd0ee"
+    },
+    {
       "source": "work/prototype_battle_tutorials28.py",
       "path": "research/scripts/prototype_battle_tutorials28.py",
       "bytes": 1563,
@@ -4066,8 +4126,8 @@
     {
       "source": "work/run_mesen.py",
       "path": "research/scripts/run_mesen.py",
-      "bytes": 51891,
-      "sha256": "053b5f89caea1bc26021a752ccc3443b00ad65afdfdd7f1dd23370dbc9fcbcbf"
+      "bytes": 52438,
+      "sha256": "38c558fd9dde7dd1f63cbf2097665981529fd3206f5f24e761157376f375ca2a"
     },
     {
       "source": "work/save_header_native_evidence.json",
@@ -4868,6 +4928,12 @@
       "sha256": "1ecb28d7fe6f368db24ab446d3f102e761686ad27372c24615dfb31ea089bc06"
     },
     {
+      "source": "work/treasure_hunter_fr_alpha30_candidate.build.json",
+      "path": "research/catalog_history/treasure_hunter_fr_alpha30_candidate.build.json",
+      "bytes": 1444622,
+      "sha256": "d0c05e22ce91b03a8de786cd62d76df27d5554a57886fec3f7ce323e3b5dc7c6"
+    },
+    {
       "source": "work/tutorial_reader_probe28.json",
       "path": "research/reports/tutorial_reader_probe28.json",
       "bytes": 705,
@@ -4998,6 +5064,12 @@
       "path": "research/scripts/verify_battle_center28.py",
       "bytes": 3221,
       "sha256": "671f7bc08697ff9121a8a182bfadf82c0222af0b4eb0dd05718fb5aed38baf52"
+    },
+    {
+      "source": "work/verify_battle_commands30.py",
+      "path": "research/scripts/verify_battle_commands30.py",
+      "bytes": 4821,
+      "sha256": "8ac3e58dac64fb7eb8dde76246e8175b553f7e1ed6c2fb782146872adc7dc956"
     },
     {
       "source": "work/verify_context_font_page26.py",

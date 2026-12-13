@@ -8,7 +8,7 @@
     "key_items: 36 separate fields",
     "skills: 80 separate fields",
     "tutorials: 166 separate fields",
-    "menus: 77 separate fields",
+    "menus: 80 separate fields",
     "combat_messages: 69 separate fields",
     "places: 28 separate fields",
     "Combat messages retain their own field filter including two announcements",
@@ -28,6 +28,10 @@
     "Skill list identifies each description",
     "Category switch clears incompatible battle role",
     "Menus have a dedicated Messages filter",
+    "Battle allies command retains its actual Japanese bitmap reference",
+    "Full EXAMINER command is editable within the extended32px field",
+    "Overwide battle-command edit rejected",
+    "Active-actor end-turn command is separately editable",
     "Main-menu bitmap label is editable with its French capital font validation",
     "Oversized main-menu labels are rejected in editor",
     "Shared singular controller prefix is disclosed beside the editable plural label",
@@ -61,11 +65,11 @@
   ],
   "files_sha256": {
     "thg_editor.py": "38122b465ebb3b1b44cbe1e919eda39bfbc39d8077a7aa26637aab81470100f8",
-    "thg_project.py": "b6e285d1c1416fb0d483c0ea251356c30b058965035071d489a7c10060616bc9",
+    "thg_project.py": "d186c47cbd15c0617865e72d82ea7f994b0259e760cebc45525cfac6e888147f",
     "thg_codec.py": "73ea0f4c8065b32bc340463a94ff241c8f59b0978b7be98f7055879642996fe1",
     "thg_graphics.py": "998ec88bc8b9c39af011bb3d38666bd1cd52d551206054927c8fdb02158c56cc",
     "thg_title.py": "7353aa68e1b0245783a4347ee512e5410f427ed4108908118f9afc58655bbe09",
-    "thg_interface.py": "0a1d7fec9b85457012b778aacf07255c13f5aa43a8602dd04515486a3a7ec79e",
+    "thg_interface.py": "997c6f50b207caa1fc36b4ef35d0bd1dada8df931b9f15cf2cde06f0c53938bb",
     "thg_inventory_commands.py": "680ecbfcec4b132a8380d63ee347dd5f383bf07dc2c54792cbb0e167e8b635a4",
     "thg_battle_tutorials.py": "0359b52a743cdd462d21c086214ee015cb49edff81e1dc2dad4b39508ba2c287",
     "thg_battle_announcements.py": "76e2000f21cacc1a2733616b083d12966a91469b655de7325ef52d185fc606ae",
@@ -74,7 +78,7 @@
     "thg_credits.py": "8b9307b671c8fda494d52f52e1cb4e98e77688a1091b9b82a1b14e3de7807b59",
     "thg_places.py": "922e903a92c154af1d9433a19187ac7d6458ade1ed27b7fdf1160a2b048c37f7",
     "thg_lz.py": "b6f4a5e0fcc70fb8e82262a01f87edff397e0cd2d6f15964454f2b4cd0da3b0e",
-    "projet_fr.json": "96b516ca0daec871e0d0c45fd1fb81225856d87d2692385c673c40e4ad691be5"
+    "projet_fr.json": "138a8fe52c4dd3261e7714df1d27bebbb6b8b19bf2ad6d270a575aae3446cf87"
   },
   "limitations": "No certification of every visual layout or native file dialog."
 }
