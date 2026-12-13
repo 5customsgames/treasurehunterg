@@ -87,6 +87,60 @@ il faut tracer leur affichage rapide et leurs contraintes. `BATTLE!!` reste à
 cartographier. Puis préparer un paquet avec module supplémentaire, rapports,
 manifestes et reconstruction, en conservant le ZIP alpha27 historique.
 
+## Prototype des annonces de combat : centrage corrigé, non intégré
+
+Les annonces sont préparées aux frames52247/52248 : le savestate52340 contient
+DÉJÀ leurs images. Pour modifier/tester ce texte, partir de
+`alpha25_cave_junction_east/route.state`51930 puis monter jusqu'à52340. Le pilote
+accepte `world_idle battle_announcement_trace announcement_approach` avec
+`corridor_probe`51930 ; il trace les entrées84:E30D et les lectures des sources.
+Le point52340 reste utile pour les autres tests, mais ne prouve pas une nouvelle
+annonce. Les lectures anciennes vides étaient dues à cette initialisation cachée.
+
+Deux essais sont invalidés : redirectionF806 en place (le traitementF81E relit
+l'entrée à partir de18C1 et perd la bonne source), puis pointeurs seuls (la
+consigne française dépasse20 caractères et le centrage natif déborde).
+Conserver ces contre-exemples `alpha28_announcements_french_probe` et
+`alpha28_announcements_direct` sans les qualifier de fonctionnels.
+
+Le prototype correct utilise deux pointeurs courts EN banque84 : opérandes
+PC02778D/027792 pour le niveau,0277A8/0277AD pour la consigne. Les banques à
+027797/0277B2 restent84 ; le dernier chargement de banque est partagé avec un
+autre chemin et ne doit pas être modifié globalement. Sources originales intactes.
+Diagnostic seulement : nouveaux textes aux PC027900/027920, helper0278A8 et
+table256 colonnes027CC3. Tous les octets étaient FF dans le candidat et la source.
+**Remplacer ces adresses fixes par des allocations protégées avant livraison.**
+
+Textes : `<F8:1E>Niveau de grille  <F8:0401F30100>` (DEUX espaces avant le nombre),
+et `<F8:1E>Éliminez tous les monstres !`. Préserver les commandes, la variable
+8bits7E01F3 et les FF. Les pointeurs initiaux précèdent84:E30D ; F81E les avance
+de2, donc le helper reconnaît la source relocalisée+2 et sa banque.
+Le centrage natif84:E394 calcule(20-nombreDeGlyphes)/2, pas la largeur en pixels.
+Le hook PC0263AE remplace le JSLDFFFCA par un helper de72 octets qui appelle
+D'ABORD l'original, puis conserve A/X/Y/P/DBR/SP et toute la DP, et corrige seulement
+18C9 pour les DEUX sources reconnues. Les autres sources gardent le comportement
+original. La position native commence à8 pixels : colonne arrondie calculée avec
+`(240-largeur+8)//16`, puis le rendu ajoute8 pixels. Pour le niveau,256 colonnes
+pré-calculées utilisent les largeurs de chaque chiffre réellement affiché ; on ne
+réserve pas toujours trois chiffres. Les numéros1 et255 sont observés correctement.
+
+Scripts : `prototype_battle_announcements_direct28.py`,
+`prototype_battle_center28.py`, `verify_battle_center28.py` dans research/scripts.
+Rapport `research/reports/battle_center_verification28.json` :22 contrôles réussis,
+registre/DP préservés, capture et mémoire vidéo finale du fallback comparées.
+Une différence transitoire d'animation de sprite à52900 subsiste dans le fallback ;
+les captures52300/52500/53100 et VRAM/OAM/palette finales sont identiques.
+`research/evidence/battle_announcements_center_contact28.png` montre le contrôle
+anglais, le français niveau1 et le français avec valeur255 injectée.255 est une
+fixture de largeur, pas un niveau atteint en jeu. Les ROMs et dumps restent locaux.
+
+Prochaine étape : intégrer DEUX champs séparés dans Messages de combat, avec
+validation des commandes/largeur et édition partielle, allocation sûre et garde
+du hook partagé ; tester traduction vide/partielle et les autres contextes du
+centrage. Puis finir le paquet alpha28. Le catalogue produit reste pour l'instant
+3559 brouillons/30 conseils supplémentaires ; les annonces n'y sont pas encore.
+`BATTLE!!` est toujours un graphique anglais à traiter séparément.
+
 ## Recherche alpha28 : 30 conseils de combat supplémentaires
 
 Le catalogue `research/reports/battle_tutorials_audit28.json` contient 30 textes

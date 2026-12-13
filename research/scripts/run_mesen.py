@@ -451,6 +451,45 @@ emu.addMemoryCallback(function()
  end
 end,emu.callbackType.exec,0x80b65a)
 """)
+if 'battle_announcement_trace' in sys.argv:
+ script=script.replace('frame%100==0','frame%10==0')
+ if 'announcement_approach' in sys.argv:
+  script=script.replace('emu.setInput(buttons,0)', 'buttons.up=frame>=51930 and frame<52340 and (read(0x7e18c0)&1)==0;emu.setInput(buttons,0)')
+ script=script.replace('local seen={}',r'''local seen={}
+local af=assert(io.open(root..'battle_announcements.jsonl','w'))
+emu.addMemoryCallback(function()
+ if frame<51900 or frame>53150 then return end
+ local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16);local st=emu.getState();local data=''
+ for i=0x18c0,0x18df do data=data..string.format('%02X',read(i)) end
+ af:write(string.format('{"frame":%d,"stage":"entry","pointer":%d,"level":%d,"state_hex":"%s","sp":%d}\n',frame,ptr,read(0x1f3),data,st['cpu.sp']));af:flush()
+end,emu.callbackType.exec,0x84e30d)
+local function source_read(address,value)
+ if frame<51900 or frame>53150 then return end
+ local st=emu.getState();af:write(string.format('{"frame":%d,"stage":"read","address":%d,"pc":%d,"value":%d}\n',frame,address,(st['cpu.k']<<16)|st['cpu.pc'],value));af:flush()
+end
+emu.addMemoryCallback(source_read,emu.callbackType.read,0x84f7c0,0x84f7cf)
+emu.addMemoryCallback(source_read,emu.callbackType.read,0x84f894,0x84f8a7)
+''')
+if 'announcement_center_register_trace' in sys.argv:
+ details=json.loads(Path('work/battle_announcements_center28.json').read_text());body=0x840000+(details['helper_pc']&32767)+32768
+ code=r'''local seen={}
+local cr=assert(io.open(root..'announcement_center_registers.jsonl','w'));local before=nil
+local function snap()
+ local st=emu.getState();local dp='';for i=0,127 do dp=dp..string.format('%02X',read(i)) end
+ return {a=st['cpu.a'],x=st['cpu.x'],y=st['cpu.y'],p=st['cpu.ps'],dbr=st['cpu.dbr'],sp=st['cpu.sp'],dp=dp}
+end
+'''
+ code+=f"emu.addMemoryCallback(function() before=snap() end,emu.callbackType.exec,{body+4})\n"
+ code+=f'''emu.addMemoryCallback(function()
+ if not before then return end;local after=snap();local ok=true;for key,value in pairs(before) do ok=ok and value==after[key] end
+ local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16)
+ cr:write(string.format('{{"frame":%d,"pointer":%d,"preserved":%s,"column":%d}}\\n',frame,ptr,tostring(ok),read(0x18c9)));cr:flush();before=nil
+end,emu.callbackType.exec,{body+details['helper_bytes']-1})\n'''
+ script=script.replace('local seen={}',code)
+for opt in sys.argv:
+ if opt.startswith('announcement_level_'):
+  value=int(opt.removeprefix('announcement_level_'));assert 0<=value<=255
+  script=script.replace('local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16);local st',f'local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16);if ptr==0x84f900 then emu.write(0x7e01f3,{value},emu.memType.snesDebug) end;local st')
 if 'inventory_queue_trace' in sys.argv:
  details=json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text())['inventory_command_details'];gate=int(sys.argv[5])
  code=r'''local seen={}

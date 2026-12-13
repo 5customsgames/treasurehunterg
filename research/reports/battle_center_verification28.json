@@ -1,0 +1,77 @@
+{
+  "prototype_sha256": "75531642b2ed218659804386c7798ec4dd069ee0f79167a5670561b458dafea0",
+  "count": 22,
+  "checks": [
+    "Center prototype ROM hash matches recorded construction",
+    "alpha28_center_registers: exact native run completed",
+    "alpha28_center_registers: executed Lua hash matches",
+    "alpha28_center_registers: A/X/Y/P/DBR/SP and all direct page preserved after original routine",
+    "alpha28_center_registers: exact expected native columns",
+    "alpha28_center_registers: observed numeric variable value",
+    "alpha28_center_level255: exact native run completed",
+    "alpha28_center_level255: executed Lua hash matches",
+    "alpha28_center_level255: A/X/Y/P/DBR/SP and all direct page preserved after original routine",
+    "alpha28_center_level255: exact expected native columns",
+    "alpha28_center_level255: observed numeric variable value",
+    "alpha28_center_fallback: exact native run completed",
+    "alpha28_center_fallback: executed Lua hash matches",
+    "alpha28_center_fallback: A/X/Y/P/DBR/SP and all direct page preserved after original routine",
+    "alpha28_center_fallback: exact expected native columns",
+    "alpha28_center_fallback: observed numeric variable value",
+    "Unselected source fallback screenshot identical at 52300",
+    "Unselected source fallback screenshot identical at 52500",
+    "Unselected source fallback screenshot identical at 53100",
+    "Fallback final snesVideoRam.bin identical to original path",
+    "Fallback final snesSpriteRam.bin identical to original path",
+    "Fallback final snesCgRam.bin identical to original path"
+  ],
+  "metadata": {
+    "sha256": "75531642b2ed218659804386c7798ec4dd069ee0f79167a5670561b458dafea0",
+    "hook_pc": 156590,
+    "helper_pc": 161960,
+    "helper_bytes": 72,
+    "columns_pc": 163011,
+    "grid_base_width": 112,
+    "grid_column_for_1": 8,
+    "taunt_column": 4,
+    "changes": [
+      {
+        "source": 161728,
+        "body": 162048,
+        "operands": [
+          161677,
+          161682
+        ],
+        "french": "<F8:1E>Niveau de grille  <F8:0401F30100>",
+        "widths": [
+          133
+        ]
+      },
+      {
+        "source": 161940,
+        "body": 162080,
+        "operands": [
+          161704,
+          161709
+        ],
+        "french": "<F8:1E>Éliminez tous les monstres !",
+        "widths": [
+          176
+        ]
+      }
+    ],
+    "limits": [
+      "Diagnostic fixed ROM allocation",
+      "Helper preserves registers/flags after native original centering; overrides only column for two relocated sources",
+      "Must integrate allocator and verify all other source contexts before release"
+    ]
+  },
+  "manual_review": "English control / full French text and level1 / full French text and injected level255 inspected in contact sheet",
+  "limits": [
+    "Not integrated in editor/compiler yet; fixed diagnostic allocations",
+    "Level255 is a display-width fixture, not a naturally reached grid level",
+    "Fallback frame52900 has a transient sprite animation timing difference; 53100 and final VRAM/OAM/palette match",
+    "Earlier jump-only and pointer-only prototypes are invalidated; native centering counts 20 glyphs and underflows on the full French line",
+    "Natural announcement setup executes52247/52248 before previous52340 savestate"
+  ]
+}

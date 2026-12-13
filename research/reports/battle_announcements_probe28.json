@@ -1,0 +1,26 @@
+{
+  "sha256": "5c198d33523f88b86affc69a4a5ab0c3e3d13181a00b5ecf767a420e4f49d7e1",
+  "changes": [
+    {
+      "source": 161728,
+      "end": 161743,
+      "body": 4063232,
+      "french": "<F8:1E>Niveau de grille <F8:0401F30100>",
+      "widths": [
+        128
+      ]
+    },
+    {
+      "source": 161940,
+      "end": 161959,
+      "body": 4063264,
+      "french": "<F8:1E>Éliminez tous les monstres !",
+      "widths": [
+        176
+      ]
+    }
+  ],
+  "limits": [
+    "Diagnostic fixed ROM allocation; integrate guarded fields and compiler allocator before release"
+  ]
+}
