@@ -2,6 +2,7 @@
 import json
 import hashlib
 import re
+import thg_battle_tutorials
 import thg_inventory_commands
 from pathlib import Path
 import tkinter as tk
@@ -128,10 +129,10 @@ class Editor:
         if self.rom is None:
             self.validation.set('Choisissez la ROM anglaise pour calculer la largeur des lignes.');return
         row=dict(self.rows[self.current])
-        if row.get('family')!='events' or not row.get('active',True):return
+        if row.get('family') not in ('events','battle_tutorials') or not row.get('active',True):return
         before=self.fr.get('1.0','end-1c')
         try:
-            row['french']=wrap_dialogue(before,self.rom,self.font)
+            row['french']=wrap_dialogue(before,self.rom,self.font,line_width=216 if row['id'] in thg_battle_tutorials.IDS else None)
             if row['french']:validate_translation(row,self.rom,self.font)
         except ValueError as exc:
             self.validation.set(str(exc)+' Texte conservé.');return
@@ -176,6 +177,8 @@ class Editor:
                 self.validation.set(f"Titre : {widths[0]} px / 96 · police graphique française.");return
             if row.get("family")=="menu_graphics":
                 self.validation.set(f"Lignes : {', '.join(str(w) for w in widths)} px · police graphique sans accents. La construction vérifie aussi la place après compression.");return
+            if row['id'] in thg_battle_tutorials.IDS:
+                self.validation.set(f"Conseil de combat : deux lignes maximum, 216 px par ligne · lignes : {widths} px.");return
             measure="choix" if row.get("build_support")=="choice_stream" else "lignes"
             self.validation.set(f"{len(raw)} octets · {measure} : {', '.join('?' if w is None else str(w) for w in widths)} px. Affichage en émulateur à vérifier.")
         except ValueError as exc:self.validation.set(str(exc))
@@ -228,7 +231,7 @@ class Editor:
         self.set_text(self.en,row['english'],True);self.set_text(self.jp,row['japanese'] or 'Pas encore aligné avec le japonais.',True)
         self.set_text(self.fr,row['french']);self.set_text(self.note,row['note']);self.status.set(row['status'])
         self.fr.configure(state='normal' if row.get('active',True) else 'disabled')
-        self.reflow_button.configure(state='normal' if row.get('family')=='events' and row.get('active',True) else 'disabled')
+        self.reflow_button.configure(state='normal' if row.get('family') in ('events','battle_tutorials') and row.get('active',True) else 'disabled')
         self.canonical_name.set(row.get('canonical_french',''))
         self.canonical_widget.configure(state='normal' if row.get('kind')=='name' else 'disabled')
         field={'name':'Nom','description':'Description','battle_use':'Effet en combat','dialog':'Réplique','message':'Message du moteur'}.get(row.get('kind'),'Réplique')

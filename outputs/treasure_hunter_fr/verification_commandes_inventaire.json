@@ -55,7 +55,7 @@
     "Multiline command rejected",
     "Raw control/jump injection rejected",
     "Descriptor banks without WRAM mirrors are rejected before ROM writes",
-    "Clearing all new command fields reproduces the published alpha24 ROM exactly",
+    "Clearing commands and later battle tutorials reproduces published alpha24 exactly",
     "Unedited USE retains its original pixels 1/0",
     "Unedited USE retains its original pixels 1/1",
     "Unedited USE retains its original pixels 1/0",
@@ -97,6 +97,6 @@
     "Unedited static command retains its own original pixels 12/0",
     "Unedited static command retains its own original pixels 12/1"
   ],
-  "built_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "built_sha256": "c011da7138be35474b562794dd058259901d6f1a0fe46eac770ee6e8e0c89b65",
   "limits": "Structural, alias and partial-edit checks. Native flows are recorded separately."
 }

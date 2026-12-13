@@ -12,6 +12,7 @@ import thg_places
 import thg_title
 import thg_interface
 import thg_inventory_commands
+import thg_battle_tutorials
 from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
                        encode, special_tokens, french_font, FONT, FR_CODES,
                        pc_to_cpu, cpu_to_pc, glyph_width)
@@ -69,7 +70,7 @@ def candidates(rom):
         if metadata['source_sha256']!=SOURCE_SHA256:raise ValueError('Classement des dialogues incompatible.')
         classifications=metadata['categories']
     for row in disjoint:row.update(category=classifications.get(row['id'],'dialogues'),kind='dialog',family='events')
-    return disjoint
+    return sorted(disjoint+thg_battle_tutorials.entries(rom),key=lambda row:row["offset"])
 
 
 CATEGORIES={'dialogues':'Dialogues','items':'Objets','equipment':'Équipements',
@@ -245,16 +246,16 @@ def extract_project(rom,jp=None,kanji=None,english_traces=(),japanese_traces=())
     for row in rows:
         p=row['offset']
         if p in observed:row['confidence']='observed'
-        if jp is not None and jp[p-1]==15:
+        if jp is not None and (jp[p-1]==15 or thg_battle_tutorials.japanese_header_matches(jp,p)):
             try:
                 text,n=japanese_view(jp,p,kanji)
                 row.update(japanese=text,jp_raw_hex=jp[p:p+n].hex(),
-                           jp_alignment='observed' if p in jp_observed else 'same_offset_candidate')
+                           jp_alignment='observed' if p in jp_observed else 'same_offset_identical_header' if p in thg_battle_tutorials.OFFSETS else 'same_offset_candidate')
             except (ValueError,IndexError,KeyError):pass
     assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom,jp)
     return dict(format='thg-fr-dialogs-1',source_sha256=SOURCE_SHA256,
                 japanese_sha256=JP_SHA256 if jp is not None else None,
-                scope='Event-0F candidates; menus, graphics and other text paths are not complete.',
+                scope='Event-0F candidates plus guarded event-0E00 battle tutorials; complete text coverage remains unproven.',
                 categories={key:dict(label=label,extraction='partial' if key in ('dialogues','items','equipment','key_items','bestiary','skills') or any(row['category']==key for row in rows+assets) else 'pending') for key,label in CATEGORIES.items()},
                 entries=rows,assets=assets)
 
@@ -416,7 +417,7 @@ def validate_asset(row,rom,font):
     return raw,widths
 
 
-def wrap_dialogue(text,rom,font):
+def wrap_dialogue(text,rom,font,line_width=None):
     """Reflow words to the native frame width; keep punctuation with its word.
 
     The caller must still validate against the source frame's line count.
@@ -431,11 +432,11 @@ def wrap_dialogue(text,rom,font):
     lines=[];line=''
     for word in words:
         attempt=(line+' '+word).strip()
-        maximum=216 if not lines else 224
+        maximum=line_width or (216 if not lines else 224)
         if line and encoded_widths(encode(attempt),rom,font)[0]>maximum:
             lines.append(line);line=word
         else:line=attempt
-        if encoded_widths(encode(line),rom,font)[0]>(216 if not lines else 224):
+        if encoded_widths(encode(line),rom,font)[0]>(line_width or (216 if not lines else 224)):
             raise ValueError('Un mot ou marqueur dépasse la largeur du cadre ; raccourcir le texte.')
     if line:lines.append(line)
     return '\n'.join(lines)
@@ -491,12 +492,12 @@ def validate_translation(row,rom,font):
             widths.append(None);continue
         widths.append(encoded_widths(encode(line),rom,font)[0])
     for i,width in enumerate(widths):
-        maximum=216 if i==0 else 224
+        maximum=216 if i==0 or row['id'] in thg_battle_tutorials.IDS else 224
         if width is not None and width>maximum:
             raise ValueError(f"{row['id']} : ligne {i+1}, {width} pixels pour un maximum de {maximum} ; ajouter un retour à la ligne.")
-    line_limit=min(4,len(row['english'].split('\n')))
+    line_limit=2 if row['id'] in thg_battle_tutorials.IDS else min(4,len(row['english'].split('\n')))
     if len(widths)>line_limit:
-        raise ValueError(f"{row['id']} : {len(widths)} lignes pour un cadre anglais de {line_limit} lignes. Redimensionnement du cadre à analyser.")
+        raise ValueError(f"{row['id']} : {len(widths)} lignes pour un cadre limité à {line_limit} lignes. Redimensionnement du cadre à analyser.")
     return raw,widths
 
 

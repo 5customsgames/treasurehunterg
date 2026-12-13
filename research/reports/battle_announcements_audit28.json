@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "offset": 161728,
+      "length": 16,
+      "raw_hex": "f81ef9ba11f9bb1111f80401f30100ff",
+      "english": "<F8:1E>Grid level  <F8:0401F30100>",
+      "japanese": "<F8:1E>グリッドレベル<F8:0401F30100>",
+      "jp_raw_hex": "f81e9b8998a78bab8af80401f30100ff",
+      "note": "Native setup writes pointer84:F7C0 to18C1..18C3 then calls84:E30D. Preserve numeric F8 command and native variable."
+    },
+    {
+      "offset": 161940,
+      "length": 20,
+      "raw_hex": "f81e1d303f771136342e3611fd0e112c3e3e0cff",
+      "english": "<F8:1E>Let's kick some ass!",
+      "japanese": "<F8:1E>すべての魔<J:0B8>をたおせ！！",
+      "jp_raw_hex": "f81e1e5b242acfb83e21161f0c0cff",
+      "note": "Native setup writes pointer84:F894. The preceding00 belongs to the table, not a leading newline in this text."
+    }
+  ],
+  "status": "Not integrated; static pointer evidence only, native fast-renderer trace still needed",
+  "unresolved": [
+    "BATTLE!! bitmap label"
+  ]
+}

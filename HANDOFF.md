@@ -39,6 +39,54 @@ couvrent ces chemins. Puis intégrer ces nouveaux champs et leurs contraintes
 dans l'éditeur, vérifier le japonais et tester les contextes natifs.
 L'extraction exhaustive, la relecture et le parcours complet restent à faire.
 
+## Intégration alpha28 en cours (sources différentes du ZIP alpha27)
+
+Le module `outputs/treasure_hunter_fr/thg_battle_tutorials.py` admet explicitement
+30 racines0E00 avec en-tête, longueur et SHA256 de source gardés. Le compilateur
+les ajoute aux candidats existants sans rescanner tout0E. Les contraintes natives
+sont déterminées par identifiant : deux lignes, 216 pixels sur chacune, même si
+la source anglaise ne compte qu'une ligne. Une métadonnée modifiée ne peut pas
+augmenter cette limite. L'éditeur les présente dans Tutoriels ; répartition des
+lignes et annulation fonctionnent pour cette famille.
+
+Catalogue courant : 2804 dialogues, 770 autres champs, 3559 brouillons français,
+166 répliques dans Tutoriels. Toutes les retouches antérieures sont préservées.
+Le nouveau catalogue et les sources sont encore en travail ; l'alpha27 reste le
+ZIP distribué. Les hashes du manifeste alpha27 ne décrivent donc pas ces sources.
+Ne pas lancer les outils de snapshot/reconstruction Git du paquet avant d'avoir
+régénéré le manifeste d'une nouvelle livraison. Le ZIP alpha27 reste intact.
+
+Contrôles actuels : `work/check_project.py`33, `work/check_editor.py`49,
+`work/check_battle_tutorials28.py`106, `work/check_inventory_commands28.py`96. Ce dernier contrôle inventaire conserve sa comparaison alpha24 en vidant aussi les nouveaux tutoriels ; ne pas relancer aveuglément son ancienne version27. Le contrôle des conseils vérifie notamment le retour exact
+à l'alpha27 quand les30 nouveaux champs sont vides, une retouche isolée qui
+préserve les29 autres sources, les en-têtes/FF et limites2lignes/216px.
+Candidat local `work/treasure_hunter_fr_alpha28_candidate.sfc`, avecIPS/buildJSON.
+Le scénario naturel `alpha28_compiled_tutorials` termine54820 : texte français
+visible à54800 et lecteurs de deux textes relocalisés observés avec retour au
+FF original. Le rapport `verification_conseils_combat28.json` donne le hash exact.
+
+Un lot de30 fixtures de rendu est préparé par `work/render_battle_tutorials28.py` :
+chaque ROM diagnostique force un texte dans la fenêtre native observée02FB67.
+Cela vérifie le rendu de tous les brouillons, PAS les30 déclencheurs naturels.
+Le lot est terminé :30 exécutions, sortie0/frame54620, lecture de chaque corps
+relocalisé et retour au FF observés. Les30 fenêtres ont été inspectées sur la
+planche `research/evidence/battle_tutorials_contact28.png` : aucune coupure visible.
+Rapport : `outputs/treasure_hunter_fr/verification_rendu_conseils28.json` ; Lua,
+manifestes et captures sous `research/evidence/alpha28_render_*`. Ne pas confondre
+ce test de rendu provoqué avec les déclencheurs naturels des28 autres conseils.
+Les ROMs, dumps et savestates restent exclusivement locaux.
+
+La prochaine source est également repérée :
+`research/reports/battle_announcements_audit28.json`. PC0277C0 contient
+`<F8:1E>Grid level  <F8:0401F30100>` ; la commande numérique doit être conservée.
+PC027894 contient `<F8:1E>Let's kick some ass!`, japonais «すべての魔物をたおせ！！»
+(« Éliminez tous les monstres ! »). Le00 à027893 appartient à la table précédente,
+ce n'est pas une ligne vide du texte. Les pointeurs natifs sont écrits dans
+18C1..18C3 avant appel84:E30D. Ces deux annonces ne sont PAS encore intégrées ;
+il faut tracer leur affichage rapide et leurs contraintes. `BATTLE!!` reste à
+cartographier. Puis préparer un paquet avec module supplémentaire, rapports,
+manifestes et reconstruction, en conservant le ZIP alpha27 historique.
+
 ## Recherche alpha28 : 30 conseils de combat supplémentaires
 
 Le catalogue `research/reports/battle_tutorials_audit28.json` contient 30 textes

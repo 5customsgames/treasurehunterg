@@ -35,11 +35,11 @@
     "Unsupported characters are rejected"
   ],
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
-  "patch_sha256": "377f3cd6ed1c1602256bf44468ea4453119f7ad529f858f5f68388fd1f63a84e",
+  "built_sha256": "c011da7138be35474b562794dd058259901d6f1a0fe46eac770ee6e8e0c89b65",
+  "patch_sha256": "89af9767d447209d67c26f61d5ac6a75422cb239f4c9138a7ea20b9f5e19beec",
   "counts": {
-    "translated": 3529,
-    "dialog_translated": 2774,
+    "translated": 3559,
+    "dialog_translated": 2804,
     "inventory_translated": 403,
     "bestiary_translated": 102,
     "ability_translated": 80,
