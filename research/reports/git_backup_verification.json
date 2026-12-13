@@ -1,10 +1,10 @@
 {
-  "tested_commit": "c815361c263ab9f5bf1c77bfbb17c8114c04dc86",
+  "tested_commit": "6354dd1e72a0e25f3b374d913397229e2d893c46",
   "checks": [
-    "57 release payload hashes match after Git clone",
-    "Git clone rebuilds identical published alpha28 IPS",
-    "Rebuilt ROM matches verified alpha28 SHA256"
+    "60 release payload hashes match after Git clone",
+    "Git clone rebuilds identical published alpha29 IPS",
+    "Rebuilt ROM matches verified alpha29 SHA256"
   ],
-  "built_rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+  "built_rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
   "limits": "Checks current release backup/reproducibility, not completion of the full translation."
 }
