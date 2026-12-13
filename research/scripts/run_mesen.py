@@ -599,6 +599,12 @@ if 'battle_menu_hold' in sys.argv:
  gate=int(sys.argv[5])
  script=script.replace('emu.setInput(buttons,0)',f"if frame>={gate} then buttons.a=false;buttons.b=false;buttons.x=frame>={gate} and frame<{gate+2} end;emu.setInput(buttons,0)")
  script=script.replace('frame%100==0','frame%10==0')
+for opt in sys.argv:
+ if opt.startswith('battle_select_'):
+  choice=int(opt.removeprefix('battle_select_'));assert 0<=choice<=4;gate=int(sys.argv[5])
+  downs=' or '.join(f'(frame>={gate+100+i*60} and frame<{gate+104+i*60})' for i in range(choice)) or 'false'
+  confirm=gate+160+choice*60
+  script=script.replace('emu.setInput(buttons,0)',f'if frame>={gate} then for key,_ in pairs(buttons) do buttons[key]=false end;buttons.x=frame<{gate+2};buttons.down={downs};buttons.a=frame>={confirm} and frame<{confirm+4} end;emu.setInput(buttons,0)')
 if 'battle_font_trace' in sys.argv:
  script=script.replace('local seen={}',r"""local seen={}
 local ft=assert(io.open(root..'battle_font_descriptors.tsv','w'))

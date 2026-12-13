@@ -1,0 +1,120 @@
+{
+  "source_sha256": [
+    "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+    "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005"
+  ],
+  "rows": [
+    {
+      "english": "ALLIES",
+      "japanese": "なかま",
+      "recommended_french": "ALLIÉS",
+      "template_offset": 580,
+      "en_tile_words": [
+        [
+          8899,
+          8900,
+          8901,
+          8463
+        ],
+        [
+          8915,
+          8916,
+          8917,
+          8463
+        ]
+      ],
+      "jp_tile_words": [
+        [
+          8645,
+          8614,
+          8655,
+          8608
+        ],
+        [
+          8661,
+          8630,
+          8671,
+          8608
+        ]
+      ]
+    },
+    {
+      "english": "STATS",
+      "japanese": "しらべる",
+      "recommended_french": "EXAMINER",
+      "template_offset": 708,
+      "en_tile_words": [
+        [
+          8902,
+          8903,
+          8904,
+          8463
+        ],
+        [
+          8918,
+          8919,
+          8920,
+          8463
+        ]
+      ],
+      "jp_tile_words": [
+        [
+          8620,
+          8679,
+          8746,
+          8681
+        ],
+        [
+          8636,
+          8695,
+          8762,
+          8697
+        ]
+      ]
+    },
+    {
+      "english": "END TURN",
+      "japanese": "おわり",
+      "recommended_french": "FIN TOUR",
+      "template_offset": 836,
+      "en_tile_words": [
+        [
+          8905,
+          8906,
+          8907,
+          8908
+        ],
+        [
+          8921,
+          8922,
+          8923,
+          8924
+        ]
+      ],
+      "jp_tile_words": [
+        [
+          8613,
+          8684,
+          8680,
+          8608
+        ],
+        [
+          8629,
+          8700,
+          8696,
+          8608
+        ]
+      ]
+    }
+  ],
+  "alignment": "Same native menu template offset, actual primary/secondary font indices. Same EN font cell index is NOT a valid Japanese alignment.",
+  "extra_font_pairs": [
+    9,
+    12
+  ],
+  "preserved_opaque_tail_word": 4022,
+  "limits": [
+    "Japanese readings manually inspected in actual word reconstruction",
+    "Source pairs09/0C are empty and have no source static references; dynamic usage remains to audit"
+  ]
+}

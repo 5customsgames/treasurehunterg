@@ -14,6 +14,61 @@ vérifiée : 3 562 brouillons français, 2 804 candidats de dialogues et 773 cha
 d'autres catégories. Ces nombres ne prouvent ni une extraction complète, ni une
 traduction relue, ni la validation de tous les chemins du jeu.
 
+## Recherche alpha30 : commandes de combat, prototype non intégré
+
+L'alpha29 reste la livraison officielle. Les sources du produit et leur manifeste
+restent inchangés à ce stade ; seuls des scripts/prototypes de recherche sont ajoutés.
+Trois libellés sont localisés dans FONT DF89BE / MAP DF9BB2 :
+- ALLIES : casesC3/C4/C5, référence carte0244 (+0040 pour le bas) ; japonaisなかま.
+- STATS : C6/C7/C8, référence02C4 ; japonaisしらべる.
+- END TURN : C9/CA/CB/CC, référence0344 ; japonaisおわり.
+
+**Alignement japonais important :** les mêmes indices de police EN/JP donnent
+des glyphes différents et ne constituent PAS une référence. Les mots japonais
+ci-dessus sont reconstruits depuis les mêmes lignes de CARTE avec leurs vrais
+indices de police primaire DF8020 ou secondaire DF89BE. Lire
+`research/reports/battle_commands_template_audit30.json` et regarder
+`research/evidence/battle_commands_jp_actual30.png` avant toute traduction.
+
+Prototype : ALLIÉS20px (24 disponibles), EXAMINER30px (extension à32), FIN TOUR29px
+(32 disponibles). Script `prototype_battle_commands30.py` ; ROM locale
+`work/diagnostics/alpha30_battle_commands.sfc`, hash dans
+`research/reports/battle_commands_probe30.json`. Police normale compressée2098,
+carte1547, sous les capacités2656/1585. Le bord du menu reste intact.
+
+EXAMINER utilise les cases0C/C7/C8/09. Les paires09/19 et0C/1C sont vides dans
+la source et l'alpha29 ; aucune référence statique source ne les utilise. C6/D6
+reste ORIGINAL : la carte possède aussi un mot22C6 à0FB6, d'usage ambigu. Ne pas
+le remapper ni écraser son image. Les autres cases du prototype sont C3..C5 et
+C9..CC. Il reste à auditer les consommateurs DYNAMIQUES des nouvelles cases et
+les autres écrans (menus du monde, réglages, personnalisation, inventaire).
+
+Natif : `alpha30_battle_commands_hold`53520 montre les trois mots complets.
+Le nouveau pilote `battle_select_2/3/4` ouvre respectivement ALLIÉS/EXAMINER/
+FIN TOUR depuis X53170, sans injection d'objets. Les panneaux après2/3 sont
+identiques pixel par pixel à leurs contrôles alpha29. Fin de tour passe de Blue
+à Red ; son HUD est identique au contrôle, mais un acteur présente une différence
+transitoire d'animation ailleurs. Ne pas annoncer une identité de capture complète.
+Voir `battle_command_actions30.png` et `battle_commands_verification30.json` :
+38 assertions, contrôles et hashes des sept exécutions natives.
+
+**Ce prototype n'est PAS livrable :** il ne modifie que la police normale ; les
+pages d'inventaire en banqueFF appartiennent encore à l'alpha29. L'intégration au
+compilateur devra régénérer les variantes depuis la nouvelle police normale.
+Les cases09/0C/C3..CC sont hors du pool emprunté par l'inventaire : la variante
+peut conserver ces mots une fois reconstruite, mais il faut le vérifier nativement.
+
+Prochaine étape : ajouter U020/U021/U022 à thg_interface.FIELDS avec les anciennes
+colonnes pour les gardes et les nouvelles pour le dessin, références0244/02C4/0344,
+texte compact et sources japonaises correctes. Les champs sont des commandes de
+Menus (pas des noms du bestiaire ni des messages de combat). Ajouter les gardes
+sur les deux paires vides et conserver C6/0FB6. Attention : config_stream filtre
+actuellement COMPACT_IDS ; si cet ensemble est étendu aux trois nouveaux mots,
+limiter ce filtre à CONFIG_IDS|CUSTOM_IDS pour ne pas créer un flux de réglages
+quand seule une commande de combat est traduite. Puis rafraîchir le projet avec
+conservation des retouches, tester les retouches partielles et les passages
+inventaire/réglages, et seulement ensuite préparer une nouvelle livraison.
+
 ## Livraison actuelle alpha29 du 13 décembre 2026
 
 `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha29.zip` :1 210 401 octets,

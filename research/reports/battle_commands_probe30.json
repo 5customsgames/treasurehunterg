@@ -1,0 +1,51 @@
+{
+  "sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+  "fields": [
+    {
+      "english": "ALLIES",
+      "japanese": "なかま",
+      "french": "ALLIÉS",
+      "columns": [
+        195,
+        196,
+        197
+      ],
+      "map_offset": 580,
+      "width": 20
+    },
+    {
+      "english": "STATS",
+      "japanese": "しらべる",
+      "french": "EXAMINER",
+      "columns": [
+        12,
+        199,
+        200,
+        9
+      ],
+      "map_offset": 708,
+      "width": 30
+    },
+    {
+      "english": "END TURN",
+      "japanese": "おわり",
+      "french": "FIN TOUR",
+      "columns": [
+        201,
+        202,
+        203,
+        204
+      ],
+      "map_offset": 836,
+      "width": 29
+    }
+  ],
+  "font_compressed": 2098,
+  "map_compressed": 1547,
+  "preserved_opaque_map_word": 4022,
+  "limits": [
+    "Prototype patches normal font only; inventory variant pages still belong to alpha29",
+    "Blank cells09/0C have no source static-map refs; dynamic consumers still need context tests",
+    "All other uses of original C6 glyph are preserved"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "prototype_sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+  "count": 38,
+  "checks": [
+    "Native prototype matches construction hash",
+    "Only declared command glyphs and two reserved pairs change",
+    "Only three native battle command map entries change",
+    "Borrowed pair was originally blank 0x9",
+    "No original static map reference to blank pair 0x9",
+    "Borrowed pair was originally blank 0xc",
+    "No original static map reference to blank pair 0xc",
+    "Original C6/D6 glyph retained for unrelated or opaque consumer",
+    "Ambiguous tail word atFB6 remains unchanged",
+    "ROM delta is limited to bitmap resources and checksum, no engine patch",
+    "ALLIÉS: complete label fits native field",
+    "ALLIÉS: native map half 0",
+    "ALLIÉS: native map half 1",
+    "EXAMINER: complete label fits native field",
+    "EXAMINER: native map half 0",
+    "EXAMINER: native map half 1",
+    "FIN TOUR: complete label fits native field",
+    "FIN TOUR: native map half 0",
+    "FIN TOUR: native map half 1",
+    "Both compressed resources remain in original allocations",
+    "alpha30_battle_commands_hold: exact native run completed",
+    "alpha30_battle_commands_hold: Lua provenance hash",
+    "alpha30_battle_select_2: exact native run completed",
+    "alpha30_battle_select_2: Lua provenance hash",
+    "alpha30_battle_select_3: exact native run completed",
+    "alpha30_battle_select_3: Lua provenance hash",
+    "alpha30_battle_select_4: exact native run completed",
+    "alpha30_battle_select_4: Lua provenance hash",
+    "alpha30_battle_control_2: exact native run completed",
+    "alpha30_battle_control_2: Lua provenance hash",
+    "alpha30_battle_control_3: exact native run completed",
+    "alpha30_battle_control_3: Lua provenance hash",
+    "alpha30_battle_control_4: exact native run completed",
+    "alpha30_battle_control_4: Lua provenance hash",
+    "Native command menu VRAM contains exact modified4KiB font",
+    "After command2 the complete panel equals alpha29 control",
+    "After command3 the complete panel equals alpha29 control",
+    "End-turn current-actor HUD equals control (Red replaces Blue)"
+  ],
+  "metadata": {
+    "sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+    "fields": [
+      {
+        "english": "ALLIES",
+        "japanese": "なかま",
+        "french": "ALLIÉS",
+        "columns": [
+          195,
+          196,
+          197
+        ],
+        "map_offset": 580,
+        "width": 20
+      },
+      {
+        "english": "STATS",
+        "japanese": "しらべる",
+        "french": "EXAMINER",
+        "columns": [
+          12,
+          199,
+          200,
+          9
+        ],
+        "map_offset": 708,
+        "width": 30
+      },
+      {
+        "english": "END TURN",
+        "japanese": "おわり",
+        "french": "FIN TOUR",
+        "columns": [
+          201,
+          202,
+          203,
+          204
+        ],
+        "map_offset": 836,
+        "width": 29
+      }
+    ],
+    "font_compressed": 2098,
+    "map_compressed": 1547,
+    "preserved_opaque_map_word": 4022,
+    "limits": [
+      "Prototype patches normal font only; inventory variant pages still belong to alpha29",
+      "Blank cells09/0C have no source static-map refs; dynamic consumers still need context tests",
+      "All other uses of original C6 glyph are preserved"
+    ]
+  },
+  "runs": [
+    {
+      "name": "alpha30_battle_commands_hold",
+      "manifest": {
+        "rom_sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+        "script_sha256": "a2be03ba3544e653dbb82861fd24d110411268737e189c6b9daf04089351f591",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53520,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1180,
+        "exit_code": 0,
+        "completed_frames": "53520"
+      }
+    },
+    {
+      "name": "alpha30_battle_select_2",
+      "manifest": {
+        "rom_sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+        "script_sha256": "7185c0a338adfa662e8efe476de96a448febaaff33420ee8d9d9f99b31bca367",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "exit_code": 0,
+        "completed_frames": "53820"
+      }
+    },
+    {
+      "name": "alpha30_battle_select_3",
+      "manifest": {
+        "rom_sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+        "script_sha256": "ee8caa7baef1e7841fb8fb0c32fbb1b46d8f1ff8956df27d31a0fd1d26bf11b4",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "exit_code": 0,
+        "completed_frames": "53820"
+      }
+    },
+    {
+      "name": "alpha30_battle_select_4",
+      "manifest": {
+        "rom_sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+        "script_sha256": "624fd79f300a7ec067cea131fdaedb964d82c052d560ff6c0b39f196d003108b",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "exit_code": 0,
+        "completed_frames": "53820"
+      }
+    },
+    {
+      "name": "alpha30_battle_control_2",
+      "manifest": {
+        "rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+        "script_sha256": "25b7d419b40d8013c85fd048d77d75d8b5892115aadaf45df3485f9833cee60a",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "exit_code": 0,
+        "completed_frames": "53820"
+      }
+    },
+    {
+      "name": "alpha30_battle_control_3",
+      "manifest": {
+        "rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+        "script_sha256": "c0dfaf6108444a5bc808810d99be13cce5cb35b9fb2ea8e2e72c56c91815be06",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "exit_code": 0,
+        "completed_frames": "53820"
+      }
+    },
+    {
+      "name": "alpha30_battle_control_4",
+      "manifest": {
+        "rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+        "script_sha256": "80cafd577e1268c25f3af0112ee19bf109ff75d3a43feeaf6edafa766ce9a93b",
+        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+        "expected_frames": 53820,
+        "mode": "corridor_probe",
+        "timeout_seconds": 50,
+        "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+        "load_state_frame": 52340,
+        "simulated_frames": 1480,
+        "exit_code": 0,
+        "completed_frames": "53820"
+      }
+    }
+  ],
+  "observed_semantics": {
+    "ALLIES": "Party list opens",
+    "STATS": "Unit-information/target inspection opens",
+    "END TURN": "Active actor passes from Blue to Red"
+  },
+  "limits": [
+    "Prototype modifies normal font only; inventory variant pages not rebuilt",
+    "Dynamic blank-glyph consumers beyond observed contexts remain to audit",
+    "End-turn screenshot has transient actor animation differences; HUD equals control",
+    "Japanese references were read through matching template rows and actual primary/secondary font indices, not same EN tile numbers",
+    "Not integrated in compiler/editor or released yet"
+  ]
+}

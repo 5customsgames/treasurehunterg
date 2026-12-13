@@ -1,0 +1,13 @@
+{
+  "rom_sha256": "d5ddd547b5b59e010b955c81839c2daae5d894e5696d14dbc46be74350c90131",
+  "script_sha256": "624fd79f300a7ec067cea131fdaedb964d82c052d560ff6c0b39f196d003108b",
+  "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "expected_frames": 53820,
+  "mode": "corridor_probe",
+  "timeout_seconds": 50,
+  "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+  "load_state_frame": 52340,
+  "simulated_frames": 1480,
+  "exit_code": 0,
+  "completed_frames": "53820"
+}
