@@ -14,6 +14,68 @@ vérifiée : 3 561 brouillons français, 2 804 candidats de dialogues et 772 cha
 d'autres catégories. Ces nombres ne prouvent ni une extraction complète, ni une
 traduction relue, ni la validation de tous les chemins du jeu.
 
+## Travail courant alpha29 : bandeau COMBAT ! intégré, pas encore livré
+
+Le ZIP alpha28 reste la livraison officielle. Les sources de travail ont évolué :
+**le manifeste alpha28 ne correspond plus aux fichiers courants modifiés**.
+Ne pas lancer les outils de snapshot/validation Git du paquet avant préparation
+d'un nouveau manifeste. Le ZIP alpha28 et son état Git historique restent intacts.
+
+Nouveau champ W000.message, famille `battle_banner`, dans Messages de combat.
+Catalogue actuel :2804 répliques,773 autres champs,3562 brouillons français,
+69 Messages de combat. `thg_battle_banner.py` et `battle_banner_font.json`
+complètent compilateur/éditeur. Police bitmap en capitales françaises, grasse
+inclinée,96 pixels maximum et une ligne ; la compression est vérifiée à l'export.
+Le jeu japonais possède exactement le même BATTLE!! graphique que l'anglais.
+
+Ressources : PC2FF02A,592 octets compressés/2304 décodés (72 tuiles4bpp),
+PC2FF27A,114 octets/512 décodés (carte32x8). Pointeurs DF801A/801C, suivant801E
+versF2EC. Carte : lignes3..6, colonnes10..21, palette2 inchangée. À l'écran,
+rectangle x80..176/y63..95. Le nouveau dessin utilise les tuiles1..48 en ordre
+ligne par ligne, sans modifier la tuile0 ni49..71. L'ancien T partageait une tuile :
+ce partage ne convient pas à COMBAT !. Le réordonnancement conserve exactement
+les pixels centrés et ramène la compression de593+114 à592+114 ; aucune ressource
+ni aucun pointeur ne déborde/ne change. Ne pas déplacer le dessin pour gagner
+un octet : la disposition correcte tient dans l'allocation native.
+
+Candidat `work/treasure_hunter_fr_alpha29_candidate.sfc`, IPS et buildJSON.
+SHA256 `d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341`.
+Il est identique à l'octet au prototype rendu nativement. COMBAT ! mesure90 pixels.
+Le delta avec alpha28 se limite aux deux ressources et au checksum ; palettes,
+OAM et VRAM extérieure au bandeau sont identiques pendant l'annonce observée.
+En vidant le champ, ou en écrivant BATTLE!!, on retrouve exactement l'alpha28 et
+son bitmap original. Toutes les retouches antérieures ont été préservées.
+
+Contrôles courants :33 structurels,57 éditeur,49 bandeau. Rapport
+`outputs/treasure_hunter_fr/verification_bandeau_combat29.json` avec hashes et
+portée. Le scénario `alpha29_banner_full_battle` termine54820 : annonces,
+inventaire et conseil français fonctionnent ; les helpers existants préservent
+registres/DP. VRAM/OAM/palette finales égales au contrôle alpha28. L'image54800
+présente des différences transitoires d'animation : ne pas annoncer une identité
+pixel par pixel de cette capture. Les autres types de rencontre restent à vérifier.
+
+Une fixture indépendante traduit SEULEMENT le bandeau en « ÇA ! » : pas de police
+de dialogue modifiée. Les49 contrôles vérifient les pixels natifs de chaque trait
+accentué. Contre-exemple conservé `alpha29_banner_accent_only` : une ancienne
+cédille trop basse était cachée par la tête d'un personnage. Le fichier corrigé
+`alpha29_banner_accent_corrected` utilise une cédille à trois lignes, maxY29 dans
+la cellule, entièrement visible. Le générateur de recherche reproduit cette
+retouche. La valeur0 du bitmap est TRANSPARENTE : quelques pixels de personnage
+peuvent apparaître dans les zones vides du rectangle, ce n'est pas une corruption.
+Les trois couleurs de premier plan sont conservées exactement.
+
+La police embarquée est du JSON : aucune dépendance Pillow ni police Windows
+requise pour utiliser l'atelier. `research/scripts/build_banner_font29.py` emploie
+Pillow et ARIALNBI.TTF seulement pour l'authoring ; ses résultats figés font foi.
+`check_battle_banner29.py` teste aussi une vraie saturation compressée (BOÉFGGA,
+91px), la restauration anglaise, une traduction isolée et les gardes de source.
+
+Prochaine étape : préparer le paquet alpha29 avec le module ET le JSON de police,
+actualiser les rapports pertinents et leur portée, extraire/reconstruire IPS et ROM,
+puis vérifier un clone Git neuf. Ne pas relancer les anciens empaqueteurs en place.
+Ensuite traiter ALLIES/STATS/END TURN et leurs consommateurs ; poursuivre le vrai
+chargement CONTINUE, les autres lecteurs, l'extraction exhaustive et la relecture.
+
 ## Livraison actuelle alpha28 du 13 décembre 2026
 
 `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha28.zip` :1 199 677 octets,
@@ -21,8 +83,8 @@ traduction relue, ni la validation de tous les chemins du jeu.
 Le ZIP extrait reconstruit exactement IPS et ROM ; voir
 `verification_paquet_alpha28.json`. ROM SHA256 :
 `d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552`.
-Les anciens ZIPs sont intacts. Le manifeste courant correspond bien aux sources
-actuelles. Les scripts d'empaquetage modifient docs/manifestes et ne sont pas
+Les anciens ZIPs sont intacts. Le manifeste de cette livraison décrit les sources
+alpha28 ; les évolutions de travail ultérieures sont précisées plus haut. Les scripts d'empaquetage modifient docs/manifestes et ne sont pas
 idempotents : ne pas relancer `package_alpha28.py` sur le produit préparé.
 
 Catalogue :2804 répliques,772 autres champs,3561 brouillons français,

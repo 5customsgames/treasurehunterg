@@ -35,17 +35,17 @@
     "Unsupported characters are rejected"
   ],
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-  "patch_sha256": "2543a650aa5ba881b97dfcb6e8835653c77b2b6414b15f1b5388b86d047bee06",
+  "built_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+  "patch_sha256": "b322cf757c2163a090ca9bdc3706b6368a09b151de7641f756b509ab6339d901",
   "counts": {
-    "translated": 3561,
+    "translated": 3562,
     "dialog_translated": 2804,
     "inventory_translated": 403,
     "bestiary_translated": 102,
     "ability_translated": 80,
     "menu_translated": 76,
-    "combat_message_translated": 68,
-    "graphics_translated": 44,
+    "combat_message_translated": 69,
+    "graphics_translated": 45,
     "title_translated": 4,
     "places_translated": 28
   },

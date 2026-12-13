@@ -162,7 +162,7 @@ class Editor:
         if not row['french']:self.validation.set('Vide : le texte anglais sera conservé.');return
         if self.rom is None:self.validation.set('Choisissez la ROM anglaise pour vérifier les glyphes et la largeur.');return
         try:
-            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements') else validate_translation
+            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner') else validate_translation
             raw,widths=validator(row,self.rom,self.font)
             if row.get("family")=="inventory_commands":
                 self.validation.set(f"Action d’inventaire : {widths[0]} px / {thg_inventory_commands.maximum(row['id'])} · police contextuelle, capitales françaises.");return
@@ -181,6 +181,8 @@ class Editor:
                 self.validation.set(f"Conseil de combat : deux lignes maximum, 216 px par ligne · lignes : {widths} px.");return
             if row.get('family')=='battle_announcements':
                 self.validation.set(f"Annonce de combat : une ligne, {widths[0]} px / 224 · texte centré ; conserver les commandes et le nombre.");return
+            if row.get('family')=='battle_banner':
+                self.validation.set(f"Bandeau de combat : {widths[0]} px / 96 · capitales françaises, police grasse inclinée. Compression vérifiée à l’export.");return
             measure="choix" if row.get("build_support")=="choice_stream" else "lignes"
             self.validation.set(f"{len(raw)} octets · {measure} : {', '.join('?' if w is None else str(w) for w in widths)} px. Affichage en émulateur à vérifier.")
         except ValueError as exc:self.validation.set(str(exc))

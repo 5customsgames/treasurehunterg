@@ -8,6 +8,8 @@ L'objectif reste la traduction française complète de Treasure Hunter G et un
   Elle inclut13 commandes d'inventaire,30 conseils de combat supplémentaires et
   deux annonces retouchables. Elle reste une alpha incomplète. Lire HANDOFF.md.
   Les prototypes alpha25/26 et DMA à descripteurs en banque FF sont invalidés.
+- Les sources courantes intègrent le bandeau COMBAT ! (candidat alpha29 non
+  livré). Le ZIP alpha28 reste intact ; lire le point de reprise dans HANDOFF.md.
 - Utiliser le japonais pour vérifier le sens ; l'anglais est la base technique.
 - Conserver CONTINUE, NOUVEAU JEU, leur police harmonisée, et les crédits
   « Traduction Française » / « 5CUSTOMS » dans la petite police originale. Aucun logo.
