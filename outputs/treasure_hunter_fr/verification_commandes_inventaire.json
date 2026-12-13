@@ -97,6 +97,6 @@
     "Unedited static command retains its own original pixels 12/0",
     "Unedited static command retains its own original pixels 12/1"
   ],
-  "built_sha256": "c011da7138be35474b562794dd058259901d6f1a0fe46eac770ee6e8e0c89b65",
+  "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
   "limits": "Structural, alias and partial-edit checks. Native flows are recorded separately."
 }

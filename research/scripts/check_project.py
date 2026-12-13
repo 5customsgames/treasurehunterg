@@ -113,14 +113,14 @@ assert expand(fe_rom,fixture['offset'])==c.encode('Vous jouez ?')
 record('A four-byte FE question uses a relay, preserves FE and leaves following choice events intact')
 
 for row in project['assets']:
- if row.get('family') in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands'):continue
+ if row.get('family') in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements'):continue
  bank={'battle_units':0x160000,'menu_messages':0x18000}.get(row['family'],0xe0000)
  if row['category']=='combat_messages':bank=0x28000
  actual_pc=row['offset'] if row['pointer_offset'] is None else bank+struct.unpack_from('<H',result,row['pointer_offset'])[0]-0x8000
  actual=expand(result,actual_pc)
  expected=c.encode(row['french']) if row['french'] else expand(base,row['offset'])
  assert actual==expected,(row['id'],actual,expected)
-record(f"All {sum(e.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands') for e in project['assets'])} inventory/battle/ability/menu fields match their translation or preserve their own English source")
+record(f"All {sum(e.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements') for e in project['assets'])} inventory/battle/ability/menu fields match their translation or preserve their own English source")
 combat_project=copy.deepcopy(empty)
 combat=next(e for e in combat_project['assets'] if e['id']=='C000.message')
 combat['french']='<F8:0E> dort.'

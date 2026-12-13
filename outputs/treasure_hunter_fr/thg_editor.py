@@ -148,7 +148,7 @@ class Editor:
         self.field_filter.set('Tous les champs');self.role_filter.set('Tous les rôles')
         category=next((key for key,label in CATEGORIES.items() if label==self.category.get()),None)
         values=('Tous les champs','Répliques') if category in ('dialogues','tutorials') else ('Tous les champs','Noms') if category=='bestiary' else ('Tous les champs','Noms','Descriptions') if category=='skills' else ('Tous les champs','Noms','Descriptions','Effets en combat') if category in ('items','equipment','key_items') else ('Tous les champs','Noms') if category=='places' else ('Tous les champs','Noms','Descriptions','Effets en combat','Répliques')
-        if category=='menus':values=('Tous les champs','Messages')
+        if category in ('menus','combat_messages'):values=('Tous les champs','Messages')
         elif category is None:values=(*values,'Messages')
         self.fields_widget.configure(values=values)
         self.roles_widget.configure(state='readonly' if category in (None,'bestiary') else 'disabled')
@@ -162,7 +162,7 @@ class Editor:
         if not row['french']:self.validation.set('Vide : le texte anglais sera conservé.');return
         if self.rom is None:self.validation.set('Choisissez la ROM anglaise pour vérifier les glyphes et la largeur.');return
         try:
-            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands') else validate_translation
+            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements') else validate_translation
             raw,widths=validator(row,self.rom,self.font)
             if row.get("family")=="inventory_commands":
                 self.validation.set(f"Action d’inventaire : {widths[0]} px / {thg_inventory_commands.maximum(row['id'])} · police contextuelle, capitales françaises.");return
@@ -179,6 +179,8 @@ class Editor:
                 self.validation.set(f"Lignes : {', '.join(str(w) for w in widths)} px · police graphique sans accents. La construction vérifie aussi la place après compression.");return
             if row['id'] in thg_battle_tutorials.IDS:
                 self.validation.set(f"Conseil de combat : deux lignes maximum, 216 px par ligne · lignes : {widths} px.");return
+            if row.get('family')=='battle_announcements':
+                self.validation.set(f"Annonce de combat : une ligne, {widths[0]} px / 224 · texte centré ; conserver les commandes et le nombre.");return
             measure="choix" if row.get("build_support")=="choice_stream" else "lignes"
             self.validation.set(f"{len(raw)} octets · {measure} : {', '.join('?' if w is None else str(w) for w in widths)} px. Affichage en émulateur à vérifier.")
         except ValueError as exc:self.validation.set(str(exc))

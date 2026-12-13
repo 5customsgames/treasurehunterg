@@ -1,5 +1,5 @@
 {
-  "candidate_sha256": "c011da7138be35474b562794dd058259901d6f1a0fe46eac770ee6e8e0c89b65",
+  "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
   "count": 106,
   "checks": [
     "All 30 additional guarded roots are in Tutorials",
@@ -101,7 +101,7 @@
     "Forged family/max_lines cannot bypass ID-based native line limit",
     "Text source byte mismatch is rejected",
     "Script header mismatch is rejected",
-    "Clearing new fields reproduces released alpha27 byte-for-byte",
+    "Clearing new tutorials and later announcements reproduces released alpha27 byte-for-byte",
     "Editing one battle tutorial preserves all other 29 source slots",
     "All previous French edits survived catalog refresh",
     "Native combat run completed on exact integrated candidate",
@@ -110,15 +110,15 @@
     "Inventory font helper registers/DP preserved during tutorial scenario"
   ],
   "native_manifest": {
-    "rom_sha256": "c011da7138be35474b562794dd058259901d6f1a0fe46eac770ee6e8e0c89b65",
-    "script_sha256": "d02c1695dc0c29bcdaa775a7ee11c8e583effd0eb563b12ce8202d6694f031f8",
+    "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+    "script_sha256": "e50553e7918c0c34c1df3e1884d02a0e3bd9f3b31280ef783d220698ad007308",
     "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
     "expected_frames": 54820,
     "mode": "inventory_action",
     "timeout_seconds": 50,
-    "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
-    "load_state_frame": 52340,
-    "simulated_frames": 2480,
+    "load_state_sha256": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+    "load_state_frame": 51930,
+    "simulated_frames": 2890,
     "diagnostic_fixture": {
       "character": 0,
       "inventory_count_address": "7E1C30",

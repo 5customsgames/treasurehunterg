@@ -86368,6 +86368,66 @@
       "french": "JETER",
       "status": "draft",
       "note": "Commande contextuelle : 24 pixels maximum. Capitales françaises accentuées. Le japonais distingue des verbes regroupés sous USE dans la version anglaise."
+    },
+    {
+      "id": "N000.message",
+      "family": "battle_announcements",
+      "category": "combat_messages",
+      "kind": "message",
+      "record_id": 0,
+      "game_id": null,
+      "pointer_offset": null,
+      "offset": 161728,
+      "length": 16,
+      "raw_hex": "f81ef9ba11f9bb1111f80401f30100ff",
+      "english": "<F8:1E>Grid level  <F8:0401F30100>",
+      "subject": "Niveau de grille",
+      "japanese": "<F8:1E>グリッドレベル<F8:0401F30100>",
+      "jp_raw_hex": "f81e9b8998a78bab8af80401f30100ff",
+      "jp_alignment": "same_offset_native_pointer",
+      "references": [
+        "F9:BA",
+        "F9:BB"
+      ],
+      "controls": [
+        "<F8:1E>",
+        "<F8:0401F30100>"
+      ],
+      "confidence": "observed",
+      "build_support": "direct_announcement",
+      "active": true,
+      "french": "<F8:1E>Niveau de grille  <F8:0401F30100>",
+      "status": "draft",
+      "note": "Annonce centrée, une ligne de224 pixels maximum. Garder F8:1E en tête et la variable du niveau. Le centrage est indépendant des autres messages."
+    },
+    {
+      "id": "N001.message",
+      "family": "battle_announcements",
+      "category": "combat_messages",
+      "kind": "message",
+      "record_id": 1,
+      "game_id": null,
+      "pointer_offset": null,
+      "offset": 161940,
+      "length": 20,
+      "raw_hex": "f81e1d303f771136342e3611fd0e112c3e3e0cff",
+      "english": "<F8:1E>Let's kick some ass!",
+      "subject": "Consigne d’ouverture du combat",
+      "japanese": "<F8:1E>すべての魔<J:0B8>をたおせ！！",
+      "jp_raw_hex": "f81e1e5b242acfb83e21161f0c0cff",
+      "jp_alignment": "same_offset_native_pointer",
+      "references": [
+        "FD:0E"
+      ],
+      "controls": [
+        "<F8:1E>"
+      ],
+      "confidence": "observed",
+      "build_support": "direct_announcement",
+      "active": true,
+      "french": "<F8:1E>Éliminez tous les monstres !",
+      "status": "draft",
+      "note": "Annonce centrée, une ligne de224 pixels maximum. Garder F8:1E en tête et la variable du niveau. Le centrage est indépendant des autres messages."
     }
   ],
   "orphaned_entries": []

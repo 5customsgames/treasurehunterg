@@ -9,12 +9,64 @@ puis fournir un outil exploitable pour retoucher les textes. Garder les catégor
 séparées : bestiaire, objets, équipements, objets clés, compétences, dialogues,
 tutoriels, messages de combat, menus et lieux.
 
-L'objectif reste actif et **n'est pas achevé**. L'alpha27 est la dernière livraison
-vérifiée : 3 529 brouillons français, 2 774 candidats de dialogues et 770 champs
+L'objectif reste actif et **n'est pas achevé**. L'alpha28 est la dernière livraison
+vérifiée : 3 561 brouillons français, 2 804 candidats de dialogues et 772 champs
 d'autres catégories. Ces nombres ne prouvent ni une extraction complète, ni une
 traduction relue, ni la validation de tous les chemins du jeu.
 
-## Livraison alpha27 du 13 décembre 2026
+## Livraison actuelle alpha28 du 13 décembre 2026
+
+`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha28.zip` :1 199 677 octets,
+57 fichiers de contenu et leur manifeste. Les deux nouveaux modules sont inclus.
+Le ZIP extrait reconstruit exactement IPS et ROM ; voir
+`verification_paquet_alpha28.json`. ROM SHA256 :
+`d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552`.
+Les anciens ZIPs sont intacts. Le manifeste courant correspond bien aux sources
+actuelles. Les scripts d'empaquetage modifient docs/manifestes et ne sont pas
+idempotents : ne pas relancer `package_alpha28.py` sur le produit préparé.
+
+Catalogue :2804 répliques,772 autres champs,3561 brouillons français,
+166 répliques dans Tutoriels et68 Messages de combat. Les30 conseils0E00 sont
+intégrés, limités à2 lignes de216px. Les deux annonces N000/N001 sont retouchables
+dans Messages de combat ; variables et commande F81E protégées, une ligne224px.
+Leur module `thg_battle_announcements.py` utilise un allocateur borné banque84
+pour les textes, et l'allocateur partagé banqueFF pour table/helper. Il n'utilise
+plus les adresses de diagnostic. Les banques/pointeurs conditionnels sont gardés.
+Le helper appelle d'abord l'original puis ne corrige que les sources sélectionnées.
+L'absence de traduction n'installe aucun hook ; les retouches partielles laissent
+les pixels du champ non traduit exactement identiques à leur contrôle anglais.
+
+Contrôles actuels :33 structurels,54 éditeur,96 inventaire,106 conseils,
+299 annonces (dont256 cas de calcul de colonne),22 retouches natives d'annonces,
+14 titre,7 crédits,19 graphismes de sauvegarde,19 lieux,39 personnalisation.
+Ne pas additionner ces nombres comme couverture du jeu. La portée et le hash de
+chaque rapport sont dans `verification_portee_alpha28.json`. Des rapports
+historiques et les30 rendus forcés du candidat antérieur restent identifiés.
+Le dernier trajet combiné depuis51930 affiche les annonces françaises puis
+les conseils français après le menu d'inventaire : `alpha28_combined_battle_native`.
+Titre et deux sélections, personnalisation, réaffectation et sortie par TERMINER
+ont été revérifiés sur cette ROM. La persistance des touches après redémarrage
+et le vrai chargement CONTINUE restent non certifiés.
+
+Les annonces fonctionnent avec la valeur naturelle1 et la fixture255.
+Retouches N000 seule, N001 seule et annonce sans aucune autre traduction :
+lecteurs/registres préservés, capture du champ non modifié égale au contrôle.
+La limite224px a été testée avec28 glyphes W : les28 cellules sont visibles,
+boîte x16..240. Voir `verification_retouches_annonces28.json`. Ces fixtures ne
+prouvent pas les autres conditions de combat ou les niveaux réellement atteints.
+
+**Prochaine action utile :** identifier le bitmap BATTLE!! toujours anglais sur
+l'annonce, puis ALLIES/STATS/END TURN et leurs consommateurs. Continuer l'audit
+des autres lecteurs, l'extraction exhaustive et la relecture japonaise/française
+en contexte. Les30 conseils sont des brouillons ; seuls deux déclencheurs sont
+observés naturellement, les28 autres n'ont qu'une preuve de rendu provoqué.
+Le jeu complet est toujours loin d'être certifié. Aucun critère de fin n'est réduit.
+
+Les sections suivantes sont chronologiques : les mentions « non intégré »,
+« non livré » et étapes de prototype y sont historiques. Cette section définit
+l'état actuel de livraison ; les anciennes preuves gardent leur portée d'origine.
+
+## Historique : livraison alpha27 du 13 décembre 2026
 
 `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha27.zip` : 1 152 838 octets,
 49 fichiers de contenu et leur manifeste. Le paquet extrait reconstruit IPS et ROM
@@ -312,8 +364,8 @@ actuels ne garantissent pas la couverture de tout le jeu.
 | Fichier | Rôle |
 |---|---|
 | `outputs/treasure_hunter_fr/projet_fr.json` | Catalogue éditable actuel ; conserver les retouches |
-| `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha27.zip` | Dernier paquet distribué |
-| `outputs/treasure_hunter_fr/manifest_files.json` | SHA-256 des 49 fichiers du paquet |
+| `outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha28.zip` | Dernier paquet distribué |
+| `outputs/treasure_hunter_fr/manifest_files.json` | SHA-256 des 57 fichiers du paquet |
 | `outputs/treasure_hunter_fr/thg_project.py` | Extraction, validation, compilation et IPS |
 | `outputs/treasure_hunter_fr/thg_editor.py` | Interface tkinter de retouche |
 | `outputs/treasure_hunter_fr/thg_codec.py` | Glyphes, commandes, ROM source et encodage |

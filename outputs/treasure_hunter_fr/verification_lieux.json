@@ -20,7 +20,7 @@
     "Native VRAM contains every added accented letter and punctuation bitmap",
     "Native save screen VRAM contains the exact French Grotte d’Iraato tile words"
   ],
-  "built_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
   "resource_pc": 1459059,
   "compressed_bytes": 499,
   "labels": 28,

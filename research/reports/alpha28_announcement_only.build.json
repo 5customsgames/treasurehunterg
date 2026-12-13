@@ -1,0 +1,109 @@
+{
+  "translated": 1,
+  "dialog_translated": 0,
+  "inventory_translated": 0,
+  "bestiary_translated": 0,
+  "ability_translated": 0,
+  "menu_translated": 0,
+  "combat_message_translated": 1,
+  "graphics_translated": 0,
+  "inventory_commands_translated": 0,
+  "interface_translated": 0,
+  "title_translated": 0,
+  "places_translated": 0,
+  "allocations": [],
+  "near_item_allocations": [],
+  "near_battle_allocations": [],
+  "near_menu_allocations": [],
+  "native_table_banks": [],
+  "allowed_write_spans": [
+    [
+      161960,
+      31
+    ],
+    [
+      161704,
+      1
+    ],
+    [
+      161709,
+      1
+    ],
+    [
+      4161536,
+      53
+    ],
+    [
+      156590,
+      4
+    ],
+    [
+      1093482,
+      22
+    ],
+    [
+      32732,
+      4
+    ]
+  ],
+  "battle_announcement_details": {
+    "texts": [
+      {
+        "id": "N001.message",
+        "source_pc": 161940,
+        "body_pc": 161960,
+        "body_cpu": 8714408,
+        "widths": [
+          176
+        ],
+        "operands": [
+          161704,
+          161709
+        ],
+        "column": 4
+      }
+    ],
+    "hook_pc": 156590,
+    "helper_pc": 4161536,
+    "helper_cpu": 16744448,
+    "helper_bytes": 53,
+    "native_complete_cpu": 16744452,
+    "restored_cpu": 16744500,
+    "columns_pc": null,
+    "original_center_call": "22caffdf",
+    "origin_pixels": 8,
+    "strategy": "Direct bank84 text pointers; contextual center after original native routine; 8-bit numeric width table"
+  },
+  "near_announcement_allocations": [
+    [
+      161960,
+      31
+    ]
+  ],
+  "inventory_command_details": null,
+  "near_inventory_allocations": [],
+  "inventory_font_allocations": [
+    [
+      4161536,
+      53
+    ]
+  ],
+  "changes": [
+    {
+      "id": "N001.message",
+      "family": "battle_announcements",
+      "widths": [
+        176
+      ]
+    }
+  ],
+  "font_codes": [
+    192
+  ],
+  "warnings": [
+    "N001.message : traduction non marquée relue."
+  ],
+  "checksum": "CA54",
+  "sha256": "6eda1c208b978c4aaa3e85b8016226f65777876c74e872b98fe9146a776360e3",
+  "emulator_validation": "not automatically certified by builder"
+}

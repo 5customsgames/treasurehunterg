@@ -13,6 +13,7 @@ import thg_title
 import thg_interface
 import thg_inventory_commands
 import thg_battle_tutorials
+import thg_battle_announcements
 from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
                        encode, special_tokens, french_font, FONT, FR_CODES,
                        pc_to_cpu, cpu_to_pc, glyph_width)
@@ -252,7 +253,7 @@ def extract_project(rom,jp=None,kanji=None,english_traces=(),japanese_traces=())
                 row.update(japanese=text,jp_raw_hex=jp[p:p+n].hex(),
                            jp_alignment='observed' if p in jp_observed else 'same_offset_identical_header' if p in thg_battle_tutorials.OFFSETS else 'same_offset_candidate')
             except (ValueError,IndexError,KeyError):pass
-    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom,jp)
+    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom,jp)+thg_battle_announcements.entries(rom,jp,kanji)
     return dict(format='thg-fr-dialogs-1',source_sha256=SOURCE_SHA256,
                 japanese_sha256=JP_SHA256 if jp is not None else None,
                 scope='Event-0F candidates plus guarded event-0E00 battle tutorials; complete text coverage remains unproven.',
@@ -382,6 +383,7 @@ def encoded_widths(raw,rom,font):
 
 
 def validate_asset(row,rom,font):
+    if row.get('family')=='battle_announcements':return thg_battle_announcements.validate(row,rom,font,encoded_widths)
     if row.get("family")=="inventory_commands":return thg_inventory_commands.validate_text(row["id"],row["french"])
     if row.get("family")=="interface_graphics":return thg_interface.validate_text(row["id"],row["french"])
     if row.get("family")=="title_graphics":return thg_title.validate_text(row["id"],row["french"],rom)
@@ -530,7 +532,7 @@ def build_project(rom,project):
         for field in ('offset','length','raw_hex','english','references','controls'):
             if row.get(field)!=ref[field]:raise ValueError(f"{row['id']} : métadonnée source modifiée ({field}).")
         if row.get('french'):selected.append(row)
-    asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom)
+    asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_inventory_commands.entries(rom)+thg_battle_announcements.entries(rom)
     asset_canonical={e['id']:e for e in asset_source};asset_rows=project.get('assets',[])
     if len(asset_rows)!=len(asset_canonical) or {e['id'] for e in asset_rows}!=set(asset_canonical):
         raise ValueError('Catalogue inventaire / bestiaire / compétences / menus / lieux incomplet ou dupliqué. Mettre à jour le projet avec conservation des retouches.')
@@ -551,6 +553,10 @@ def build_project(rom,project):
     near_items=NearAllocator(rom,0xe0000,source_spans);near_battle=NearAllocator(rom,0x160000,source_spans)
     near_menu=NearAllocator(rom,0x18000,source_spans)
     near_title=NearAllocator(rom,0x28000,source_spans+[(e['offset'],e['offset']+e['length']) for e in rows])
+    announcements=[row for row in selected_assets if row.get('family')=='battle_announcements']
+    near_announcements=NearAllocator(rom,0x20000,source_spans+[(e['offset'],e['offset']+e['length']) for e in rows])
+    near_announcements.cursor=thg_battle_announcements.TEXT_REGION[0];near_announcements.end=thg_battle_announcements.TEXT_REGION[1]
+    announcement_details=None
     inventory_commands=[row for row in selected_assets if row.get('family')=='inventory_commands']
     inventory_spans=source_spans+[(e['offset'],e['offset']+e['length']) for e in rows]+[(thg_inventory_commands.TABLE,thg_inventory_commands.SOURCE_END)]
     near_inventory=NearAllocator(rom,0x10000,inventory_spans)
@@ -569,7 +575,7 @@ def build_project(rom,project):
     selected_by_id={e['id']:e for e in selected_assets}
     original_stubs={};private_stubs={}
     for row in selected_assets:
-        if row.get('build_support') in ('choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','inventory_command_graphics'):continue
+        if row.get('build_support') in ('choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','inventory_command_graphics','direct_announcement'):continue
         raw,widths=compiled_assets[row['id']]
         if row['family']=='battle_units':
             body=near_battle.allocate(len(raw)+1)
@@ -605,7 +611,7 @@ def build_project(rom,project):
     for row in stream_rows:
         if 3<=row['length']<6:
             short[row['id']]=native.add(b'\x00'*5,deduplicate=False)
-    allocator=Allocator(rom,[(p,p+0x8000) for p in native.used_banks]+([(thg_inventory_commands.FONT_BANK,thg_inventory_commands.FONT_BANK+0x8000)] if inventory_commands else []))
+    allocator=Allocator(rom,[(p,p+0x8000) for p in native.used_banks]+([(thg_inventory_commands.FONT_BANK,thg_inventory_commands.FONT_BANK+0x8000)] if inventory_commands or announcements else []))
     for row in stream_rows:
         if any(row['offset']<start+length and row['offset']+row['length']>start for start,length in protected_writes):
             raise ValueError(f"{row['id']} : la zone source chevauche une retouche de menu ; réexaminer cette racine candidate.")
@@ -678,6 +684,15 @@ def build_project(rom,project):
         for row in interface:
             changes.append(dict(id=row['id'],family=row['family'],resources=[dict(offset=start,compressed_bytes=len(packed)) for start,packed in resources],widths=compiled_assets[row['id']][1]))
             if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
+    if announcements:
+        writes,announcement_details=thg_battle_announcements.build(rom,announcements,font,encoded_widths,near_announcements,near_inventory_font)
+        for start,data,label in writes:
+            if any(start<p+n and start+len(data)>p for p,n in protected_writes):
+                raise ValueError('Chevauchement des annonces de combat : '+label)
+            result[start:start+len(data)]=data;protected_writes.append((start,len(data)))
+        for row in announcements:
+            changes.append(dict(id=row['id'],family=row['family'],widths=compiled_assets[row['id']][1]))
+            if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
     titles=[row for row in selected_assets if row.get('family')=='title_graphics']
     if titles:
         descriptor_body=None
@@ -726,7 +741,7 @@ def build_project(rom,project):
                              allocations=allocator.regions,near_item_allocations=near_items.regions,
                              near_battle_allocations=near_battle.regions,near_menu_allocations=near_menu.regions,native_table_banks=sorted(native.used_banks),
                              allowed_write_spans=protected_writes,
-                             inventory_command_details=inventory_details,near_inventory_allocations=near_inventory.regions,inventory_font_allocations=near_inventory_font.regions,
+                             battle_announcement_details=announcement_details,near_announcement_allocations=near_announcements.regions,inventory_command_details=inventory_details,near_inventory_allocations=near_inventory.regions,inventory_font_allocations=near_inventory_font.regions,
                              changes=changes,font_codes=sorted(used),warnings=warnings,
                              checksum=f'{checksum:04X}',sha256=hashlib.sha256(result).hexdigest(),
                              emulator_validation='not automatically certified by builder')

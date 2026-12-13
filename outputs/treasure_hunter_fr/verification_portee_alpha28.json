@@ -1,0 +1,88 @@
+{
+  "version": "alpha28",
+  "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+  "current_reports": {
+    "verification_construction.json": {
+      "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+      "patch_sha256": "2543a650aa5ba881b97dfcb6e8835653c77b2b6414b15f1b5388b86d047bee06"
+    },
+    "verification_editeur.json": {
+      "scope": "Current editor source/project hashes"
+    },
+    "verification_graphismes.json": {
+      "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_lieux.json": {
+      "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_titre.json": {
+      "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_emulation.json": {
+      "base_build_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_credits.json": {
+      "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_personnalisation.json": {
+      "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_commandes_inventaire.json": {
+      "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_conseils_combat28.json": {
+      "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_annonces_combat28.json": {
+      "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    },
+    "verification_retouches_annonces28.json": {
+      "candidate_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552"
+    }
+  },
+  "historical_or_prior_candidate_reports": {
+    "verification_confirmation.json": {
+      "identification": {
+        "built_sha256": "84a7a9a4e73110dd18940826ae70104741ddb559599696dd6bf1f7c12c2ea6b6"
+      },
+      "scope": "Retained earlier evidence; does not certify current ROM or all gameplay conditions"
+    },
+    "verification_interface.json": {
+      "identification": {
+        "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30"
+      },
+      "scope": "Retained earlier evidence; does not certify current ROM or all gameplay conditions"
+    },
+    "verification_reglages.json": {
+      "identification": {
+        "built_sha256": "2e27835f77b0f0ff254811a511d8ad8032d1371dc357a054a4ebeb988e0c3d30"
+      },
+      "scope": "Retained earlier evidence; does not certify current ROM or all gameplay conditions"
+    },
+    "verification_inventaire_native27.json": {
+      "identification": {
+        "candidate_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852"
+      },
+      "scope": "Retained earlier evidence; does not certify current ROM or all gameplay conditions"
+    },
+    "verification_file_dma27.json": {
+      "identification": {
+        "candidate_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852"
+      },
+      "scope": "Retained earlier evidence; does not certify current ROM or all gameplay conditions"
+    },
+    "verification_rendu_conseils28.json": {
+      "identification": {
+        "base_candidate_sha256": "c011da7138be35474b562794dd058259901d6f1a0fe46eac770ee6e8e0c89b65",
+        "contact_sheet_sha256": "9b4283c2515954632374465f7200e74b25e5a69fb4a052661c8828445064f8d7"
+      },
+      "scope": "Retained earlier evidence; does not certify current ROM or all gameplay conditions"
+    }
+  },
+  "limits": [
+    "Translation incomplete, all French text remains draft",
+    "Historical native save/location fixtures retain original scope",
+    "Current inventory/font structural checks and combined native scenario do not replace all original alpha27 flow coverage"
+  ]
+}

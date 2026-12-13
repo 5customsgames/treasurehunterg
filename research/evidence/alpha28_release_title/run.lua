@@ -1,0 +1,73 @@
+
+local root='C:/Users/UniKennY/Documents/ChatGPT/Translation/work/emulation/alpha28_release_title/'
+local f=assert(io.open(root.."trace.tsv","w"))
+local state=assert(io.open(root.."inputs.txt","w"))
+local frame=0
+local function read(a) return emu.read(a,emu.memType.snesDebug) end
+local seen={}
+local codec=assert(io.open(root..'codec_calls.tsv','w'))
+local source=0;local dest=0
+local function pointer(a) return read(a)|(read(a+1)<<8)|(read(a+2)<<16) end
+local function codecStart()
+ source=pointer(0x3e);dest=pointer(0x47)
+ codec:write(string.format('START %d %06X %06X\n',frame,source,dest));codec:flush()
+end
+local function codecEnd()
+ local last=pointer(0x47);local n=last-dest
+ codec:write(string.format('END %d %06X %06X %d\n',frame,source,last,n));codec:flush()
+ if frame>=0 and n>0 and n<=32768 then
+  local f=assert(io.open(root..string.format('decoded_%06X_%06X.bin',source,dest),'wb'));local out={}
+  for i=0,n-1 do out[#out+1]=string.char(read(dest+i)) end;f:write(table.concat(out));f:close()
+ end
+end
+emu.addMemoryCallback(codecStart,emu.callbackType.exec,0x80ae30)
+emu.addMemoryCallback(codecEnd,emu.callbackType.exec,0x80ae41)
+
+local function trace()
+ local s=emu.getState()
+ local ptr=read(0x50)|(read(0x51)<<8)|(read(0x52)<<16)
+ local a=(ptr+(s["cpu.y"]&255))&0xffffff
+ if not seen[a] then
+  seen[a]=true
+  local raw={}
+  for i=0,79 do raw[#raw+1]=string.format("%02X",read((a+i)&0xffffff)) end
+  f:write(string.format("%d\t%06X\t%06X\t%s\n",frame,a,ptr,table.concat(raw)))
+ end
+end
+emu.addMemoryCallback(trace,emu.callbackType.exec,0x84e3b8)
+local function capture(n)
+ local size=emu.getScreenSize(); local pixels=emu.getScreenBuffer()
+ local p=assert(io.open(root..string.format("frame%05d.ppm",n),"wb"))
+ p:write("P6\n"..size.width.." "..size.height.."\n255\n")
+ local rows={}
+ for _,v in ipairs(pixels) do rows[#rows+1]=string.char((v>>16)&255,(v>>8)&255,v&255) end
+ p:write(table.concat(rows));p:close()
+end
+emu.addEventCallback(function()
+ local buttons={a=(frame>2500 and frame<3000 and frame%90<4),start=((frame>500 and frame<550) or (frame>1000 and frame<2500 and frame%300<4)),b=false,x=false,y=false,up=false,down=false,left=false,right=false,select=false,l=false,r=false}
+ if frame>=1800 then buttons.start=false;buttons.a=false end
+ emu.setInput(buttons,0)
+ if frame==1 then for k,v in pairs(emu.getInput(0)) do state:write(k.."="..tostring(v).."\n") end;state:flush() end
+end,emu.eventType.inputPolled)
+emu.addEventCallback(function()
+ frame=frame+1
+ if frame==2410 then
+  local f=assert(io.open(root..'memory_types.txt','w'))
+  for k,v in pairs(emu.memType) do f:write(k..'='..tostring(v)..'\n') end;f:close()
+  local st=emu.getState();local f=assert(io.open(root..'ppu_state.txt','w'))
+  for k,v in pairs(st) do if string.find(string.lower(k),'ppu') then f:write(k..'='..tostring(v)..'\n') end end;f:close()
+  for k,v in pairs(emu.memType) do
+   if k=='snesVideoRam' or k=='snesWorkRam' or k=='snesSpriteRam' or k=='snesCgRam' then
+    local f=assert(io.open(root..k..'.bin','wb'));local out={}
+    for i=0,(k=='snesWorkRam' and 131071 or (k=='snesSpriteRam' and 543 or (k=='snesCgRam' and 511 or 65535))) do out[#out+1]=string.char(emu.read(i,v)) end;f:write(table.concat(out));f:close()
+   end
+  end
+ end
+
+ if frame%600==0 or (frame>=3000 and frame%100==0) then capture(frame);f:flush() end
+ if frame==2420 then
+  f:close();state:close();codec:close()
+  local p=assert(io.open(root.."complete.txt","w"));p:write(tostring(frame));p:close()
+  emu.stop(0)
+ end
+end,emu.eventType.endFrame)

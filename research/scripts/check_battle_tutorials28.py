@@ -31,13 +31,15 @@ for index,label in [(rows[0]['offset'],'Text source byte'),(rows[0]['offset']-1,
 no_new=copy.deepcopy(project)
 for e in no_new['entries']:
  if e['id'] in t.IDS:e['french']=''
-check(p.build_project(rom,no_new)[0]==Path('work/treasure_hunter_fr_alpha27_candidate.sfc').read_bytes(),'Clearing new fields reproduces released alpha27 byte-for-byte')
+for e in no_new['assets']:
+ if e['family']=='battle_announcements':e['french']=''
+check(p.build_project(rom,no_new)[0]==Path('work/treasure_hunter_fr_alpha27_candidate.sfc').read_bytes(),'Clearing new tutorials and later announcements reproduces released alpha27 byte-for-byte')
 partial=copy.deepcopy(no_new);selected=next(e for e in partial['entries'] if e['id']=='D02FB67');selected['french']=next(e for e in rows if e['id']==selected['id'])['french'];out,report=p.build_project(rom,partial)
 check(all(out[e['offset']:e['offset']+e['length']]==rom[e['offset']:e['offset']+e['length']] for e in rows if e['id']!=selected['id']),'Editing one battle tutorial preserves all other 29 source slots')
 Path('work/alpha28_partial_tutorial.sfc').write_bytes(out)
 old=json.loads(Path('work/projet_fr_before_tutorials28.json').read_text(encoding='utf-8'));prior={e['id']:e['french'] for e in old['entries']+old['assets']}
 check(all(e['french']==prior[e['id']] for e in project['entries']+project['assets'] if e['id'] in prior),'All previous French edits survived catalog refresh')
-run=Path('work/emulation/alpha28_compiled_tutorials');manifest=json.loads((run/'run_manifest.json').read_text());h=hashlib.sha256(built).hexdigest()
+run=Path('work/emulation/alpha28_combined_battle_native');manifest=json.loads((run/'run_manifest.json').read_text());h=hashlib.sha256(built).hexdigest()
 check(manifest['rom_sha256']==h and manifest['exit_code']==0 and manifest['completed_frames']=='54820','Native combat run completed on exact integrated candidate')
 trace={int(line.split('\t')[1],16) for line in (run/'trace.tsv').read_text().splitlines()}
 for rid in ['D02FB67','D02FBC5']:

@@ -39,7 +39,7 @@ reject(lambda:inv.validate_text('V000.message','<F8:06000000>'),'Raw control/jum
 reject(lambda:inv.font_helper(0xff8000,0xff800b,0xff9000,0xffa000,b'',0x828000,False),'Descriptor banks without WRAM mirrors are rejected before ROM writes')
 no_commands=copy.deepcopy(project)
 for row in no_commands['assets']:
- if row['family']=='inventory_commands':row['french']=''
+ if row['family'] in ('inventory_commands','battle_announcements'):row['french']=''
 for row in no_commands['entries']:
  if row.get('family')=='battle_tutorials':row['french']=''
 legacy,legacy_report=p.build_project(r,no_commands)

@@ -405,3 +405,13 @@ fusion des travaux de même page, dernière source demandée conservée.
 Hooks PC0169A4/010096/01024A, registres et DP3B..4C sauvegardés.
 Les prototypes alpha25 à8192 octets et alpha26 à tampons WRAM sont abandonnés.
 Voir les trois rapports inventaire et HANDOFF.md dans le dépôt pour les limites.
+
+Alpha28 :30 racines supplémentaires événement0E00 avec signatures gardées,
+module thg_battle_tutorials.py. Deux lignes216px, limites déterminées par ID.
+Module thg_battle_announcements.py : pointeurs courts banque84, arène bornée
+PC0278A8..027E7C ; sources originales/FF et octets de banque conservés.
+Helper et table numérique dans la banqueFF réservée et partagée avec
+l’allocateur de police d’inventaire. Hook0263AE : appel originalDFFFCA puis
+centrage conditionnel limité aux deux nouvelles sources, registre/DP préservés.
+Les annonces sont préparées52247/52248 : utiliser un état antérieur à52340.
+Le prototype de redirectionF806 ne convient pas à ces textes F81E à double passe.

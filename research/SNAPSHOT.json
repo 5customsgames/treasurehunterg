@@ -116,6 +116,36 @@
       "sha256": "ba81e136452dcb97a7ff98ad7eef4d80cf3672a2afaf7084ab0fd4f1bb36887f"
     },
     {
+      "source": "work/alpha28_announcement_max.build.json",
+      "path": "research/catalog_history/alpha28_announcement_max.build.json",
+      "bytes": 1442949,
+      "sha256": "d940c545b11ba04a3a36b0ea7ad3829270fc5fbf20c3d7ac15d8ffaea09f8035"
+    },
+    {
+      "source": "work/alpha28_announcement_only.build.json",
+      "path": "research/reports/alpha28_announcement_only.build.json",
+      "bytes": 2207,
+      "sha256": "c427ad3d993b8c8bb1f336a9549593e912995c2ad3804ee87f27ae458273f919"
+    },
+    {
+      "source": "work/alpha28_partial_N000.build.json",
+      "path": "research/catalog_history/alpha28_partial_N000.build.json",
+      "bytes": 1442332,
+      "sha256": "86b83779aa51a21d97e105f9d0d28d21d462dd1e1883517d35485cdaeac2eb95"
+    },
+    {
+      "source": "work/alpha28_partial_N001.build.json",
+      "path": "research/catalog_history/alpha28_partial_N001.build.json",
+      "bytes": 1442239,
+      "sha256": "180d6374b5111ca56f6520869d05d3ecd64ea47071f52f78b785802d043cbc81"
+    },
+    {
+      "source": "work/alpha28_partial_equip.build.json",
+      "path": "research/catalog_history/alpha28_partial_equip.build.json",
+      "bytes": 1440824,
+      "sha256": "de6bf52158ad1f222fed8f5703bafd56c83ce56cede0a4267df46ed175da806d"
+    },
+    {
       "source": "work/analyze_combat_reader.py",
       "path": "research/scripts/analyze_combat_reader.py",
       "bytes": 1780,
@@ -126,6 +156,12 @@
       "path": "research/scripts/apply_verified_ui_allocations21.py",
       "bytes": 387,
       "sha256": "0ce52476bf23f3a5ca99f33ce12fdae2de258f8793a9abdd6b91fce5c8ec9f44"
+    },
+    {
+      "source": "work/audit_battle_tutorials28.py",
+      "path": "research/scripts/audit_battle_tutorials28.py",
+      "bytes": 4749,
+      "sha256": "be39a0928d25d98562d2ec0c0b62056536745fa101726b0b5985a7a3146fd6d1"
     },
     {
       "source": "work/audit_false_roots.py",
@@ -144,6 +180,36 @@
       "path": "research/reports/b069_natural_validation_target.json",
       "bytes": 485,
       "sha256": "b7c148e78cbb0ff3eb150aaa1b24ce10032b5b365a0c3a4668bd3ce1bf34f86c"
+    },
+    {
+      "source": "work/battle_announcements_audit28.json",
+      "path": "research/reports/battle_announcements_audit28.json",
+      "bytes": 1030,
+      "sha256": "1dd8b1c580416e1691124456ee406b0f76c4c7ad90c6e87b13145dc900ff2539"
+    },
+    {
+      "source": "work/battle_announcements_center28.json",
+      "path": "research/reports/battle_announcements_center28.json",
+      "bytes": 998,
+      "sha256": "cc3f8e57f246030f567c1794ca9594117769e1fc7a3f8babcf63cf31474d6d89"
+    },
+    {
+      "source": "work/battle_announcements_direct28.json",
+      "path": "research/reports/battle_announcements_direct28.json",
+      "bytes": 683,
+      "sha256": "964f29d9d764bae9cee3d27773323d0596c6f92e391b9437b79888b3b82593ea"
+    },
+    {
+      "source": "work/battle_announcements_probe28.json",
+      "path": "research/reports/battle_announcements_probe28.json",
+      "bytes": 602,
+      "sha256": "7c28c2f8a49cc279234317372e16a6e45bea568521c695f284d60ed8b613d623"
+    },
+    {
+      "source": "work/battle_center_verification28.json",
+      "path": "research/reports/battle_center_verification28.json",
+      "bytes": 3394,
+      "sha256": "89daee816be7ec25f5a93cfe5630cc31366ae7830680b9428ca6b51111f934b8"
     },
     {
       "source": "work/battle_font_ownership25.py",
@@ -168,6 +234,18 @@
       "path": "research/scripts/battle_menu_hold_driver25.py",
       "bytes": 518,
       "sha256": "e7b57e5fecac52ae874d30a29c0dcbf60741c2c4103c22f22c7868c7e08a084d"
+    },
+    {
+      "source": "work/battle_tutorial_renders28.json",
+      "path": "research/reports/battle_tutorial_renders28.json",
+      "bytes": 38365,
+      "sha256": "d1011c078ba16a8b01de3caf715cb170f2ca791d63ea3dec23ac0b6e0643ebf8"
+    },
+    {
+      "source": "work/battle_tutorials_audit28.json",
+      "path": "research/reports/battle_tutorials_audit28.json",
+      "bytes": 28069,
+      "sha256": "65f1cedd7e29f001a12b2155e6477559002820c9962669413b089e57f98a6eb4"
     },
     {
       "source": "work/before_choice_projet_fr.json",
@@ -212,10 +290,28 @@
       "sha256": "b2d685b9035236be01e21f88381bf40512e0e0f6ba15baee23322370998ea098"
     },
     {
+      "source": "work/build_announcement_max28.py",
+      "path": "research/scripts/build_announcement_max28.py",
+      "bytes": 549,
+      "sha256": "cf33b152537c77aa814d904bbcb27f26f027d3eb92eb80f92da9848645aa1611"
+    },
+    {
       "source": "work/capture_name_final21.py",
       "path": "research/scripts/capture_name_final21.py",
       "bytes": 342,
       "sha256": "2c26e600e6ee567eb5eb613572820dc1801565ec2a90efbc7fb1b5e065d4439c"
+    },
+    {
+      "source": "work/check_battle_announcements28.py",
+      "path": "research/scripts/check_battle_announcements28.py",
+      "bytes": 7300,
+      "sha256": "3e68b47c44a7156bc511d7df3f361d777dacf47398dac04b6ad90ed4cc59ef4b"
+    },
+    {
+      "source": "work/check_battle_tutorials28.py",
+      "path": "research/scripts/check_battle_tutorials28.py",
+      "bytes": 5183,
+      "sha256": "4caabbcc719f182cf985f2b57a2f15d272bb2e491852a2a68b00625c6799ce53"
     },
     {
       "source": "work/check_config.py",
@@ -254,6 +350,12 @@
       "sha256": "20a1b6845f3686a4da2ec364d38a698bace509e47ac9410621f76c00ccf42ba5"
     },
     {
+      "source": "work/check_credits28.py",
+      "path": "research/scripts/check_credits28.py",
+      "bytes": 3453,
+      "sha256": "1ee057cefdf17fcfd367b9768f6a2a4bd1196352eeb5b75533ec683980d32b55"
+    },
+    {
       "source": "work/check_custom.py",
       "path": "research/scripts/check_custom.py",
       "bytes": 5299,
@@ -266,10 +368,16 @@
       "sha256": "1badda48bc927585b831347694e1244e58e87b0b6bcdf53944618dddb0a6b8e2"
     },
     {
+      "source": "work/check_custom28.py",
+      "path": "research/scripts/check_custom28.py",
+      "bytes": 5351,
+      "sha256": "076d87bf5476d00218245bf469d5efebf9cd6bc60456f1447b58ec10fcbb6f66"
+    },
+    {
       "source": "work/check_editor.py",
       "path": "research/scripts/check_editor.py",
-      "bytes": 9286,
-      "sha256": "f6c12d90859d33dc622fb767b9e351d1ac589bfe0a15760f06a5535856bcea0c"
+      "bytes": 11349,
+      "sha256": "e255db0e900d0fc64c8ab465bdd078dade1daa009ef695b5ed68eb5c7122a7bb"
     },
     {
       "source": "work/check_extended_title_oam20.py",
@@ -296,6 +404,12 @@
       "sha256": "e3803a7e2280bd06b11d65ecb195dd7eeefff6122d4e645de444fc3b04886f70"
     },
     {
+      "source": "work/check_graphics28.py",
+      "path": "research/scripts/check_graphics28.py",
+      "bytes": 4447,
+      "sha256": "1eaba839e7d6f0fe23b069596eecdad8255fe311827be6f734466e761d1db7dc"
+    },
+    {
       "source": "work/check_interface.py",
       "path": "research/scripts/check_interface.py",
       "bytes": 3603,
@@ -306,6 +420,12 @@
       "path": "research/scripts/check_inventory_commands.py",
       "bytes": 5481,
       "sha256": "8d7f9b63a5f40c9fb619378a53aa4373bffc071d46baa78535c2e1d4089354e5"
+    },
+    {
+      "source": "work/check_inventory_commands28.py",
+      "path": "research/scripts/check_inventory_commands28.py",
+      "bytes": 5665,
+      "sha256": "7c85712f038cc0dd35d7702fa3c6fdbc7c1766d6413d4fd354969408d6ecf713"
     },
     {
       "source": "work/check_inventory_native.py",
@@ -334,8 +454,8 @@
     {
       "source": "work/check_project.py",
       "path": "research/scripts/check_project.py",
-      "bytes": 13442,
-      "sha256": "3da3937a56aab813bd5acf163ad110581cdf6f9d3699a56e190f1b250007f4fe"
+      "bytes": 13488,
+      "sha256": "bc4103022fb22fc15a22c65c0b337151c27cdda42b49b2f5d392b9364ce44e6b"
     },
     {
       "source": "work/check_reserved_ui_map_refs21.py",
@@ -360,6 +480,12 @@
       "path": "research/scripts/check_saved_locations27.py",
       "bytes": 4706,
       "sha256": "b28d86911aa657e6e22ec4ab71934d495b2a5765198cffe5f2f849835e548d35"
+    },
+    {
+      "source": "work/check_saved_locations28.py",
+      "path": "research/scripts/check_saved_locations28.py",
+      "bytes": 4706,
+      "sha256": "d77670a8b7c1d07a2387492ec30c2ed1a4de559cc94024fbac614d615b7b9b26"
     },
     {
       "source": "work/check_skills_native.py",
@@ -390,6 +516,12 @@
       "path": "research/scripts/check_title27.py",
       "bytes": 4546,
       "sha256": "fdc89f140a0f1d626c8a6a3fa8a0fb857c076baf501480f94ff776ed572ced95"
+    },
+    {
+      "source": "work/check_title28.py",
+      "path": "research/scripts/check_title28.py",
+      "bytes": 4546,
+      "sha256": "cac6f0f5889f171804b72c922f2979458f7544bf26c0c847e78ffd28e19a4cdc"
     },
     {
       "source": "work/check_title_descriptor_free_space.py",
@@ -1108,8 +1240,8 @@
     {
       "source": "work/editor_alpha03_test.json",
       "path": "research/catalog_history/editor_alpha03_test.json",
-      "bytes": 3519641,
-      "sha256": "cd53e9013e21f917d3366ec5f397b7e640423b2aa8b49494dfb12905e560ea1a"
+      "bytes": 3551564,
+      "sha256": "c7fe8ee48f75f99cf8ff6bbdb58b95d22c611e3959382fe56514f85547fe302e"
     },
     {
       "source": "work/editor_manifest22.py",
@@ -1512,6 +1644,12 @@
       "path": "research/catalog_history/git_alpha24_rebuilt.build.json",
       "bytes": 1421316,
       "sha256": "99c06552f15db3f75b47de92c58d8d4d8565602a2284d2983339bd601caaf409"
+    },
+    {
+      "source": "work/git_alpha27_rebuilt.build.json",
+      "path": "research/catalog_history/git_alpha27_rebuilt.build.json",
+      "bytes": 1428815,
+      "sha256": "d16957836c571df1e99b9a626e4d798e7447b26d49b5a3bfa66d7315a06dbf67"
     },
     {
       "source": "work/graphic_callers23.py",
@@ -2360,6 +2498,18 @@
       "sha256": "d16957836c571df1e99b9a626e4d798e7447b26d49b5a3bfa66d7315a06dbf67"
     },
     {
+      "source": "work/package_alpha28.py",
+      "path": "research/scripts/package_alpha28.py",
+      "bytes": 9500,
+      "sha256": "f6eea213b4de2711120eaf4fc47834eb9471c105c7b678483a008ecaa3bde047"
+    },
+    {
+      "source": "work/package_alpha28_rebuilt.build.json",
+      "path": "research/catalog_history/package_alpha28_rebuilt.build.json",
+      "bytes": 1442949,
+      "sha256": "56cf5e90e3b63585590d74f8840e5e1455eed3f41a7312af4dac600351f97098"
+    },
+    {
       "source": "work/package_rebuilt.build.json",
       "path": "research/reports/package_rebuilt.build.json",
       "bytes": 173956,
@@ -2978,6 +3128,12 @@
       "sha256": "b558d6dfed039f67c20746b901ae64e03a30a5b7789b4897b128db06b1c47ed2"
     },
     {
+      "source": "work/projet_fr_before_announcements28.json",
+      "path": "research/catalog_history/projet_fr_before_announcements28.json",
+      "bytes": 3549332,
+      "sha256": "f1630442621bd6d7a55d735dfa3f8795a2739974dc774fb24c646b696aabf5dd"
+    },
+    {
       "source": "work/projet_fr_before_b069_restore.json",
       "path": "research/catalog_history/projet_fr_before_b069_restore.json",
       "bytes": 3285019,
@@ -3446,10 +3602,40 @@
       "sha256": "46b1c3aa79df0cab4082ac948c564241d41c4ef47942c728263bbed1208fb3a6"
     },
     {
+      "source": "work/projet_fr_before_tutorials28.json",
+      "path": "research/catalog_history/projet_fr_before_tutorials28.json",
+      "bytes": 3519572,
+      "sha256": "9afa0269639a836b5865cd23dfebb223e3d73611c9e6004a59e564f2f2c5dd2d"
+    },
+    {
       "source": "work/prototype_all_inventory25.py",
       "path": "research/scripts/prototype_all_inventory25.py",
       "bytes": 1788,
       "sha256": "b22b185c59974e8dbdd19d0e2b31a65aaf66bc00063f6301c498fd04819741c1"
+    },
+    {
+      "source": "work/prototype_battle_announcements28.py",
+      "path": "research/scripts/prototype_battle_announcements28.py",
+      "bytes": 1480,
+      "sha256": "722a40ccb8c93a54e920b128c7167d7143a8e91beeb2aa5a2b10601446c2901a"
+    },
+    {
+      "source": "work/prototype_battle_announcements_direct28.py",
+      "path": "research/scripts/prototype_battle_announcements_direct28.py",
+      "bytes": 1696,
+      "sha256": "9f651168b8c1ebb127d67e58362bcec9738ec9b6f9021cdaed487c2d894e01a1"
+    },
+    {
+      "source": "work/prototype_battle_center28.py",
+      "path": "research/scripts/prototype_battle_center28.py",
+      "bytes": 2520,
+      "sha256": "310a573c0de9bb66c85e29f4793fbb4cc80beeffdd85a09e9288f8767ecb9e04"
+    },
+    {
+      "source": "work/prototype_battle_tutorials28.py",
+      "path": "research/scripts/prototype_battle_tutorials28.py",
+      "bytes": 1563,
+      "sha256": "33fbd2a1784bd6b26a0e78ee7c038b2dd818f437c63c568e7e403170e9493a8e"
     },
     {
       "source": "work/prototype_config_fr23.py",
@@ -3734,6 +3920,12 @@
       "sha256": "579538c080b17379066c719342584cd51c502b84cd05fc381ed99d3c10499633"
     },
     {
+      "source": "work/render_battle_tutorials28.py",
+      "path": "research/scripts/render_battle_tutorials28.py",
+      "bytes": 2621,
+      "sha256": "45d583fd213812b0e32dc9b53fb39415ebae0b3cbd779a222a267d93db6c562b"
+    },
+    {
       "source": "work/render_fr_save_locations.py",
       "path": "research/scripts/render_fr_save_locations.py",
       "bytes": 1350,
@@ -3814,8 +4006,8 @@
     {
       "source": "work/run_mesen.py",
       "path": "research/scripts/run_mesen.py",
-      "bytes": 48610,
-      "sha256": "ed07ebc2ed459f660d3370ada66767b148233d6ae89c67af4bd127c1b6ea4dc9"
+      "bytes": 51891,
+      "sha256": "053b5f89caea1bc26021a752ccc3443b00ad65afdfdd7f1dd23370dbc9fcbcbf"
     },
     {
       "source": "work/save_header_native_evidence.json",
@@ -4598,6 +4790,30 @@
       "sha256": "d16957836c571df1e99b9a626e4d798e7447b26d49b5a3bfa66d7315a06dbf67"
     },
     {
+      "source": "work/treasure_hunter_fr_alpha28_candidate.build.json",
+      "path": "research/catalog_history/treasure_hunter_fr_alpha28_candidate.build.json",
+      "bytes": 1442949,
+      "sha256": "56cf5e90e3b63585590d74f8840e5e1455eed3f41a7312af4dac600351f97098"
+    },
+    {
+      "source": "work/treasure_hunter_fr_alpha28_tutorials_only.build.json",
+      "path": "research/catalog_history/treasure_hunter_fr_alpha28_tutorials_only.build.json",
+      "bytes": 1441005,
+      "sha256": "7c835cb26d352b4c77b12a7fa310c1c14080f3884e755a2da2513d020cfda20e"
+    },
+    {
+      "source": "work/tutorial_reader_probe28.json",
+      "path": "research/reports/tutorial_reader_probe28.json",
+      "bytes": 705,
+      "sha256": "041db88917525871cf594c46051c5453c98b3202c58655a02adf2f382cc73984"
+    },
+    {
+      "source": "work/tutorial_reader_probe28_2lines.json",
+      "path": "research/reports/tutorial_reader_probe28_2lines.json",
+      "bytes": 880,
+      "sha256": "0d9fd40d998cda921a8e1a3341bd2ec85d6051c5332a59a950475a8005500b16"
+    },
+    {
       "source": "work/update_ability_jp.py",
       "path": "research/scripts/update_ability_jp.py",
       "bytes": 1313,
@@ -4704,6 +4920,18 @@
       "path": "research/reports/verification_party_names_alpha15.json",
       "bytes": 1755,
       "sha256": "a0e751cb88d584885421825b01706ba72454146d2a5074adf142d6bf05eb5b8e"
+    },
+    {
+      "source": "work/verify_announcement_edits_native28.py",
+      "path": "research/scripts/verify_announcement_edits_native28.py",
+      "bytes": 3504,
+      "sha256": "f728b2869ceea332b8e44cc343bec8a3b179e68735c69754cba0c4db53b0211e"
+    },
+    {
+      "source": "work/verify_battle_center28.py",
+      "path": "research/scripts/verify_battle_center28.py",
+      "bytes": 3221,
+      "sha256": "671f7bc08697ff9121a8a182bfadf82c0222af0b4eb0dd05718fb5aed38baf52"
     },
     {
       "source": "work/verify_context_font_page26.py",

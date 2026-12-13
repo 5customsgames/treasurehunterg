@@ -9,8 +9,13 @@
     "skills: 80 separate fields",
     "tutorials: 166 separate fields",
     "menus: 77 separate fields",
-    "combat_messages: 66 separate fields",
+    "combat_messages: 68 separate fields",
     "places: 28 separate fields",
+    "Combat messages retain their own field filter including two announcements",
+    "Grid announcement exposes numeric variable and centered single-line limit",
+    "Deleting the grid level variable is rejected in editor",
+    "Moving the centering command from the start is rejected",
+    "Battle instruction is independently editable",
     "New battle tutorials expose the two-line native window",
     "A third battle tutorial line is rejected in editor",
     "Battle tutorial reflow respects the two-line width constraint",
@@ -52,18 +57,19 @@
     "External project change prevents overwrite"
   ],
   "files_sha256": {
-    "thg_editor.py": "f0e4e1acecd3b9f0604a479da729938bafeb74523533ba9b886552ee3d5cbc1b",
-    "thg_project.py": "e9608e39efed33e9be1a8995ae6b7c5b134e366d5599fb9106a1019101146020",
+    "thg_editor.py": "c01300f194ebfe9ba605179b933da465ba469476a4ebbccffa0d123b589079ee",
+    "thg_project.py": "3e2ccc17c11272bb9a002b8fd80123133c5685cfe23e1e13082f4b61b41b5caa",
     "thg_codec.py": "73ea0f4c8065b32bc340463a94ff241c8f59b0978b7be98f7055879642996fe1",
     "thg_graphics.py": "998ec88bc8b9c39af011bb3d38666bd1cd52d551206054927c8fdb02158c56cc",
     "thg_title.py": "7353aa68e1b0245783a4347ee512e5410f427ed4108908118f9afc58655bbe09",
     "thg_interface.py": "0a1d7fec9b85457012b778aacf07255c13f5aa43a8602dd04515486a3a7ec79e",
     "thg_inventory_commands.py": "680ecbfcec4b132a8380d63ee347dd5f383bf07dc2c54792cbb0e167e8b635a4",
     "thg_battle_tutorials.py": "0359b52a743cdd462d21c086214ee015cb49edff81e1dc2dad4b39508ba2c287",
+    "thg_battle_announcements.py": "76e2000f21cacc1a2733616b083d12966a91469b655de7325ef52d185fc606ae",
     "thg_credits.py": "8b9307b671c8fda494d52f52e1cb4e98e77688a1091b9b82a1b14e3de7807b59",
     "thg_places.py": "922e903a92c154af1d9433a19187ac7d6458ade1ed27b7fdf1160a2b048c37f7",
     "thg_lz.py": "b6f4a5e0fcc70fb8e82262a01f87edff397e0cd2d6f15964454f2b4cd0da3b0e",
-    "projet_fr.json": "f1630442621bd6d7a55d735dfa3f8795a2739974dc774fb24c646b696aabf5dd"
+    "projet_fr.json": "95a6737a3622aec73fdf093fbf3917beebe4732e551f0bdcad5b3603631d45b9"
   },
   "limitations": "No certification of every visual layout or native file dialog."
 }

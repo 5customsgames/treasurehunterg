@@ -37,10 +37,10 @@
     "Translated controls match baseline bindings/state at frame 25100",
     "Assigning B swaps only the native X/B low-byte bindings",
     "Bindings remain after selecting TERMINER and returning to settings",
-    "Rebind test completed with identified ROM alpha27_release_rebind",
+    "Rebind test completed with identified ROM alpha28_release_rebind",
     "Rebind test completed with identified ROM alpha24_rebind_control23"
   ],
-  "built_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
   "limitations": [
     "Targeted controller layout and binding-swap comparison only.",
     "Other consumers of shared graphic glyphs and full gameplay require further coverage."

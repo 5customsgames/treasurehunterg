@@ -15,13 +15,13 @@
     "Native VRAM shows the full bitmap, six OAM sprites and both cursor positions",
     "A title-only edit harmonizes both choices without replacing the original credits"
   ],
-  "built_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
+  "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
   "title_width": 87,
   "capacity": 96,
   "descriptor_pc": 195118,
   "native_runs": [
-    "alpha27_release_title",
-    "alpha27_release_title_up"
+    "alpha28_release_title",
+    "alpha28_release_title_up"
   ],
   "limitations": "Title bitmap and both selections verified; full gameplay remains incomplete."
 }

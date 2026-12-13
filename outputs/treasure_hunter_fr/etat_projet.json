@@ -1,11 +1,11 @@
 {
-  "version": "alpha 0.27",
+  "version": "alpha 0.28",
   "date_client": "2026-12-13",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "cce41a31326e56056403d0a4fc9bcc0eedd0310378b6db99d581cbbee2e51852",
-  "dialog_candidates": 2774,
+  "built_rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+  "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
     "fields": 414,
@@ -23,15 +23,15 @@
     "natural_dynamic_encounter_verified": false
   },
   "dialogs": {
-    "french_drafts": 2774,
+    "french_drafts": 2804,
     "whole_script_certified": false,
-    "tutorials_classified": 136,
+    "tutorials_classified": 166,
     "curated_fe_entries": 18,
     "restored_dynamic_names": 6,
     "manually_reviewed_short_entries": 1
   },
   "unextracted_categories": [
-    "Additional battle transition text paths and bitmap labels; coverage audit ongoing"
+    "BATTLE!! / ALLIES / STATS / END TURN bitmap labels and other text engines; exhaustive coverage unproven"
   ],
   "remaining_work": [
     "Prove complete extraction across all text engines",
@@ -47,7 +47,7 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3529,
+  "total_french_drafts": 3561,
   "menus": {
     "extracted_entries": 77,
     "french_drafts": 76,
@@ -171,6 +171,22 @@
     "french_drafts": 13,
     "strategy": "Native 4KiB font page, immutable ROM raw/world-converted sources; restore on native modal paths",
     "native_targeted_checks": true,
+    "all_contexts_verified": false
+  },
+  "battle_tutorials": {
+    "fields": 30,
+    "max_lines": 2,
+    "width_pixels_per_line": 216,
+    "native_forced_renders": 30,
+    "naturally_observed": 2,
+    "all_conditions_verified": false
+  },
+  "battle_announcements": {
+    "fields": 2,
+    "editable": true,
+    "max_width_pixels": 224,
+    "numeric_value_preserved": true,
+    "partial_edits_native_verified": true,
     "all_contexts_verified": false
   }
 }

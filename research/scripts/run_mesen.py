@@ -471,7 +471,8 @@ emu.addMemoryCallback(source_read,emu.callbackType.read,0x84f7c0,0x84f7cf)
 emu.addMemoryCallback(source_read,emu.callbackType.read,0x84f894,0x84f8a7)
 ''')
 if 'announcement_center_register_trace' in sys.argv:
- details=json.loads(Path('work/battle_announcements_center28.json').read_text());body=0x840000+(details['helper_pc']&32767)+32768
+ details=json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text())['battle_announcement_details'] if 'compiled_announcement_trace' in sys.argv else json.loads(Path('work/battle_announcements_center28.json').read_text())
+ body=details.get('helper_cpu',((0x80+details['helper_pc']//32768)<<16)|0x8000|(details['helper_pc']%32768))
  code=r'''local seen={}
 local cr=assert(io.open(root..'announcement_center_registers.jsonl','w'));local before=nil
 local function snap()
@@ -489,7 +490,8 @@ end,emu.callbackType.exec,{body+details['helper_bytes']-1})\n'''
 for opt in sys.argv:
  if opt.startswith('announcement_level_'):
   value=int(opt.removeprefix('announcement_level_'));assert 0<=value<=255
-  script=script.replace('local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16);local st',f'local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16);if ptr==0x84f900 then emu.write(0x7e01f3,{value},emu.memType.snesDebug) end;local st')
+  grid_pointer=next((x['body_cpu'] for x in json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text())['battle_announcement_details']['texts'] if x['id']=='N000.message'),0x84f7c0) if 'compiled_announcement_trace' in sys.argv else 0x84f900
+  script=script.replace('local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16);local st',f'local ptr=read(0x18c1)|(read(0x18c2)<<8)|(read(0x18c3)<<16);if ptr=={grid_pointer} then emu.write(0x7e01f3,{value},emu.memType.snesDebug) end;local st')
 if 'inventory_queue_trace' in sys.argv:
  details=json.loads(Path(sys.argv[2]).with_suffix('.build.json').read_text())['inventory_command_details'];gate=int(sys.argv[5])
  code=r'''local seen={}
@@ -686,7 +688,7 @@ manifest={'rom_sha256':hashlib.sha256(rom.read_bytes()).hexdigest(),
           'expected_frames':frames,'mode':sys.argv[4] if len(sys.argv)>4 else 'first_dialog'}
 timeout_seconds=max(50,frames//150+10)
 manifest['timeout_seconds']=timeout_seconds
-if len(sys.argv)>6 and sys.argv[4] in ('menu','skills_scan','skills_traps','skills_magic1','skills_magic2','skills_magic3','items','inventory','inventory_fruits','inventory_widths','inventory_scan','inventory_action','inventory_equip','inventory_give','inventory_use','confirm_menu','confirm_b','combat_window','walk_probe','corridor_probe'):
+if len(sys.argv)>6 and sys.argv[4] in ('config','menu','skills_scan','skills_traps','skills_magic1','skills_magic2','skills_magic3','items','inventory','inventory_fruits','inventory_widths','inventory_scan','inventory_action','inventory_equip','inventory_give','inventory_use','confirm_menu','confirm_b','combat_window','walk_probe','corridor_probe'):
  manifest['load_state_sha256']=hashlib.sha256(Path(sys.argv[6]).read_bytes()).hexdigest()
  manifest['load_state_frame']=int(sys.argv[7]) if len(sys.argv)>7 else 14500
  manifest['simulated_frames']=frames-manifest['load_state_frame']
