@@ -1,4 +1,4 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.28
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.29
 État du 13 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
@@ -16,7 +16,7 @@ incluse. Le patch vise la ROM ANGLAISE sans en-tête copieur, 4 194 304 octets :
 Le japonais sert de référence éditoriale ; ce patch ne s'applique pas à la ROM JP.
 
 CATÉGORIES ET BROUILLONS
-3 561 champs ont un brouillon français, séparés dans l'éditeur :
+3 562 champs ont un brouillon français, séparés dans l'éditeur :
 - Dialogues : 2 804 répliques retenues, dont 166 dans Tutoriels.
   Ce catalogue n'est pas un script exhaustif certifié.
 - Objets : 45 fiches ; équipements : 81 ; objets clés : 12.
@@ -30,7 +30,7 @@ CATÉGORIES ET BROUILLONS
   les commandes principales, onze pour les réglages et cinq pour la
   personnalisation des touches, plus treize commandes d’inventaire.
   Le message zéro reste intact.
-- Messages de combat : 68 textes séparés des noms du bestiaire.
+- Messages de combat : 69 textes séparés des noms du bestiaire.
 - Lieux : 28 noms de sauvegarde, chacun sur deux lignes de huit caractères.
   Ils ne renomment pas les lieux cités dans les dialogues ni tous les autres
   écrans du jeu. Quatre cases vides de la table restent intactes.
@@ -101,7 +101,7 @@ Lancer_editeur.cmd / thg_editor.py : interface de retouche.
 projet_fr.json : travail éditorial à sauvegarder régulièrement.
 thg_project.py / thg_codec.py / thg_tool.py : construction et extraction.
 thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : ressources graphiques éditables.
-treasure_hunter_fr_alpha28.ips : patch de cette version de travail.
+treasure_hunter_fr_alpha29.ips : patch de cette version de travail.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
@@ -201,3 +201,17 @@ Pour reprendre un ancien projet, travailler sur une COPIE puis utiliser :
   python thg_project.py extract chemin_ROM_EN copie_projet.json --refresh
 Cette mise à jour conserve les retouches existantes ; les nouveaux champs
 peuvent ensuite être renseignés dans l’éditeur.
+
+ALPHA 0.29 — BANDEAU COMBAT !
+W000 dans Messages de combat remplace le grand BATTLE!! par COMBAT !.
+Une ligne de96 pixels maximum, capitales françaises et signes disponibles.
+La police bitmap est fournie : aucune police Windows ni bibliothèque tierce
+n’est nécessaire pour utiliser l’atelier. Les capacités compressées sont
+vérifiées à l’export ; un libellé trop complexe peut nécessiter une retouche.
+Un champ vide ou BATTLE!! conserve exactement le graphisme original.
+Le premier combat, une retouche avec cédille et le retour vers l’inventaire
+ont été contrôlés. Les autres types de rencontre restent à vérifier.
+ALLIES, STATS, END TURN et d’autres chemins de texte restent à traiter.
+Les rapports historiques et actuels sont distingués dans
+verification_portee_alpha29.json. Le jeu reste incomplet et les textes sont
+des brouillons à relire en contexte.

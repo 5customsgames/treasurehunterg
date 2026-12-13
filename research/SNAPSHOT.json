@@ -146,6 +146,12 @@
       "sha256": "de6bf52158ad1f222fed8f5703bafd56c83ce56cede0a4267df46ed175da806d"
     },
     {
+      "source": "work/alpha29_banner_accent_only.build.json",
+      "path": "research/reports/alpha29_banner_accent_only.build.json",
+      "bytes": 1511,
+      "sha256": "e2fd7e85a36f45a672e1fc9721ff946d0c35ffef489699d82e5fcb30844f86f5"
+    },
+    {
       "source": "work/analyze_combat_reader.py",
       "path": "research/scripts/analyze_combat_reader.py",
       "bytes": 1780,
@@ -204,6 +210,18 @@
       "path": "research/reports/battle_announcements_probe28.json",
       "bytes": 602,
       "sha256": "7c28c2f8a49cc279234317372e16a6e45bea568521c695f284d60ed8b613d623"
+    },
+    {
+      "source": "work/battle_banner_font29.json",
+      "path": "research/reports/battle_banner_font29.json",
+      "bytes": 38882,
+      "sha256": "ee5d24d26ef203eabc312fa177f2475c63567c06dc3a6adfbcc50bc58cfd3f21"
+    },
+    {
+      "source": "work/battle_banner_probe29.json",
+      "path": "research/reports/battle_banner_probe29.json",
+      "bytes": 938,
+      "sha256": "271991c95673fd6e3991a14e6e3a6497918dba71b7247dff0ac69828e745cc2b"
     },
     {
       "source": "work/battle_center_verification28.json",
@@ -296,6 +314,12 @@
       "sha256": "cf33b152537c77aa814d904bbcb27f26f027d3eb92eb80f92da9848645aa1611"
     },
     {
+      "source": "work/build_banner_font29.py",
+      "path": "research/scripts/build_banner_font29.py",
+      "bytes": 2213,
+      "sha256": "fa7fbbe52851383c68fe80fabe225e1e4fae4799923c35d8eac82caec6d3370e"
+    },
+    {
       "source": "work/capture_name_final21.py",
       "path": "research/scripts/capture_name_final21.py",
       "bytes": 342,
@@ -306,6 +330,12 @@
       "path": "research/scripts/check_battle_announcements28.py",
       "bytes": 7300,
       "sha256": "3e68b47c44a7156bc511d7df3f361d777dacf47398dac04b6ad90ed4cc59ef4b"
+    },
+    {
+      "source": "work/check_battle_banner29.py",
+      "path": "research/scripts/check_battle_banner29.py",
+      "bytes": 8641,
+      "sha256": "c62ae4494d7b8560b663e5a75cdbcc19b012a2d25b9f215c48ce48054cf802de"
     },
     {
       "source": "work/check_battle_tutorials28.py",
@@ -376,8 +406,8 @@
     {
       "source": "work/check_editor.py",
       "path": "research/scripts/check_editor.py",
-      "bytes": 11349,
-      "sha256": "e255db0e900d0fc64c8ab465bdd078dade1daa009ef695b5ed68eb5c7122a7bb"
+      "bytes": 11932,
+      "sha256": "051bd073a3a111fccaee429156d3cd4cba51258fd181398d25f3af6708163f09"
     },
     {
       "source": "work/check_extended_title_oam20.py",
@@ -454,8 +484,8 @@
     {
       "source": "work/check_project.py",
       "path": "research/scripts/check_project.py",
-      "bytes": 13488,
-      "sha256": "bc4103022fb22fc15a22c65c0b337151c27cdda42b49b2f5d392b9364ce44e6b"
+      "bytes": 13520,
+      "sha256": "7a535d9a3a2437b0d7072b8216b7c83fdb241466d30e3917e429180c5802efe1"
     },
     {
       "source": "work/check_reserved_ui_map_refs21.py",
@@ -1240,8 +1270,8 @@
     {
       "source": "work/editor_alpha03_test.json",
       "path": "research/catalog_history/editor_alpha03_test.json",
-      "bytes": 3551564,
-      "sha256": "c7fe8ee48f75f99cf8ff6bbdb58b95d22c611e3959382fe56514f85547fe302e"
+      "bytes": 3555305,
+      "sha256": "82215c323e7de560e474df5e7d09d36f6b82c56cf9c548be9ff0914b918b49e2"
     },
     {
       "source": "work/editor_manifest22.py",
@@ -1650,6 +1680,12 @@
       "path": "research/catalog_history/git_alpha27_rebuilt.build.json",
       "bytes": 1428815,
       "sha256": "d16957836c571df1e99b9a626e4d798e7447b26d49b5a3bfa66d7315a06dbf67"
+    },
+    {
+      "source": "work/git_alpha28_rebuilt.build.json",
+      "path": "research/catalog_history/git_alpha28_rebuilt.build.json",
+      "bytes": 1442949,
+      "sha256": "56cf5e90e3b63585590d74f8840e5e1455eed3f41a7312af4dac600351f97098"
     },
     {
       "source": "work/graphic_callers23.py",
@@ -2510,6 +2546,18 @@
       "sha256": "56cf5e90e3b63585590d74f8840e5e1455eed3f41a7312af4dac600351f97098"
     },
     {
+      "source": "work/package_alpha29.py",
+      "path": "research/scripts/package_alpha29.py",
+      "bytes": 7310,
+      "sha256": "611493280164b7af1ed37c56a2172464e8e140196022f43ba32926c494afa5b9"
+    },
+    {
+      "source": "work/package_alpha29_rebuilt.build.json",
+      "path": "research/catalog_history/package_alpha29_rebuilt.build.json",
+      "bytes": 1443464,
+      "sha256": "1ecb28d7fe6f368db24ab446d3f102e761686ad27372c24615dfb31ea089bc06"
+    },
+    {
       "source": "work/package_rebuilt.build.json",
       "path": "research/reports/package_rebuilt.build.json",
       "bytes": 173956,
@@ -3140,6 +3188,12 @@
       "sha256": "2cf83705da901ac980cf502f581cdd2efb2005b3037503bf46db57509823831b"
     },
     {
+      "source": "work/projet_fr_before_banner29.json",
+      "path": "research/catalog_history/projet_fr_before_banner29.json",
+      "bytes": 3551497,
+      "sha256": "95a6737a3622aec73fdf093fbf3917beebe4732e551f0bdcad5b3603631d45b9"
+    },
+    {
       "source": "work/projet_fr_before_bestiary.json",
       "path": "research/catalog_history/projet_fr_before_bestiary.json",
       "bytes": 2713830,
@@ -3624,6 +3678,12 @@
       "path": "research/scripts/prototype_battle_announcements_direct28.py",
       "bytes": 1696,
       "sha256": "9f651168b8c1ebb127d67e58362bcec9738ec9b6f9021cdaed487c2d894e01a1"
+    },
+    {
+      "source": "work/prototype_battle_banner29.py",
+      "path": "research/scripts/prototype_battle_banner29.py",
+      "bytes": 3458,
+      "sha256": "a5227dca7d26b322ce81626b46f5c9b7da3af557b791ba98a7071d239cb7891e"
     },
     {
       "source": "work/prototype_battle_center28.py",
@@ -4800,6 +4860,12 @@
       "path": "research/catalog_history/treasure_hunter_fr_alpha28_tutorials_only.build.json",
       "bytes": 1441005,
       "sha256": "7c835cb26d352b4c77b12a7fa310c1c14080f3884e755a2da2513d020cfda20e"
+    },
+    {
+      "source": "work/treasure_hunter_fr_alpha29_candidate.build.json",
+      "path": "research/catalog_history/treasure_hunter_fr_alpha29_candidate.build.json",
+      "bytes": 1443464,
+      "sha256": "1ecb28d7fe6f368db24ab446d3f102e761686ad27372c24615dfb31ea089bc06"
     },
     {
       "source": "work/tutorial_reader_probe28.json",

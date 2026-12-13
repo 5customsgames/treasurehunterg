@@ -1,0 +1,12 @@
+{
+  "version": "alpha29",
+  "payload_files": 60,
+  "checks": [
+    "All extracted payload SHA256 hashes match",
+    "No ROM/save/emulator/TrueType/OpenType font files in archive",
+    "Extracted toolkit reproduces published IPS and native-tested ROM byte-for-byte"
+  ],
+  "zip_sha256": "cdf57ff9ce700ce92a73ef5e86b348ce92634072c4c2d2e9c9dae2c0ea7a2505",
+  "built_rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+  "limits": "Reproducible alpha, not full translation completion"
+}

@@ -9,12 +9,49 @@ puis fournir un outil exploitable pour retoucher les textes. Garder les catégor
 séparées : bestiaire, objets, équipements, objets clés, compétences, dialogues,
 tutoriels, messages de combat, menus et lieux.
 
-L'objectif reste actif et **n'est pas achevé**. L'alpha28 est la dernière livraison
-vérifiée : 3 561 brouillons français, 2 804 candidats de dialogues et 772 champs
+L'objectif reste actif et **n'est pas achevé**. L'alpha29 est la dernière livraison
+vérifiée : 3 562 brouillons français, 2 804 candidats de dialogues et 773 champs
 d'autres catégories. Ces nombres ne prouvent ni une extraction complète, ni une
 traduction relue, ni la validation de tous les chemins du jeu.
 
-## Travail courant alpha29 : bandeau COMBAT ! intégré, pas encore livré
+## Livraison actuelle alpha29 du 13 décembre 2026
+
+`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha29.zip` :1 210 401 octets,
+60 fichiers de contenu et leur manifeste. Le module du bandeau ET son JSON de
+police sont inclus. Aucune dépendance Pillow ou police Windows pour l'atelier.
+Le ZIP extrait reconstruit exactement IPS et ROM ; voir
+`verification_paquet_alpha29.json`. ROM SHA256 :
+`d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341`.
+Le manifeste courant correspond aux sources livrées. Les anciens ZIPs sont intacts.
+Ne pas relancer `package_alpha29.py` en place : il modifie docs et manifeste et
+refuse une archive existante. Les prototypes restent uniquement de la recherche.
+
+Catalogue :2804 répliques,773 autres champs,3562 brouillons français,
+69 Messages de combat. W000.message permet de retoucher COMBAT !,96px maximum,
+avec capitales françaises. Le champ vide ou BATTLE!! restitue exactement le bitmap
+original et la ROM alpha28 correspondante. Toutes les retouches antérieures sont
+conservées. Les capacités compressées sont gardées avant export.
+
+Contrôles nouveaux/actuels :33 structurels,57 éditeur,49 bandeau. Leurs hashes,
+et ceux des rapports historiques conservés, sont distingués dans
+`verification_portee_alpha29.json`. Le delta avec la ROM alpha28 est limité aux
+deux ressources de bandeau et au checksum, indépendamment vérifié. Les autres
+preuves natives conservent leur portée de version ; ne pas les présenter comme
+un parcours complet de l'alpha29. Natif : annonce du premier combat, retouche
+isolée avec cédille, annonces/inventaire/conseil après initialisation du combat.
+Les autres rencontres, le vrai chargement CONTINUE, la persistance des touches
+et le parcours complet ne sont toujours pas certifiés.
+
+**Prochaine action utile :** identifier ALLIES, STATS et END TURN dans leurs
+contextes de combat, vérifier le japonais et les usages partagés avant traduction.
+Puis continuer l'audit des autres lecteurs, la relecture des brouillons et les
+scénarios complets. La traduction de l'ensemble du jeu reste l'objectif inchangé.
+
+Les sections suivantes conservent la chronologie d'intégration. Les mentions
+« non livré »/« manifeste périmé » dans ces sections sont historiques : la présente
+section définit la livraison courante et sa portée.
+
+## Historique : préparation du bandeau alpha29
 
 Le ZIP alpha28 reste la livraison officielle. Les sources de travail ont évolué :
 **le manifeste alpha28 ne correspond plus aux fichiers courants modifiés**.

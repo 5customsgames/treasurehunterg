@@ -1,0 +1,63 @@
+{
+  "translated": 1,
+  "dialog_translated": 0,
+  "inventory_translated": 0,
+  "bestiary_translated": 0,
+  "ability_translated": 0,
+  "menu_translated": 0,
+  "combat_message_translated": 1,
+  "graphics_translated": 1,
+  "inventory_commands_translated": 0,
+  "interface_translated": 0,
+  "title_translated": 0,
+  "places_translated": 0,
+  "allocations": [],
+  "near_item_allocations": [],
+  "near_battle_allocations": [],
+  "near_menu_allocations": [],
+  "native_table_banks": [],
+  "allowed_write_spans": [
+    [
+      3141674,
+      592
+    ],
+    [
+      3142266,
+      114
+    ],
+    [
+      32732,
+      4
+    ]
+  ],
+  "battle_banner_details": {
+    "width": 37,
+    "graphics_compressed": 269,
+    "map_compressed": 114,
+    "original_bitmap": false
+  },
+  "battle_announcement_details": null,
+  "near_announcement_allocations": [],
+  "inventory_command_details": null,
+  "near_inventory_allocations": [],
+  "inventory_font_allocations": [],
+  "changes": [
+    {
+      "id": "W000.message",
+      "family": "battle_banner",
+      "details": {
+        "width": 37,
+        "graphics_compressed": 269,
+        "map_compressed": 114,
+        "original_bitmap": false
+      }
+    }
+  ],
+  "font_codes": [],
+  "warnings": [
+    "W000.message : traduction non marquée relue."
+  ],
+  "checksum": "B997",
+  "sha256": "71a8b8875876151e0cb9d1d1c0cf125e2936950616cdd137a86e397a4b70be6a",
+  "emulator_validation": "not automatically certified by builder"
+}

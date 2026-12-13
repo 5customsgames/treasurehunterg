@@ -1,134 +1,28 @@
 {
-  "version": "alpha28",
-  "base_build_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+  "version": "alpha29",
+  "base_build_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
   "native_runs": [
     {
-      "run": "alpha28_release_title",
+      "run": "alpha29_banner_french",
       "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "3f606b44a3754b559a7510ed80b9018b7e8b752e6d26e4b845b28fc3ae60f99c",
+        "rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+        "script_sha256": "17fb2f5113e879bf329b0f289b4555fa4b94b1b828312e9011e32056a04f9735",
         "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
-        "expected_frames": 2420,
-        "mode": "caption",
-        "timeout_seconds": 50,
-        "exit_code": 0,
-        "completed_frames": "2420"
-      }
-    },
-    {
-      "run": "alpha28_release_title_up",
-      "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "ade835cbe11a444ebe9d2ca32776e7f3bfddc28759fb192115072e35f419a033",
-        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
-        "expected_frames": 2420,
-        "mode": "caption",
-        "timeout_seconds": 50,
-        "exit_code": 0,
-        "completed_frames": "2420"
-      }
-    },
-    {
-      "run": "alpha28_release_main",
-      "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "274db936bddf7bbcac0bc0fa12d43861eaa9b429f1ed8139906d7d6570537602",
-        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
-        "expected_frames": 25220,
-        "mode": "menu",
-        "timeout_seconds": 50,
-        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
-        "load_state_frame": 23990,
-        "simulated_frames": 1230,
-        "exit_code": 0,
-        "completed_frames": "25220"
-      }
-    },
-    {
-      "run": "alpha28_current_world_custom",
-      "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "5109dfb1435d528331c06024c4210f136ce9b1cfa50e7e19f8a5a11d23199d97",
-        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
-        "expected_frames": 25420,
-        "mode": "inventory_action",
-        "timeout_seconds": 50,
-        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
-        "load_state_frame": 23990,
-        "simulated_frames": 1430,
-        "diagnostic_fixture": {
-          "character": 0,
-          "inventory_count_address": "7E1C30",
-          "item_ids": [
-            2,
-            82,
-            83,
-            97,
-            101,
-            112,
-            114,
-            120
-          ],
-          "item_statuses": 0,
-          "purpose": "WRAM-only populated inventory renderer test, not natural item acquisition"
-        },
-        "exit_code": 0,
-        "completed_frames": "25420"
-      }
-    },
-    {
-      "run": "alpha28_release_rebind",
-      "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "776b33e29ed99d8569c1c39e50c03ce230a11a81dee1e86ec5df6a413c5277f3",
-        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
-        "expected_frames": 25220,
-        "mode": "config",
-        "timeout_seconds": 50,
-        "load_state_sha256": "8e520f6eff06aad4a36bd7227d5e177a3d2e7bc52a45fab5c378f2cc204bafad",
-        "load_state_frame": 23990,
-        "simulated_frames": 1230,
-        "exit_code": 0,
-        "completed_frames": "25220"
-      }
-    },
-    {
-      "run": "alpha28_announcements_compiled",
-      "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "14587b5fd9675d3ec292b08033a3f73f30cc5956ab80471747e3060d69fb0f4a",
-        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
-        "expected_frames": 53120,
+        "expected_frames": 52520,
         "mode": "corridor_probe",
         "timeout_seconds": 50,
         "load_state_sha256": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
         "load_state_frame": 51930,
-        "simulated_frames": 1190,
+        "simulated_frames": 590,
         "exit_code": 0,
-        "completed_frames": "53120"
+        "completed_frames": "52520"
       }
     },
     {
-      "run": "alpha28_announcements_compiled255",
+      "run": "alpha29_banner_full_battle",
       "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "a9ad281d0a596f861d18f4ce4f311d5d7ab5c8afacc43080ea2f7662a75dfc8b",
-        "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
-        "expected_frames": 53120,
-        "mode": "corridor_probe",
-        "timeout_seconds": 50,
-        "load_state_sha256": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
-        "load_state_frame": 51930,
-        "simulated_frames": 1190,
-        "exit_code": 0,
-        "completed_frames": "53120"
-      }
-    },
-    {
-      "run": "alpha28_combined_battle_native",
-      "manifest": {
-        "rom_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
-        "script_sha256": "e50553e7918c0c34c1df3e1884d02a0e3bd9f3b31280ef783d220698ad007308",
+        "rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+        "script_sha256": "16b963231bb6efe9c267e84b02ebbffc907ae0dbfaeb7c7b10a2e8b483b97eb2",
         "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
         "expected_frames": 54820,
         "mode": "inventory_action",
@@ -158,9 +52,9 @@
     }
   ],
   "limitations": [
-    "Targeted diagnostic and natural encounter scenarios only; no full playthrough.",
-    "Additional partial/max-width/announcement-only fixtures are identified in separate reports.",
-    "30 forced tutorial renders were made on preceding tutorial-only candidate; two naturally read tutorials were repeated on final candidate.",
-    "BATTLE!! and additional text paths remain English."
+    "First encounter and announcement/inventory/tutorial scenario only; no full playthrough.",
+    "Banner prototype ROM is byte-identical to current compiler output.",
+    "Separate accented isolated fixture is identified in banner report.",
+    "Transient animation differences in frame54800; terminal VRAM/OAM/palette equal alpha28 control."
   ]
 }
