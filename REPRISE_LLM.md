@@ -211,3 +211,11 @@ absence de régression dans les parcours réels et parcours complet documenté.
 En cas de fixture absente ou preuve partielle, l’écrire exactement et continuer
 le travail indépendant possible. Ne pas remplacer un résultat manquant par une
 supposition ni déclarer le but global terminé.
+
+## Vérification finale de cette sauvegarde
+
+La livraison a été committée dans `2cff8efe2de8442e78446fd5bee9b6162598040f`.
+Un clone Git local propre de ce commit a vérifié les62 hashes du manifeste et
+reconstruit IPS et ROM alpha30 exactement. Voir
+`research/reports/git_backup_verification.json`. Le commit suivant ajoute ce
+constat et le rapport, sans modifier le contenu de l’atelier testé.
