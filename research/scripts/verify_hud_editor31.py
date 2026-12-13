@@ -155,12 +155,17 @@ report = {
         'result': 'byte-identical',
         'alpha30_sha256': '8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1',
     },
+    'editor_smoke': {
+        'script': 'research/scripts/smoke_hud_editor31.py',
+        'result': 'PASS: editor lists 10 HUD rows; ATTAQUE 28/32; PM 8/8 compact',
+    },
     'demonstrated': [
         'The ten French labels are present in live VRAM (map words and glyph tiles) at frame 53500.',
         'All non-label status cells are byte-identical to the alpha30 live capture: values and icons are untouched.',
         'The build changes only DF8020 (F0) and DF9BB2 (map) plus the checksum; the DF89BE page (F1) is untouched.',
         'ELEM uses free page-0 tiles 0x19E/0x19F/0x1B0, so the inventory font copy in bank 3F is unchanged.',
         'Clearing the ten HUD fields rebuilds alpha30 byte-for-byte (8b90491c...), so no earlier French retouch moved.',
+        'The real editor lists the ten HUD rows and validates ATTAQUE at 28/32 and PM at 8/8 in a headless Tk smoke test.',
     ],
     'assumed': [
         'Reusing empty, unreferenced page-0 tiles does not collide with a runtime writer outside the status panel.',
@@ -168,6 +173,7 @@ report = {
     ],
     'untested': [
         'Other status-panel contexts (different characters, long values, elemental icon variants).',
+        'Manual end-to-end editor interaction (clicking, editing, saving) beyond the headless smoke test.',
         'CRT/real-hardware aesthetics at 1x.',
     ],
 }

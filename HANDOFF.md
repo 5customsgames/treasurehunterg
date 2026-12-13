@@ -65,17 +65,21 @@ reconstruit son binaire à l'octet près (garde de régression ci-dessous).
   corrects, toutes les cellules de valeurs identiques au run alpha30. La ROM ne
   diffère de `reprise_alpha30.sfc` que par `DF8020`, `DF9BB2` et la somme de
   contrôle ; `DF89BE` et la banque3F sont inchangées.
+- Démontré dans l'éditeur réel (test Tk headless) : la catégorie liste les dix
+  champs, ATTAQUE mesure 28/32 px et PM 8/8 avec M compact.
 - Garde de régression démontrée : vider les dix champs HUD et reconstruire donne
   exactement le binaire alpha30 `8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1` ;
   aucune retouche française antérieure n'a bougé.
 - Supposé : réutiliser des tuiles vides et non référencées de la page0 est sûr
   hors du panneau ; le biseau 1px approxime le style manuel d'origine.
 - Non testé : autres contextes du panneau (valeurs longues, variantes d'icônes
-  élémentaires), interaction GUI de l'éditeur cliquée manuellement, CRT/matériel
-  réel. Ne pas présenter le prototype page1 comme un test du binaire alpha30.
+  élémentaires), interaction manuelle complète de l'éditeur (clic, édition,
+  sauvegarde) au-delà du test Tk headless, CRT/matériel réel. Ne pas présenter
+  le prototype page1 comme un test du binaire alpha30.
 - Preuves : `research/reports/hud_labels_editor31.json`,
   `hud_labels_editor_build_native.png`, `research/scripts/verify_hud_editor31.py`,
-  `research/scripts/check_hud_alpha30_regression.py` ; module `thg_hud_status.py`.
+  `research/scripts/check_hud_alpha30_regression.py`,
+  `research/scripts/smoke_hud_editor31.py` ; module `thg_hud_status.py`.
 
 ## Tests actuels et limites
 
