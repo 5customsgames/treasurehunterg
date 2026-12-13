@@ -187,7 +187,7 @@ def paint(font, text, columns, compact=False):
                 font[address+bit] = (font[address+bit] & (255^mask)) | (mask if color & (1<<bit) else 0)
 
 
-def build(rom, selected):
+def build(rom, selected, hud=()):
     font, tilemap = map(bytearray, source_resources(rom))
     by_id = {row['id']:row for row in selected}
     for identifier, english, _, columns, refs, _ in FIELDS:
@@ -210,8 +210,15 @@ def build(rom, selected):
         if tile in blank_tiles or tile-16 in blank_tiles:
             replacement=0x264 if tile in blank_tiles else 0x274
             struct.pack_into('<H',tilemap,offset,(word&~1023)|replacement)
+    resources = [(FONT, font, FONT_CAPACITY), (MAP, tilemap, MAP_CAPACITY)]
+    if hud:
+        import thg_hud_status
+        font0 = bytearray(decompress(rom, thg_hud_status.F0)[0])
+        font0, font, tilemap = thg_hud_status.apply(font0, font, tilemap, hud)
+        resources = [(thg_hud_status.F0, font0, thg_hud_status.F0_CAPACITY),
+                     (FONT, font, FONT_CAPACITY), (MAP, tilemap, MAP_CAPACITY)]
     result = []
-    for address,data,capacity in ((FONT,font,FONT_CAPACITY),(MAP,tilemap,MAP_CAPACITY)):
+    for address,data,capacity in resources:
         packed = compress_optimal(data)
         if len(packed) > capacity:
             raise ValueError(f'Interface : {len(packed)} octets compressés, allocation maximale{capacity}. Reformuler les libellés.')

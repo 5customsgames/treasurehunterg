@@ -1,0 +1,159 @@
+"""Panneau de statut (HUD) : libellés bitmap 8 px.
+
+Le panneau est dessiné par le moteur à partir de trois ressources :
+
+* DF8020  page de police 0 (2bpp) -> VRAM 0xD000 -> tuiles de carte 0x100..0x1FF
+* DF89BE  page de police 1 (2bpp) -> VRAM 0xE000 -> tuiles de carte 0x200..0x2FF
+* DF9BB2  modèle de l'interface (mots de 16 bits), lignes 31 à 36
+
+Chaque libellé occupe une suite de cellules fixes ; les colonnes qui suivent
+sont remplies par le moteur avec les valeurs numériques. Les libellés sont donc
+peints à l'intérieur de leurs cellules, sans jamais déborder sur les valeurs.
+
+Les tuiles 0x148 (deux-points partagé) et 0x50..0x59 (chiffres) ne sont jamais
+modifiées. Le bit de priorité 0x2000 des mots de carte est conservé.
+"""
+import struct
+
+from thg_lz import decompress
+from thg_interface import PATTERNS
+
+F0 = 0x2F8020
+F1 = 0x2F89BE
+MAP = 0x2F9BB2
+F0_CAPACITY = 0x89BE - 0x8020
+F1_CAPACITY = 0x941E - 0x89BE
+MAP_CAPACITY = 0xA1E3 - 0x9BB2
+PRIORITY = 0x2000
+
+# (clé, identifiant, anglais, français proposé, page, ligne, colonnes, tuiles, japonais)
+LABELS = (
+    ('LV',       'H000.message', 'LV',       'NIV',     0, 31, (12, 13),           (0x101, 0x110),                                     'LV'),
+    ('HP',       'H001.message', 'HP',       'PV',      0, 31, (20,),              (0x111,),                                           'HP'),
+    ('SP',       'H002.message', 'SP',       'PM',      0, 32, (20,),              (0x13B,),                                           'SP'),
+    ('ATTACK',   'H003.message', 'ATTACK',   'ATTAQUE', 0, 34, (2, 3, 4, 5),       (0x13C, 0x13D, 0x149, 0x14A),                       'アタック'),
+    ('SPEED',    'H004.message', 'SPEED',    'VITESSE', 0, 34, (10, 11, 12, 13),   (0x14B, 0x14C, 0x15C, 0x15D),                       'すばやさ'),
+    ('FGUARD',   'H005.message', 'FGUARD',   'GARDE AV', 0, 35, (2, 3, 4, 5),      (0x15E, 0x15F, 0x16A, 0x16B),                       'Fガード'),
+    ('CRITICAL', 'H006.message', 'CRITICAL', 'CRITIQUE', 0, 35, (9, 10, 11, 12),   (0x16C, 0x16D, 0x16E, 0x16F),                       'つうれつ'),
+    ('BGUARD',   'H007.message', 'BGUARD',   'GARDE AR', 0, 36, (2, 3, 4, 5),      (0x17C, 0x17D, 0x17E, 0x17F),                       'Bガード'),
+    ('EVADE',    'H008.message', 'EVADE',    'ESQUIVE', 0, 36, (10, 11, 12, 13),   (0x18C, 0x18E, 0x18F, 0x19C),                       'かいひ'),
+    ('ELMT',     'H009.message', 'ELMT',     'ELEM',    0, 36, (17, 18, 19),       (0x19E, 0x19F, 0x1B0),                              '弱点'),
+)
+
+BY_ID = {label[1]: label for label in LABELS}
+LETTERS = frozenset('ABCDEFGHIJKLMNOPQRSTUVWXYZ ')
+COMPACT_KEYS = frozenset({'SP'})
+
+
+def _layout(text, compact=False):
+    points = set()
+    cursor = 0
+    for char in text:
+        if char == ' ':
+            cursor += 3
+            continue
+        if compact and char == 'M':
+            pattern = ('101', '111', '111', '101', '101', '101', '101')
+        else:
+            pattern = PATTERNS[char]
+        width = len(pattern[0])
+        for y in range(7):
+            for x in range(width):
+                if pattern[y][x] == '1':
+                    points.add((cursor + x, y))
+        cursor += width + 1
+    return cursor, points
+
+
+def _paint(font, text, tiles, page, compact=False):
+    width, points = _layout(text, compact)
+    maximum = len(tiles) * 8
+    if width > maximum:
+        raise ValueError(f'{text!r} : {width} pixels pour un maximum de {maximum}.')
+    base = 0x100 if page == 0 else 0x200
+    pixels = {}
+    for x, y in points:
+        pixels[x, y] = 3
+        if x - 1 >= 0:
+            pixels.setdefault((x - 1, y), 2)
+        if y + 1 < 8:
+            pixels.setdefault((x, y + 1), 2)
+    for y in range(8):
+        for x in range(maximum):
+            address = (tiles[x // 8] - base) * 16 + (y % 8) * 2
+            mask = 128 >> (x % 8)
+            color = pixels.get((x, y), 0)
+            for bit in (0, 1):
+                font[address + bit] = (font[address + bit] & (255 ^ mask)) | (mask if color & (1 << bit) else 0)
+    return width
+
+
+def maximum(identifier):
+    return len(BY_ID[identifier][6]) * 8
+
+
+def validate_text(identifier, text):
+    if identifier not in BY_ID:
+        raise ValueError('Libellé de HUD inconnu.')
+    normalized = text.upper()
+    if normalized != text:
+        raise ValueError('Panneau de statut : affichage en capitales, saisir le texte en capitales.')
+    unknown = sorted(set(text) - LETTERS)
+    if unknown:
+        raise ValueError('Panneau de statut : lettres A-Z et espaces seulement, sans accents (8 px).')
+    width, _ = _layout(text, compact=(BY_ID[identifier][0] in COMPACT_KEYS))
+    if width > maximum(identifier):
+        raise ValueError(f'Panneau de statut : {width} pixels pour un maximum de {maximum(identifier)}.')
+    return text.encode('utf-8'), [width]
+
+
+def entries(rom, jp=None):
+    f0 = decompress(rom, F0)[0]
+    result = []
+    for index, (key, identifier, english, french, page, row, columns, tiles, japanese) in enumerate(LABELS):
+        first = tiles[0] - (0x100 if page == 0 else 0x200)
+        note = (f'Panneau de statut ligne {row}, colonnes {list(columns)} ; '
+                f'{len(columns) * 8} pixels maximum, capitales sans accents (8 px). '
+                'Les valeurs numériques restent dans les colonnes suivantes.')
+        if key == 'SP':
+            note += ' M compact pour tenir sur une tuile.'
+        if key == 'ELMT':
+            note += ' Accent impossible sur 8 px : ELEM.'
+        alignment = 'none'
+        if jp is not None:
+            alignment = 'manual_reference'
+            note += (' Japonais de référence pour le sens : le panneau JP décale parfois '
+                     'la colonne de départ, ne pas aligner les indices de police EN/JP.')
+        result.append(dict(
+            id=identifier, family='hud_status', category='hud', kind='message',
+            record_id=index, game_id=None, pointer_offset=None,
+            offset=F0, length=16,
+            raw_hex=f0[first * 16:(first + 1) * 16].hex(),
+            english=english, japanese=japanese if jp is not None else '',
+            jp_raw_hex='', jp_alignment=alignment,
+            references=[],
+            controls=[],
+            confidence='observed', build_support='bitmap_hud', active=True,
+            french='', status='todo', note=note))
+    return result
+
+
+def apply(f0, f1, tilemap, rows):
+    """Peint les libellés français modifiés dans les tampons décompressés."""
+    by_id = {row['id']: row for row in rows}
+    font0 = bytearray(f0)
+    font1 = bytearray(f1)
+    map_bytes = bytearray(tilemap)
+    for key, identifier, english, french, page, row, columns, tiles, japanese in LABELS:
+        row_data = by_id.get(identifier)
+        text = (row_data or {}).get('french') or ''
+        if not text or text == english:
+            continue
+        font = font0 if page == 0 else font1
+        _paint(font, text, tiles, page, compact=(key in COMPACT_KEYS))
+        for column, tile in zip(columns, tiles):
+            struct.pack_into('<H', map_bytes, row * 64 + column * 2, PRIORITY | tile)
+        if key == 'CRITICAL':
+            # CRITIQUE occupe quatre tuiles : l'ancien deux-points de la colonne 13 est effacé.
+            struct.pack_into('<H', map_bytes, row * 64 + 13 * 2, 0x210F)
+    return font0, font1, map_bytes

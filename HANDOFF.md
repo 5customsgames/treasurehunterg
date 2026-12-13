@@ -16,7 +16,9 @@ police originale. Aucun logo.
 1 230 337 octets ; 62 fichiers de contenu + manifeste. Le ZIP extrait reconstruit
 exactement IPS et ROM. SHA256 ROM :
 `8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1`.
-Sources courantes et manifeste correspondent à cette livraison. Alpha29 conservée.
+Le manifeste et les sources internes du ZIP restent figés sur cette livraison ;
+les sources courantes de `outputs/` sont désormais en avance (catégorie HUD,
+section suivante). Alpha29 conservée.
 Catalogue : 2804 candidats de dialogues, 776 autres champs, 3565 brouillons FR ;
 Menus : 80 champs dont 79 brouillons ; Messages de combat : 69 champs.
 Ces nombres ne prouvent ni exhaustivité, ni relecture, ni validation en contexte.
@@ -44,6 +46,37 @@ la police normale : ne pas livrer l’ancien prototype qui ne modifiait que cell
 `COMPACT_IDS` inclut les commandes ; `config_stream` doit filtrer seulement
 `CONFIG_IDS|CUSTOM_IDS`, sinon une commande seule crée un flux de réglages parasite.
 
+## Chantier source après alpha30 : HUD / panneau de statut
+
+Catégorie intégrée aux sources de travail, **PAS** au ZIP alpha30 livré. Le projet
+courant compte 2804 répliques, 786 autres champs et 3575 brouillons français.
+L'alpha30 reste la référence compilée `8b90491c…` ; vider les dix champs HUD
+reconstruit son binaire à l'octet près (garde de régression ci-dessous).
+
+- Dix libellés éditables dans « HUD / panneau de statut » : H000..H009 →
+  NIV, PV, PM, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, ELEM.
+  Deux-points retirés ; ACT et EXP restent inchangés (déjà corrects).
+- Ressources : page0 `DF8020` (tuiles de carte `0x100..0x1FF`) et modèle
+  `DF9BB2`, lignes31..36. ELEM utilise les tuiles libres `0x19E/0x19F/0x1B0`.
+  La page1 `DF89BE` n'est pas touchée, donc la copie de police d'inventaire en
+  banque3F reste identique.
+- Démontré sur la ROM reconstruite (`a01e34e24c37…7220`) : exécution native
+  frame53500, 31/31 tuiles de glyphes identiques octet pour octet, mots de carte
+  corrects, toutes les cellules de valeurs identiques au run alpha30. La ROM ne
+  diffère de `reprise_alpha30.sfc` que par `DF8020`, `DF9BB2` et la somme de
+  contrôle ; `DF89BE` et la banque3F sont inchangées.
+- Garde de régression démontrée : vider les dix champs HUD et reconstruire donne
+  exactement le binaire alpha30 `8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1` ;
+  aucune retouche française antérieure n'a bougé.
+- Supposé : réutiliser des tuiles vides et non référencées de la page0 est sûr
+  hors du panneau ; le biseau 1px approxime le style manuel d'origine.
+- Non testé : autres contextes du panneau (valeurs longues, variantes d'icônes
+  élémentaires), interaction GUI de l'éditeur cliquée manuellement, CRT/matériel
+  réel. Ne pas présenter le prototype page1 comme un test du binaire alpha30.
+- Preuves : `research/reports/hud_labels_editor31.json`,
+  `hud_labels_editor_build_native.png`, `research/scripts/verify_hud_editor31.py`,
+  `research/scripts/check_hud_alpha30_regression.py` ; module `thg_hud_status.py`.
+
 ## Tests actuels et limites
 
 - 33 contrôles structurels ; 61 contrôles éditeur ; 69 d’intégration commandes.
@@ -69,11 +102,11 @@ Aucune régression observée dans les scénarios explicitement testés.
 
 ## Prochaine action utile
 
-Commencer par REPRISE_LLM.md : reconstruction et état Git. Puis, soit tester les
-actions2/3/4 sur le binaire alpha30 compilé avec leurs contrôles, soit poursuivre
-l’audit des libellés de HUD encore anglais (ATTAK/POWER/GUARD, etc.). Rechercher
-leurs véritables ressources et références japonaises avant d’ajouter des champs.
-Ne pas recommencer les trois commandes déjà intégrées. Continuer ensuite les
+Commencer par REPRISE_LLM.md : reconstruction et état Git. Le panneau de statut
+est fait (section HUD) ; poursuivre l’audit des autres libellés encore anglais,
+dont ATTAK/POWER/GUARD s’ils existent hors du panneau. Rechercher leurs véritables
+ressources et références japonaises avant d’ajouter des champs. Ne pas recommencer
+les trois commandes déjà intégrées ni les dix libellés HUD. Continuer ensuite les
 lecteurs manquants, la relecture en contexte, les zones et le parcours complet.
 
 ## Historique ci-dessous

@@ -1,0 +1,237 @@
+{
+  "build": "editor category hud / panneau de statut (10 labels)",
+  "sources": {
+    "base_rom": "work/reprise_alpha30.sfc",
+    "base_sha256": "8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1",
+    "built_rom": "work/hud31_candidate.sfc",
+    "built_sha256": "a01e34e24c375259882c24bb74845161aae4681048e11c4a7eb8d8b495dc7220",
+    "project": "outputs/treasure_hunter_fr/projet_fr.json",
+    "native_run": "work/emulation/hud31_53500",
+    "native_frame": 53500,
+    "baseline_run": "work/emulation/alpha30_hud_53500"
+  },
+  "compression": {
+    "f0": {
+      "compressed": 1821,
+      "capacity": 2462
+    },
+    "map": {
+      "compressed": 1561,
+      "capacity": 1585
+    }
+  },
+  "labels": [
+    {
+      "name": "LV",
+      "id": "H000.message",
+      "english": "LV",
+      "french": "NIV",
+      "row": 31,
+      "cols": [
+        12,
+        13
+      ],
+      "tiles": [
+        "0x101",
+        "0x110"
+      ]
+    },
+    {
+      "name": "HP",
+      "id": "H001.message",
+      "english": "HP",
+      "french": "PV",
+      "row": 31,
+      "cols": [
+        20
+      ],
+      "tiles": [
+        "0x111"
+      ]
+    },
+    {
+      "name": "SP",
+      "id": "H002.message",
+      "english": "SP",
+      "french": "PM",
+      "row": 32,
+      "cols": [
+        20
+      ],
+      "tiles": [
+        "0x13B"
+      ]
+    },
+    {
+      "name": "ATTACK",
+      "id": "H003.message",
+      "english": "ATTACK",
+      "french": "ATTAQUE",
+      "row": 34,
+      "cols": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tiles": [
+        "0x13C",
+        "0x13D",
+        "0x149",
+        "0x14A"
+      ]
+    },
+    {
+      "name": "SPEED",
+      "id": "H004.message",
+      "english": "SPEED",
+      "french": "VITESSE",
+      "row": 34,
+      "cols": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tiles": [
+        "0x14B",
+        "0x14C",
+        "0x15C",
+        "0x15D"
+      ]
+    },
+    {
+      "name": "FGUARD",
+      "id": "H005.message",
+      "english": "FGUARD",
+      "french": "GARDE AV",
+      "row": 35,
+      "cols": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tiles": [
+        "0x15E",
+        "0x15F",
+        "0x16A",
+        "0x16B"
+      ]
+    },
+    {
+      "name": "CRITICAL",
+      "id": "H006.message",
+      "english": "CRITICAL",
+      "french": "CRITIQUE",
+      "row": 35,
+      "cols": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tiles": [
+        "0x16C",
+        "0x16D",
+        "0x16E",
+        "0x16F"
+      ]
+    },
+    {
+      "name": "BGUARD",
+      "id": "H007.message",
+      "english": "BGUARD",
+      "french": "GARDE AR",
+      "row": 36,
+      "cols": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tiles": [
+        "0x17C",
+        "0x17D",
+        "0x17E",
+        "0x17F"
+      ]
+    },
+    {
+      "name": "EVADE",
+      "id": "H008.message",
+      "english": "EVADE",
+      "french": "ESQUIVE",
+      "row": 36,
+      "cols": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tiles": [
+        "0x18C",
+        "0x18E",
+        "0x18F",
+        "0x19C"
+      ]
+    },
+    {
+      "name": "ELMT",
+      "id": "H009.message",
+      "english": "ELMT",
+      "french": "ELEM",
+      "row": 36,
+      "cols": [
+        17,
+        18,
+        19
+      ],
+      "tiles": [
+        "0x19E",
+        "0x19F",
+        "0x1B0"
+      ]
+    }
+  ],
+  "native_verification": {
+    "tile_byte_matches": "31/31",
+    "map_word_failures": [],
+    "value_column_failures_vs_alpha30": [],
+    "cleared_colon_failures": [],
+    "intentionally_cleared_cells": [
+      "r35c13"
+    ],
+    "display_mapping": "live BG3 tilemap 0x8000, live row = template row - 30",
+    "evidence_image": "research/reports/hud_labels_editor_build_native.png"
+  },
+  "diff_audit": {
+    "changed_bytes_total": 2394,
+    "f0_changed_bytes": 1774,
+    "map_changed_bytes": 616,
+    "f1_page_untouched": true,
+    "unexpected_regions": [],
+    "checksum_region_changed_only_besides_hud": true
+  },
+  "regression_guard": {
+    "script": "research/scripts/check_hud_alpha30_regression.py",
+    "method": "clear H000..H009.french in memory, rebuild, compare to work/reprise_alpha30.sfc",
+    "result": "byte-identical",
+    "alpha30_sha256": "8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1"
+  },
+  "demonstrated": [
+    "The ten French labels are present in live VRAM (map words and glyph tiles) at frame 53500.",
+    "All non-label status cells are byte-identical to the alpha30 live capture: values and icons are untouched.",
+    "The build changes only DF8020 (F0) and DF9BB2 (map) plus the checksum; the DF89BE page (F1) is untouched.",
+    "ELEM uses free page-0 tiles 0x19E/0x19F/0x1B0, so the inventory font copy in bank 3F is unchanged.",
+    "Clearing the ten HUD fields rebuilds alpha30 byte-for-byte (8b90491c...), so no earlier French retouch moved."
+  ],
+  "assumed": [
+    "Reusing empty, unreferenced page-0 tiles does not collide with a runtime writer outside the status panel.",
+    "The 1px bevel remains an approximation of the hand-tuned original."
+  ],
+  "untested": [
+    "Other status-panel contexts (different characters, long values, elemental icon variants).",
+    "CRT/real-hardware aesthetics at 1x."
+  ]
+}

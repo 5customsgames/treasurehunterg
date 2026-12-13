@@ -4,6 +4,7 @@ import hashlib
 import re
 import thg_battle_tutorials
 import thg_inventory_commands
+import thg_hud_status
 from pathlib import Path
 import tkinter as tk
 from tkinter import ttk,filedialog,messagebox
@@ -34,7 +35,7 @@ class Editor:
                               ('Choisir la ROM EN',self.choose_rom),('Exporter un patch IPS',self.export)]:
             ttk.Button(toolbar,text=label,command=command).pack(side='left',padx=(0,8))
         ttk.Label(root,textvariable=self.rom_path,padding=(12,0,12,4),foreground='#555555').pack(fill='x')
-        ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus et lieux séparés. Validation en jeu encore partielle.',
+        ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus, lieux et HUD séparés. Validation en jeu encore partielle.',
                   padding=(12,2,12,8),foreground='#73540b').pack(fill='x')
         body=ttk.Panedwindow(root,orient='horizontal');body.pack(fill='both',expand=True,padx=10)
         left=ttk.Frame(body);right=ttk.Frame(body);body.add(left,weight=2);body.add(right,weight=3)
@@ -148,7 +149,7 @@ class Editor:
         self.field_filter.set('Tous les champs');self.role_filter.set('Tous les rôles')
         category=next((key for key,label in CATEGORIES.items() if label==self.category.get()),None)
         values=('Tous les champs','Répliques') if category in ('dialogues','tutorials') else ('Tous les champs','Noms') if category=='bestiary' else ('Tous les champs','Noms','Descriptions') if category=='skills' else ('Tous les champs','Noms','Descriptions','Effets en combat') if category in ('items','equipment','key_items') else ('Tous les champs','Noms') if category=='places' else ('Tous les champs','Noms','Descriptions','Effets en combat','Répliques')
-        if category in ('menus','combat_messages'):values=('Tous les champs','Messages')
+        if category in ('menus','combat_messages','hud'):values=('Tous les champs','Messages')
         elif category is None:values=(*values,'Messages')
         self.fields_widget.configure(values=values)
         self.roles_widget.configure(state='readonly' if category in (None,'bestiary') else 'disabled')
@@ -162,8 +163,10 @@ class Editor:
         if not row['french']:self.validation.set('Vide : le texte anglais sera conservé.');return
         if self.rom is None:self.validation.set('Choisissez la ROM anglaise pour vérifier les glyphes et la largeur.');return
         try:
-            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner') else validate_translation
+            validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','hud_status','inventory_commands','battle_announcements','battle_banner') else validate_translation
             raw,widths=validator(row,self.rom,self.font)
+            if row.get("family")=="hud_status":
+                self.validation.set(f"Panneau de statut : {widths[0]} px / maximum {thg_hud_status.maximum(row['id'])} · capitales sans accents (8 px), valeurs conservées.");return
             if row.get("family")=="inventory_commands":
                 self.validation.set(f"Action d’inventaire : {widths[0]} px / {thg_inventory_commands.maximum(row['id'])} · police contextuelle, capitales françaises.");return
             if row.get("family")=="interface_graphics":

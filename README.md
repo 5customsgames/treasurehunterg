@@ -10,8 +10,8 @@ Le jeu n'est **pas encore entièrement traduit ni validé**.
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
 
 L'éditeur distingue dialogues, tutoriels, objets, équipements, objets clés,
-bestiaire, compétences, messages de combat, menus et lieux. Les textes restent
-majoritairement des brouillons à relire en contexte.
+bestiaire, compétences, messages de combat, menus, lieux et HUD / panneau de
+statut. Les textes restent majoritairement des brouillons à relire en contexte.
 
 ## Utilisation
 
@@ -61,3 +61,8 @@ embarquée. Le paquet extrait reconstruit exactement le patch distribué.
 L’alpha30 ajoute ALLIÉS, EXAMINER et FIN TOUR dans Menus. Les variantes de
 police d’inventaire conservent ces commandes après fermeture. Les 69 contrôles
 dédiés couvrent le premier combat et certains menus ; le jeu reste incomplet.
+
+Le chantier source après alpha30 ajoute dix libellés du panneau de statut
+(NIV, PV, PM, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, ELEM).
+Ils sont vérifiés nativement à la frame 53500 et ne modifient pas alpha30 quand
+on vide ces champs, mais ils ne sont pas encore dans un paquet distribué.
