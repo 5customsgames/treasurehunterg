@@ -1,0 +1,1084 @@
+{
+  "audit": "battle/status HUD labels",
+  "version": "alpha31",
+  "sources": {
+    "en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+    "jp_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+    "fixture_run": "alpha30_hud_53500",
+    "fixture_frame": 53500,
+    "fixture_rom": "work/diagnostics/alpha30_battle_commands.sfc"
+  },
+  "proven_chain": {
+    "font_page_0": "DF8020 2bpp 4096 bytes -> WRAM 7E2000 -> VRAM byte 0xD000",
+    "font_page_1": "DF89BE 2bpp 4096 bytes -> WRAM 7E3000 -> VRAM byte 0xE000",
+    "template_map": "DF9BB2 4080 bytes -> WRAM 7EC000",
+    "bg3": "tilemap byte 0x8000 (Mesen word 0x4000), chr base byte 0xC000",
+    "index_rule": "map tile T in 0x100..0x1FF -> page0 tile T-0x100; T in 0x200..0x2FF -> page1 tile T-0x200",
+    "byte_equal_checks": "all label tiles match VRAM at frame 53500 (see dynamic_verification)"
+  },
+  "labels": {
+    "LV": {
+      "cells": [
+        {
+          "row": 31,
+          "col": 12,
+          "byte_offset": 2008,
+          "word": 8554,
+          "tile": 362
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            106
+          ],
+          "page": 0,
+          "tile_in_page": 106,
+          "map_tile": 362,
+          "static_ref_count": 1
+        }
+      ]
+    },
+    "HP": {
+      "cells": [
+        {
+          "row": 31,
+          "col": 20,
+          "byte_offset": 2024,
+          "word": 8555,
+          "tile": 363
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            107
+          ],
+          "page": 0,
+          "tile_in_page": 107,
+          "map_tile": 363,
+          "static_ref_count": 1
+        }
+      ]
+    },
+    "ACT": {
+      "cells": [
+        {
+          "row": 32,
+          "col": 11,
+          "byte_offset": 2070,
+          "word": 8538,
+          "tile": 346
+        },
+        {
+          "row": 32,
+          "col": 12,
+          "byte_offset": 2072,
+          "word": 8539,
+          "tile": 347
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            90
+          ],
+          "page": 0,
+          "tile_in_page": 90,
+          "map_tile": 346,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            91
+          ],
+          "page": 0,
+          "tile_in_page": 91,
+          "map_tile": 347,
+          "static_ref_count": 1
+        }
+      ]
+    },
+    "SP": {
+      "cells": [
+        {
+          "row": 32,
+          "col": 20,
+          "byte_offset": 2088,
+          "word": 8575,
+          "tile": 383
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            127
+          ],
+          "page": 0,
+          "tile_in_page": 127,
+          "map_tile": 383,
+          "static_ref_count": 1
+        }
+      ]
+    },
+    "EXP": {
+      "cells": [
+        {
+          "row": 33,
+          "col": 11,
+          "byte_offset": 2134,
+          "word": 8504,
+          "tile": 312
+        },
+        {
+          "row": 33,
+          "col": 12,
+          "byte_offset": 2136,
+          "word": 8505,
+          "tile": 313
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            56
+          ],
+          "page": 0,
+          "tile_in_page": 56,
+          "map_tile": 312,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            57
+          ],
+          "page": 0,
+          "tile_in_page": 57,
+          "map_tile": 313,
+          "static_ref_count": 1
+        }
+      ]
+    },
+    "ATTACK": {
+      "cells": [
+        {
+          "row": 34,
+          "col": 2,
+          "byte_offset": 2180,
+          "word": 8572,
+          "tile": 380
+        },
+        {
+          "row": 34,
+          "col": 3,
+          "byte_offset": 2182,
+          "word": 8573,
+          "tile": 381
+        },
+        {
+          "row": 34,
+          "col": 4,
+          "byte_offset": 2184,
+          "word": 8574,
+          "tile": 382
+        },
+        {
+          "row": 34,
+          "col": 5,
+          "byte_offset": 2186,
+          "word": 8520,
+          "tile": 328
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            124
+          ],
+          "page": 0,
+          "tile_in_page": 124,
+          "map_tile": 380,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            125
+          ],
+          "page": 0,
+          "tile_in_page": 125,
+          "map_tile": 381,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            126
+          ],
+          "page": 0,
+          "tile_in_page": 126,
+          "map_tile": 382,
+          "static_ref_count": 1
+        },
+        {
+          "tag": "colon",
+          "page": 0,
+          "tile_in_page": 72,
+          "map_tile": 328,
+          "static_ref_count": 10
+        }
+      ]
+    },
+    "SPEED": {
+      "cells": [
+        {
+          "row": 34,
+          "col": 10,
+          "byte_offset": 2196,
+          "word": 8522,
+          "tile": 330
+        },
+        {
+          "row": 34,
+          "col": 11,
+          "byte_offset": 2198,
+          "word": 8523,
+          "tile": 331
+        },
+        {
+          "row": 34,
+          "col": 12,
+          "byte_offset": 2200,
+          "word": 8524,
+          "tile": 332
+        },
+        {
+          "row": 34,
+          "col": 13,
+          "byte_offset": 2202,
+          "word": 8520,
+          "tile": 328
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            74
+          ],
+          "page": 0,
+          "tile_in_page": 74,
+          "map_tile": 330,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            75
+          ],
+          "page": 0,
+          "tile_in_page": 75,
+          "map_tile": 331,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            76
+          ],
+          "page": 0,
+          "tile_in_page": 76,
+          "map_tile": 332,
+          "static_ref_count": 1
+        },
+        {
+          "tag": "colon",
+          "page": 0,
+          "tile_in_page": 72,
+          "map_tile": 328,
+          "static_ref_count": 10
+        }
+      ]
+    },
+    "FGUARD": {
+      "cells": [
+        {
+          "row": 35,
+          "col": 2,
+          "byte_offset": 2244,
+          "word": 8541,
+          "tile": 349
+        },
+        {
+          "row": 35,
+          "col": 3,
+          "byte_offset": 2246,
+          "word": 8542,
+          "tile": 350
+        },
+        {
+          "row": 35,
+          "col": 4,
+          "byte_offset": 2248,
+          "word": 8543,
+          "tile": 351
+        },
+        {
+          "row": 35,
+          "col": 5,
+          "byte_offset": 2250,
+          "word": 8520,
+          "tile": 328
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            93
+          ],
+          "page": 0,
+          "tile_in_page": 93,
+          "map_tile": 349,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            94
+          ],
+          "page": 0,
+          "tile_in_page": 94,
+          "map_tile": 350,
+          "static_ref_count": 2
+        },
+        {
+          "tag": [
+            0,
+            95
+          ],
+          "page": 0,
+          "tile_in_page": 95,
+          "map_tile": 351,
+          "static_ref_count": 2
+        },
+        {
+          "tag": "colon",
+          "page": 0,
+          "tile_in_page": 72,
+          "map_tile": 328,
+          "static_ref_count": 10
+        }
+      ]
+    },
+    "CRITICAL": {
+      "cells": [
+        {
+          "row": 35,
+          "col": 9,
+          "byte_offset": 2258,
+          "word": 8556,
+          "tile": 364
+        },
+        {
+          "row": 35,
+          "col": 10,
+          "byte_offset": 2260,
+          "word": 8557,
+          "tile": 365
+        },
+        {
+          "row": 35,
+          "col": 11,
+          "byte_offset": 2262,
+          "word": 8558,
+          "tile": 366
+        },
+        {
+          "row": 35,
+          "col": 12,
+          "byte_offset": 2264,
+          "word": 8559,
+          "tile": 367
+        },
+        {
+          "row": 35,
+          "col": 13,
+          "byte_offset": 2266,
+          "word": 8520,
+          "tile": 328
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            108
+          ],
+          "page": 0,
+          "tile_in_page": 108,
+          "map_tile": 364,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            109
+          ],
+          "page": 0,
+          "tile_in_page": 109,
+          "map_tile": 365,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            110
+          ],
+          "page": 0,
+          "tile_in_page": 110,
+          "map_tile": 366,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            111
+          ],
+          "page": 0,
+          "tile_in_page": 111,
+          "map_tile": 367,
+          "static_ref_count": 1
+        },
+        {
+          "tag": "colon",
+          "page": 0,
+          "tile_in_page": 72,
+          "map_tile": 328,
+          "static_ref_count": 10
+        }
+      ]
+    },
+    "BGUARD": {
+      "cells": [
+        {
+          "row": 36,
+          "col": 2,
+          "byte_offset": 2308,
+          "word": 8540,
+          "tile": 348
+        },
+        {
+          "row": 36,
+          "col": 3,
+          "byte_offset": 2310,
+          "word": 8542,
+          "tile": 350
+        },
+        {
+          "row": 36,
+          "col": 4,
+          "byte_offset": 2312,
+          "word": 8543,
+          "tile": 351
+        },
+        {
+          "row": 36,
+          "col": 5,
+          "byte_offset": 2314,
+          "word": 8520,
+          "tile": 328
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            92
+          ],
+          "page": 0,
+          "tile_in_page": 92,
+          "map_tile": 348,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            94
+          ],
+          "page": 0,
+          "tile_in_page": 94,
+          "map_tile": 350,
+          "static_ref_count": 2
+        },
+        {
+          "tag": [
+            0,
+            95
+          ],
+          "page": 0,
+          "tile_in_page": 95,
+          "map_tile": 351,
+          "static_ref_count": 2
+        },
+        {
+          "tag": "colon",
+          "page": 0,
+          "tile_in_page": 72,
+          "map_tile": 328,
+          "static_ref_count": 10
+        }
+      ]
+    },
+    "EVADE": {
+      "cells": [
+        {
+          "row": 36,
+          "col": 10,
+          "byte_offset": 2324,
+          "word": 8508,
+          "tile": 316
+        },
+        {
+          "row": 36,
+          "col": 11,
+          "byte_offset": 2326,
+          "word": 8509,
+          "tile": 317
+        },
+        {
+          "row": 36,
+          "col": 12,
+          "byte_offset": 2328,
+          "word": 8507,
+          "tile": 315
+        },
+        {
+          "row": 36,
+          "col": 13,
+          "byte_offset": 2330,
+          "word": 8520,
+          "tile": 328
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            0,
+            60
+          ],
+          "page": 0,
+          "tile_in_page": 60,
+          "map_tile": 316,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            61
+          ],
+          "page": 0,
+          "tile_in_page": 61,
+          "map_tile": 317,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            0,
+            59
+          ],
+          "page": 0,
+          "tile_in_page": 59,
+          "map_tile": 315,
+          "static_ref_count": 1
+        },
+        {
+          "tag": "colon",
+          "page": 0,
+          "tile_in_page": 72,
+          "map_tile": 328,
+          "static_ref_count": 10
+        }
+      ]
+    },
+    "ELMT": {
+      "cells": [
+        {
+          "row": 36,
+          "col": 17,
+          "byte_offset": 2338,
+          "word": 8947,
+          "tile": 755
+        },
+        {
+          "row": 36,
+          "col": 18,
+          "byte_offset": 2340,
+          "word": 8948,
+          "tile": 756
+        },
+        {
+          "row": 36,
+          "col": 19,
+          "byte_offset": 2342,
+          "word": 8520,
+          "tile": 328
+        }
+      ],
+      "source": [
+        {
+          "tag": [
+            1,
+            243
+          ],
+          "page": 1,
+          "tile_in_page": 243,
+          "map_tile": 755,
+          "static_ref_count": 1
+        },
+        {
+          "tag": [
+            1,
+            244
+          ],
+          "page": 1,
+          "tile_in_page": 244,
+          "map_tile": 756,
+          "static_ref_count": 1
+        },
+        {
+          "tag": "colon",
+          "page": 0,
+          "tile_in_page": 72,
+          "map_tile": 328,
+          "static_ref_count": 10
+        }
+      ]
+    }
+  },
+  "jp_reference": {
+    "ATTACK": "アタック",
+    "SPEED": "すばやさ",
+    "FGUARD": "Fガード",
+    "BGUARD": "Bガード",
+    "CRITICAL": "つうれつ",
+    "EVADE": "かいひ",
+    "ELMT": "弱点 (weakness)",
+    "LV": "LV (latin in JP too)",
+    "HP": "HP (latin in JP too)",
+    "ACT": "ACT (latin in JP too)",
+    "SP": "SP (latin in JP too)",
+    "EXP": "EXP (latin in JP too)"
+  },
+  "sharing": {
+    "colon_tile_0x148_refs": 10,
+    "note": "letter tiles are referenced once each in DF9BB2 except the shared F/B-guard suffix 0x15E/0x15F"
+  },
+  "dynamic_verification": {
+    "LV": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 362,
+          "vram_match": true
+        }
+      ]
+    },
+    "HP": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 363,
+          "vram_match": true
+        }
+      ]
+    },
+    "ACT": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 346,
+          "vram_match": true
+        },
+        {
+          "map_tile": 347,
+          "vram_match": true
+        }
+      ]
+    },
+    "SP": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 383,
+          "vram_match": true
+        }
+      ]
+    },
+    "EXP": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 312,
+          "vram_match": true
+        },
+        {
+          "map_tile": 313,
+          "vram_match": true
+        }
+      ]
+    },
+    "ATTACK": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 380,
+          "vram_match": true
+        },
+        {
+          "map_tile": 381,
+          "vram_match": true
+        },
+        {
+          "map_tile": 382,
+          "vram_match": true
+        },
+        {
+          "map_tile": 328,
+          "vram_match": true
+        }
+      ]
+    },
+    "SPEED": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 330,
+          "vram_match": true
+        },
+        {
+          "map_tile": 331,
+          "vram_match": true
+        },
+        {
+          "map_tile": 332,
+          "vram_match": true
+        },
+        {
+          "map_tile": 328,
+          "vram_match": true
+        }
+      ]
+    },
+    "FGUARD": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 349,
+          "vram_match": true
+        },
+        {
+          "map_tile": 350,
+          "vram_match": true
+        },
+        {
+          "map_tile": 351,
+          "vram_match": true
+        },
+        {
+          "map_tile": 328,
+          "vram_match": true
+        }
+      ]
+    },
+    "CRITICAL": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 364,
+          "vram_match": true
+        },
+        {
+          "map_tile": 365,
+          "vram_match": true
+        },
+        {
+          "map_tile": 366,
+          "vram_match": true
+        },
+        {
+          "map_tile": 367,
+          "vram_match": true
+        },
+        {
+          "map_tile": 328,
+          "vram_match": true
+        }
+      ]
+    },
+    "BGUARD": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 348,
+          "vram_match": true
+        },
+        {
+          "map_tile": 350,
+          "vram_match": true
+        },
+        {
+          "map_tile": 351,
+          "vram_match": true
+        },
+        {
+          "map_tile": 328,
+          "vram_match": true
+        }
+      ]
+    },
+    "EVADE": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 316,
+          "vram_match": true
+        },
+        {
+          "map_tile": 317,
+          "vram_match": true
+        },
+        {
+          "map_tile": 315,
+          "vram_match": true
+        },
+        {
+          "map_tile": 328,
+          "vram_match": true
+        }
+      ]
+    },
+    "ELMT": {
+      "all_match": true,
+      "detail": [
+        {
+          "map_tile": 755,
+          "vram_match": true
+        },
+        {
+          "map_tile": 756,
+          "vram_match": true
+        },
+        {
+          "map_tile": 328,
+          "vram_match": true
+        }
+      ]
+    }
+  },
+  "runtime_bg3_rows": {
+    "0x80C0": [
+      "104",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "138",
+      "139",
+      "148",
+      "150",
+      "10F",
+      "10F",
+      "2E9",
+      "10F",
+      "10F",
+      "2EE",
+      "2EF",
+      "10F",
+      "10F",
+      "2EA",
+      "2EB",
+      "10F",
+      "10F",
+      "2EC",
+      "2ED",
+      "10F",
+      "106"
+    ],
+    "0x8100": [
+      "104",
+      "10F",
+      "17C",
+      "17D",
+      "17E",
+      "148",
+      "152",
+      "150",
+      "10F",
+      "10F",
+      "14A",
+      "14B",
+      "14C",
+      "148",
+      "151",
+      "154",
+      "10F",
+      "2F9",
+      "153",
+      "10F",
+      "2FE",
+      "2FF",
+      "152",
+      "10F",
+      "2FA",
+      "2FB",
+      "151",
+      "10F",
+      "2FC",
+      "2FD",
+      "150",
+      "106"
+    ],
+    "0x8140": [
+      "104",
+      "10F",
+      "15D",
+      "15E",
+      "15F",
+      "148",
+      "151",
+      "157",
+      "10F",
+      "16C",
+      "16D",
+      "16E",
+      "16F",
+      "148",
+      "154",
+      "10F",
+      "10F",
+      "2E3",
+      "2E4",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "20F",
+      "10F",
+      "20F",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "106"
+    ],
+    "0x8180": [
+      "104",
+      "10F",
+      "15C",
+      "15E",
+      "15F",
+      "148",
+      "151",
+      "156",
+      "10F",
+      "10F",
+      "13C",
+      "13D",
+      "13B",
+      "148",
+      "152",
+      "152",
+      "10F",
+      "2F3",
+      "2F4",
+      "148",
+      "2F5",
+      "10F",
+      "2F7",
+      "10F",
+      "2F6",
+      "10F",
+      "2F8",
+      "10F",
+      "10F",
+      "10F",
+      "10F",
+      "106"
+    ]
+  },
+  "demonstrated": [
+    "The on-screen status labels are composed from pre-rendered 8x8 tiles in DF8020/DF89BE placed by DF9BB2.",
+    "Each label is a run of 2-4 tiles (approx 4 px per character), not a reusable per-letter font.",
+    "At frame 53500 the runtime BG3 tilemap contains the exact label tile runs (ATTACK 17C-17E, etc.).",
+    "Every referenced tile equals the ROM-decompressed source bytes.",
+    "Letter tiles are label-private in DF9BB2; only the colon 0x148 (10 refs) and GUARD suffix 0x15E/0x15F are shared."
+  ],
+  "assumed": [
+    "The runtime value digits are written into fixed columns (6-7 / 14-15) after the colon, so a label must stay within its current tile budget before the colon.",
+    "Removing the colon cell and using 4 tiles for the word is safe because the value columns are unchanged (not yet proven by tracing the writer)."
+  ],
+  "untested": [
+    "Other compressed map resources or dynamic writers that might also reference these font tiles.",
+    "Whether any code assumes the colon tile is present at a fixed cell.",
+    "Pixel-accurate width of proposed French words in the existing condensed face (needs a render test).",
+    "Recompression fit of the modified DF8020/DF89BE/DF9BB2 within their allocations."
+  ],
+  "limits": [
+    "Only the EN ROM status panel is audited; the JP ROM uses different tile indices.",
+    "No ROM/editor change was made by this audit.",
+    "Widths are approximate (4 px/char) until a repaint render is produced."
+  ],
+  "proposals_fr": {
+    "width_budget_tiles": {
+      "ATTACK/FGUARD/BGUARD": 3,
+      "SPEED/EVADE": 3,
+      "CRITICAL": 4,
+      "ELMT": 2,
+      "LV": 1,
+      "HP": 1,
+      "ACT": 2,
+      "SP": 1,
+      "EXP": 2,
+      "with_colon_removed": "+1 tile for the six stat labels"
+    },
+    "recommended": {
+      "ATTACK": "ATTAQUE",
+      "FGUARD": "GARDE AV",
+      "BGUARD": "GARDE AR",
+      "SPEED": "VITESSE",
+      "CRITICAL": "CRITIQUE",
+      "EVADE": "ESQUIVE",
+      "ELMT": "ÉLÉM",
+      "LV": "NIV",
+      "HP": "PV",
+      "SP": "PM",
+      "ACT": "ACT",
+      "EXP": "EXP"
+    },
+    "conservative_3tile": {
+      "ATTACK": "ATQ",
+      "FGUARD": "G.AV",
+      "BGUARD": "G.AR",
+      "SPEED": "VIT",
+      "CRITICAL": "CRIT",
+      "EVADE": "ESQ",
+      "ELMT": "ÉLÉM"
+    }
+  }
+}
