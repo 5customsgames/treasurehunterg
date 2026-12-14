@@ -185,6 +185,29 @@ n’a été créé.
 - Non testé : autres membres, valeurs à trois chiffres, CRT/matériel réel,
   parcours complet avec le candidat.
 
+## Audit boutique r7 (ROM/script, non natif)
+
+La boutique n'a toujours pas de savestate ni de route de capture. L'audit r7
+reste donc au niveau ROM/script et remplace la ligne « boutique non auditée » :
+
+- Huit chaînes anglaises identifiées et absentes de `projet_fr.json`, identiques
+  à l'octet près dans l'EN, alpha32 et le candidat alpha33 : `09D70A` (stock),
+  `09D7C3` (lot), `09D807`/`09D819` (destinataire), `09D9F6` (total), `09E076`
+  (suite du prêtre), `09E0FC` (don de 50 Giv), `01514B` (vente).
+- Les sept racines FE sont précédées de `0F` mais hors du manifeste curé
+  `dialog_source_roots.json` ; `01514B` est une chaîne inline de 17 octets sans
+  racine `0F` ni pointeur absolu retrouvé.
+- Le builder existant sait relocaliser une racine FE (saut + remplissage, octet
+  FE et octets suivants préservés) : aucune nouvelle mécanique n'est nécessaire
+  pour les sept racines. `01514B` demanderait un writer ciblé ≤17 octets
+  (« Qui vend ? » = 9 octets) ou l'analyse de son consommateur.
+- `D09E046` est traduit, mais le script EN enchaîne sur `09E076` « do for you? » ;
+  si ce fragment s'affiche, la fenêtre du prêtre mélangera les langues.
+- Police 8 px de la liste d'articles, des prix et du Giv : source non identifiée.
+- Preuves : `research/reports/boutique_prompts33.json` (0 échec) et
+  `research/scripts/audit_shop_prompts33.py` ; vue d'ensemble r7 dans
+  `labels_hors_panneau_audit32.json`.
+
 ## Tests actuels et limites
 
 - 33 contrôles structurels relancés après la correction de l'invariant
@@ -231,13 +254,15 @@ avec alpha32. Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
 anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
 idempotents. Après le commit de cette livraison, lancer
 `tools/verify_git_backup.py work/roms/en.sfc` et committer son rapport.
-Ensuite suivre la liste « next » de l'audit r6
-(`labels_hors_panneau_audit32.json`) : trancher la politique des noms
-propres (RED/BLUE conservés pour l'instant, décision en attente) ; la
-barre du bas en bataille est démontrée nativement sur le canonique (rien
-à capturer) ; les annonces N000/N001 et le bandeau « COMBAT ! » sont déjà
-intégrés et affichés en français (audit r6) ; auditer boutique,
-descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD
+Ensuite suivre la liste « next » de l'audit r7
+(`labels_hors_panneau_audit32.json` / `boutique_prompts33.json`) : la boutique
+est auditée au niveau ROM/script (huit prompts anglais identifiés, aucun
+couvert par le projet) mais aucune capture native n'existe ; trancher la
+politique des noms propres (RED/BLUE conservés pour l'instant, décision en
+attente) ; la barre du bas en bataille est démontrée nativement sur le
+canonique (rien à capturer) ; les annonces N000/N001 et le bandeau
+« COMBAT ! » sont déjà intégrés et affichés en français (audit r6) ; auditer
+les descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD
 (clôture documentaire) et anneaux colorés 0x14D..0x14F (écrasés par le
 moteur, indifférents à la langue) sont clos. Rechercher les véritables
 ressources et références japonaises avant d'ajouter des champs. Ne pas
@@ -354,9 +379,12 @@ La limite224px a été testée avec28 glyphes W : les28 cellules sont visibles,
 boîte x16..240. Voir `verification_retouches_annonces28.json`. Ces fixtures ne
 prouvent pas les autres conditions de combat ou les niveaux réellement atteints.
 
-**Prochaine action utile :** auditer boutique, descriptions d'objets et les
-lecteurs restants ; le bitmap « COMBAT ! » et les annonces N000/N001 sont
-déjà intégrés (audit r6). Continuer l'extraction exhaustive et la relecture
+**Prochaine action utile :** implémenter les prompts de boutique identifiés en
+r7 (sept racines FE à curer puis à relocaliser ; 01514B en place ou après
+analyse de son consommateur), les prouver par une capture native de boutique,
+puis auditer les descriptions d'objets et les lecteurs restants ; le bitmap
+« COMBAT ! » et les annonces N000/N001 sont déjà intégrés (audit r6).
+Continuer l'extraction exhaustive et la relecture
 japonaise/française en contexte. Les30 conseils sont des brouillons ; seuls
 deux déclencheurs sont observés naturellement, les28 autres n'ont qu'une
 preuve de rendu provoqué.

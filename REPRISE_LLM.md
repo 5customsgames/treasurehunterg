@@ -284,9 +284,19 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    clos : doc alpha30 uniquement, jamais observés dans le jeu. Deux-points HUD
    du candidat alpha33 (`3c09c0ec…`) : ATTAQUE:/GARDE AV:/GARDE AR: prouvés
    nativement frame53500 (31/31, 0 échec, `hud_colons33.json`) ; non
-   empaquetés. Ne pas refaire H000..H009.
+   empaquetés. Ne pas refaire H000..H009. Audit boutique r7 (ROM/script, pas de
+   capture native) : huit chaînes anglaises identifiées et absentes du projet
+   (`09D70A`, `09D7C3`, `09D807`, `09D819`, `09D9F6`, `09E076`, `09E0FC`,
+   `01514B`), identiques à l'octet près dans l'EN, alpha32 et le candidat
+   alpha33 ; voir `research/reports/boutique_prompts33.json` (0 échec) et
+   `research/scripts/audit_shop_prompts33.py`. Les sept racines FE sont hors du
+   manifeste curé ; `01514B` est inline sans pointeur localisé. La police 8 px
+   de la liste/prix/Giv reste non identifiée.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
+   Commencer par les prompts de boutique r7 : curer les sept racines FE et les
+   relocaliser avec le mécanisme existant, ou traduire `01514B` en place sur
+   17 octets au plus ; prouver ensuite par une capture native de boutique.
 5. Relire le français en contexte, uniformiser glossaire/noms et parcourir zones,
    dialogues, combats et vraies sauvegardes/chargements. CONTINUE réel non certifié.
 6. Prouver l’extraction complète avant de donner un pourcentage global.

@@ -1,15 +1,16 @@
 {
   "audit": "libellés anglais restants hors du panneau de statut",
-  "version": "alpha32-audit (rapport d'audit ; le candidat PV32 décrit ici est adopté en alpha32 via bottom_bar_pv)",
+  "version": "alpha33-audit (le candidat alpha33 des deux-points HUD ne change aucune de ces chaînes ; alpha32 reste la livraison figée ; le candidat PV32 est adopté en alpha32 via bottom_bar_pv)",
   "date": "2026-12-14",
-  "revision": "r6 — annonces N000/N001 et bandeau « COMBAT ! » démontrés déjà intégrés (captures alpha29/alpha32, octets ROM, trace 52247/52248 ; rapport verification_annonces_bataille32.json) et correction de l'attribution des runs alpha30_battle_select_* (prototype d5ddd547, pas alpha29 d2f50ab8) ; r5 = barre du bas de bataille « PV » démontrée nativement sur le canonique ; r4 = adoption PV32 intégrée au pipeline (drapeau projet bottom_bar_pv, module thg_bottom_bar.py) ; r3 = candidat PV32 + preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
+  "revision": "r7 — audit boutique au niveau ROM/script : huit chaînes anglaises identifiées et prouvées absentes du projet (09D70A, 09D7C3, 09D807, 09D819, 09D9F6, 09E076, 09E0FC, 01514B ; rapport boutique_prompts33.json) ; octets identiques dans EN, alpha32 et le candidat alpha33 ; aucune capture native de boutique. r6 — annonces N000/N001 et bandeau « COMBAT ! » démontrés déjà intégrés (captures alpha29/alpha32, octets ROM, trace 52247/52248 ; rapport verification_annonces_bataille32.json) et correction de l'attribution des runs alpha30_battle_select_* (prototype d5ddd547, pas alpha29 d2f50ab8) ; r5 = barre du bas de bataille « PV » démontrée nativement sur le canonique ; r4 = adoption PV32 intégrée au pipeline (drapeau projet bottom_bar_pv, module thg_bottom_bar.py) ; r3 = candidat PV32 + preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
   "sources": {
     "en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b (base EN Metalhawk v1.0b2, figée)",
     "fixture_run": "hud_sp_faible_r2_53500",
     "fixture_frame": 53500,
     "fixture_rom": "work/hud_sp_faible_r2.sfc (candidat alpha31, SHA 8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078)",
     "vram_dump": "work/emulation/hud_sp_faible_r2_53500_dump/snesVideoRam.bin",
-    "alpha29_runs": "alpha30_battle_control_{2,3,4} = alpha29 d2f50ab8 (run_manifest.json) ; ATTENTION : alpha30_battle_select_{2,3,4} ont tourné sur le prototype d5ddd547 (battle commands), pas sur l'alpha29 livré ; alpha30_battle_commands_hold, alpha25_natural_battle_menu, alpha18_combat_window_v2"
+    "alpha29_runs": "alpha30_battle_control_{2,3,4} = alpha29 d2f50ab8 (run_manifest.json) ; ATTENTION : alpha30_battle_select_{2,3,4} ont tourné sur le prototype d5ddd547 (battle commands), pas sur l'alpha29 livré ; alpha30_battle_commands_hold, alpha25_natural_battle_menu, alpha18_combat_window_v2",
+    "alpha33_candidate": "work/hud_colons33_candidate.sfc (SHA 3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee) ; les huit plages de la boutique y sont identiques à l'EN et à alpha32"
   },
   "perimeter": [
     "barre d'action du bas (nom du personnage + HP/ACT + valeurs + points colorés)",
@@ -17,7 +18,8 @@
     "liste de cibles (fenêtre gauche RED/BLUE)",
     "bandeau de bataille (BATTLE!! + annonces)",
     "menu de bataille (rappel : déjà traduit)",
-    "libellés hérités ATTAK/POWER/GUARD (clôture documentaire)"
+    "libellés hérités ATTAK/POWER/GUARD (clôture documentaire)",
+    "boutique (prompts d'achat, confirmation, destinataire, vente, don, suite du prêtre)"
   ],
   "demonstrated": {
     "status_window_in_battle": {
@@ -91,7 +93,16 @@
       "tile": "page0 0x1D6 (n=0xD6)",
       "verification": "glyphe V convergent authentique (deux barres 233..233 -> pointe ..222...) dans le bloc page0 n=0xD0..0xDF de glyphes complets au même style embossé (R/U/A/2/I/0/V/M/Q/1/5/…/L/E) ; non référencé par le template DF9BB2 ni par aucun dump VRAM runtime ; la copie (pas le déplacement) laisse la source intacte octet-pour-octet",
       "croisement_jp": "jp.sfc décompresse f0 au même offset 0x2F8020 mais la page0 EN a été repeinte par le traducteur (indices non alignés, tailles compressees EN 1720 vs JP 2462) ; le V est donc une ressource de la page EN, cohérente avec la barre du bas EN — suffisant pour le style",
-      "art": ["233..233", "233..233", "233..233", "233..233", "2233333.", ".22333..", "..2333..", "..222..."]
+      "art": [
+        "233..233",
+        "233..233",
+        "233..233",
+        "233..233",
+        "2233333.",
+        ".22333..",
+        "..2333..",
+        "..222..."
+      ]
     },
     "securite_demontrer_avant_repassage": [
       "CHR 0x140/0x141 runtime == statique en exploration (frame 53500, alpha31) et en bataille (frame 53810, alpha29) : le moteur ne les réécrit pas, le repassage sera visible",
@@ -127,10 +138,10 @@
     "jp_bottom_bar": "la barre du bas JP afficherait vraisemblablement le nom en kana et HP/ACT en latin ; non vérifié (pas de capture JP)"
   },
   "untested": [
-    "boutique, description d'objet en bataille, autres fenêtres non observées : non auditées dans cette passe",
-    "variante EXAMINER ennemi : run Mesen dédié possible mais non requis pour les libellés (mêmes tuiles)",
-    "comportement exact de l'écriture runtime des anneaux 0x14D-0x14F (shape prouvée, écrasement non tracé)",
-    "autres types de rencontres : les annonces utilisent le même setup central recâblé, mais ne sont pas re-capturées type par type"
+    "Boutique : affichage réel des huit prompts identifiés (aucune capture native) ; police 8 px de la liste/prix/Giv non identifiée ; suite 09E076 du prêtre non observée.",
+    "Variante EXAMINER ennemi : run Mesen dédié possible mais non requis pour les libellés (mêmes tuiles)",
+    "Comportement exact de l'écriture runtime des anneaux 0x14D-0x14F (shape prouvée, écrasement non tracé)",
+    "Autres types de rencontres : les annonces utilisent le même setup central recâblé, mais ne sont pas re-capturées type par type"
   ],
   "proposals_fr": {
     "bottom_bar_HP": "« PV » construit, prouvé nativement (candidat PV32, voir pv32_candidate) puis adopté en alpha32 : barre d'exploration et barre de portraits affichent « PV », largeur identique (2 tuiles), police épaisse d'origine conservée ; intégré au pipeline via le drapeau projet bottom_bar_pv",
@@ -141,8 +152,106 @@
     "battle_bitmap": "« COMBAT ! » livré depuis alpha29 ; l'option « conserver BATTLE!! » est sans objet (le champ vide restaure l'original si besoin)."
   },
   "next": [
-    "trancher la politique des noms propres (RED/BLUE conservés pour l'instant ; le candidat PV32 est adopté en alpha32)",
-    "auditer boutique / description d'objet / autres fenêtres non observées",
-    "relire les zones et parcours complets avec les lecteurs disponibles"
-  ]
+    "Implémenter la boutique : curer les sept racines FE, écrire les brouillons français, reconstruire, puis capturer nativement achat/vente/confirmation/don ; pour 01514B, traduction en place ≤17 octets ou analyse du consommateur.",
+    "Trancher la politique des noms propres (RED/BLUE conservés pour l'instant ; le candidat PV32 est adopté en alpha32).",
+    "Auditer les autres fenêtres non observées et relire les zones/parcours complets avec les lecteurs disponibles."
+  ],
+  "boutique": {
+    "titre": "Prompts de boutique encore anglais — audit ROM/script",
+    "statut": "audité dans la ROM ; aucune capture native (pas de savestate ni de route jusqu'à une boutique)",
+    "methode": "Scan des racines 0F dans 09D700-09E200, décodage, comparaison des octets EN/alpha32/candidat alpha33 et vérification des spans de projet_fr.json. 01514B est une chaîne inline sans octet 0F et sans pointeur absolu retrouvé.",
+    "preuves": {
+      "rapport": "research/reports/boutique_prompts33.json",
+      "script": "research/scripts/audit_shop_prompts33.py",
+      "resultat": "0 échec ; huit plages identiques EN/alpha32/alpha33 ; aucune couverte par le projet"
+    },
+    "prompts": [
+      {
+        "offset": "09D70A",
+        "famille": "achat : stock",
+        "octets": "34, FE",
+        "couvert": false,
+        "anglais": "Don't have a <F8:1678>? Get it here!",
+        "japonais": "はいっ！ <F8:1678>もってない<J:0D1>は ここで <J:11B>ってってちょうだいよ<J:0C5>",
+        "sens": "Si vous n'avez pas <item>, achetez-le ici."
+      },
+      {
+        "offset": "09D7C3",
+        "famille": "achat : confirmation du lot",
+        "octets": "24, FE",
+        "couvert": false,
+        "anglais": "That'll be <F8:04035E0170> Giv for the lot. Okay?",
+        "japonais": "ぜんぶで <F8:04035E0170>だけど<J:0C4> いいかい？",
+        "sens": "Le tout fait <prix>, d'accord ?"
+      },
+      {
+        "offset": "09D807",
+        "famille": "achat : destinataire (variante A)",
+        "octets": "14, FE",
+        "couvert": false,
+        "anglais": "Who gets the <F8:18>?",
+        "japonais": "<F8:18>は<J:0C4>だれが<J:0D7>つんだね？",
+        "sens": "<item> : qui le prend ?"
+      },
+      {
+        "offset": "09D819",
+        "famille": "achat : destinataire (variante B)",
+        "octets": "12, FE",
+        "couvert": false,
+        "anglais": "Who gets the <F8:18>?",
+        "japonais": "<F8:18>は<J:0C4>だれが<J:0D7>つの？",
+        "sens": "<item> : qui le prend ? (variante familière)"
+      },
+      {
+        "offset": "09D9F6",
+        "famille": "achat : confirmation du total",
+        "octets": "29, FE",
+        "couvert": false,
+        "anglais": "The total comes to <F8:04035E0170> Giv. OK?",
+        "japonais": "ぜんぶで <F8:04035E0170>で いいよ<J:0C5> それでいいかい？",
+        "sens": "Le tout pour <prix>, c'est bien. Ça marche ?"
+      },
+      {
+        "offset": "09E076",
+        "famille": "prêtre : suite de D09E046",
+        "octets": "4, FE",
+        "couvert": false,
+        "anglais": "do for you?",
+        "japonais": "すか？",
+        "sens": "Fragment de « …ですか？ » ; l'EN a scindé la phrase, le JP la garde entière."
+      },
+      {
+        "offset": "09E0FC",
+        "famille": "église : don de 50 Giv",
+        "octets": "18, FE (JP 16)",
+        "couvert": false,
+        "anglais": "i<BYTE:0F>Please donate 50 Giv.",
+        "japonais": "50<J:0B3><J:0B4><J:0C4><J:1A3>にささげなさい<J:0C5>",
+        "sens": "Donnez 50 Giv à l'église."
+      },
+      {
+        "offset": "01514B",
+        "famille": "vente : choix du vendeur",
+        "octets": "17, FF",
+        "couvert": false,
+        "anglais": "Who is selling?",
+        "japonais": "だれから<J:11B>い<J:11E>りましょうか？",
+        "sens": "De qui vais-je acheter ? / Qui vend ?"
+      }
+    ],
+    "constat": "Les huit plages sont identiques à l'octet près dans l'EN, alpha32 et le candidat alpha33 : elles restent anglaises. Aucune n'est couverte par un span du projet. Les sept racines FE sont précédées de 0F mais absentes du manifeste curé dialog_source_roots.json ; 01514B n'a ni racine 0F ni pointeur absolu retrouvé. À titre de contrôle, D09D910 « Looks like you are full. » est couvert par le projet, ce qui valide la méthode de détection.",
+    "suite_du_pretre": "D09E046 est traduit et se termine par « Que désirez-vous ? », mais le script EN enchaîne sur 09E076 « do for you? » après un octet 0F. Si ce fragment s'affiche réellement, la fenêtre du prêtre mélangera français et anglais ; à confirmer par capture.",
+    "chemin_de_build": [
+      "Racines FE (09D70A, 09D7C3, 09D807, 09D819, 09D9F6, 09E076, 09E0FC) : ajouter les offsets au manifeste curé, rafraîchir le projet, écrire des brouillons courts puis reconstruire. Le builder existant relocalise la réplique et préserve l'octet FE et les octets suivants ; aucun nouveau writer n'est nécessaire pour cette famille.",
+      "01514B : chaîne inline de 17 octets, sans pointeur localisé. Une traduction en place comme « Qui vend ? » (9 octets) tient dans la plage, mais il faut soit un writer ciblé, soit analyser le consommateur avant de la modifier.",
+      "Toute reconstruction devra être suivie d'une capture native d'une boutique (achat, vente, confirmation, don) ; aucune n'existe aujourd'hui."
+    ],
+    "police_8px": "La liste d'articles, les prix et le montant de Giv sont dessinés par un renderer 8 px distinct du VWF des dialogues. La source exacte de cette police n'a pas été identifiée ; l'affichage français de ces éléments (accents compris) reste non vérifié.",
+    "non_demontre": [
+      "Affichage réel des huit prompts dans une boutique.",
+      "Rendu 8 px des noms d'articles, des prix et du montant de Giv.",
+      "Affichage effectif de la suite 09E076 après D09E046.",
+      "Reconstruction et certification d'une ROM avec ces traductions."
+    ]
+  }
 }
