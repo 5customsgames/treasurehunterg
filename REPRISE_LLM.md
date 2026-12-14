@@ -1,4 +1,4 @@
-# Procédure de reprise LLM — alpha30, 14 décembre 2026
+# Procédure de reprise LLM — alpha31, 14 décembre 2026
 
 ## 1. Contrat et ordre de lecture
 
@@ -46,12 +46,11 @@ Pillow est nécessaire à certains scripts de recherche uniquement.
 
 ## 3. Reconstruction sûre de la livraison
 
-Le ZIP alpha30 et son manifeste (`manifest_files.json`, `etat_projet.json`)
-décrivent la **livraison figée** ; ils ne suivent plus les sources courantes
-depuis l'ajout de la catégorie HUD. Anciennes archives conservées. Ne pas exécuter
-`package_alpha30.py` : script de création ponctuelle, il modifie des documents et
-refuse un ZIP existant. Ne pas relancer des migrations/traductions/checkpoints
-historiques sans lecture.
+Le ZIP alpha31 et son manifeste (`manifest_files.json`, `etat_projet.json`)
+décrivent la **livraison figée** courante. Anciennes archives conservées figées.
+Ne pas exécuter `package_alpha30.py` ni `package_alpha31.py` : scripts de
+création ponctuelle, ils modifient des documents et refusent un ZIP existant.
+Ne pas relancer des migrations/traductions/checkpoints historiques sans lecture.
 
 Depuis la racine, le build courant écrit seulement dans work/ :
 
@@ -62,8 +61,8 @@ Get-FileHash work/candidat_hud.sfc -Algorithm SHA256
 
 Attendu avec les dix champs HUD remplis (sémantique validée SP/FAIBLE/GARDE) :
 SHA `8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078`,
-source-only, PAS la livraison alpha30. Cette ROM ne diffère de
-`work/reprise_alpha30.sfc` que par `DF8020`, `DF9BB2` et la somme de contrôle.
+soit la ROM livrée en alpha31. Elle ne diffère de `work/reprise_alpha30.sfc`
+que par `DF8020`, `DF9BB2` et la somme de contrôle.
 Historique local (non reproductible depuis les sources courantes) :
 `a01e34e2…` = candidat hud31 d'avant la correction sémantique (PM/ELEM),
 `17aec60a…` = build fautif où `apply()` sautait SP (texte français identique à
@@ -87,10 +86,10 @@ Attendu : `byte-identical : True` et SHA
 Lancer l'éditeur : `python outputs/treasure_hunter_fr/thg_editor.py`.
 
 Après un commit, `python -X utf8 tools/verify_git_backup.py work/roms/en.sfc`
-clone HEAD et vérifie le manifeste figé. Tant que HEAD contient la catégorie HUD
-sans nouveau paquet, ce contrôle échoue volontairement (manifeste alpha30). Ne le
-présenter comme une validation que sur un HEAD correspondant à la livraison, ou
-après création d'un nouveau paquet et de son manifeste.
+clone HEAD et vérifie le manifeste figé (alpha31 : 66 empreintes, reconstruction
+IPS/ROM). Ne le présenter comme une validation que sur un HEAD correspondant à
+la livraison ; après toute évolution des sources, créer d'abord un nouveau
+paquet et son manifeste.
 
 ## 4. Cartographie du code et des données
 
@@ -106,8 +105,8 @@ Dans outputs/treasure_hunter_fr/ :
 - thg_battle_banner.py + battle_banner_font.json : W000, COMBAT ! bitmap96px.
 - autres thg_*.py : lire le module de la famille avant de changer son format.
 - etat_projet.json : compteurs et limites ; pas une certification d’exhaustivité.
-- manifest_files.json : hashes exacts des 62 fichiers livrés, pas des anciens ZIPs.
-- verification_portee_alpha30.json : distinction tests actuels / historiques.
+- manifest_files.json : hashes exacts des 66 fichiers livrés, pas des anciens ZIPs.
+- verification_portee_alpha31.json : distinction tests actuels / historiques.
 
 research/scripts conserve les scripts de work/ ; research/reports les rapports ;
 research/evidence les captures/manifests/Lua sélectionnés. SNAPSHOT.json décrit
@@ -116,8 +115,9 @@ Les scripts de recherche ne sont PAS tous idempotents ni valides aujourd’hui.
 
 ## 5. Vérifications à reproduire et leurs préconditions
 
-État obtenu : 33 contrôles structurels, 61 éditeur, 69 commandes de combat.
-Paquet alpha30 extrait : hashes et reconstruction exacte vérifiés.
+État obtenu : 33 contrôles structurels, 61 éditeur, 69 commandes de combat ;
+preuve native HUD frame 53500, 31/31 tuiles, 0 échec.
+Paquet alpha31 extrait : hashes et reconstruction exacte vérifiés.
 Consulter les JSON plutôt que sommer tous les rapports historiques.
 
 Sur la machine d’origine, après lecture des scripts :
@@ -195,18 +195,20 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 
 ## 7. Travail suivant, par étapes vérifiables
 
-1. Vérifier la reconstruction alpha30 et Git, puis lire les sources du prochain
-   lecteur ciblé. Ne pas refaire les trois commandes déjà terminées.
+1. Vérifier la reconstruction alpha31 et Git, puis lire les sources du prochain
+   lecteur ciblé. Ne pas refaire les trois commandes déjà terminées ni les dix
+   libellés HUD.
 2. Option de validation complémentaire : actions battle_select_2/3/4 sur le
    binaire compilé alpha30 ; comparer aux contrôles alpha29 déjà documentés.
    Les actions connues ont été testées sur prototype seulement. Examiner chaque
    panneau, pas uniquement un hash final ou une image transitoire.
-3. Le panneau de statut est intégré avec sa sémantique validée sur le japonais
-   (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR, candidat `8b50ac64…`, preuve
-   native frame53500 0 échec, régression alpha30 à l'octet près). Auditer les
-   autres libellés encore anglais, dont ATTAK/POWER/GUARD s'ils existent hors du
-   panneau : identifier pointeurs, ressources, alias et limites ; vérifier le
-   japonais. Ne pas refaire H000..H009.
+3. Le panneau de statut est intégré et livré en alpha31 avec sa sémantique
+   validée sur le japonais (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR,
+   ROM `8b50ac64…`, preuve native frame53500 0 échec, régression alpha30 à
+   l'octet près). Auditer les autres libellés encore anglais, dont
+   ATTAK/POWER/GUARD s'ils existent hors du panneau : identifier pointeurs,
+   ressources, alias et limites ; vérifier le japonais. Ne pas refaire
+   H000..H009.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
 5. Relire le français en contexte, uniformiser glossaire/noms et parcourir zones,

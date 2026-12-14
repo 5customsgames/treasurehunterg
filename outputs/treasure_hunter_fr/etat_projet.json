@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.30",
-  "date_client": "2026-12-13",
+  "version": "alpha 0.31",
+  "date_client": "2026-12-14",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1",
+  "built_rom_sha256": "8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078",
   "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
@@ -31,7 +31,7 @@
     "manually_reviewed_short_entries": 1
   },
   "unextracted_categories": [
-    "Other bitmap/HUD labels and text engines; exhaustive coverage unproven"
+    "Other bitmap/HUD labels and text engines beyond the status panel; exhaustive coverage unproven"
   ],
   "remaining_work": [
     "Prove complete extraction across all text engines",
@@ -47,7 +47,7 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3565,
+  "total_french_drafts": 3575,
   "menus": {
     "extracted_entries": 80,
     "french_drafts": 79,
@@ -212,5 +212,33 @@
     ],
     "checks": 69,
     "all_dynamic_consumers_verified": false
+  },
+  "hud_status": {
+    "fields": 10,
+    "labels": [
+      "NIV",
+      "PV",
+      "SP",
+      "ATTAQUE",
+      "VITESSE",
+      "GARDE AV",
+      "CRITIQUE",
+      "GARDE AR",
+      "ESQUIVE",
+      "FAIBLE"
+    ],
+    "unchanged_labels": [
+      "ACT",
+      "EXP"
+    ],
+    "semantics_validated_on_japanese": true,
+    "native_verified": {
+      "frame": 53500,
+      "tile_matches": "31/31",
+      "failures": 0
+    },
+    "alpha30_regression": "byte-identical with HUD fields cleared and nine pre-correction strings restored",
+    "glossary": "GLOSSAIRE.md",
+    "all_contexts_verified": false
   }
 }

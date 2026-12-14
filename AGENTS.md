@@ -4,9 +4,10 @@ Lire `HANDOFF.md`, puis `REPRISE_LLM.md` avant de poursuivre, puis les sources a
 L'objectif reste la traduction française complète de Treasure Hunter G et un
 éditeur exploitable, avec catégories distinctes. Il n'est pas atteint.
 
-- La référence distribuée est l'alpha30 dans `outputs/treasure_hunter_fr/`.
+- La référence distribuée est l'alpha31 dans `outputs/treasure_hunter_fr/`.
   Elle inclut13 commandes d'inventaire,30 conseils de combat supplémentaires et
-  deux annonces, le bandeau COMBAT ! et trois commandes de combat retouchables. Elle reste incomplète. Lire HANDOFF.md.
+  deux annonces, le bandeau COMBAT !, trois commandes de combat retouchables et
+  dix libellés du panneau de statut. Elle reste incomplète. Lire HANDOFF.md.
   Les prototypes alpha25/26 et DMA à descripteurs en banque FF sont invalidés.
 - Utiliser le japonais pour vérifier le sens ; l'anglais est la base technique.
 - Conserver CONTINUE, NOUVEAU JEU, leur police harmonisée, et les crédits

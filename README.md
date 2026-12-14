@@ -5,7 +5,7 @@ Le jeu n'est **pas encore entièrement traduit ni validé**.
 
 - [État actuel et pièges](HANDOFF.md)
 - [Procédure précise pour un autre LLM](REPRISE_LLM.md)
-- [Atelier alpha30, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha30.zip)
+- [Atelier alpha31, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha31.zip)
 - [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
 
@@ -62,11 +62,11 @@ L’alpha30 ajoute ALLIÉS, EXAMINER et FIN TOUR dans Menus. Les variantes de
 police d’inventaire conservent ces commandes après fermeture. Les 69 contrôles
 dédiés couvrent le premier combat et certains menus ; le jeu reste incomplet.
 
-Le chantier source après alpha30 ajoute dix libellés du panneau de statut
-(NIV, PV, SP, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, FAIBLE).
-La sémantique est validée sur le japonais (SP = pouvoir spécial propre au jeu ;
-FAIBLE pour 弱点 ; GARDE AV/GARDE AR pour Fガード/Bガード) et harmonisée dans les
-tutoriels et graines associées. Le candidat local `8b50ac64…` est prouvé
-naturellement à la frame 53500 (0 échec) et vider ces champs reconstruit alpha30
-à l'octet près ; ils ne sont pas encore dans un paquet distribué. Glossaire :
+L’alpha31 ajoute dix libellés du panneau de statut (NIV, PV, SP, ATTAQUE,
+VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, FAIBLE) dans la catégorie
+HUD / panneau de statut. La sémantique est validée sur le japonais (SP =
+pouvoir spécial propre au jeu ; FAIBLE pour 弱点 ; GARDE AV/GARDE AR pour
+Fガード/Bガード) et harmonisée dans les tutoriels et graines associées.
+La ROM `8b50ac64…` est prouvée naturellement à la frame 53500 (0 échec) et
+vider ces champs reconstruit alpha30 à l'octet près. Glossaire :
 `outputs/treasure_hunter_fr/GLOSSAIRE.md`.

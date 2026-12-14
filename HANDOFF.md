@@ -10,17 +10,19 @@ japonais : vérification du sens. Conserver CONTINUE, NOUVEAU JEU et leur police
 harmonisée, les crédits « Traduction Française » / « 5CUSTOMS » dans la petite
 police originale. Aucun logo.
 
-## Livraison actuelle : alpha30
+## Livraison actuelle : alpha31
 
-`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha30.zip` :
-1 230 337 octets ; 62 fichiers de contenu + manifeste. Le ZIP extrait reconstruit
+`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha31.zip` :
+1 272 136 octets ; 66 fichiers de contenu + manifeste. Le ZIP extrait reconstruit
 exactement IPS et ROM. SHA256 ROM :
-`8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1`.
+`8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078`.
 Le manifeste et les sources internes du ZIP restent figés sur cette livraison ;
-les sources courantes de `outputs/` sont désormais en avance (catégorie HUD,
-section suivante). Alpha29 conservée.
-Catalogue : 2804 candidats de dialogues, 776 autres champs, 3565 brouillons FR ;
-Menus : 80 champs dont 79 brouillons ; Messages de combat : 69 champs.
+alpha30 (`8b90491c…`) et les archives antérieures sont conservées figées.
+Empaqueteur : `research/scripts/package_alpha31.py`, explicitement versionné,
+à ne jamais relancer.
+Catalogue : 2804 candidats de dialogues, 786 autres champs, 3575 brouillons FR ;
+Menus : 80 champs dont 79 brouillons ; Messages de combat : 69 champs ;
+HUD / panneau de statut : 10 libellés.
 Ces nombres ne prouvent ni exhaustivité, ni relecture, ni validation en contexte.
 
 ## Intégration alpha30 achevée : commandes de combat
@@ -46,12 +48,12 @@ la police normale : ne pas livrer l’ancien prototype qui ne modifiait que cell
 `COMPACT_IDS` inclut les commandes ; `config_stream` doit filtrer seulement
 `CONFIG_IDS|CUSTOM_IDS`, sinon une commande seule crée un flux de réglages parasite.
 
-## Chantier source après alpha30 : HUD / panneau de statut
+## Intégration alpha31 : HUD / panneau de statut
 
-Catégorie intégrée aux sources de travail, **PAS** au ZIP alpha30 livré. Le projet
-courant compte 2804 répliques, 786 autres champs et 3575 brouillons français.
-L'alpha30 reste la référence compilée `8b90491c…` ; vider les dix champs HUD
-reconstruit son binaire à l'octet près (garde de régression ci-dessous).
+Catégorie intégrée à la livraison alpha31. La référence compilée est `8b50ac64…` ;
+vider les dix champs HUD reconstruit alpha30 `8b90491c…` à l'octet près
+(garde de régression ci-dessous). Le projet compte 2804 répliques, 786 autres
+champs et 3575 brouillons français.
 
 - Dix libellés éditables dans « HUD / panneau de statut » : H000..H009 →
   NIV, PV, SP, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, FAIBLE.
@@ -85,7 +87,9 @@ reconstruit son binaire à l'octet près (garde de régression ci-dessous).
   octet pour octet, **0 échec** mot de carte / cellule de valeur / cellule
   deux-points. La ROM ne diffère de `reprise_alpha30.sfc` que par `DF8020`,
   `DF9BB2` et la somme de contrôle ; `DF89BE` et la banque3F inchangées.
-  Rapport : `research/reports/hud_labels_semantics32.json` (+2 PNG).
+  Rapport : `research/reports/hud_labels_semantics32.json` (+2 PNG), copié dans
+  le ZIP alpha31 sous `verification_panneau_statut31.json`, aperçu sous
+  `apercu_panneau_statut_fr.png`.
 - Démontré dans l'éditeur (test Tk headless `smoke_hud_editor31.py`) : la
   catégorie liste les dix champs, ATTAQUE 28/32 px, SP 8/8, FAIBLE 21/24.
 - Garde de régression démontrée : restaurer les neuf chaînes françaises
@@ -123,36 +127,39 @@ reconstruit son binaire à l'octet près (garde de régression ci-dessous).
   ressources décodées, mais SHA ROM différent. Ne pas les décrire comme des tests
   d’action natifs sur le binaire alpha30 compilé. Fin de tour : HUD identique,
   animation transitoire différente ailleurs.
-- Paquet extrait : tous les hashes exacts, IPS et ROM reconstruits à l’octet près.
+- Paquet alpha31 extrait : tous les hashes exacts, IPS et ROM reconstruits à
+  l’octet près ; aucune ROM ni sauvegarde dans l'archive.
 
-Rapports : `verification_commandes_combat30.json`, `verification_construction.json`,
+Rapports courants : `verification_panneau_statut31.json` (preuve native HUD,
+frame 53500), `verification_paquet_alpha31.json`, `verification_portee_alpha31.json`
+(ce dernier sépare actuel et historique, empreintes scannées en profondeur).
+Rapports alpha30 conservés avec leur portée initiale :
+`verification_commandes_combat30.json`, `verification_construction.json`,
 `verification_editeur.json`, `verification_paquet_alpha30.json`,
-`verification_portee_alpha30.json`. Ce dernier sépare actuel et historique.
-Les 49 contrôles du bandeau alpha29 ne sont PAS une nouvelle exécution alpha30.
+`verification_portee_alpha30.json`.
+Les 49 contrôles du bandeau alpha29 ne sont PAS une nouvelle exécution alpha31.
 Pas de parcours complet, pas d’audit exhaustif des consommateurs dynamiques des
 cases09/0C, pas de certification de tous les combats, ni du vrai chargement CONTINUE.
 Aucune régression observée dans les scénarios explicitement testés.
 
 ## Prochaine action utile
 
-Commencer par REPRISE_LLM.md : reconstruction et état Git. Le panneau de statut
-est fait avec sa sémantique validée (section HUD, candidat `8b50ac64…`, preuve
-native 0 échec). Prochaine étape : préparer l'alpha31 reproductible — empaqueteur
-explicitement versionné après revue, régénérer `manifest_files.json` et
-`etat_projet.json`, reconstruire IPS et ROM à l'octet près depuis le ZIP extrait,
-puis seulement `tools/verify_git_backup.py`. Ne pas relancer l'ancien
-empaqueteur alpha30 ni les outils snapshot/reconstruction avant le nouveau
-manifeste. Ensuite poursuivre l'audit des autres libellés encore anglais, dont
-ATTAK/POWER/GUARD s'ils existent hors du panneau. Rechercher leurs véritables
-ressources et références japonaises avant d'ajouter des champs. Ne pas
-recommencer les trois commandes déjà intégrées ni les dix libellés HUD.
-Continuer ensuite les lecteurs manquants, la relecture en contexte, les zones et
-le parcours complet.
+Commencer par REPRISE_LLM.md : reconstruction et état Git. L'alpha31 est
+empaquetée et vérifiée (extraction propre, reconstruction IPS/ROM à l'octet
+près). Ne pas relancer `package_alpha31.py` ni l'ancien empaqueteur alpha30 :
+ce sont des scripts de création ponctuelle, non idempotents. Après le commit
+de cette livraison, lancer `tools/verify_git_backup.py work/roms/en.sfc` et
+committer son rapport. Ensuite poursuivre l'audit des autres libellés encore
+anglais, dont ATTAK/POWER/GUARD s'ils existent hors du panneau. Rechercher
+leurs véritables ressources et références japonaises avant d'ajouter des
+champs. Ne pas recommencer les trois commandes déjà intégrées ni les dix
+libellés HUD. Continuer ensuite les lecteurs manquants, la relecture en
+contexte, les zones et le parcours complet.
 
 ## Historique ci-dessous
 
 Les sections suivantes sont des archives : leurs « livraison actuelle »,
-« non livré », compteurs et prochaines actions ne remplacent PAS l’état alpha30
+« non livré », compteurs et prochaines actions ne remplacent PAS l’état alpha31
 ci-dessus. Les prototypes alpha25/26 et descripteurs DMA en banqueFF sont invalidés.
 
 ## Historique : préparation du bandeau alpha29

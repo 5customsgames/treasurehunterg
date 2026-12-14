@@ -430,3 +430,14 @@ EXAMINER emploie0C/C7/C8/09 ; garder C6/D6 et carte0FB6 intacts.
 Les paires09/19 et0C/1C doivent être vides et sans référence statique source.
 config_stream filtre CONFIG_IDS|CUSTOM_IDS, jamais tous les COMPACT_IDS.
 Les variantes inventaire sont régénérées depuis la police normale modifiée.
+
+Alpha31 : thg_hud_status.py ajoute H000..H009, catégorie HUD / panneau de statut.
+Panneau : page0 PC2F8020, page1 PC2F89BE intacte, carte PC2F9BB2 lignes 31..36 ;
+capacités 2462/2656/1585, carte compressée actuelle 1561 (marge 24 octets).
+SP tuile 0x13B ; FAIBLE tuiles libres page0 0x19E/0x19F/0x1B0 (21px/24).
+Deux-points 0x148 et chiffres 0x50..0x59 intacts ; mots de carte avec 0x2000.
+apply() peint tout libellé ayant un texte français, même identique à l'anglais
+(cas SP) : ne pas réintroduire un saut sur égalité de texte.
+Preuve native frame53500 (hud_sp_faible_r2_53500_dump) : 31/31 tuiles, 0 échec.
+Régression : champs HUD vidés + neuf chaînes pré-correction = alpha30 à l'octet
+près. Glossaire client : GLOSSAIRE.md.
