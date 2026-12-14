@@ -285,8 +285,15 @@ près). Le projet courant produit aussi le candidat alpha33 `3c09c0ec…`
 (deux-points HUD), prouvé nativement mais non empaqueté ; ne pas le confondre
 avec alpha32. Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
 anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
-idempotents. Après le commit de cette livraison, lancer
-`tools/verify_git_backup.py work/roms/en.sfc` et committer son rapport.
+idempotents. `tools/verify_git_backup.py work/roms/en.sfc` ne passe qu'aux
+commits d'empaquetage : il compare le manifeste alpha32 figé (`449c0e1`, 69
+empreintes) à l'arbre courant, or `projet_fr.json`, `thg_editor.py`,
+`thg_hud_status.py` et `GLOSSAIRE.md` portent déjà du contenu alpha33
+(`f0d81e8`, `70500cb`). Recheck au niveau de `32f1db0` : les 69 empreintes
+correspondent toujours à l'arbre de `449c0e1` (release alpha32 reconstruisible
+depuis l'historique) ; le rapport `git_backup_verification.json` reste celui de
+`449c0e1`. Ne pas « réparer » le manifeste : il est figé avec alpha32. Prochaine
+occurrence réussie attendue au commit d'empaquetage alpha33.
 Ensuite suivre la liste « next » de l'audit r7
 (`labels_hors_panneau_audit32.json` / `boutique_prompts33.json`) : la boutique
 est auditée au niveau ROM/script (huit prompts anglais identifiés, aucun
