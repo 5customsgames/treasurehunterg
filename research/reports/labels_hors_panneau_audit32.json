@@ -1,13 +1,13 @@
 {
   "audit": "libellés anglais restants hors du panneau de statut",
-  "version": "alpha32-audit (rapport seulement, aucune modification de ROM)",
+  "version": "alpha32-audit (rapport d'audit ; le candidat PV32 décrit ici est adopté en alpha32 via bottom_bar_pv)",
   "date": "2026-12-14",
-  "revision": "r3 — ajoute le candidat PV32 (barre du bas « PV ») et sa preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
+  "revision": "r4 — adoption PV32 intégrée au pipeline (drapeau projet bottom_bar_pv, module thg_bottom_bar.py) ; r3 = candidat PV32 + preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
   "sources": {
-    "en_sha256": "aa330a62 (base EN Metalhawk v1.0b2, figée)",
+    "en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b (base EN Metalhawk v1.0b2, figée)",
     "fixture_run": "hud_sp_faible_r2_53500",
     "fixture_frame": 53500,
-    "fixture_rom": "work/hud_sp_faible_r2.sfc (candidat alpha31, SHA 8b50ac64…)",
+    "fixture_rom": "work/hud_sp_faible_r2.sfc (candidat alpha31, SHA 8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078)",
     "vram_dump": "work/emulation/hud_sp_faible_r2_53500_dump/snesVideoRam.bin",
     "alpha29_runs": "work/emulation/alpha30_battle_{select,control}_{2,3,4} (ROM réelle d2f50ab8 = alpha29, d'après run_manifest.json), alpha30_battle_commands_hold, alpha25_natural_battle_menu, alpha18_combat_window_v2"
   },
@@ -79,10 +79,10 @@
     }
   },
   "pv32_candidate": {
-    "titre": "candidat « PV » pour la barre d'action du bas (remplace « HP ») — construit et prouvé nativement, adoption en attente de décision",
+    "titre": "candidat « PV » pour la barre d'action du bas (remplace « HP ») — construit, prouvé nativement, puis adopté en alpha32 via le drapeau projet bottom_bar_pv",
     "build_script": "research/scripts/prototype_bottom_bar_pv32.py",
-    "base_rom": "work/treasure_hunter_fr_alpha31.sfc (SHA 8b50ac64…)",
-    "candidate_rom": "work/bottom_bar_pv32_candidate.sfc (SHA c8a52327…)",
+    "base_rom": "work/treasure_hunter_fr_alpha31.sfc (SHA 8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078)",
+    "candidate_rom": "work/bottom_bar_pv32_candidate.sfc (SHA c8a52327784a221346cd80674d9d24f822bc44dbaa29af596e12b6db4a47db49)",
     "changement": "page0 t040 (0x140) := copie de t041 (P natif) ; t041 (0x141) := copie de 0x1D6 (V natif). Seule f0 change ; le tilemap DF9BB2 est intact (c8/c9 référencent toujours 0x140/0x141), donc le moteur peint « PV » aux deux emplacements.",
     "source_du_V": {
       "tile": "page0 0x1D6 (n=0xD6)",
@@ -100,7 +100,7 @@
     "controle_integrite_candidat": "seuls 1256 octets diffèrent d'alpha31, tous dans la zone f0 compressée [0x2F8020,0x2F89BE) ; f1 et tilemap identiques ; dans f0 seules les tuiles 0x40/0x41 diffèrent, toutes les autres identiques, 0x1D6 intacte ; f0 recompressé 1841/2462 octets (capacité F0_CAP=0x99E) avec roundtrip vérifié",
     "preuve_native": {
       "run": "work/emulation/bottom_bar_pv32_53500_dump (runner work/run_bottom_bar_pv32_dump.py, base hud31_53500/run.lua)",
-      "rom_sha256": "c8a52327…",
+      "rom_sha256": "c8a52327784a221346cd80674d9d24f822bc44dbaa29af596e12b6db4a47db49",
       "frames": "savestate 52340 -> stop 53820, complete.txt == '53820', exit 0",
       "barre_exploration_53500": "« PV 62/62 » (ligne 1) + « ACT 8/8 » (ligne 2), nom BLUE intact, anneaux 02/04/06 et jauge intactes — zoom_bottom_full.png",
       "barre_portraits_52900": "bande orange avec portraits de personnages, chacun libellé « PV » (99 et 62) — la barre de portraits utilise les mêmes tuiles 0x140/0x141, donc le repassage l'a aussi touchée — zoom_52900_bar.png",
@@ -121,7 +121,7 @@
     "comportement exact de l'écriture runtime des anneaux 0x14D-0x14F (shape prouvée, écrasement non tracé)"
   ],
   "proposals_fr": {
-    "bottom_bar_HP": "« PV » construit et prouvé nativement (candidat PV32, voir pv32_candidate) : barre d'exploration et barre de portraits affichent « PV », largeur identique (2 tuiles), police épaisse d'origine conservée ; décision éditoriale en attente pour promouvoir le candidat en alpha32",
+    "bottom_bar_HP": "« PV » construit, prouvé nativement (candidat PV32, voir pv32_candidate) puis adopté en alpha32 : barre d'exploration et barre de portraits affichent « PV », largeur identique (2 tuiles), police épaisse d'origine conservée ; intégré au pipeline via le drapeau projet bottom_bar_pv",
     "bottom_bar_ACT": "« ACT » inchangé (décision HUD validée)",
     "name": "noms RED/BLUE inchangés en attendant la politique des noms propres (dynamiques, repaint coûteux)",
     "values_and_digits_and_rings": "inchangés (indifférents à la langue)",
@@ -129,7 +129,7 @@
     "battle_bitmap": "conserver « BATTLE!! » (recommandation), décision en attente"
   },
   "next": [
-    "valider l'adoption du candidat PV32 en alpha32 (barre du bas « PV » démontrée sur exploration + portraits) ; trancher la politique des noms propres",
+    "trancher la politique des noms propres (RED/BLUE conservés pour l'instant ; le candidat PV32 est adopté en alpha32)",
     "capturer nativement la barre du bas en bataille sur le candidat PV32 (inférée mais non capturée) pour compléter la preuve",
     "recâbler les annonces N000/N001 (trace native du renderer rapide) — travail distinct, hérité d'audit28",
     "auditer boutique / description d'objet / autres fenêtres non observées",

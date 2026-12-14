@@ -1,0 +1,14 @@
+{
+  "version": "alpha32",
+  "payload_files": 69,
+  "checks": [
+    "All extracted SHA256 hashes match",
+    "No ROM/save/emulator in archive",
+    "Extracted toolkit reproduces published IPS and canonical ROM byte-for-byte",
+    "Canonical rebuild differs from the natively-proven candidate only in the 4 SNES checksum bytes at 0x7fdc..0x7fdf"
+  ],
+  "zip_sha256": "5ea9f285900016550c903d1d65a30e1c5f8134dbc035ff991e43279e8d910a3c",
+  "built_rom_sha256": "d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33",
+  "native_candidate_sha256": "c8a52327784a221346cd80674d9d24f822bc44dbaa29af596e12b6db4a47db49",
+  "limits": "Reproducible incomplete alpha; bottom-bar \u00ab PV \u00bb added on top of alpha31 via the bottom_bar_pv flag; battle bar inferred not captured; not full translation certification"
+}

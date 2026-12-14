@@ -5,7 +5,7 @@ Le jeu n'est **pas encore entièrement traduit ni validé**.
 
 - [État actuel et pièges](HANDOFF.md)
 - [Procédure précise pour un autre LLM](REPRISE_LLM.md)
-- [Atelier alpha31, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha31.zip)
+- [Atelier alpha32, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha32.zip)
 - [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
 
@@ -43,7 +43,7 @@ et diagnostics. Sur la machine d'origine, c'est une jonction vers l'ancien dossi
 de recherche. Les tests natifs nécessitent ces ressources locales ; ils ne sont pas
 entièrement exécutables sur un clone vierge sans reconstruire leurs préconditions.
 
-Les archives alpha20 à alpha30 sont conservées comme livraisons historiques.
+Les archives alpha20 à alpha31 sont conservées comme livraisons historiques.
 Les recherches alpha25 ne sont pas une livraison : l'extension globale de police
 fonctionne dans certains menus mais corrompt l'affichage en combat.
 
@@ -70,3 +70,12 @@ Fガード/Bガード) et harmonisée dans les tutoriels et graines associées.
 La ROM `8b50ac64…` est prouvée naturellement à la frame 53500 (0 échec) et
 vider ces champs reconstruit alpha30 à l'octet près. Glossaire :
 `outputs/treasure_hunter_fr/GLOSSAIRE.md`.
+
+L’alpha32 repasse la barre d’action du bas en « PV » : copies de tuiles
+natives P/V en banque0 uniquement (la police du panneau n’y sert pas),
+tilemap intacte, « ACT » inchangé. La ROM livrée `d1178b68…` diffère du
+candidat prouvé nativement `c8a52327…` de 4 octets (champ checksum SNES
+recalculé par le pipeline) : « PV 62/62 » à la frame 53500 et barre de
+portraits à la frame 52900 lui sont donc transposables. Drapeau projet
+`bottom_bar_pv` : désactivé, il reconstruit alpha31 à l’octet près (champs
+HUD présents) ou alpha30 (champs vidés).

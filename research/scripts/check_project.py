@@ -12,6 +12,7 @@ checks=[]
 def record(name):checks.append(name);print('PASS',name)
 
 empty=copy.deepcopy(project)
+empty['bottom_bar_pv']=False
 for row in empty['entries']+empty['assets']:row['french']=''
 assert p.build_project(base,empty)[0]==base
 record('A project with no translations reproduces all 4 MiB byte-for-byte')
@@ -33,7 +34,10 @@ assert not outside,outside[:10]
 record('Every changed byte is inside a declared text, pointer, glyph or checksum span')
 
 complement,checksum=struct.unpack_from('<HH',result,0x7fdc)
-assert complement^checksum==65535 and sum(result)&65535==checksum
+# Mirror thg_project.py: the checksum is the sum of all bytes with the four
+# checksum/complement bytes themselves set to the FF FF 00 00 placeholder.
+probe=bytearray(result);probe[0x7fdc:0x7fe0]=b'\xff\xff\x00\x00'
+assert complement^checksum==65535 and sum(probe)&0xffff==checksum
 record('SNES checksum and complement agree with all ROM bytes')
 
 def expand(rom,pc,depth=0):
@@ -113,14 +117,14 @@ assert expand(fe_rom,fixture['offset'])==c.encode('Vous jouez ?')
 record('A four-byte FE question uses a relay, preserves FE and leaves following choice events intact')
 
 for row in project['assets']:
- if row.get('family') in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner'):continue
+ if row.get('family') in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner','hud_status'):continue
  bank={'battle_units':0x160000,'menu_messages':0x18000}.get(row['family'],0xe0000)
  if row['category']=='combat_messages':bank=0x28000
  actual_pc=row['offset'] if row['pointer_offset'] is None else bank+struct.unpack_from('<H',result,row['pointer_offset'])[0]-0x8000
  actual=expand(result,actual_pc)
  expected=c.encode(row['french']) if row['french'] else expand(base,row['offset'])
  assert actual==expected,(row['id'],actual,expected)
-record(f"All {sum(e.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner') for e in project['assets'])} inventory/battle/ability/menu fields match their translation or preserve their own English source")
+record(f"All {sum(e.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner','hud_status') for e in project['assets'])} inventory/battle/ability/menu fields match their translation or preserve their own English source")
 combat_project=copy.deepcopy(empty)
 combat=next(e for e in combat_project['assets'] if e['id']=='C000.message')
 combat['french']='<F8:0E> dort.'

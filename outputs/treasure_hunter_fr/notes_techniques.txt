@@ -441,3 +441,19 @@ apply() peint tout libellé ayant un texte français, même identique à l'angla
 Preuve native frame53500 (hud_sp_faible_r2_53500_dump) : 31/31 tuiles, 0 échec.
 Régression : champs HUD vidés + neuf chaînes pré-correction = alpha30 à l'octet
 près. Glossaire client : GLOSSAIRE.md.
+
+Alpha32 : thg_bottom_bar.py — barre d'action du bas « PV » intégrée au pipeline.
+Drapeau bottom_bar_pv dans projet_fr.json ; thg_interface.build ne touche f0
+que si hud ou le drapeau est actif. f0 : t040 (0x140) := copie de t041 (P),
+t041 (0x141) := copie de 0x1D6 (V non référencé en page0 EN) ; carte DF9BB2
+intacte ; police PATTERNS du panneau non utilisée pour la barre du bas.
+f0 recompressée 1841/2462. Preuve native frame53500 (bottom_bar_pv32_53500_dump,
+complet 53820, exit 0) : barre d'exploration « PV 62/62 », barre de portraits
+« PV 99 »/« PV 62 », panneau intact ; CHR 0x140/0x141 non écrasées. Barre de
+bataille inférée, non capturée. Reconstruction canonique d1178b68 (checksum
+0A53 recalculé par le pipeline) ; candidat natif c8a52327 avec le champ
+checksum obsolète d'alpha31 (0C65) : 4 octets diffèrent en 0x7fdc..0x7fdf,
+corps identiques, preuve native transposable. Régressions : drapeau éteint
++ HUD = alpha31 à l'octet près ; drapeau éteint + HUD vidés = alpha30 à
+l'octet près. check_project.py : invariant checksum corrigé (sonde
+FF FF 00 00) + saut hud_status, 33/33 PASS. Glossaire client : GLOSSAIRE.md.

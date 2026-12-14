@@ -187,7 +187,7 @@ def paint(font, text, columns, compact=False):
                 font[address+bit] = (font[address+bit] & (255^mask)) | (mask if color & (1<<bit) else 0)
 
 
-def build(rom, selected, hud=()):
+def build(rom, selected, hud=(), bottom_bar_pv=False):
     font, tilemap = map(bytearray, source_resources(rom))
     by_id = {row['id']:row for row in selected}
     for identifier, english, _, columns, refs, _ in FIELDS:
@@ -211,10 +211,15 @@ def build(rom, selected, hud=()):
             replacement=0x264 if tile in blank_tiles else 0x274
             struct.pack_into('<H',tilemap,offset,(word&~1023)|replacement)
     resources = [(FONT, font, FONT_CAPACITY), (MAP, tilemap, MAP_CAPACITY)]
-    if hud:
+    if hud or bottom_bar_pv:
         import thg_hud_status
         font0 = bytearray(decompress(rom, thg_hud_status.F0)[0])
-        font0, font, tilemap = thg_hud_status.apply(font0, font, tilemap, hud)
+        if hud:
+            font0, font, tilemap = thg_hud_status.apply(font0, font, tilemap, hud)
+        if bottom_bar_pv:
+            import thg_bottom_bar
+            thg_bottom_bar.validate(font0, tilemap)
+            thg_bottom_bar.repaint(font0)
         resources = [(thg_hud_status.F0, font0, thg_hud_status.F0_CAPACITY),
                      (FONT, font, FONT_CAPACITY), (MAP, tilemap, MAP_CAPACITY)]
     result = []

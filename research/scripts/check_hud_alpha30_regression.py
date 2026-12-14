@@ -6,8 +6,9 @@ The project now differs from alpha30 in two intentional, documented ways:
 2. nine editorial corrections backed by the Japanese script (GARDE AV/AR in
    the tutorial, two seeds, and the status-screen explanation).
 
-Clearing the HUD fields and restoring the nine pre-correction French strings
-must rebuild alpha30 byte-for-byte. Any other difference is a regression.
+Clearing the HUD fields, disabling the alpha32 bottom-bar PV flag and
+restoring the nine pre-correction French strings must rebuild alpha30
+byte-for-byte. Any other difference is a regression.
 Reads work/roms/en.sfc and work/reprise_alpha30.sfc; writes nothing.
 """
 import hashlib
@@ -22,6 +23,7 @@ from thg_project import build_project
 ROOT = Path('.')
 _, rom = load_rom(str(ROOT / 'work/roms/en.sfc'))
 project = json.loads((ROOT / 'outputs/treasure_hunter_fr/projet_fr.json').read_text(encoding='utf-8'))
+project['bottom_bar_pv'] = False  # alpha32 feature; alpha30 predates the bottom-bar repaint
 
 # French strings as delivered in alpha30, before the Japanese-backed corrections.
 PREVIOUS_FRENCH = {

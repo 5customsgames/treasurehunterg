@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.31",
+  "version": "alpha 0.32",
   "date_client": "2026-12-14",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078",
+  "built_rom_sha256": "d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33",
   "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
@@ -31,7 +31,8 @@
     "manually_reviewed_short_entries": 1
   },
   "unextracted_categories": [
-    "Other bitmap/HUD labels and text engines beyond the status panel; exhaustive coverage unproven"
+    "Battle announcements N000/N001 have French drafts but their native pointers were never rewired (inherited from audit28)",
+    "Other bitmap/HUD labels and text engines beyond the status panel and bottom bar; exhaustive coverage unproven"
   ],
   "remaining_work": [
     "Prove complete extraction across all text engines",
@@ -238,6 +239,23 @@
       "failures": 0
     },
     "alpha30_regression": "byte-identical with HUD fields cleared and nine pre-correction strings restored",
+    "glossary": "GLOSSAIRE.md",
+    "all_contexts_verified": false
+  },
+  "bottom_bar_pv": {
+    "scope": "bottom action bar (exploration bar and portrait bar)",
+    "label": "PV replaces HP; ACT unchanged",
+    "method": "native tile copies in f0 only: t040:=P, t041:=V(0x1D6); tilemap untouched; status-panel font not used for the bottom bar",
+    "flag": "bottom_bar_pv in projet_fr.json; off + HUD fields => alpha31 byte-identical; off + HUD cleared => alpha30 byte-identical",
+    "native_verified": {
+      "frame": 53500,
+      "run": "bottom_bar_pv32_53500_dump",
+      "exploration_bar": "PV 62/62 / ACT 8/8",
+      "portrait_bar": "PV 99 / PV 62",
+      "failures": 0
+    },
+    "battle_bar": "inferred from demonstrated facts (same tiles, tilemap unchanged, runtime CHR==static in battle); not captured on the candidate",
+    "proper_names": "RED/BLUE kept pending the proper-name policy decision",
     "glossary": "GLOSSAIRE.md",
     "all_contexts_verified": false
   }

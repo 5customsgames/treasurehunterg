@@ -86774,5 +86774,6 @@
       "note": "Panneau de statut ligne 36, colonnes [17, 18, 19] ; 24 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. 弱点 = faiblesse ; la ligne montre les quatre types 火/氷/雷/物. FAIBLE tient en 21 px sur 24 ; accent impossible en 8 px. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     }
   ],
-  "orphaned_entries": []
+  "orphaned_entries": [],
+  "bottom_bar_pv": true
 }

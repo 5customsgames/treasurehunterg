@@ -1,4 +1,4 @@
-# Procédure de reprise LLM — alpha31, 14 décembre 2026
+# Procédure de reprise LLM — alpha32, 14 décembre 2026
 
 ## 1. Contrat et ordre de lecture
 
@@ -46,11 +46,12 @@ Pillow est nécessaire à certains scripts de recherche uniquement.
 
 ## 3. Reconstruction sûre de la livraison
 
-Le ZIP alpha31 et son manifeste (`manifest_files.json`, `etat_projet.json`)
+Le ZIP alpha32 et son manifeste (`manifest_files.json`, `etat_projet.json`)
 décrivent la **livraison figée** courante. Anciennes archives conservées figées.
-Ne pas exécuter `package_alpha30.py` ni `package_alpha31.py` : scripts de
-création ponctuelle, ils modifient des documents et refusent un ZIP existant.
-Ne pas relancer des migrations/traductions/checkpoints historiques sans lecture.
+Ne pas exécuter `package_alpha30.py`, `package_alpha31.py` ni
+`package_alpha32.py` : scripts de création ponctuelle, ils modifient des
+documents et refusent un ZIP existant. Ne pas relancer des
+migrations/traductions/checkpoints historiques sans lecture.
 
 Depuis la racine, le build courant écrit seulement dans work/ :
 
@@ -59,15 +60,22 @@ python -X utf8 outputs/treasure_hunter_fr/thg_project.py build work/roms/en.sfc 
 Get-FileHash work/candidat_hud.sfc -Algorithm SHA256
 ```
 
-Attendu avec les dix champs HUD remplis (sémantique validée SP/FAIBLE/GARDE) :
-SHA `8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078`,
-soit la ROM livrée en alpha31. Elle ne diffère de `work/reprise_alpha30.sfc`
-que par `DF8020`, `DF9BB2` et la somme de contrôle.
+Attendu avec le drapeau `bottom_bar_pv` actif (projet_fr.json) et les dix
+champs HUD remplis : SHA
+`d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33`, soit la
+ROM livrée en alpha32. Elle diffère du candidat prouvé nativement
+`c8a52327…` (run `work/emulation/bottom_bar_pv32_53500_dump`, complet 53820,
+exit 0) de exactement 4 octets en `0x7fdc..0x7fdf` : le champ checksum SNES,
+obsolète dans le candidat (celui d’alpha31, `0C65`), recalculé par le pipeline
+(`0A53`). Corps identiques : la preuve native est transposable (Mesen ignore
+ce champ). Matrice de régression démontrée à l’octet près : drapeau absent ou
+faux + champs HUD présents = alpha31 `8b50ac64…` ; drapeau absent ou faux +
+champs HUD vidés = alpha30 `8b90491c…`.
 Historique local (non reproductible depuis les sources courantes) :
 `a01e34e2…` = candidat hud31 d'avant la correction sémantique (PM/ELEM),
 `17aec60a…` = build fautif où `apply()` sautait SP (texte français identique à
 l'anglais) et laissait la cellule carte `0x217F`. Les deux sont conservés pour
-traçabilité ; seul `8b50ac64…` est prouvé nativement (run
+traçabilité ; `8b50ac64…` est prouvé nativement (run
 `work/emulation/hud_sp_faible_r2_53500_dump`, vérification 0 échec).
 
 Pour reproduire alpha30 à l'octet près depuis les sources courantes, restaurer
@@ -86,7 +94,7 @@ Attendu : `byte-identical : True` et SHA
 Lancer l'éditeur : `python outputs/treasure_hunter_fr/thg_editor.py`.
 
 Après un commit, `python -X utf8 tools/verify_git_backup.py work/roms/en.sfc`
-clone HEAD et vérifie le manifeste figé (alpha31 : 66 empreintes, reconstruction
+clone HEAD et vérifie le manifeste figé (alpha32 : 69 empreintes, reconstruction
 IPS/ROM). Ne le présenter comme une validation que sur un HEAD correspondant à
 la livraison ; après toute évolution des sources, créer d'abord un nouveau
 paquet et son manifeste.
@@ -99,14 +107,18 @@ Dans outputs/treasure_hunter_fr/ :
 - thg_project.py : extraction, validation, compilation, allocation et IPS.
 - thg_codec.py / thg_lz.py : encodage, contrôle source et compression native.
 - thg_interface.py : libellés bitmap, réglages/personnalisation, U020..U022.
+- thg_bottom_bar.py : repassage « PV » de la barre d’action du bas (drapeau
+  projet `bottom_bar_pv` ; absent ou faux = construction inchangée).
 - thg_inventory_commands.py : V000..V012 et permutation/restauration de police.
 - thg_battle_tutorials.py : 30 racines explicites, tutoriels en deux lignes216px.
 - thg_battle_announcements.py : N000/N001 et centrage variable de l’annonce.
 - thg_battle_banner.py + battle_banner_font.json : W000, COMBAT ! bitmap96px.
 - autres thg_*.py : lire le module de la famille avant de changer son format.
 - etat_projet.json : compteurs et limites ; pas une certification d’exhaustivité.
-- manifest_files.json : hashes exacts des 66 fichiers livrés, pas des anciens ZIPs.
-- verification_portee_alpha31.json : distinction tests actuels / historiques.
+- manifest_files.json : hashes exacts des 69 fichiers livrés, pas des anciens ZIPs.
+- verification_portee_alpha32.json : distinction tests actuels / historiques
+  (un rapport est courant si une empreinte SHA256 égale la reconstruction
+  `d1178b68…` ou le candidat prouvé `c8a52327…`, sinon il est historique).
 
 research/scripts conserve les scripts de work/ ; research/reports les rapports ;
 research/evidence les captures/manifests/Lua sélectionnés. SNAPSHOT.json décrit
@@ -115,10 +127,16 @@ Les scripts de recherche ne sont PAS tous idempotents ni valides aujourd’hui.
 
 ## 5. Vérifications à reproduire et leurs préconditions
 
-État obtenu : 33 contrôles structurels, 61 éditeur, 69 commandes de combat ;
-preuve native HUD frame 53500, 31/31 tuiles, 0 échec.
-Paquet alpha31 extrait : hashes et reconstruction exacte vérifiés.
-Consulter les JSON plutôt que sommer tous les rapports historiques.
+État obtenu : 33 contrôles structurels relancés après correction de
+l'invariant checksum dans check_project.py (PASS) ; 61 contrôles éditeur et
+69 commandes de combat non relancés pour alpha32 (la barre du bas n'ajoute
+aucun champ éditeur) ; preuve native HUD frame 53500, 31/31 tuiles, 0 échec ;
+preuve native barre du bas sur le candidat `c8a52327…` : barre d'exploration
+(53500 « PV 62/62 » / « ACT 8/8 ») et barre de portraits (52900 « PV 99 »/
+« PV 62 »), run `bottom_bar_pv32_53500_dump`, complet 53820, exit 0 ; barre
+de bataille inférée, non capturée. Paquet alpha32 extrait : hashes et
+reconstruction exacte vérifiés (69 empreintes). Consulter les JSON plutôt que
+sommer tous les rapports historiques.
 
 Sur la machine d’origine, après lecture des scripts :
 
@@ -195,9 +213,9 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 
 ## 7. Travail suivant, par étapes vérifiables
 
-1. Vérifier la reconstruction alpha31 et Git, puis lire les sources du prochain
-   lecteur ciblé. Ne pas refaire les trois commandes déjà terminées ni les dix
-   libellés HUD.
+1. Vérifier la reconstruction alpha32 et Git, puis lire les sources du prochain
+   lecteur ciblé. Ne pas refaire les trois commandes déjà terminées, les dix
+   libellés HUD ni la barre du bas déjà intégrée.
 2. Option de validation complémentaire : actions battle_select_2/3/4 sur le
    binaire compilé alpha30 ; comparer aux contrôles alpha29 déjà documentés.
    Les actions connues ont été testées sur prototype seulement. Examiner chaque
@@ -205,22 +223,26 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 3. Le panneau de statut est intégré et livré en alpha31 avec sa sémantique
    validée sur le japonais (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR,
    ROM `8b50ac64…`, preuve native frame53500 0 échec, régression alpha30 à
-   l'octet près). Audit hors panneau r3 fait (`research/reports/
-   labels_hors_panneau_audit32.json`) : la barre d'action du bas (DF9BB2
+   l'octet près). Audit hors panneau r4 fait (`research/reports/
+   labels_hors_panneau_audit32.json`, livré dans le ZIP comme
+   `verification_barre_actions32.json`) : la barre d'action du bas (DF9BB2
    lignes 2-3 → runtime rows 23-24, vscroll 492) était en anglais — « HP »
    (tuiles 0x140/0x141, aussi en mode bataille avec portraits) non couvert
-   par alpha31. Candidat PV32 construit et prouvé nativement
-   (`research/scripts/prototype_bottom_bar_pv32.py` → ROM
-   `work/bottom_bar_pv32_candidate.sfc` SHA `c8a52327…`, run
-   `work/emulation/bottom_bar_pv32_53500_dump`, complete 53820) : t040:=P
-   (copie de t041), t041:=V (copie de 0x1D6, glyphe V natif vérifié dans le
-   bloc page0 n=0xD0..0xDF, non référencé), seule f0 change (tilemap intact) ;
-   « PV » démontré sur la barre d'exploration (53500 « PV 62/62 ») ET la barre
-   de portraits (52900 « PV 99 »/« PV 62 »), panneau de statut intact, CHR
+   par alpha31. PV32 **adopté en alpha32** : module `thg_bottom_bar.py` et
+   drapeau projet `bottom_bar_pv` ; reconstruction canonique `d1178b68…`,
+   corps identique au candidat prouvé nativement `c8a52327…` hormis les 4
+   octets du champ checksum SNES. Candidat construit par
+   `research/scripts/prototype_bottom_bar_pv32.py` → ROM
+   `work/bottom_bar_pv32_candidate.sfc`, run `work/emulation/
+   bottom_bar_pv32_53500_dump`, complete 53820, exit 0 : t040:=P (copie de
+   t041), t041:=V (copie de 0x1D6, glyphe V natif vérifié dans le bloc page0
+   n=0xD0..0xDF, non référencé), seule f0 change (tilemap intact) ; la police
+   PATTERNS du panneau ne sert pas à la barre du bas. « PV » démontré sur la
+   barre d'exploration (53500 « PV 62/62 » / « ACT 8/8 ») ET la barre de
+   portraits (52900 « PV 99 »/« PV 62 »), panneau de statut intact, CHR
    runtime 0x140/0x141 == P/V non écrasé par le moteur ; barre de bataille
    inférée (mêmes tuiles, tilemap inchangé, runtime==statique alpha29) mais
-   non capturée sur le candidat ; adoption en alpha32 en attente de décision ;
-   « ACT » inchangé ;
+   non capturée sur le candidat ; « ACT » inchangé ;
    nom dynamique (RED et BLUE observés) = noms propres, politique à trancher ;
    anneaux colorés 0x14D-0x14F = indicateurs graphiques écrits par le moteur,
    clos. Fenêtre de statut en bataille (ATTACK/FGUARD/BGUARD/EVADE/ELM en
@@ -270,9 +292,10 @@ supposition ni déclarer le but global terminé.
 
 ## Vérification finale de cette sauvegarde
 
-La livraison alpha31 a été committée dans
-`a931a31b67ad70a65135b8f8431ec584ea42812c`. Un clone Git local propre de ce
-commit a vérifié les 66 hashes du manifeste et reconstruit IPS et ROM alpha31
-exactement (`8b50ac64…`). Voir `research/reports/git_backup_verification.json`.
-Le commit suivant ajoute ce constat et le rapport, sans modifier le contenu de
-l’atelier testé.
+La livraison alpha31 a été vérifiée par clone Git propre dans
+`a931a31b67ad70a65135b8f8431ec584ea42812c` (66 empreintes, IPS/ROM alpha31
+`8b50ac64…`) : constat historique. La livraison alpha32 (ROM `d1178b68…`) est
+committée dans le commit courant ; le commit suivant lancera
+`tools/verify_git_backup.py work/roms/en.sfc` et ajoutera son constat (clone
+propre, 69 empreintes, reconstruction IPS/ROM exacte) sans modifier le
+contenu de l’atelier testé.

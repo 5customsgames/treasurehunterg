@@ -10,16 +10,16 @@ japonais : vérification du sens. Conserver CONTINUE, NOUVEAU JEU et leur police
 harmonisée, les crédits « Traduction Française » / « 5CUSTOMS » dans la petite
 police originale. Aucun logo.
 
-## Livraison actuelle : alpha31
+## Livraison actuelle : alpha32
 
-`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha31.zip` :
-1 272 136 octets ; 66 fichiers de contenu + manifeste. Le ZIP extrait reconstruit
+`outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha32.zip` :
+1 301 078 octets ; 69 fichiers de contenu + manifeste. Le ZIP extrait reconstruit
 exactement IPS et ROM. SHA256 ROM :
-`8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078`.
+`d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33`.
 Le manifeste et les sources internes du ZIP restent figés sur cette livraison ;
-alpha30 (`8b90491c…`) et les archives antérieures sont conservées figées.
-Empaqueteur : `research/scripts/package_alpha31.py`, explicitement versionné,
-à ne jamais relancer.
+alpha31 (`8b50ac64…`), alpha30 (`8b90491c…`) et les archives antérieures sont
+conservées figées. Empaqueteur : `research/scripts/package_alpha32.py`,
+explicitement versionné, à ne jamais relancer.
 Catalogue : 2804 candidats de dialogues, 786 autres champs, 3575 brouillons FR ;
 Menus : 80 champs dont 79 brouillons ; Messages de combat : 69 champs ;
 HUD / panneau de statut : 10 libellés.
@@ -114,9 +114,50 @@ champs et 3575 brouillons français.
   `research/scripts/smoke_hud_editor31.py` ; module `thg_hud_status.py`.
   Historique : `hud_labels_editor31.json`, `verify_hud_editor31.py`.
 
+## Intégration alpha32 : barre d'action du bas (« PV »)
+
+Livraison sans nouveau champ éditeur : repassage par tuiles natives de la
+barre d'action du bas (ressource DF9BB2 lignes 2-3, runtime rows 23-24), où
+« HP » restait anglais. Module `thg_bottom_bar.py` et drapeau projet
+`bottom_bar_pv` (projet_fr.json) ; drapeau absent ou faux = construction
+inchangée à l'octet près. Méthode : copies de tuiles en banque0 uniquement —
+t040 (0x140) := P (copie de t041), t041 (0x141) := V (copie de 0x1D6, glyphe
+V natif non référencé) ; tilemap intacte ; la police PATTERNS du panneau ne
+sert pas à cette barre. Deux-points partagé 0x148, chiffres 0x50..0x59,
+anneaux moteur 0x14D..0x14F et nom scratch 0x60..0x69 intacts ; « ACT »
+inchangé.
+
+- Références : reconstruction canonique `d1178b68…` (pipeline, checksum
+  recalculé `0A53`) ; candidat prouvé nativement `c8a52327…`. Corps
+  identiques hormis les 4 octets `0x7fdc..0x7fdf` (champ checksum SNES
+  obsolète dans le candidat : `0C65` hérité d'alpha31) ; la preuve native
+  est transposable (Mesen ignore ce champ).
+- Démontré sur le candidat (prototype
+  `research/scripts/prototype_bottom_bar_pv32.py`, run
+  `work/emulation/bottom_bar_pv32_53500_dump`, complet 53820, exit 0) :
+  barre d'exploration frame 53500 « PV 62/62 » / « ACT 8/8 » ; barre de
+  portraits frame 52900 « PV 99 » / « PV 62 » ; panneau de statut français
+  intact ; CHR runtime 0x140/0x141 == P/V non écrasé par le moteur.
+  Aperçu : `apercu_barre_actions_pv.png`.
+- Inféré, non capturé sur le candidat : barre du bas en bataille — la
+  barre de bataille référence 0x140/0x141 (dump alpha29 row 23 c08/c09),
+  tilemap == alpha31 inchangé, CHR runtime == statique en bataille ;
+  capture native à faire.
+- Matrice de régression démontrée à l'octet près : drapeau actif + champs
+  HUD remplis = `d1178b68…` (alpha32) ; drapeau absent ou faux + champs HUD
+  présents = alpha31 `8b50ac64…` ; drapeau absent ou faux + champs HUD
+  vidés = alpha30 `8b90491c…`.
+- Audit r4 : `research/reports/labels_hors_panneau_audit32.json`, livré
+  dans le ZIP sous `verification_barre_actions32.json`.
+- Preuves et sources : `thg_bottom_bar.py`, `package_alpha32.py`,
+  `verification_paquet_alpha32.json`, `verification_portee_alpha32.json`.
+
 ## Tests actuels et limites
 
-- 33 contrôles structurels ; 61 contrôles éditeur ; 69 d’intégration commandes.
+- 33 contrôles structurels relancés après la correction de l'invariant
+  checksum de `check_project.py` (PASS) ; 61 contrôles éditeur et 69
+  contrôles de commandes non relancés pour alpha32 : la barre du bas
+  n'ajoute aucun champ éditeur.
 - Toutes les retouches antérieures conservées ; vider les trois nouveaux champs
   reproduit alpha29 à l’octet près ; retouches isolées et dépassements testés.
 - Six exécutions natives sur le SHA alpha30 : menu de combat, popup inventaire,
@@ -127,39 +168,52 @@ champs et 3575 brouillons français.
   ressources décodées, mais SHA ROM différent. Ne pas les décrire comme des tests
   d’action natifs sur le binaire alpha30 compilé. Fin de tour : HUD identique,
   animation transitoire différente ailleurs.
-- Paquet alpha31 extrait : tous les hashes exacts, IPS et ROM reconstruits à
-  l’octet près ; aucune ROM ni sauvegarde dans l'archive.
+- Paquet alpha32 extrait : tous les hashes exacts (69 empreintes), IPS et
+  ROM reconstruits à l'octet près ; aucune ROM ni sauvegarde dans l'archive.
 
-Rapports courants : `verification_panneau_statut31.json` (preuve native HUD,
-frame 53500), `verification_paquet_alpha31.json`, `verification_portee_alpha31.json`
-(ce dernier sépare actuel et historique, empreintes scannées en profondeur).
-Rapports alpha30 conservés avec leur portée initiale :
-`verification_commandes_combat30.json`, `verification_construction.json`,
-`verification_editeur.json`, `verification_paquet_alpha30.json`,
-`verification_portee_alpha30.json`.
-Les 49 contrôles du bandeau alpha29 ne sont PAS une nouvelle exécution alpha31.
+Rapports courants (règle : une empreinte SHA256 du rapport égale la
+reconstruction `d1178b68…` ou le candidat prouvé `c8a52327…`, ou rapport
+générique) : `verification_construction.json` (relancé, `built_sha256`
+alpha32), `verification_editeur.json` (générique),
+`verification_barre_actions32.json`, plus `verification_paquet_alpha32.json`
+(écrit après le ZIP, hors manifeste) et le rapport de portée
+`verification_portee_alpha32.json`. Rapports alpha31 et alpha30 conservés
+avec leur portée initiale : `verification_panneau_statut31.json` (preuve
+native HUD, frame 53500), `verification_paquet_alpha31.json`,
+`verification_portee_alpha31.json`, `verification_commandes_combat30.json`,
+`verification_paquet_alpha30.json`, `verification_portee_alpha30.json`.
+Les 49 contrôles du bandeau alpha29 ne sont PAS une nouvelle exécution
+alpha31 ou alpha32.
 Pas de parcours complet, pas d’audit exhaustif des consommateurs dynamiques des
 cases09/0C, pas de certification de tous les combats, ni du vrai chargement CONTINUE.
 Aucune régression observée dans les scénarios explicitement testés.
 
 ## Prochaine action utile
 
-Commencer par REPRISE_LLM.md : reconstruction et état Git. L'alpha31 est
+Commencer par REPRISE_LLM.md : reconstruction et état Git. L'alpha32 est
 empaquetée et vérifiée (extraction propre, reconstruction IPS/ROM à l'octet
-près). Ne pas relancer `package_alpha31.py` ni l'ancien empaqueteur alpha30 :
-ce sont des scripts de création ponctuelle, non idempotents. Après le commit
-de cette livraison, lancer `tools/verify_git_backup.py work/roms/en.sfc` et
-committer son rapport. Ensuite poursuivre l'audit des autres libellés encore
-anglais, dont ATTAK/POWER/GUARD s'ils existent hors du panneau. Rechercher
-leurs véritables ressources et références japonaises avant d'ajouter des
-champs. Ne pas recommencer les trois commandes déjà intégrées ni les dix
-libellés HUD. Continuer ensuite les lecteurs manquants, la relecture en
+près). Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
+anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
+idempotents. Après le commit de cette livraison, lancer
+`tools/verify_git_backup.py work/roms/en.sfc` et committer son rapport.
+Ensuite suivre la liste « next » de l'audit r4
+(`labels_hors_panneau_audit32.json`) : trancher la politique des noms
+propres (RED/BLUE et le bandeau « BATTLE!! » conservés pour l'instant,
+décisions en attente) ; capturer nativement la barre du bas en bataille ;
+recâbler les annonces N000/N001 (brouillons français existants, pointeurs
+natifs jamais recâblés — hérité de l'audit28) ; auditer boutique,
+descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD
+(clôture documentaire) et anneaux colorés 0x14D..0x14F (écrasés par le
+moteur, indifférents à la langue) sont clos. Rechercher les véritables
+ressources et références japonaises avant d'ajouter des champs. Ne pas
+recommencer les trois commandes déjà intégrées, les dix libellés HUD ni la
+barre du bas. Continuer ensuite les lecteurs manquants, la relecture en
 contexte, les zones et le parcours complet.
 
 ## Historique ci-dessous
 
 Les sections suivantes sont des archives : leurs « livraison actuelle »,
-« non livré », compteurs et prochaines actions ne remplacent PAS l’état alpha31
+« non livré », compteurs et prochaines actions ne remplacent PAS l’état alpha32
 ci-dessus. Les prototypes alpha25/26 et descripteurs DMA en banqueFF sont invalidés.
 
 ## Historique : préparation du bandeau alpha29

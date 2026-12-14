@@ -3,8 +3,9 @@
 Terminologie validée pour la traduction française. Méthode : le japonais sert à
 vérifier le sens, l'anglais v1.0b2 Metalhawk est la base technique seulement.
 Chaque entrée indique sa source et son état (voir « Démontré / supposé / non
-testé » en bas). Ce glossaire accompagne `thg_hud_status.py` et
-`projet_fr.json` ; il ne certifie pas la relecture en contexte du jeu complet.
+testé » en bas). Ce glossaire accompagne `thg_hud_status.py`,
+`thg_bottom_bar.py` et `projet_fr.json` ; il ne certifie pas la relecture en
+contexte du jeu complet.
 
 ## Panneau de statut (HUD) — libellés H000..H009
 
@@ -47,6 +48,37 @@ deux-points retirés. Largeur maximale = nombre de colonnes × 8 px.
 - Carte compressée : 1561/1585 octets — 24 octets de marge ; toute retouche
   doit repasser la vérification de capacité.
 
+## Barre d'action du bas — « PV » (alpha32)
+
+La barre d'action du bas (nom + PV/ACT + valeurs + anneaux colorés) conserve
+la police épaisse d'origine ; seul le libellé « HP » est remplacé par « PV »
+(barre d'exploration et barre de portraits). « ACT » reste inchangé
+(décision HUD validée) ; valeurs, chiffres et anneaux sont indifférents à la
+langue et restent intacts.
+
+- Méthode : copies natives de tuiles dans f0 uniquement — t040 (0x140) :=
+  copie de t041 (P natif) ; t041 (0x141) := copie de 0x1D6 (V natif, non
+  référencé dans la page0 EN). La carte DF9BB2 est intacte (les lignes 2-3
+  référencent toujours 0x140/0x141) ; le moteur peint donc « PV » aux deux
+  emplacements.
+- La police du panneau de statut (PATTERNS) ne doit PAS être utilisée pour la
+  barre du bas : deux jeux de glyphes distincts dans page0.
+- Intégration au pipeline par le drapeau projet `bottom_bar_pv` (module
+  `thg_bottom_bar.py`). Drapeau éteint ⇒ alpha31 à l'octet près avec les
+  champs HUD ; drapeau éteint + champs HUD vidés ⇒ alpha30 à l'octet près.
+
+- **Démontré** : barre d'exploration à la frame 53500 « PV 62/62 » /
+  « ACT 8/8 » et barre de portraits à la frame 52900 « PV 99 » / « PV 62 »
+  (run `bottom_bar_pv32_53500_dump`, complet 53820, exit 0) ; panneau de
+  statut resté en français ; CHR runtime 0x140==P / 0x141==V non écrasées
+  par le moteur.
+- **Supposé** : barre de bataille — référence les mêmes tuiles, carte
+  inchangée, CHR runtime==statique en bataille (alpha29) ; chaîne de faits
+  démontrés solide mais aucune capture directe du candidat.
+- **Non testé** : capture native de la barre de bataille sur le candidat ;
+  politique des noms propres RED/BLUE (recommandation : conserver, ce sont
+  des noms propres dynamiques écrits par le moteur).
+
 ## Démontré / supposé / non testé
 
 - **Démontré** : références japonaises de chaque libellé (HUD japonais et
@@ -70,3 +102,10 @@ deux-points retirés. Largeur maximale = nombre de colonnes × 8 px.
   FAIBLE (pas ELEM), GARDE AV/GARDE AR harmonisés ; bug de peinture SP corrigé
   (`apply()` peignait tout texte français, même identique à l'anglais) ;
   candidat `8b50ac64…` prouvé nativement, 0 échec.
+- 14 décembre 2026 (alpha32) : barre d'action du bas « PV » adoptée via le
+  drapeau `bottom_bar_pv` ; preuve native sur le candidat `c8a52327…`
+  (barres exploration + portraits, frame 53500) ; reconstruction pipeline
+  `d1178b68…` identique au candidat à l'octet près hormis le champ checksum
+  SNES (0x7fdc..0x7fdf) recalculé par le pipeline — corps identique, preuve
+  native transposable. Régressions : drapeau éteint + HUD = alpha31 ;
+  drapeau éteint + HUD vidés = alpha30, toutes deux à l'octet près.

@@ -1,4 +1,4 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.31
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.32
 État du 14 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
@@ -105,8 +105,9 @@ projet_fr.json : travail éditorial à sauvegarder régulièrement.
 thg_project.py / thg_codec.py / thg_tool.py : construction et extraction.
 thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : ressources graphiques éditables.
 thg_hud_status.py : libellés du panneau de statut (H000..H009).
+thg_bottom_bar.py : repassage de la barre d'action du bas (« PV »).
 GLOSSAIRE.md : termes validés et preuves (SP, FAIBLE, GARDE AV/AR).
-treasure_hunter_fr_alpha31.ips : patch de cette version de travail.
+treasure_hunter_fr_alpha32.ips : patch de cette version de travail.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
@@ -242,3 +243,21 @@ tutoriels et graines associés sont harmonisés (GLOSSAIRE.md).
 Preuve native à la frame 53500 : 0 échec ; vider ces champs reconstruit
 alpha30 à l’octet près. Les autres libellés graphiques, tous les contextes du
 panneau et le jeu complet restent à traiter.
+
+ALPHA 0.32 — BARRE D'ACTION DU BAS « PV »
+La barre d'action du bas affiche désormais « PV » au lieu de « HP », sur la
+barre d'exploration et sur la barre de portraits ; « ACT » reste inchangé.
+Méthode : copie de tuiles natives dans la police page0 (t040 := P, t041 := V
+emprunté à la tuile libre 0x1D6), carte d'écrans intacte — la police épaisse
+d'origine est conservée, aucune nouvelle police n'est ajoutée. Le repassage
+est contrôlé par le drapeau projet bottom_bar_pv (module thg_bottom_bar.py) ;
+désactivé, il restitue alpha31 à l'octet près avec les champs HUD, et alpha30
+à l'octet près avec les champs HUD vidés.
+Preuve native à la frame 53500 : barre d'exploration « PV 62/62 », barre de
+portraits « PV 99 » / « PV 62 », panneau de statut resté en français ; le
+moteur n'écrase pas les tuiles repassées. La barre de bataille référence les
+mêmes tuiles mais n'a pas été capturée sur ce candidat : inférence solide,
+capture à faire. Les noms RED/BLUE attendent la décision sur les noms propres.
+Les annonces de bataille N000/N001 ont des brouillons français mais leurs
+pointeurs natifs ne sont pas encore recâblés ; les autres libellés graphiques
+et le jeu complet restent à traiter.

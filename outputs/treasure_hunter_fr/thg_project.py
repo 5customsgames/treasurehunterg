@@ -659,7 +659,7 @@ def build_project(rom,project):
             if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
     interface=[row for row in selected_assets if row.get('family')=='interface_graphics']
     hud=[row for row in selected_assets if row.get('family')=='hud_status']
-    if interface or hud or inventory_commands:
+    if interface or hud or inventory_commands or project.get('bottom_bar_pv'):
         for stream_builder,operands in ((thg_interface.config_stream,thg_interface.CONFIG_OPERANDS),(thg_interface.custom_stream,thg_interface.CUSTOM_OPERANDS)):
             stream=stream_builder(rom,interface)
             if stream is None:continue
@@ -671,7 +671,7 @@ def build_project(rom,project):
                     raise ValueError('Chevauchement du pointeur des réglages.')
                 result[operand]=value;protected_writes.append((operand,1))
             protected_writes.append((body,len(stream)))
-        resources=thg_interface.build(rom,interface,hud)
+        resources=thg_interface.build(rom,interface,hud,bottom_bar_pv=bool(project.get('bottom_bar_pv')))
         if inventory_commands:
             resources,inventory_writes,inventory_details=thg_inventory_commands.build(rom,inventory_commands,resources,near_inventory_font,near_inventory)
             for start,data,label in inventory_writes:
@@ -759,6 +759,7 @@ def build_project(rom,project):
                              allowed_write_spans=protected_writes,
                              battle_banner_details=banner_details,battle_announcement_details=announcement_details,near_announcement_allocations=near_announcements.regions,inventory_command_details=inventory_details,near_inventory_allocations=near_inventory.regions,inventory_font_allocations=near_inventory_font.regions,
                              changes=changes,font_codes=sorted(used),warnings=warnings,
+                             bottom_bar_pv=bool(project.get('bottom_bar_pv')),
                              checksum=f'{checksum:04X}',sha256=hashlib.sha256(result).hexdigest(),
                              emulator_validation='not automatically certified by builder')
 
