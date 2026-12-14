@@ -1,0 +1,116 @@
+{
+  "policy": "keep",
+  "decision": "Conserver Red et Blue comme noms propres dynamiques ; ne pas les traduire en Rouge et Bleu.",
+  "rationale": [
+    "Le japonais écrit レッド et ブルー en katakana : ce sont des noms propres translittérés, pas des adjectifs de couleur à traduire.",
+    "Le moteur écrit ces noms par les commandes dynamiques F8:0C00 et F8:0C01 ; 131 brouillons français les utilisent déjà.",
+    "Le japonais nomme aussi レイン (Rain) et ポンガ (Ponga) ; traduire seulement Red et Blue créerait une série incohérente.",
+    "Les seules occurrences françaises de « rouge » sont l'épithète de l'ennemi J-Elf dans D18FCEB/D18FD59, pas le nom du héros."
+  ],
+  "rom_sha256": {
+    "en": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+    "jp": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005"
+  },
+  "jp_default_names": [
+    {
+      "offset": "0190DB",
+      "expected": "レッド",
+      "decoded": "レッド",
+      "length": 4,
+      "role": "Red",
+      "ok": true
+    },
+    {
+      "offset": "0190DF",
+      "expected": "ブルー",
+      "decoded": "ブルー",
+      "length": 4,
+      "role": "Blue",
+      "ok": true
+    },
+    {
+      "offset": "0190E3",
+      "expected": "レイン",
+      "decoded": "レイン",
+      "length": 4,
+      "role": "Rain",
+      "ok": true
+    },
+    {
+      "offset": "0190E7",
+      "expected": "ポンガ",
+      "decoded": "ポンガ",
+      "length": 4,
+      "role": "Ponga",
+      "ok": true
+    }
+  ],
+  "en_default_names": [
+    {
+      "offset": "01FB1A",
+      "expected": "Red",
+      "decoded": "Red",
+      "length": 4,
+      "ok": true
+    },
+    {
+      "offset": "01FB1F",
+      "expected": "Blue",
+      "decoded": "Blue",
+      "length": 5,
+      "ok": true
+    },
+    {
+      "offset": "01FB24",
+      "expected": "Ponga",
+      "decoded": "Ponga",
+      "length": 6,
+      "ok": true
+    }
+  ],
+  "dynamic_command_counts": {
+    "F8:0C00": {
+      "en": 37,
+      "jp": 41
+    },
+    "F8:0C01": {
+      "en": 46,
+      "jp": 50
+    },
+    "F8:0C02": {
+      "en": 52,
+      "jp": 55
+    },
+    "F8:0C03": {
+      "en": 27,
+      "jp": 29
+    }
+  },
+  "french_dynamic_usage": {
+    "<F8:0C00>": 34,
+    "<F8:0C01>": 42,
+    "<F8:0C02>": 36,
+    "<F8:0C03>": 19
+  },
+  "french_rows_with_text": 3575,
+  "literal_name_hits": [
+    {
+      "id": "D18FD59",
+      "name": "Rouge",
+      "offset": 1637721,
+      "french": "Rouge sang, ma couleur ! L'homme\\nrouge immortel, c'est moi !"
+    }
+  ],
+  "checks": {
+    "jp_default_names_decode": true,
+    "en_default_names_decode": true,
+    "french_uses_dynamic_names": true,
+    "no_french_literal_red_blue": true,
+    "only_rouge_is_an_epithet": true
+  },
+  "limits": [
+    "Aucune capture native du panneau de nom ou du HUD avec un nom personnalisé de 5 caractères n'est produite ici.",
+    "Le nom Blue de D0296A8 (JP F8:0C01) reste absent du cadre anglais ; cette décision ne le réintroduit pas.",
+    "Le script ne prouve pas que la table 0x1FB1A est le seul consommateur des noms par défaut."
+  ]
+}

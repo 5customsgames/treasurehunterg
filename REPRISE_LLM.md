@@ -272,7 +272,8 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    `d2f50ab8…`, frames 52630-53030 « PV 99 »/« PV 62 » contre « HP 99 »/« HP 62 »,
    frame 52900 bit-identique au contrôle (`research/reports/
    verification_barre_bataille32.json`) ; « ACT » inchangé ;
-   nom dynamique (RED et BLUE observés) = noms propres, politique à trancher ;
+   nom dynamique (RED et BLUE observés) = noms propres conservés (décision
+   documentée, `naming_policy33.json`) ;
    anneaux colorés 0x14D-0x14F = indicateurs graphiques écrits par le moteur,
    clos. Fenêtre de statut en bataille (ATTACK/FGUARD/BGUARD/EVADE/ELM en
    alpha29) = famille H000..H009 déjà traduite en alpha31 (preuve frame53500

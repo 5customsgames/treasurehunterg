@@ -10,18 +10,20 @@ contexte du jeu complet.
 ## Panneau de statut (HUD) — libellés H000..H009
 
 Règles d'écriture : mots entiers, capitales sans accents (police 8 px),
-deux-points retirés. Largeur maximale = nombre de colonnes × 8 px.
+largeur maximale = nombre de colonnes × 8 px. Les deux-points sont retirés
+dans alpha32 ; le candidat alpha33 les rétablit uniquement sur H003, H005 et
+H007 (voir la note deux-points ci-dessous).
 
 | Clé | Anglais | Français | Japonais | Largeur | Notes |
 |---|---|---|---|---|---|
 | H000 | LV | NIV | LV | 16 px (2 colonnes) | Niveau. |
 | H001 | HP | PV | HP | 8 px | Points de vie. |
 | H002 | SP | SP | SP | 8 px (tuile `0x13B`) | **Pas « PM »** : SP est la ressource propre au jeu (pouvoir spécial, augmenté à l'église, restauré par les potions SP, dépensé en combat), comme le HUD japonais. Les dialogues français gardent SP. |
-| H003 | ATTACK | ATTAQUE | アタック | 32 px (mesuré 28) | |
+| H003 | ATTACK | ATTAQUE: | アタック | 32 px (mesuré 28) | Candidat alpha33 : deux-points rétablis (3 px avant le mot suivant). |
 | H004 | SPEED | VITESSE | すばやさ | 32 px | |
-| H005 | FGUARD | GARDE AV | Fガード | 32 px | Fガード = défense de face. |
+| H005 | FGUARD | GARDE AV: | Fガード | 32 px | Fガード = défense de face. Candidat alpha33 : deux-points rétablis (espace de 2 px). |
 | H006 | CRITICAL | CRITIQUE | つうれつ | 32 px | L'ancien deux-points de la colonne 13 est effacé. |
-| H007 | BGUARD | GARDE AR | Bガード | 32 px | Bガード = défense du dos et des côtés. |
+| H007 | BGUARD | GARDE AR: | Bガード | 32 px | Bガード = défense du dos et des côtés. Candidat alpha33 : deux-points rétablis (espace de 2 px). |
 | H008 | EVADE | ESQUIVE | かいひ | 32 px | |
 | H009 | ELMT | FAIBLE | 弱点 | 24 px (mesuré 21) | **Pas « ELEM »** : 弱点 = faiblesse ; la ligne montre les quatre types 火/氷/雷/物. Accent impossible en 8 px. |
 
@@ -38,6 +40,29 @@ deux-points retirés. Largeur maximale = nombre de colonnes × 8 px.
     « GARDE AR +1 » dans description et battle_use).
 - **SP** : conservé tel quel dans les dialogues et tutoriels, comme le japonais.
 - **FAIBLE** : pour 弱点 ; ne pas réutiliser « ELEM » (anglicisme vague).
+
+## Noms propres — Red, Blue, Rain, Ponga (décision)
+
+**Décision : conserver les noms propres dynamiques.** Red et Blue restent
+« Red » et « Blue » ; ils ne deviennent pas « Rouge » et « Bleu ».
+
+- Le japonais écrit レッド / ブルー / レイン / ポンガ dans la table de noms par
+  défaut (`0x190DB`, `0x190DF`, `0x190E3`, `0x190E7`) : ce sont des noms propres
+  en katakana, pas des adjectifs de couleur à traduire.
+- La base anglaise v1.0b2 remplace cette table en `0x1FB1A` (`Red`), `0x1FB1F`
+  (`Blue`) et `0x1FB24` (`Ponga`).
+- Le moteur copie les noms par `F8:0C00`..`F8:0C03` ; 131 brouillons français
+  les utilisent déjà (34 / 42 / 36 / 19). Aucune retouche de ces dialogues
+  n'est donc nécessaire.
+- Les seules occurrences françaises de « rouge » sont l'épithète de l'ennemi
+  J-Elf (`D18FCEB`, `D18FD59`), pas le nom du héros.
+- Conséquence : aucun changement de ROM pour cette décision. Les noms
+  personnalisés restent écrits par le moteur.
+- Non testé : affichage natif d'un nom personnalisé de 5 caractères dans toutes
+  les fenêtres ; la référence Blue de `D0296A8` reste absente du cadre anglais
+  (problème distinct, non réintroduit sans preuve native).
+- Preuves : `research/reports/naming_policy33.json`,
+  `research/scripts/audit_red_blue_policy.py` (0 échec).
 
 ## Ressources graphiques associées (démontré)
 
@@ -75,9 +100,7 @@ langue et restent intacts.
 - **Supposé** : barre de bataille — référence les mêmes tuiles, carte
   inchangée, CHR runtime==statique en bataille (alpha29) ; chaîne de faits
   démontrés solide mais aucune capture directe du candidat.
-- **Non testé** : capture native de la barre de bataille sur le candidat ;
-  politique des noms propres RED/BLUE (recommandation : conserver, ce sont
-  des noms propres dynamiques écrits par le moteur).
+- **Non testé** : capture native de la barre de bataille sur le candidat.
 
 ## Démontré / supposé / non testé
 
@@ -109,3 +132,8 @@ langue et restent intacts.
   SNES (0x7fdc..0x7fdf) recalculé par le pipeline — corps identique, preuve
   native transposable. Régressions : drapeau éteint + HUD = alpha31 ;
   drapeau éteint + HUD vidés = alpha30, toutes deux à l'octet près.
+- 14 décembre 2026 (alpha33) : deux-points rétablis sur ATTAQUE:, GARDE AV:
+  et GARDE AR: ; candidat `3c09c0ec…` prouvé nativement frame 53500
+  (31/31 tuiles, 0 échec). **Noms propres Red/Blue conservés** (voir la
+  section « Noms propres » ; `naming_policy33.json`, 0 échec) : aucune
+  retouche ROM pour cette décision.

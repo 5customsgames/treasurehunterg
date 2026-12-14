@@ -257,9 +257,9 @@ idempotents. Après le commit de cette livraison, lancer
 Ensuite suivre la liste « next » de l'audit r7
 (`labels_hors_panneau_audit32.json` / `boutique_prompts33.json`) : la boutique
 est auditée au niveau ROM/script (huit prompts anglais identifiés, aucun
-couvert par le projet) mais aucune capture native n'existe ; trancher la
-politique des noms propres (RED/BLUE conservés pour l'instant, décision en
-attente) ; la barre du bas en bataille est démontrée nativement sur le
+couvert par le projet) mais aucune capture native n'existe ; politique des
+noms propres tranchée : Red/Blue conservés (`naming_policy33.json`, 0 échec) ;
+la barre du bas en bataille est démontrée nativement sur le
 canonique (rien à capturer) ; les annonces N000/N001 et le bandeau
 « COMBAT ! » sont déjà intégrés et affichés en français (audit r6) ; auditer
 les descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD
