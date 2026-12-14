@@ -292,12 +292,19 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    alpha33 ; voir `research/reports/boutique_prompts33.json` (0 échec) et
    `research/scripts/audit_shop_prompts33.py`. Les sept racines FE sont hors du
    manifeste curé ; `01514B` est inline sans pointeur localisé. La police 8 px
-   de la liste/prix/Giv reste non identifiée.
+   de la liste/prix/Giv reste non identifiée. Audit des fenêtres non observées
+   (ROM/script, `unobserved_prompts33.json`, 0 échec) : vingt-huit prompts FE
+   curés — six auberges, dix-huit transactions, deux portes, deux quêtes —
+   absents du projet et identiques dans l'EN, alpha32 et alpha33 ; aucun
+   pointeur CPU 3 octets trouvé pour 26 des 28 racines (deux candidats BE non
+   vérifiés). Liste curée, pas exhaustive ; ne pas refaire cet audit.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
    Commencer par les prompts de boutique r7 : curer les sept racines FE et les
    relocaliser avec le mécanisme existant, ou traduire `01514B` en place sur
-   17 octets au plus ; prouver ensuite par une capture native de boutique.
+   17 octets au plus ; ensuite les vingt-huit prompts FE non observés
+   (auberges, transactions, portes, quêtes) ; prouver par capture native dès
+   qu'une route de capture existe (aucune aujourd'hui pour boutique/auberges).
 5. Relire le français en contexte, uniformiser glossaire/noms et parcourir zones,
    dialogues, combats et vraies sauvegardes/chargements. CONTINUE réel non certifié.
 6. Prouver l’extraction complète avant de donner un pourcentage global.

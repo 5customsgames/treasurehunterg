@@ -208,6 +208,39 @@ reste donc au niveau ROM/script et remplace la ligne « boutique non auditée »
   `research/scripts/audit_shop_prompts33.py` ; vue d'ensemble r7 dans
   `labels_hors_panneau_audit32.json`.
 
+## Audit des fenêtres non observées (ROM/script, non natif)
+
+Même méthode que l'audit boutique, étendue aux autres fenêtres sans capture
+native : vingt-huit prompts anglais visibles identifiés, tous terminés FE, tous
+absents de `projet_fr.json` et identiques à l'octet près dans l'EN, alpha32 et
+le candidat alpha33 :
+
+- six prompts d'auberge (`09BE60`, `09BEC1`, `09BF5B`, `09BFBB`, `09BFF8`,
+  `09C010`) : accueil/prix Sebia, Akrass, Ravi et confirmation ;
+- dix-huit prompts de transaction : vente d'objets (`01793E`), grenouilles
+  (`0A2641`, `0A2675`, `0A74C5`, `0A74EE`, `19177E`, `191AA4`), extraits et
+  remèdes (`0A6DD2`, `0A6F59`), Galgaga (`0B9C54`, `0B9C6D`), acheteurs de la
+  région 191 (`191492`, `191552`, `19167D`, `1916C0`, `191831`, `191933`,
+  `191B2D`) ;
+- deux prompts de porte (`1933E7` Hi-potion, `193535`) ;
+- deux prompts de quête/accompagnement (`09D5A6`, `09ECDF`).
+
+Limites démontrées :
+
+- un scan brut de toutes les chaînes FE précédées de `0F` rend des milliers de
+  candidats, la plupart du code ou des fragments : la liste est curée, pas
+  exhaustive ;
+- recherche d'adresses CPU 3 octets (petit puis grand endian, `pc_to_cpu`) dans
+  toute la ROM : aucun candidat pour 26 des 28 racines ; deux candidats de
+  séquence d'octets BE (`0A2675` → `25BFDC`, `09ECDF` → `2D94C7`), non vérifiés
+  et probablement faux positifs. Le moteur atteint donc ces racines par un
+  autre mécanisme (référence relative ou calcul à l'exécution) : non testé ;
+- sens japonais vérifié au même décalage dans `jp.sfc` ; aucune capture native
+  d'auberge, de vente ou de porte n'existe.
+
+Preuves : `research/reports/unobserved_prompts33.json` (0 échec) et
+`research/scripts/audit_unobserved_prompts33.py`.
+
 ## Tests actuels et limites
 
 - 33 contrôles structurels relancés après la correction de l'invariant
@@ -257,18 +290,25 @@ idempotents. Après le commit de cette livraison, lancer
 Ensuite suivre la liste « next » de l'audit r7
 (`labels_hors_panneau_audit32.json` / `boutique_prompts33.json`) : la boutique
 est auditée au niveau ROM/script (huit prompts anglais identifiés, aucun
-couvert par le projet) mais aucune capture native n'existe ; politique des
-noms propres tranchée : Red/Blue conservés (`naming_policy33.json`, 0 échec) ;
-la barre du bas en bataille est démontrée nativement sur le
+couvert par le projet) mais aucune capture native n'existe ; les fenêtres non
+observées sont à leur tour auditées au niveau ROM/script : vingt-huit prompts
+FE curés (auberges, transactions, portes, quêtes), aucun pointeur CPU 3 octets
+retrouvé pour 26 d'entre eux (`unobserved_prompts33.json`, 0 échec) ;
+politique des noms propres tranchée : Red/Blue conservés (`naming_policy33.json`,
+0 échec) ; la barre du bas en bataille est démontrée nativement sur le
 canonique (rien à capturer) ; les annonces N000/N001 et le bandeau
-« COMBAT ! » sont déjà intégrés et affichés en français (audit r6) ; auditer
-les descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD
+« COMBAT ! » sont déjà intégrés et affichés en français (audit r6) ; il reste
+les descriptions d'objets à auditer. ATTAK/POWER/GUARD
 (clôture documentaire) et anneaux colorés 0x14D..0x14F (écrasés par le
 moteur, indifférents à la langue) sont clos. Rechercher les véritables
 ressources et références japonaises avant d'ajouter des champs. Ne pas
 recommencer les trois commandes déjà intégrées, les dix libellés HUD, les
-deux-points HUD alpha33 déjà prouvés, ni la barre du bas. Continuer ensuite les
-lecteurs manquants, la relecture en contexte, les zones et le parcours complet.
+deux-points HUD alpha33 déjà prouvés, ni la barre du bas. Reprendre ensuite
+l'implémentation des prompts : curer les racines FE (boutique puis fenêtres
+non observées), traduire `01514B` en place, construire un nouveau candidat ;
+la preuve native de boutique reste en attente d'une route de capture. Continuer
+ensuite les lecteurs manquants, la relecture en contexte, les zones et le
+parcours complet.
 
 ## Historique ci-dessous
 

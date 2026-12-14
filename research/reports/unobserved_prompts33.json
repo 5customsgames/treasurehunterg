@@ -1,0 +1,581 @@
+{
+  "method": "ROM/script only; no native shop or inn capture exists.",
+  "scope": "Six inn prompts, item/frog trade prompts, two gate prompts and two quest/companion prompts, all FE-terminated and outside the curated project spans.",
+  "counts": {
+    "total": 28,
+    "by_kind": {
+      "inn": 6,
+      "trade": 18,
+      "gate": 2,
+      "quest": 2
+    }
+  },
+  "shop_reference": "research/reports/boutique_prompts33.json",
+  "pointer_search": {
+    "note": "Whole-ROM search for the 3-byte little-endian and big-endian CPU addresses (pc_to_cpu). A hit is a candidate only, not a proof of consumer.",
+    "no_candidate": [
+      "09BE60",
+      "09BEC1",
+      "09BF5B",
+      "09BFBB",
+      "09BFF8",
+      "09C010",
+      "01793E",
+      "0A2641",
+      "0A6DD2",
+      "0A6F59",
+      "0A74C5",
+      "0A74EE",
+      "0B9C54",
+      "0B9C6D",
+      "191492",
+      "191552",
+      "19167D",
+      "1916C0",
+      "19177E",
+      "191831",
+      "191933",
+      "191AA4",
+      "191B2D",
+      "1933E7",
+      "193535",
+      "09D5A6"
+    ],
+    "candidates": [
+      {
+        "offset": "0A2675",
+        "cpu": "94A675",
+        "le": [],
+        "be": [
+          "25BFDC"
+        ]
+      },
+      {
+        "offset": "09ECDF",
+        "cpu": "93ECDF",
+        "le": [],
+        "be": [
+          "2D94C7"
+        ]
+      }
+    ]
+  },
+  "prompts": [
+    {
+      "offset": "09BE60",
+      "length": 46,
+      "kind": "inn",
+      "role": "Sebia : accueil et prix",
+      "english": "Welcome to the Sebia Inn. It'll\nbe <F8:04025E0170> Giv in advance. OK? ",
+      "japanese": "セビアのやどやへ　ようこそ<J:0C5>\n<F8:04025E0170><J:0B3><J:0B4><J:0C4><J:13A><J:15A>でいただきます<J:0C5>\nよろしいですか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09BE8E",
+      "pointer_candidates": {
+        "cpu": "93BE60",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "09BEC1",
+      "length": 34,
+      "kind": "inn",
+      "role": "Sebia : confirmation",
+      "english": "<F8:04025E0170> Giv in advance, please.\nWill you be staying?  ",
+      "japanese": "<J:13A><J:15A>で<F8:04025E0170><J:0B3><J:0B4>おねがいします<J:0C5>\nおとまりになりますか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09BEE3",
+      "pointer_candidates": {
+        "cpu": "93BEC1",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "09BF5B",
+      "length": 54,
+      "kind": "inn",
+      "role": "Akrass : accueil et prix",
+      "english": "Welcome to the Akrass Inn. Will\nyou be staying with us? It's  <F8:04025E0170>\nGiv, in advance. ",
+      "japanese": "<J:272>の<J:37B>アクラスの<J:0EB><J:0E7>へようこそ<J:0C5>\nしゅくはくは<F8:04025E0170><J:0B3><J:0B4>となっております\nおとまりになりますか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09BF91",
+      "pointer_candidates": {
+        "cpu": "93BF5B",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "09BFBB",
+      "length": 29,
+      "kind": "inn",
+      "role": "Akrass : confirmation",
+      "english": "<F8:04025E0170> Giv per night. OK?      ",
+      "japanese": "いっぱく<F8:04025E0170><J:0B3><J:0B4>でございます<J:0C5>\nよろしいですか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09BFD8",
+      "pointer_candidates": {
+        "cpu": "93BFBB",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "09BFF8",
+      "length": 19,
+      "kind": "inn",
+      "role": "Ravi : prix par nuit",
+      "english": "How 'bout <F8:04025E0170> Giv a night? ",
+      "japanese": "ひとばん<F8:04025E0170><J:0B3><J:0B4>でどうだい？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09C00B",
+      "pointer_candidates": {
+        "cpu": "93BFF8",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "09C010",
+      "length": 13,
+      "kind": "inn",
+      "role": "dormir maintenant ?",
+      "english": "Are you going to sleep now? ",
+      "japanese": "おやすみになられますか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09C01D",
+      "pointer_candidates": {
+        "cpu": "93C010",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "01793E",
+      "length": 15,
+      "kind": "trade",
+      "role": "vente : « Got anything for me? »",
+      "english": "Got anything for me?",
+      "japanese": "もちものを<J:11B>い<J:11E>ります<J:0C5>",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "01794D",
+      "pointer_candidates": {
+        "cpu": "82F93E",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "0A2641",
+      "length": 21,
+      "kind": "trade",
+      "role": "vente de grenouille : offre",
+      "english": "That's a fine-looking frog. You\nlooking to sell?  ",
+      "japanese": "お<J:0C4><F8:1678>じゃないか<J:0C5>\n<J:11F>ってくれるのか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0A2656",
+      "pointer_candidates": {
+        "cpu": "94A641",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "0A2675",
+      "length": 48,
+      "kind": "trade",
+      "role": "vente de grenouille : 10 Giv",
+      "english": "Well, the going price for frogs\nis 10 Giv apiece. You've got  <F8:04015D0170>\nfrogs there, so... how's  <F8:04035E0170> Giv?  ",
+      "japanese": "1<F8:1678>10<J:0B3><J:0B4><J:0C4>\nきみが<J:0D7>ってるのは<J:0C4><F8:04015D0170><F8:1678>だから<J:0C4>\n<F8:04035E0170><J:0B3><J:0B4>でいいかね？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0A26A5",
+      "pointer_candidates": {
+        "cpu": "94A675",
+        "le": [],
+        "be": [
+          "25BFDC"
+        ]
+      }
+    },
+    {
+      "offset": "0A6DD2",
+      "length": 51,
+      "kind": "trade",
+      "role": "vente : extrait de grenouille",
+      "english": "Well, this here's <F8:1652>and it's an\nextract from frogs that's good for\nhealing. How about it?",
+      "japanese": "<F8:1652>は<J:0C4>タラリタラリと\n<F8:1678>から<J:11E>った<J:17C>だ<J:0C5>\nすぐに<J:17D><J:17E><J:17F><J:180>できるぞ<J:0C5><J:11B>っていきな",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0A6E05",
+      "pointer_candidates": {
+        "cpu": "94EDD2",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "0A6F59",
+      "length": 41,
+      "kind": "trade",
+      "role": "vente : remède",
+      "english": "It's the all-healing wonder-drug,\n<F8:1652>! The burnin' means it's\nworkin'! How about it?",
+      "japanese": "ピッとぬってパッとなおる\n<J:17D><J:17E><J:17F><J:180>のクスリ<J:0C4><F8:1652>だ<J:0C5>\n<J:11B>っていきな<J:0C5>",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0A6F82",
+      "pointer_candidates": {
+        "cpu": "94EF59",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "0A74C5",
+      "length": 15,
+      "kind": "trade",
+      "role": "vente de grenouille : offre",
+      "english": "So, got any deals for me? ",
+      "japanese": "<F8:1678>を<J:11F>ってくれないか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0A74D4",
+      "pointer_candidates": {
+        "cpu": "94F4C5",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "0A74EE",
+      "length": 48,
+      "kind": "trade",
+      "role": "vente de grenouille : 15 Giv",
+      "english": "The going price is 15 Giv per\nfrog, and you've got  <F8:04015D0170>. Is  <F8:04035E0170>\nGiv a deal? ",
+      "japanese": "1<F8:1678>15<J:0B3><J:0B4>でどうだ？\n<F8:04015D0170><F8:1678><J:0D7>ってるようだから<J:0C4>\n<F8:04035E0170><J:0B3><J:0B4>でいいだろ？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0A751E",
+      "pointer_candidates": {
+        "cpu": "94F4EE",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "0B9C54",
+      "length": 11,
+      "kind": "trade",
+      "role": "Galgaga : « this frog? »",
+      "english": "this frog?",
+      "japanese": "っくり<J:0C5>くれるのか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0B9C5F",
+      "pointer_candidates": {
+        "cpu": "979C54",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "0B9C6D",
+      "length": 31,
+      "kind": "trade",
+      "role": "Galgaga : échange Hi-potion",
+      "english": "Oh come on... Let me see what I\ncan offer you... ehr... here's a\nHi-potion. How about it? ",
+      "japanese": "くれよ<J:0C4>くれよ<J:0C5>\n<F8:167E>をあげるからさ<J:0C5>\nな<J:0C4>な<J:0C4>いいだろ？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "0B9C8C",
+      "pointer_candidates": {
+        "cpu": "979C6D",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "191492",
+      "length": 50,
+      "kind": "trade",
+      "role": "vente groupée : confirmation",
+      "english": "Hihihihi. I will take your\n <F8:04015D0170> <F8:1642>together. Will you\nsell it all for  <F8:04035E0170> Giv?",
+      "japanese": "ひひひひ<J:0C5><F8:1642>を\n<F8:04015D0170>コ<J:0D7>っちょるじゃないか<J:0C5>\nぜんぶで<F8:04035E0170><J:0B3><J:0B4>で<J:11F>ってくれぬか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "1914C4",
+      "pointer_candidates": {
+        "cpu": "B29492",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "191552",
+      "length": 38,
+      "kind": "trade",
+      "role": "vente : 280 Giv par objet",
+      "english": "For  <F8:04015D0170> <F8:1602>I'll give you\n <F8:04035E0170> Giv. Is it a deal? ",
+      "japanese": "<F8:1602><F8:04015D0170><J:172><J:0C4><F8:04035E0170><J:0B3><J:0B4>で\n<J:11B>い<J:11E>りますけど<J:0C4>いかが？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "191578",
+      "pointer_candidates": {
+        "cpu": "B29552",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "19167D",
+      "length": 20,
+      "kind": "trade",
+      "role": "marchand : achat ou vente ?",
+      "english": "Are you buying, or selling?  ",
+      "japanese": "お<J:182>さん<J:0C4><J:11B>うのかね<J:11F>るのかね<J:0C5>",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "191691",
+      "pointer_candidates": {
+        "cpu": "B2967D",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "1916C0",
+      "length": 17,
+      "kind": "trade",
+      "role": "marchand : 5 pour 100 Giv",
+      "english": "5 for 100 Giv. Well? ",
+      "japanese": "5<J:1B3>で100<J:0B3><J:0B4>だ<J:0C5>いいかね？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "1916D1",
+      "pointer_candidates": {
+        "cpu": "B296C0",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "19177E",
+      "length": 49,
+      "kind": "trade",
+      "role": "vente : 8 Giv par grenouille",
+      "english": "1 frog for 8 Giv is the going\nrate. You have  <F8:04015D0170> frogs, so how's\n<F8:04035E0170> Giv? ",
+      "japanese": "1<F8:1678>8<J:0B3><J:0B4>が<J:1D9><J:112>だ<J:0C5>\n<F8:04015D0170><F8:1678><J:0C4><J:0D7>ってるようだから\n<F8:04035E0170><J:0B3><J:0B4>でどうだね<J:0C5>",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "1917AF",
+      "pointer_candidates": {
+        "cpu": "B2977E",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "191831",
+      "length": 36,
+      "kind": "trade",
+      "role": "vente : bottes puantes",
+      "english": "It looks like you have  <F8:04015D0170> pairs,\nso how's  <F8:04035E0170> Giv?",
+      "japanese": "<F8:04015D0170>ソク<J:0D7>ってるようですから<J:0C4>\n<F8:04035E0170><J:0B3><J:0B4>でいかがですか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "191855",
+      "pointer_candidates": {
+        "cpu": "B29831",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "191933",
+      "length": 30,
+      "kind": "trade",
+      "role": "vente : 1200 Giv",
+      "english": "I'm begging you! Won't you give\nme your <F8:164B>. I'll give you\n1200 Giv!",
+      "japanese": "たのむよ<J:0C4><F8:164B>を\nゆずってくれないか<J:0C5>1200<J:0B3><J:0B4>だすよ",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "191951",
+      "pointer_candidates": {
+        "cpu": "B29933",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "191AA4",
+      "length": 42,
+      "kind": "trade",
+      "role": "vente : total",
+      "english": " <F8:04015D0170> frogs for  <F8:04035E0170> Giv. How's that?\n   ",
+      "japanese": "<F8:1678><J:11B>います<J:0C5>\n<F8:04015D0170><J:1B3>ですと<F8:04035E0170><J:0B3><J:0B4>です<J:0C5>\nよろしいですか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "191ACE",
+      "pointer_candidates": {
+        "cpu": "B29AA4",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "191B2D",
+      "length": 45,
+      "kind": "trade",
+      "role": "vente : poupée 1220 Giv",
+      "english": "Won't you buy a doll? It's Dr.\nHello's invention, <F8:1677>!\nOnly 1220 Giv! ",
+      "japanese": "<J:0D1><J:1F1>を<J:11B>わないか？\nハロー<J:0D4><J:1F2><J:15D>の<J:232><J:14A><J:17A><J:0C4><F8:1677>！\n1220<J:0B3><J:0B4>でいいよ<J:0C5>",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "191B5A",
+      "pointer_candidates": {
+        "cpu": "B29B2D",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "1933E7",
+      "length": 45,
+      "kind": "gate",
+      "role": "porte : Hi-potion",
+      "english": "I am fueled by Hi-potions. Give\nme one and I will let you pass. ",
+      "japanese": "ワタクシは<F8:167E>が\nえねるぎーゲンだから　<F8:167E>を\nクレるのナラ　とおしてアゲヤンショ<J:0C5>",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "193414",
+      "pointer_candidates": {
+        "cpu": "B2B3E7",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "193535",
+      "length": 14,
+      "kind": "gate",
+      "role": "porte : « Are you a bother? »",
+      "english": "Are you a bother?  ",
+      "japanese": "キサマはジャマするモノか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "193543",
+      "pointer_candidates": {
+        "cpu": "B2B535",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "09D5A6",
+      "length": 52,
+      "kind": "quest",
+      "role": "prisonnier évadé : aide",
+      "english": "Somebody busted through the\nwall and escaped! Could you catch\nhim for me? ",
+      "japanese": "<J:218>をやぶって<J:0F1>げた<J:151>いヤツがいるんだ\nどうか<J:0C4>お<J:1AB>いだ<J:0C5>その<J:151>いヤツを\nつかまえてくれないか？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09D5DA",
+      "pointer_candidates": {
+        "cpu": "93D5A6",
+        "le": [],
+        "be": []
+      }
+    },
+    {
+      "offset": "09ECDF",
+      "length": 48,
+      "kind": "quest",
+      "role": "chèvre : accompagner ?",
+      "english": "I think my little goat is in\nthis forest somewhere. Can I come\nalong with you?  ",
+      "japanese": "<J:0B7>ヤギなんだ<J:0C5>この<J:23E>のどこかにいると\n<J:0E0>うんだけど<J:0C5>\nおにーちゃんたちについていってもいい？",
+      "terminator": "FE",
+      "covered_by": null,
+      "identical_alpha32": true,
+      "identical_alpha33": true,
+      "end_offset": "09ED0F",
+      "pointer_candidates": {
+        "cpu": "93ECDF",
+        "le": [],
+        "be": [
+          "2D94C7"
+        ]
+      }
+    }
+  ],
+  "failures": [],
+  "limits": [
+    "The list is curated, not exhaustive: a raw 0F+FE scan returns thousands of candidates, most of them code noise or fragments.",
+    "26 of 28 roots have no 3-byte LE/BE CPU address candidate anywhere in the ROM; the engine must reach them by another mechanism (relative reference or runtime computation), which remains untested.",
+    "The BE byte-sequence candidates listed under pointer_search are unverified and probably false positives; they are recorded for transparency only.",
+    "No native capture of an inn, sale or gate window exists; byte identity proves the current build still contains the English text.",
+    "The 8 px shop list/price/Giv renderer is still not identified."
+  ]
+}
