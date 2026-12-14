@@ -205,9 +205,14 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 3. Le panneau de statut est intégré et livré en alpha31 avec sa sémantique
    validée sur le japonais (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR,
    ROM `8b50ac64…`, preuve native frame53500 0 échec, régression alpha30 à
-   l'octet près). Auditer les autres libellés encore anglais, dont
-   ATTAK/POWER/GUARD s'ils existent hors du panneau : identifier pointeurs,
-   ressources, alias et limites ; vérifier le japonais. Ne pas refaire
+   l'octet près). Audit hors panneau fait (`research/reports/
+   labels_hors_panneau_audit32.json`) : la barre d'action du bas (DF9BB2
+   lignes 2-3 → runtime rows 23-24, vscroll 492) reste en anglais — « HP »
+   (tuiles 0x140/0x141) non couvert par alpha31, proposition « PV » en
+   attente de décision ; « ACT » inchangé ; nom « BLUE » = nom propre
+   pré-rendu, politique à trancher ; chiffres indifférents. ATTAK/POWER/GUARD
+   clos : doc alpha30 uniquement, jamais observés dans le jeu. Fenêtre
+   EXAMINER jamais capturée : run Mesen dédié nécessaire. Ne pas refaire
    H000..H009.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
