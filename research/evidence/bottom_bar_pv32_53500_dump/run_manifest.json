@@ -1,0 +1,13 @@
+{
+  "rom_sha256": "c8a52327784a221346cd80674d9d24f822bc44dbaa29af596e12b6db4a47db49",
+  "script_sha256": "abdd57d1b4f250f5dc4725adf9f54eb0eea066688536cec212d681bc7f53e320",
+  "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "expected_frames": 53820,
+  "mode": "bottom_bar_pv32_dump",
+  "timeout_seconds": 368,
+  "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+  "load_state_frame": 52340,
+  "base_script": "work/emulation/hud31_53500/run.lua",
+  "exit_code": 0,
+  "completed_frames": "53820"
+}

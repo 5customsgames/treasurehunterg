@@ -2,7 +2,7 @@
   "audit": "libellés anglais restants hors du panneau de statut",
   "version": "alpha32-audit (rapport seulement, aucune modification de ROM)",
   "date": "2026-12-14",
-  "revision": "r2 — complété après inspection des montages de runs alpha29 (montage_alpha30_battle_*.png, zooms)",
+  "revision": "r3 — ajoute le candidat PV32 (barre du bas « PV ») et sa preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
   "sources": {
     "en_sha256": "aa330a62 (base EN Metalhawk v1.0b2, figée)",
     "fixture_run": "hud_sp_faible_r2_53500",
@@ -78,10 +78,41 @@
       "conclusion": "NON OBSERVÉS / hérité non vérifié — clos, aucune ressource ROM à corriger"
     }
   },
+  "pv32_candidate": {
+    "titre": "candidat « PV » pour la barre d'action du bas (remplace « HP ») — construit et prouvé nativement, adoption en attente de décision",
+    "build_script": "research/scripts/prototype_bottom_bar_pv32.py",
+    "base_rom": "work/treasure_hunter_fr_alpha31.sfc (SHA 8b50ac64…)",
+    "candidate_rom": "work/bottom_bar_pv32_candidate.sfc (SHA c8a52327…)",
+    "changement": "page0 t040 (0x140) := copie de t041 (P natif) ; t041 (0x141) := copie de 0x1D6 (V natif). Seule f0 change ; le tilemap DF9BB2 est intact (c8/c9 référencent toujours 0x140/0x141), donc le moteur peint « PV » aux deux emplacements.",
+    "source_du_V": {
+      "tile": "page0 0x1D6 (n=0xD6)",
+      "verification": "glyphe V convergent authentique (deux barres 233..233 -> pointe ..222...) dans le bloc page0 n=0xD0..0xDF de glyphes complets au même style embossé (R/U/A/2/I/0/V/M/Q/1/5/…/L/E) ; non référencé par le template DF9BB2 ni par aucun dump VRAM runtime ; la copie (pas le déplacement) laisse la source intacte octet-pour-octet",
+      "croisement_jp": "jp.sfc décompresse f0 au même offset 0x2F8020 mais la page0 EN a été repeinte par le traducteur (indices non alignés, tailles compressees EN 1720 vs JP 2462) ; le V est donc une ressource de la page EN, cohérente avec la barre du bas EN — suffisant pour le style",
+      "art": ["233..233", "233..233", "233..233", "233..233", "2233333.", ".22333..", "..2333..", "..222..."]
+    },
+    "securite_demontrer_avant_repassage": [
+      "CHR 0x140/0x141 runtime == statique en exploration (frame 53500, alpha31) et en bataille (frame 53810, alpha29) : le moteur ne les réécrit pas, le repassage sera visible",
+      "0x140/0x141 référencés uniquement par le template row 2 c8/c9 (barre du bas) et la barre du bas de bataille ; les hits bg0/bg2/bg3 sont des faux positifs du tileset monde (base/palette CHR différentes)",
+      "alpha31 laisse 0x140/0x141 et 0x1D6 identiques octet-pour-octet à EN : sources intactes",
+      "le panneau de statut alpha31 n'utilise pas 0x140/0x141 : panneau non affecté",
+      "chiffres t050-t059 runtime == statique (sûrs, non touchés de toute façon) ; tuiles nom t060-t069 = scratch moteur (non touchées) ; anneaux 0x14D-0x14F = indicateurs graphiques moteur (non touchés)"
+    ],
+    "controle_integrite_candidat": "seuls 1256 octets diffèrent d'alpha31, tous dans la zone f0 compressée [0x2F8020,0x2F89BE) ; f1 et tilemap identiques ; dans f0 seules les tuiles 0x40/0x41 diffèrent, toutes les autres identiques, 0x1D6 intacte ; f0 recompressé 1841/2462 octets (capacité F0_CAP=0x99E) avec roundtrip vérifié",
+    "preuve_native": {
+      "run": "work/emulation/bottom_bar_pv32_53500_dump (runner work/run_bottom_bar_pv32_dump.py, base hud31_53500/run.lua)",
+      "rom_sha256": "c8a52327…",
+      "frames": "savestate 52340 -> stop 53820, complete.txt == '53820', exit 0",
+      "barre_exploration_53500": "« PV 62/62 » (ligne 1) + « ACT 8/8 » (ligne 2), nom BLUE intact, anneaux 02/04/06 et jauge intactes — zoom_bottom_full.png",
+      "barre_portraits_52900": "bande orange avec portraits de personnages, chacun libellé « PV » (99 et 62) — la barre de portraits utilise les mêmes tuiles 0x140/0x141, donc le repassage l'a aussi touchée — zoom_52900_bar.png",
+      "panneau_statut_53500": "reste entièrement en français (NIV, PV, SP, ATTAQUE, VITESSE, GARDE AV/AR, CRITIQUE, ESQUIVE, FAIBLE) avec police compacte distincte de la police épaisse de la barre — zoom_status_panel.png",
+      "vram_runtime_53500": "CHR 0x140 == P natif et 0x141 == V natif (le moteur ne les a pas écrasées) ; tuiles voisines 0x142 (A) et 0x156 (6) intactes",
+      "conclusion": "« PV » démontré nativement sur la barre d'action d'exploration ET sur la barre de portraits ; panneau de statut inchangé"
+    },
+    "barre_de_bataille": "inférée, non capturée nativement sur le candidat : la barre du bas de bataille référence 0x140/0x141 (dump alpha29 row 23 c08/c09), le tilemap du candidat == alpha31 (inchangé), et le CHR 0x140/0x141 runtime==statique en bataille (alpha29) ; donc la barre de bataille peindra les mêmes bitmaps P/V. Chaîne de faits démontrés menant à une infère solide, mais pas de capture bataille directe du candidat."
+  },
   "assumed": {
     "examiner_enemy_variant": "la variante EXAMINER sur ennemi réutiliserait la même fenêtre de statut et les mêmes tuiles bitmap (donc couverte par alpha31) ; les noms d'ennemis viendraient de la banque de textes (bestiaire) — non vérifié capture par capture",
-    "jp_bottom_bar": "la barre du bas JP afficherait vraisemblablement le nom en kana et HP/ACT en latin ; non vérifié (pas de capture JP)",
-    "hp_pv_width": "le repassage des tuiles 0x140/0x141 en « PV » aurait la même largeur (2 tuiles) ; non prouvé par un rendu"
+    "jp_bottom_bar": "la barre du bas JP afficherait vraisemblablement le nom en kana et HP/ACT en latin ; non vérifié (pas de capture JP)"
   },
   "untested": [
     "boutique, description d'objet en bataille, autres fenêtres non observées : non auditées dans cette passe",
@@ -90,7 +121,7 @@
     "comportement exact de l'écriture runtime des anneaux 0x14D-0x14F (shape prouvée, écrasement non tracé)"
   ],
   "proposals_fr": {
-    "bottom_bar_HP": "proposer « PV » pour cohérence avec le panneau de statut et la fenêtre de bataille (2 tuiles, même largeur que « HP ») ; décision éditoriale en attente",
+    "bottom_bar_HP": "« PV » construit et prouvé nativement (candidat PV32, voir pv32_candidate) : barre d'exploration et barre de portraits affichent « PV », largeur identique (2 tuiles), police épaisse d'origine conservée ; décision éditoriale en attente pour promouvoir le candidat en alpha32",
     "bottom_bar_ACT": "« ACT » inchangé (décision HUD validée)",
     "name": "noms RED/BLUE inchangés en attendant la politique des noms propres (dynamiques, repaint coûteux)",
     "values_and_digits_and_rings": "inchangés (indifférents à la langue)",
@@ -98,7 +129,8 @@
     "battle_bitmap": "conserver « BATTLE!! » (recommandation), décision en attente"
   },
   "next": [
-    "trancher HP→PV barre du bas (deux modes : exploration et bataille) et politique des noms propres, puis repaint des tuiles 0x140/0x141 si validé",
+    "valider l'adoption du candidat PV32 en alpha32 (barre du bas « PV » démontrée sur exploration + portraits) ; trancher la politique des noms propres",
+    "capturer nativement la barre du bas en bataille sur le candidat PV32 (inférée mais non capturée) pour compléter la preuve",
     "recâbler les annonces N000/N001 (trace native du renderer rapide) — travail distinct, hérité d'audit28",
     "auditer boutique / description d'objet / autres fenêtres non observées",
     "relire les zones et parcours complets avec les lecteurs disponibles"

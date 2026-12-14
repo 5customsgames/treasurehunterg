@@ -205,11 +205,22 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 3. Le panneau de statut est intégré et livré en alpha31 avec sa sémantique
    validée sur le japonais (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR,
    ROM `8b50ac64…`, preuve native frame53500 0 échec, régression alpha30 à
-   l'octet près). Audit hors panneau r2 fait (`research/reports/
+   l'octet près). Audit hors panneau r3 fait (`research/reports/
    labels_hors_panneau_audit32.json`) : la barre d'action du bas (DF9BB2
-   lignes 2-3 → runtime rows 23-24, vscroll 492) reste en anglais — « HP »
+   lignes 2-3 → runtime rows 23-24, vscroll 492) était en anglais — « HP »
    (tuiles 0x140/0x141, aussi en mode bataille avec portraits) non couvert
-   par alpha31, proposition « PV » en attente de décision ; « ACT » inchangé ;
+   par alpha31. Candidat PV32 construit et prouvé nativement
+   (`research/scripts/prototype_bottom_bar_pv32.py` → ROM
+   `work/bottom_bar_pv32_candidate.sfc` SHA `c8a52327…`, run
+   `work/emulation/bottom_bar_pv32_53500_dump`, complete 53820) : t040:=P
+   (copie de t041), t041:=V (copie de 0x1D6, glyphe V natif vérifié dans le
+   bloc page0 n=0xD0..0xDF, non référencé), seule f0 change (tilemap intact) ;
+   « PV » démontré sur la barre d'exploration (53500 « PV 62/62 ») ET la barre
+   de portraits (52900 « PV 99 »/« PV 62 »), panneau de statut intact, CHR
+   runtime 0x140/0x141 == P/V non écrasé par le moteur ; barre de bataille
+   inférée (mêmes tuiles, tilemap inchangé, runtime==statique alpha29) mais
+   non capturée sur le candidat ; adoption en alpha32 en attente de décision ;
+   « ACT » inchangé ;
    nom dynamique (RED et BLUE observés) = noms propres, politique à trancher ;
    anneaux colorés 0x14D-0x14F = indicateurs graphiques écrits par le moteur,
    clos. Fenêtre de statut en bataille (ATTACK/FGUARD/BGUARD/EVADE/ELM en
