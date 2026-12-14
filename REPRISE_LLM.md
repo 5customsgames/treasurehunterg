@@ -228,7 +228,7 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 3. Le panneau de statut est intégré et livré en alpha31 avec sa sémantique
    validée sur le japonais (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR,
    ROM `8b50ac64…`, preuve native frame53500 0 échec, régression alpha30 à
-   l'octet près). Audit hors panneau r5 fait (`research/reports/
+   l'octet près). Audit hors panneau r6 fait (`research/reports/
    labels_hors_panneau_audit32.json` ; le ZIP alpha32 figé contient la
    version r4 sous `verification_barre_actions32.json`) : la barre d'action
    du bas (DF9BB2 lignes 2-3 → runtime rows 23-24, vscroll 492) était en
@@ -256,10 +256,11 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    anneaux colorés 0x14D-0x14F = indicateurs graphiques écrits par le moteur,
    clos. Fenêtre de statut en bataille (ATTACK/FGUARD/BGUARD/EVADE/ELM en
    alpha29) = famille H000..H009 déjà traduite en alpha31 (preuve frame53500
-   en français), aucun run supplémentaire requis. Bandeau de bataille
-   (« BATTLE!! », « Grid level 1 », « Let's kick some ass! ») encore anglais :
-   brouillons N000/N001 inventoriés mais pointeurs natifs jamais recâblés
-   (audit28 « Not integrated ») — travail distinct à faire. ATTAK/POWER/GUARD
+   en français), aucun run supplémentaire requis. Bandeau de bataille déjà
+   en français : « COMBAT ! » (bitmap W000), « Niveau de grille 1 »,
+   « Éliminez tous les monstres ! » (N000/N001 recâblés 84:F8A8/84:F8C3) —
+   captures natives alpha29/alpha32 bit-identiques, audit r6
+   (`research/reports/verification_annonces_bataille32.json`). ATTAK/POWER/GUARD
    clos : doc alpha30 uniquement, jamais observés dans le jeu. Ne pas refaire
    H000..H009.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation

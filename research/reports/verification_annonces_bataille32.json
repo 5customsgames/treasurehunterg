@@ -1,0 +1,40 @@
+{
+  "titre": "Annonces de combat N000/N001 et bandeau « COMBAT ! » : déjà intégrés et affichés en français sur l'alpha32 canonique",
+  "version": "alpha32",
+  "date": "2026-12-14",
+  "statut": "démontré",
+  "objet": "Correction d'une conclusion d'audit r4 : les annonces N000/N001 et le bandeau W000 ne sont pas restés anglais ; ils sont recâblés et rendus en français dans les builds livrés (alpha29 et alpha32).",
+  "preuve_native": {
+    "runs": "work/emulation/bottom_bar_pv32_battle_control (alpha29 d2f50ab8) et bottom_bar_pv32_battle_alpha32 (alpha32 d1178b68), même route alpha29_banner_full_battle, complete.txt 54820, exit 0",
+    "frames": "52300-52500 : « COMBAT ! » (bitmap W000) + « Niveau de grille 1 » + « Éliminez tous les monstres ! » ; frames 52300/52400/52500 bit-identiques entre les deux runs (même SHA256 de PNG)",
+    "trace": "research/evidence/alpha29_banner_full_battle/battle_announcements.jsonl : initialisation aux frames 52247/52248 avec pointer 0x84F8A8 (N000) et 0x84F8C3 (N001) — les pointeurs recâblés sont ceux utilisés"
+  },
+  "octets_rom": {
+    "versions_verifiees": "alpha29 d2f50ab8..., alpha31 8b50ac64..., alpha32 d1178b68...",
+    "hook_263AE": "22 73 C6 FF (JSL vers le helper de centrage ; original 22 CA FF DF)",
+    "pointeurs": "N000 => 84:F8A8 (PC 0x278A8) ; N001 => 84:F8C3 (PC 0x278C3)",
+    "corps_francais": "N000 PC 0x278A8 : f8 1e 1f 34 41 30 2c 40 11 2f 30 11 32 3d 34 37 37 30 11 11 f8 04 01 f3 01 00 ff (texte décodé : <F8:1E>Niveau de grille  <F8:0401F30100>) ; N001 PC 0x278C3 : f8 1e c0 37 34 38 34 39 30 45 11 3f 3a 40 3e 11 37 30 3e 11 38 3a 39 3e 3f 3d 30 3e 11 0c ff (texte décodé : <F8:1E>Éliminez tous les monstres !)",
+    "slots_originaux": "PC 0x277C0 / 0x27894 conservent l'anglais d'origine (copie, pas déplacement) ; aucun lecteur natif ne les lit dans la route de combat capturée"
+  },
+  "correction_audit": {
+    "conclusion_r4": "« battle_banner_still_english » : annonces encore anglaises, recâblage jamais terminé",
+    "source_reelle": "la capture d'audit r4 (work/zoom_alpha30_battle_select_4_52400.png) provient du run alpha30_battle_select_4, dont run_manifest.json déclare la ROM d5ddd547... (prototype battle commands), et non l'alpha29 d2f50ab8 ; le prototype, construit depuis un état alpha29 antérieur à l'intégration du bandeau, montre donc le graphisme original. Les runs alpha30_battle_control_2..4, eux, sont bien d2f50ab8.",
+    "statut": "conclusion erronée par attribution de ROM ; remplacée par la présente preuve sur les artefacts livrés"
+  },
+  "bandeau_bitmap": {
+    "asset": "W000.message (famille battle_banner), français « COMBAT ! »",
+    "statut": "livré depuis alpha29 (thg_battle_banner.py ; verification_bandeau_combat29.json, 49 contrôles ; capture frame 52400)",
+    "restauration": "un champ vide restaure exactement le bitmap BATTLE!! d'origine (comportement de contrôle documenté) ; les prototypes de diagnostic peuvent donc montrer l'original",
+    "conclusion": "la recommandation r4 « conserver BATTLE!! » est sans objet : la traduction du bandeau est déjà faite et livrée"
+  },
+  "limites": [
+    "autres types de rencontres non re-capturés (le setup central recâblé est commun, mais non vérifié capture par capture)",
+    "parcours complet avec vraies sauvegardes/chargements non fait",
+    "preuve native sur la route de combat démontrée (état alpha25_cave_junction_east à 51930) uniquement"
+  ],
+  "fichiers_preuve": [
+    "research/evidence/annonces_combat_alpha32_52400.png",
+    "research/evidence/annonces_combat_alpha32_vs_alpha29_52400.png",
+    "research/evidence/alpha29_banner_full_battle/battle_announcements.jsonl"
+  ]
+}

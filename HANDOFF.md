@@ -150,7 +150,7 @@ inchangé.
   HUD remplis = `d1178b68…` (alpha32) ; drapeau absent ou faux + champs HUD
   présents = alpha31 `8b50ac64…` ; drapeau absent ou faux + champs HUD
   vidés = alpha30 `8b90491c…`.
-- Audit r5 : `research/reports/labels_hors_panneau_audit32.json` (le ZIP
+- Audit r6 : `research/reports/labels_hors_panneau_audit32.json` (le ZIP
   alpha32 figé contient la version r4 sous
   `verification_barre_actions32.json`).
 - Preuves et sources : `thg_bottom_bar.py`, `package_alpha32.py`,
@@ -200,13 +200,12 @@ près). Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
 anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
 idempotents. Après le commit de cette livraison, lancer
 `tools/verify_git_backup.py work/roms/en.sfc` et committer son rapport.
-Ensuite suivre la liste « next » de l'audit r5
+Ensuite suivre la liste « next » de l'audit r6
 (`labels_hors_panneau_audit32.json`) : trancher la politique des noms
-propres (RED/BLUE et le bandeau « BATTLE!! » conservés pour l'instant,
-décisions en attente) ; la barre du bas en bataille est démontrée
-nativement sur le canonique (rien à capturer) ;
-recâbler les annonces N000/N001 (brouillons français existants, pointeurs
-natifs jamais recâblés — hérité de l'audit28) ; auditer boutique,
+propres (RED/BLUE conservés pour l'instant, décision en attente) ; la
+barre du bas en bataille est démontrée nativement sur le canonique (rien
+à capturer) ; les annonces N000/N001 et le bandeau « COMBAT ! » sont déjà
+intégrés et affichés en français (audit r6) ; auditer boutique,
 descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD
 (clôture documentaire) et anneaux colorés 0x14D..0x14F (écrasés par le
 moteur, indifférents à la langue) sont clos. Rechercher les véritables
@@ -324,11 +323,12 @@ La limite224px a été testée avec28 glyphes W : les28 cellules sont visibles,
 boîte x16..240. Voir `verification_retouches_annonces28.json`. Ces fixtures ne
 prouvent pas les autres conditions de combat ou les niveaux réellement atteints.
 
-**Prochaine action utile :** identifier le bitmap BATTLE!! toujours anglais sur
-l'annonce, puis ALLIES/STATS/END TURN et leurs consommateurs. Continuer l'audit
-des autres lecteurs, l'extraction exhaustive et la relecture japonaise/française
-en contexte. Les30 conseils sont des brouillons ; seuls deux déclencheurs sont
-observés naturellement, les28 autres n'ont qu'une preuve de rendu provoqué.
+**Prochaine action utile :** auditer boutique, descriptions d'objets et les
+lecteurs restants ; le bitmap « COMBAT ! » et les annonces N000/N001 sont
+déjà intégrés (audit r6). Continuer l'extraction exhaustive et la relecture
+japonaise/française en contexte. Les30 conseils sont des brouillons ; seuls
+deux déclencheurs sont observés naturellement, les28 autres n'ont qu'une
+preuve de rendu provoqué.
 Le jeu complet est toujours loin d'être certifié. Aucun critère de fin n'est réduit.
 
 Les sections suivantes sont chronologiques : les mentions « non intégré »,

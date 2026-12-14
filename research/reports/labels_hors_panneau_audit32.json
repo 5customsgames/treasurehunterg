@@ -2,14 +2,14 @@
   "audit": "libellés anglais restants hors du panneau de statut",
   "version": "alpha32-audit (rapport d'audit ; le candidat PV32 décrit ici est adopté en alpha32 via bottom_bar_pv)",
   "date": "2026-12-14",
-  "revision": "r5 — barre du bas de bataille « PV » démontrée nativement sur l'artefact canonique d1178b68 (runs bottom_bar_pv32_battle_alpha32 + contrôle alpha29, rapport verification_barre_bataille32.json) ; r4 = adoption PV32 intégrée au pipeline (drapeau projet bottom_bar_pv, module thg_bottom_bar.py) ; r3 = candidat PV32 + preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
+  "revision": "r6 — annonces N000/N001 et bandeau « COMBAT ! » démontrés déjà intégrés (captures alpha29/alpha32, octets ROM, trace 52247/52248 ; rapport verification_annonces_bataille32.json) et correction de l'attribution des runs alpha30_battle_select_* (prototype d5ddd547, pas alpha29 d2f50ab8) ; r5 = barre du bas de bataille « PV » démontrée nativement sur le canonique ; r4 = adoption PV32 intégrée au pipeline (drapeau projet bottom_bar_pv, module thg_bottom_bar.py) ; r3 = candidat PV32 + preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
   "sources": {
     "en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b (base EN Metalhawk v1.0b2, figée)",
     "fixture_run": "hud_sp_faible_r2_53500",
     "fixture_frame": 53500,
     "fixture_rom": "work/hud_sp_faible_r2.sfc (candidat alpha31, SHA 8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078)",
     "vram_dump": "work/emulation/hud_sp_faible_r2_53500_dump/snesVideoRam.bin",
-    "alpha29_runs": "work/emulation/alpha30_battle_{select,control}_{2,3,4} (ROM réelle d2f50ab8 = alpha29, d'après run_manifest.json), alpha30_battle_commands_hold, alpha25_natural_battle_menu, alpha18_combat_window_v2"
+    "alpha29_runs": "alpha30_battle_control_{2,3,4} = alpha29 d2f50ab8 (run_manifest.json) ; ATTENTION : alpha30_battle_select_{2,3,4} ont tourné sur le prototype d5ddd547 (battle commands), pas sur l'alpha29 livré ; alpha30_battle_commands_hold, alpha25_natural_battle_menu, alpha18_combat_window_v2"
   },
   "perimeter": [
     "barre d'action du bas (nom du personnage + HP/ACT + valeurs + points colorés)",
@@ -61,21 +61,24 @@
       "observation": "tuiles runtime 0x14D/0x14E/0x14F (VRAM 0xD4D0/0xD4E0/0xD4F0, frame 53500) = formes d'anneaux troués identiques, palettes distinctes ; la police statique page0 t04D-04F = blobs pleins (différentes)",
       "conclusion": "les « 0 » colorés des points 02/04/06 sont des tuiles d'indicateur écritees par le moteur à l'exécution ; purely graphiques, indifférents à la langue — item clos (démontré)"
     },
-    "battle_banner_still_english": {
-      "observation": "work/zoom_alpha30_battle_select_4_52400.png (run alpha29) : « BATTLE!! » (bitmap) + « Grid level 1 » + « Let's kick some ass! » en anglais",
-      "inventory": "N000/N001 (assets 773/774 de projet_fr.json, famille battle_announcements) ont des brouillons français (« Niveau de grille », « Éliminez tous les monstres ! »), status draft, actifs",
-      "rom_probe": "les octets français encodés existent dans a29/a31 aux offsets 161962/161989 (juste après les originaux 161728/161940), mais l'affichage reste anglais : le recâblage des pointeurs natifs n'a jamais été terminé (battle_announcements_audit28.json : « Not integrated; static pointer evidence only »)",
-      "conclusion": "annonces de bataille = anglais restant connu et inventorié, intégration en attente ; ce n'est pas un oubli d'extraction"
-    },
     "battle_banner_bitmap": {
-      "observation": "« BATTLE!! » = bitmap stylisé (asset W000.message, famille battle_banner, offset 3141674) ; listé « unresolved » dans battle_announcements_audit28.json",
-      "conclusion": "décision éditoriale requise (recommandation : conserver « BATTLE!! » tel quel, bannière onomatopéique stylisée ; sinon repaint bitmap coûteux)"
+      "observation": "« BATTLE!! » = bitmap W000 (famille battle_banner) ; le build livré le remplace par « COMBAT ! » depuis alpha29 (thg_battle_banner.py ; verification_bandeau_combat29.json, 49 contrôles ; capture frame 52400).",
+      "restauration": "champ vide => restauration exacte du bitmap BATTLE!! d'origine (contrôle documenté) ; les prototypes de diagnostic (d5ddd547) montrent l'original.",
+      "conclusion": "décision prise : bandeau traduit ; la recommandation r4 « conserver BATTLE!! » est sans objet."
     },
     "battle_menu": "menu de bataille (5 commandes) re-confirmé entièrement en français dans work/zoom_alpha30_battle_select_4_53400.png : OBJETS / TALENTS / ALLIÉS / EXAMINER / FIN TOUR — hors périmètre de cet audit",
     "attak_power_guard": {
       "origin": "apparaissent uniquement dans la doc alpha30 (commit 2cff8ef, HANDOFF.md/REPRISE_LLM.md) comme exemples hérités non identifiés",
       "rom_search": "aucune occurrence possible par recherche ASCII : le moteur encode le texte en codes glyphes (thg_codec) et les libellés UI sont des tuiles bitmap prérendues ; les captures existantes ne les montrent jamais",
       "conclusion": "NON OBSERVÉS / hérité non vérifié — clos, aucune ressource ROM à corriger"
+    },
+    "battle_banner_french": {
+      "correction": "remplace « battle_banner_still_english » (audit r4), erronée par attribution de ROM.",
+      "observation": "captures natives des runs bottom_bar_pv32_battle_control (alpha29 d2f50ab8) et bottom_bar_pv32_battle_alpha32 (alpha32 d1178b68), frames 52300-52500 : « COMBAT ! » (bitmap), « Niveau de grille 1 », « Éliminez tous les monstres ! » ; frames 52300/52400/52500 bit-identiques entre les deux runs (même SHA PNG).",
+      "rom_check": "a29 d2f50ab8, a31 8b50ac64, a32 d1178b68 : hook 0x263AE = 22 73 C6 FF ; immédiats des pointeurs N000/N001 = 84:F8A8 / 84:F8C3 ; corps français aux PC 0x278A8/0x278C3 ; slots originaux 0x277C0/0x27894 intacts (anglais, copie).",
+      "trace": "alpha29_banner_full_battle/battle_announcements.jsonl : initialisation frames 52247/52248, pointer 0x84F8A8 (N000) et 0x84F8C3 (N001) — les pointeurs recâblés sont utilisés nativement.",
+      "source_erreur_r4": "work/zoom_alpha30_battle_select_4_52400.png vient de alpha30_battle_select_4, dont run_manifest.json déclare la ROM d5ddd547... (prototype battle commands), pas d2f50ab8 ; ce prototype, construit depuis un état alpha29 antérieur au bandeau, montre le graphisme original.",
+      "conclusion": "annonces de combat = français démontré sur les artefacts livrés ; plus rien à recâbler."
     }
   },
   "pv32_candidate": {
@@ -126,20 +129,19 @@
   "untested": [
     "boutique, description d'objet en bataille, autres fenêtres non observées : non auditées dans cette passe",
     "variante EXAMINER ennemi : run Mesen dédié possible mais non requis pour les libellés (mêmes tuiles)",
-    "recâblage des pointeurs des annonces N000/N001 (trace du renderer natif rapide) : toujours ouvert depuis audit28",
-    "comportement exact de l'écriture runtime des anneaux 0x14D-0x14F (shape prouvée, écrasement non tracé)"
+    "comportement exact de l'écriture runtime des anneaux 0x14D-0x14F (shape prouvée, écrasement non tracé)",
+    "autres types de rencontres : les annonces utilisent le même setup central recâblé, mais ne sont pas re-capturées type par type"
   ],
   "proposals_fr": {
     "bottom_bar_HP": "« PV » construit, prouvé nativement (candidat PV32, voir pv32_candidate) puis adopté en alpha32 : barre d'exploration et barre de portraits affichent « PV », largeur identique (2 tuiles), police épaisse d'origine conservée ; intégré au pipeline via le drapeau projet bottom_bar_pv",
     "bottom_bar_ACT": "« ACT » inchangé (décision HUD validée)",
     "name": "noms RED/BLUE inchangés en attendant la politique des noms propres (dynamiques, repaint coûteux)",
     "values_and_digits_and_rings": "inchangés (indifférents à la langue)",
-    "announcements": "utiliser les brouillons N000/N001 existants quand le recâblage des pointeurs sera fait",
-    "battle_bitmap": "conserver « BATTLE!! » (recommandation), décision en attente"
+    "announcements": "déjà intégrées et livrées : N000/N001 recâblés et rendus en français (preuve r6) ; aucune action restante.",
+    "battle_bitmap": "« COMBAT ! » livré depuis alpha29 ; l'option « conserver BATTLE!! » est sans objet (le champ vide restaure l'original si besoin)."
   },
   "next": [
     "trancher la politique des noms propres (RED/BLUE conservés pour l'instant ; le candidat PV32 est adopté en alpha32)",
-    "recâbler les annonces N000/N001 (trace native du renderer rapide) — travail distinct, hérité d'audit28",
     "auditer boutique / description d'objet / autres fenêtres non observées",
     "relire les zones et parcours complets avec les lecteurs disponibles"
   ]
