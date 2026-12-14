@@ -1,0 +1,318 @@
+{
+ "build": "HUD colons candidate: ATTAQUE:, GARDE AV:, GARDE AR:",
+ "status": "new candidate; alpha32 ZIP/IPS/manifest remain frozen and unchanged",
+ "sources": {
+  "base_rom": "work/roms/en.sfc",
+  "base_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "alpha32_rom": "work/treasure_hunter_fr_alpha32.sfc",
+  "alpha32_sha256": "d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33",
+  "candidate_rom": "work\\hud_colons33_candidate.sfc",
+  "candidate_sha256": "3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee",
+  "project": "outputs\\treasure_hunter_fr\\projet_fr.json",
+  "native_run": "work\\emulation\\hud_colons33_53500_dump",
+  "native_frame": 53500,
+  "native_run_manifest": {
+   "rom_sha256": "3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee",
+   "script_sha256": "bd6a0aeb6a5586228766b115ca12dde19f51a14c1bbc4bf8a643fd848d91ce12",
+   "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+   "expected_frames": 53820,
+   "mode": "hud_colons33_dump",
+   "timeout_seconds": 368,
+   "load_state_sha256": "680677b0cb7004c524131b7ca902f68e1a652fb05dfc13d479243a2c0e4dfd5c",
+   "load_state_frame": 52340,
+   "base_script": "work/emulation/hud31_53500/run.lua",
+   "exit_code": 0,
+   "completed_frames": "53820"
+  },
+  "baseline_run": "work\\emulation\\hud_sp_faible_r2_53500_dump",
+  "build_report": "work/hud_colons33.build.json"
+ },
+ "compression": {
+  "f0": {
+   "compressed": 1851,
+   "capacity": 2462
+  },
+  "map": {
+   "compressed": 1561,
+   "capacity": 1585
+  }
+ },
+ "labels": [
+  {
+   "name": "LV",
+   "id": "H000.message",
+   "english": "LV",
+   "french": "NIV",
+   "row": 31,
+   "cols": [
+    12,
+    13
+   ],
+   "tiles": [
+    "0x101",
+    "0x110"
+   ],
+   "width_px": 10,
+   "maximum_px": 16
+  },
+  {
+   "name": "HP",
+   "id": "H001.message",
+   "english": "HP",
+   "french": "PV",
+   "row": 31,
+   "cols": [
+    20
+   ],
+   "tiles": [
+    "0x111"
+   ],
+   "width_px": 8,
+   "maximum_px": 8
+  },
+  {
+   "name": "SP",
+   "id": "H002.message",
+   "english": "SP",
+   "french": "SP",
+   "row": 32,
+   "cols": [
+    20
+   ],
+   "tiles": [
+    "0x13B"
+   ],
+   "width_px": 8,
+   "maximum_px": 8
+  },
+  {
+   "name": "ATTACK",
+   "id": "H003.message",
+   "english": "ATTACK",
+   "french": "ATTAQUE:",
+   "row": 34,
+   "cols": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "tiles": [
+    "0x13C",
+    "0x13D",
+    "0x149",
+    "0x14A"
+   ],
+   "width_px": 32,
+   "maximum_px": 32
+  },
+  {
+   "name": "SPEED",
+   "id": "H004.message",
+   "english": "SPEED",
+   "french": "VITESSE",
+   "row": 34,
+   "cols": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "tiles": [
+    "0x14B",
+    "0x14C",
+    "0x15C",
+    "0x15D"
+   ],
+   "width_px": 26,
+   "maximum_px": 32
+  },
+  {
+   "name": "FGUARD",
+   "id": "H005.message",
+   "english": "FGUARD",
+   "french": "GARDE AV:",
+   "row": 35,
+   "cols": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "tiles": [
+    "0x15E",
+    "0x15F",
+    "0x16A",
+    "0x16B"
+   ],
+   "width_px": 32,
+   "maximum_px": 32
+  },
+  {
+   "name": "CRITICAL",
+   "id": "H006.message",
+   "english": "CRITICAL",
+   "french": "CRITIQUE",
+   "row": 35,
+   "cols": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "tiles": [
+    "0x16C",
+    "0x16D",
+    "0x16E",
+    "0x16F"
+   ],
+   "width_px": 28,
+   "maximum_px": 32
+  },
+  {
+   "name": "BGUARD",
+   "id": "H007.message",
+   "english": "BGUARD",
+   "french": "GARDE AR:",
+   "row": 36,
+   "cols": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "tiles": [
+    "0x17C",
+    "0x17D",
+    "0x17E",
+    "0x17F"
+   ],
+   "width_px": 32,
+   "maximum_px": 32
+  },
+  {
+   "name": "EVADE",
+   "id": "H008.message",
+   "english": "EVADE",
+   "french": "ESQUIVE",
+   "row": 36,
+   "cols": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "tiles": [
+    "0x18C",
+    "0x18E",
+    "0x18F",
+    "0x19C"
+   ],
+   "width_px": 26,
+   "maximum_px": 32
+  },
+  {
+   "name": "ELMT",
+   "id": "H009.message",
+   "english": "ELMT",
+   "french": "FAIBLE",
+   "row": 36,
+   "cols": [
+    17,
+    18,
+    19
+   ],
+   "tiles": [
+    "0x19E",
+    "0x19F",
+    "0x1B0"
+   ],
+   "width_px": 21,
+   "maximum_px": 24
+  }
+ ],
+ "native_verification": {
+  "tile_byte_matches": "31/31",
+  "failures": [],
+  "value_column_failures_vs_alpha31_baseline": [],
+  "colon_pixel_checks": [
+   {
+    "id": "H003.message",
+    "tile": "0x14A",
+    "bright_dots": true,
+    "bottom_shadow": true,
+    "pixels": "33300000;32200033;30000033;33300022;32200033;30000033;33300022;22200000"
+   },
+   {
+    "id": "H005.message",
+    "tile": "0x16B",
+    "bright_dots": true,
+    "bottom_shadow": true,
+    "pixels": "32323000;32323033;32323033;32323022;32323033;32323033;30232022;20020000"
+   },
+   {
+    "id": "H007.message",
+    "tile": "0x17F",
+    "bright_dots": true,
+    "bottom_shadow": true,
+    "pixels": "32330000;32323033;32323033;32332022;32323033;32323033;32323022;20202000"
+   }
+  ],
+  "display_mapping": "live BG3 tilemap 0x8000, live row = template row - 30",
+  "evidence_images": [
+   "research\\reports\\hud_colons33_native.png",
+   "research\\reports\\hud_colons33_closeup.png"
+  ]
+ },
+ "diff_audit": {
+  "changed_bytes_vs_alpha32": 1140,
+  "checksum_bytes_only_at_7FDC": [
+   "0x007FDC",
+   "0x007FDD",
+   "0x007FDE",
+   "0x007FDF"
+  ],
+  "changed_bytes_outside_checksum": 1136,
+  "changed_32k_pages_outside_checksum": {
+   "0x2F8000": 1136
+  },
+  "f0_changed_tiles": [
+   "0x14A",
+   "0x16A",
+   "0x16B",
+   "0x17E",
+   "0x17F"
+  ],
+  "f1_identical": true,
+  "tilemap_identical": true,
+  "explanation": "Only the compressed page-0 font stream and the checksum differ from alpha32. The colon is painted inside the existing last label tiles; the map, page 1 and the value columns are untouched."
+ },
+ "editorial_basis": {
+  "english_panel": "The English status panel prints ATTACK:, FGUARD: and BGUARD: with a colon; the French labels were longer and had filled the four-cell field, so the colon had been dropped.",
+  "placement": "A two-pixel colon with a bottom shadow is painted at the last two pixels of the fourth label tile. GARDE AV:/GARDE AR: use a two-pixel word gap instead of three so the text and colon fit in 32 px.",
+  "not_changed": "NIV, PV, SP, VITESSE, CRITIQUE, ESQUIVE and FAIBLE keep their current French labels without a colon; only the three requested left-column labels changed."
+ },
+ "regression_guard": {
+  "method": "Restore ATTAQUE, GARDE AV and GARDE AR without their colons and rebuild with the current code, then compare to the frozen alpha32 ROM.",
+  "result": "byte-identical d1178b68...; the refactored layout/painter changes no other label or byte."
+ },
+ "demonstrated": [
+  "The candidate reaches frame 53500 with exit 0 and the expected ROM hash.",
+  "The live panel shows ATTAQUE:, GARDE AV: and GARDE AR:; the colon dots are present at x=30..31 in the last tile of each label.",
+  "All 31 HUD label map cells and glyph tiles match the built ROM byte-for-byte.",
+  "All non-label cells of status rows 34..36 (values and weakness icons) are byte-identical to the alpha31 baseline capture.",
+  "Page 1, the status tilemap and every ROM byte outside the page-0 font stream and the checksum are identical to alpha32.",
+  "Restoring the three French labels without colons and rebuilding reproduces alpha32 byte-for-byte."
+ ],
+ "assumed": [
+  "The two-pixel colon is legible on a CRT and at 1x; the close-up is an emulator capture at 3x.",
+  "The one-pixel gap between the last letter and the colon on GARDE AV:/GARDE AR: is acceptable; the letter-to-value spacing is tighter than in English.",
+  "The colon after ATTAQUE: is right-aligned with the other two colons rather than placed immediately after the E."
+ ],
+ "untested": [
+  "Other party members, three-digit values and status ailments on the same rows.",
+  "The Tk editor display and a full playthrough with the candidate ROM.",
+  "CRT/real-hardware rendering at 1x.",
+  "Packaging: no alpha33 ZIP/IPS/manifest has been produced or certified."
+ ]
+}

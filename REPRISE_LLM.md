@@ -1,4 +1,4 @@
-# Procédure de reprise LLM — alpha32, 14 décembre 2026
+# Procédure de reprise LLM — alpha32 livrée + candidat alpha33, 14 décembre 2026
 
 ## 1. Contrat et ordre de lecture
 
@@ -60,17 +60,27 @@ python -X utf8 outputs/treasure_hunter_fr/thg_project.py build work/roms/en.sfc 
 Get-FileHash work/candidat_hud.sfc -Algorithm SHA256
 ```
 
-Attendu avec le drapeau `bottom_bar_pv` actif (projet_fr.json) et les dix
-champs HUD remplis : SHA
-`d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33`, soit la
-ROM livrée en alpha32. Elle diffère du candidat prouvé nativement
-`c8a52327…` (run `work/emulation/bottom_bar_pv32_53500_dump`, complet 53820,
-exit 0) de exactement 4 octets en `0x7fdc..0x7fdf` : le champ checksum SNES,
-obsolète dans le candidat (celui d’alpha31, `0C65`), recalculé par le pipeline
-(`0A53`). Corps identiques : la preuve native est transposable (Mesen ignore
-ce champ). Matrice de régression démontrée à l’octet près : drapeau absent ou
-faux + champs HUD présents = alpha31 `8b50ac64…` ; drapeau absent ou faux +
-champs HUD vidés = alpha30 `8b90491c…`.
+Avec le drapeau `bottom_bar_pv` actif (projet_fr.json), les dix champs HUD
+remplis et les deux-points HUD, le build courant donne SHA
+`3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee` : c’est le
+**candidat alpha33, non empaqueté**. Il ne touche que la police page0 des trois
+libellés (ATTAQUE:, GARDE AV:, GARDE AR:), le flux f0 recompressé et le
+checksum ; carte, page1 et valeurs sont identiques à alpha32. Preuve native :
+`work/emulation/hud_colons33_53500_dump`, frame 53500, complet 53820, exit 0,
+31/31 tuiles, 0 échec ; rapport `research/reports/hud_colons33.json`.
+
+La livraison alpha32 reste figée à
+`d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33`. Pour la
+reproduire depuis les sources courantes, retirer les deux-points de
+`H003/H005/H007.message.french` et reconstruire ; l’identité à l’octet près est
+vérifiée. La ROM alpha32 diffère du candidat prouvé nativement `c8a52327…`
+(run `work/emulation/bottom_bar_pv32_53500_dump`, complet 53820, exit 0) de
+exactement 4 octets en `0x7fdc..0x7fdf` : le champ checksum SNES, obsolète dans
+le candidat (celui d’alpha31, `0C65`), recalculé par le pipeline (`0A53`).
+Corps identiques : la preuve native est transposable (Mesen ignore ce champ).
+Matrice de régression démontrée à l’octet près : drapeau absent ou faux +
+champs HUD présents = alpha31 `8b50ac64…` ; drapeau absent ou faux + champs HUD
+vidés = alpha30 `8b90491c…`.
 Historique local (non reproductible depuis les sources courantes) :
 `a01e34e2…` = candidat hud31 d'avant la correction sémantique (PM/ELEM),
 `17aec60a…` = build fautif où `apply()` sautait SP (texte français identique à
@@ -109,6 +119,9 @@ Dans outputs/treasure_hunter_fr/ :
 - thg_interface.py : libellés bitmap, réglages/personnalisation, U020..U022.
 - thg_bottom_bar.py : repassage « PV » de la barre d’action du bas (drapeau
   projet `bottom_bar_pv` ; absent ou faux = construction inchangée).
+- thg_hud_status.py : dix libellés HUD ; deux-points finaux de ATTAQUE:,
+  GARDE AV: et GARDE AR: peints dans la dernière tuile (candidat alpha33, non
+  empaqueté ; espacement des mots resserré au besoin).
 - thg_inventory_commands.py : V000..V012 et permutation/restauration de police.
 - thg_battle_tutorials.py : 30 racines explicites, tutoriels en deux lignes216px.
 - thg_battle_announcements.py : N000/N001 et centrage variable de l’annonce.
@@ -118,7 +131,9 @@ Dans outputs/treasure_hunter_fr/ :
 - manifest_files.json : hashes exacts des 69 fichiers livrés, pas des anciens ZIPs.
 - verification_portee_alpha32.json : distinction tests actuels / historiques
   (un rapport est courant si une empreinte SHA256 égale la reconstruction
-  `d1178b68…` ou le candidat prouvé `c8a52327…`, sinon il est historique).
+  `d1178b68…` (alpha32), le candidat prouvé `c8a52327…` ou le candidat alpha33
+  `3c09c0ec…`, sinon il est historique). La copie figée alpha32 n’est pas
+  modifiée par le candidat.
 
 research/scripts conserve les scripts de work/ ; research/reports les rapports ;
 research/evidence les captures/manifests/Lua sélectionnés. SNAPSHOT.json décrit
@@ -131,7 +146,9 @@ Les scripts de recherche ne sont PAS tous idempotents ni valides aujourd’hui.
 l'invariant checksum dans check_project.py (PASS) ; 61 contrôles éditeur et
 69 commandes de combat non relancés pour alpha32 (la barre du bas n'ajoute
 aucun champ éditeur) ; preuve native HUD frame 53500, 31/31 tuiles, 0 échec ;
-preuve native barre du bas sur le candidat `c8a52327…` : barre d'exploration
+preuve native des deux-points HUD du candidat alpha33 (`3c09c0ec…`), même frame
+53500, 31/31 tuiles et 0 échec de cellule/valeur ; preuve native barre du bas
+sur le candidat `c8a52327…` : barre d'exploration
 (53500 « PV 62/62 » / « ACT 8/8 ») et barre de portraits (52900 « PV 99 »/
 « PV 62 »), run `bottom_bar_pv32_53500_dump`, complet 53820, exit 0 ; barre
 de bataille démontrée nativement sur le canonique `d1178b68…` (runs
@@ -203,9 +220,12 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 - Garder commandes/icônes/variables FE/FF ; ne jamais allouer sur un terminateur.
 - Bestiaire :10octets/80px ; inventaire96px ; compétences100px ; autres familles
   ont leurs propres limites. Ne pas généraliser la largeur d’une autre famille.
-- HUD / panneau de statut : mots entiers, capitales sans accents, deux-points
-  retirés ; largeur = nombre de colonnes ×8. SP tient sur la tuile `0x13B`
-  (8 px) ; FAIBLE = tuiles page0 libres `0x19E/0x19F/0x1B0` (21 px sur 24).
+- HUD / panneau de statut : mots entiers, capitales sans accents ; en alpha32
+  les deux-points ont été retirés, le candidat alpha33 les rétablit sur
+  ATTAQUE:, GARDE AV: et GARDE AR: dans les deux derniers pixels de la dernière
+  tuile, sans nouvelle cellule de carte (espacement des mots resserré au besoin).
+  Largeur = nombre de colonnes ×8. SP tient sur la tuile `0x13B` (8 px) ;
+  FAIBLE = tuiles page0 libres `0x19E/0x19F/0x1B0` (21 px sur 24).
   Ne jamais toucher la tuile deux-points `0x148` partagée ni les chiffres
   `0x50..0x59` ; écrire les mots de carte avec le bit `0x2000`. `apply()` peint
   tout libellé ayant un texte français, même identique à l'anglais (cas SP) :
@@ -261,8 +281,10 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    « Éliminez tous les monstres ! » (N000/N001 recâblés 84:F8A8/84:F8C3) —
    captures natives alpha29/alpha32 bit-identiques, audit r6
    (`research/reports/verification_annonces_bataille32.json`). ATTAK/POWER/GUARD
-   clos : doc alpha30 uniquement, jamais observés dans le jeu. Ne pas refaire
-   H000..H009.
+   clos : doc alpha30 uniquement, jamais observés dans le jeu. Deux-points HUD
+   du candidat alpha33 (`3c09c0ec…`) : ATTAQUE:/GARDE AV:/GARDE AR: prouvés
+   nativement frame53500 (31/31, 0 échec, `hud_colons33.json`) ; non
+   empaquetés. Ne pas refaire H000..H009.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
 5. Relire le français en contexte, uniformiser glossaire/noms et parcourir zones,
@@ -272,6 +294,8 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 ## 8. Prochaine livraison et sauvegarde
 
 Ne pas réexécuter un ancien empaqueteur pour « mettre à jour » le paquet courant.
+La prochaine livraison doit inclure le candidat alpha33 (deux-points HUD) et son
+rapport `hud_colons33.json` ; ne pas réutiliser `package_alpha32.py`.
 Préparer un nouveau script explicitement versionné après revue. Recréer le manifeste
 à partir de la liste de fichiers voulue, extraire le nouveau ZIP et reconstruire
 IPS/ROM à l’octet près. Garder les anciennes archives. Aucun ROM/save dans le ZIP.

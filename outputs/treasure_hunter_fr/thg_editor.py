@@ -166,7 +166,7 @@ class Editor:
             validator=validate_asset if row.get('family') in ('inventory','battle_units','abilities','menu_messages','menu_graphics','place_labels','title_graphics','interface_graphics','hud_status','inventory_commands','battle_announcements','battle_banner') else validate_translation
             raw,widths=validator(row,self.rom,self.font)
             if row.get("family")=="hud_status":
-                self.validation.set(f"Panneau de statut : {widths[0]} px / maximum {thg_hud_status.maximum(row['id'])} · capitales sans accents (8 px), valeurs conservées.");return
+                self.validation.set(f"Panneau de statut : {widths[0]} px / maximum {thg_hud_status.maximum(row['id'])} · capitales sans accents (8 px), deux-points final possible, valeurs conservées.");return
             if row.get("family")=="inventory_commands":
                 self.validation.set(f"Action d’inventaire : {widths[0]} px / {thg_inventory_commands.maximum(row['id'])} · police contextuelle, capitales françaises.");return
             if row.get("family")=="interface_graphics":

@@ -79,3 +79,10 @@ recalculé par le pipeline) : « PV 62/62 » à la frame 53500 et barre de
 portraits à la frame 52900 lui sont donc transposables. Drapeau projet
 `bottom_bar_pv` : désactivé, il reconstruit alpha31 à l’octet près (champs
 HUD présents) ou alpha30 (champs vidés).
+
+Le candidat alpha33 (non empaqueté) rétablit les deux-points de ATTAQUE:,
+GARDE AV: et GARDE AR: dans les deux derniers pixels de la dernière tuile,
+sans nouvelle cellule de carte. La ROM `3c09c0ec…` est prouvée nativement à
+la frame 53500 (31/31 tuiles, 0 échec) ; retirer les trois deux-points
+reconstruit alpha32 `d1178b68…` à l’octet près. Alpha32 reste la version
+distribuée ; voir `research/reports/hud_colons33.json`.

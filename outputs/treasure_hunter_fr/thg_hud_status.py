@@ -10,6 +10,11 @@ Chaque libellé occupe une suite de cellules fixes ; les colonnes qui suivent
 sont remplies par le moteur avec les valeurs numériques. Les libellés sont donc
 peints à l'intérieur de leurs cellules, sans jamais déborder sur les valeurs.
 
+Un deux-points final (ATTAQUE:, GARDE AV:, GARDE AR:) est peint dans les deux
+derniers pixels de la dernière tuile du libellé, sans nouvelle cellule de carte ;
+l'espacement des mots est resserré juste assez pour que le texte et le
+deux-points tiennent dans la cellule.
+
 Les tuiles 0x148 (deux-points partagé) et 0x50..0x59 (chiffres) ne sont jamais
 modifiées. Le bit de priorité 0x2000 des mots de carte est conservé.
 """
@@ -31,49 +36,79 @@ LABELS = (
     ('LV',       'H000.message', 'LV',       'NIV',     0, 31, (12, 13),           (0x101, 0x110),                                     'LV'),
     ('HP',       'H001.message', 'HP',       'PV',      0, 31, (20,),              (0x111,),                                           'HP'),
     ('SP',       'H002.message', 'SP',       'SP',      0, 32, (20,),              (0x13B,),                                           'SP'),
-    ('ATTACK',   'H003.message', 'ATTACK',   'ATTAQUE', 0, 34, (2, 3, 4, 5),       (0x13C, 0x13D, 0x149, 0x14A),                       'アタック'),
+    ('ATTACK',   'H003.message', 'ATTACK',   'ATTAQUE:', 0, 34, (2, 3, 4, 5),      (0x13C, 0x13D, 0x149, 0x14A),                       'アタック'),
     ('SPEED',    'H004.message', 'SPEED',    'VITESSE', 0, 34, (10, 11, 12, 13),   (0x14B, 0x14C, 0x15C, 0x15D),                       'すばやさ'),
-    ('FGUARD',   'H005.message', 'FGUARD',   'GARDE AV', 0, 35, (2, 3, 4, 5),      (0x15E, 0x15F, 0x16A, 0x16B),                       'Fガード'),
+    ('FGUARD',   'H005.message', 'FGUARD',   'GARDE AV:', 0, 35, (2, 3, 4, 5),     (0x15E, 0x15F, 0x16A, 0x16B),                       'Fガード'),
     ('CRITICAL', 'H006.message', 'CRITICAL', 'CRITIQUE', 0, 35, (9, 10, 11, 12),   (0x16C, 0x16D, 0x16E, 0x16F),                       'つうれつ'),
-    ('BGUARD',   'H007.message', 'BGUARD',   'GARDE AR', 0, 36, (2, 3, 4, 5),      (0x17C, 0x17D, 0x17E, 0x17F),                       'Bガード'),
+    ('BGUARD',   'H007.message', 'BGUARD',   'GARDE AR:', 0, 36, (2, 3, 4, 5),     (0x17C, 0x17D, 0x17E, 0x17F),                       'Bガード'),
     ('EVADE',    'H008.message', 'EVADE',    'ESQUIVE', 0, 36, (10, 11, 12, 13),   (0x18C, 0x18E, 0x18F, 0x19C),                       'かいひ'),
     ('ELMT',     'H009.message', 'ELMT',     'FAIBLE',  0, 36, (17, 18, 19),       (0x19E, 0x19F, 0x1B0),                              '弱点'),
 )
 
 BY_ID = {label[1]: label for label in LABELS}
-LETTERS = frozenset('ABCDEFGHIJKLMNOPQRSTUVWXYZ ')
+LETTERS = frozenset('ABCDEFGHIJKLMNOPQRSTUVWXYZ :')
+
+# Deux-points de deux pixels avec ombre basse, placé dans la dernière tuile.
+COLON = (
+    (0, 1, 3), (1, 1, 3),
+    (0, 2, 3), (1, 2, 3),
+    (0, 3, 2), (1, 3, 2),
+    (0, 4, 3), (1, 4, 3),
+    (0, 5, 3), (1, 5, 3),
+    (0, 6, 2), (1, 6, 2),
+)
 
 
-def _layout(text):
-    points = set()
+def _prefix(text, word_gap):
+    points = {}
     cursor = 0
     for char in text:
         if char == ' ':
-            cursor += 3
+            cursor += word_gap
             continue
         pattern = PATTERNS[char]
         width = len(pattern[0])
         for y in range(7):
             for x in range(width):
                 if pattern[y][x] == '1':
-                    points.add((cursor + x, y))
+                    points[(cursor + x, y)] = 3
+                    if cursor + x - 1 >= 0:
+                        points.setdefault((cursor + x - 1, y), 2)
+                    if y + 1 < 8:
+                        points.setdefault((cursor + x, y + 1), 2)
         cursor += width + 1
     return cursor, points
 
 
+def _layout(text, maximum=None):
+    """Retourne (largeur, pixels colorés).
+
+    Un deux-points final est placé dans les deux derniers pixels de la cellule
+    quand ``maximum`` est connu ; l'espacement des mots est alors resserré juste
+    assez pour que le libellé et le deux-points tiennent.
+    """
+    if ':' in text and (text.count(':') != 1 or not text.endswith(':')):
+        raise ValueError('Panneau de statut : le deux-points doit être unique et final.')
+    colon = text.endswith(':')
+    prefix = text[:-1] if colon else text
+    if not colon:
+        return _prefix(prefix, 3)
+    for word_gap in (3, 2, 1, 0):
+        cursor, points = _prefix(prefix, word_gap)
+        position = maximum - 2 if maximum is not None else cursor + 1
+        if cursor <= position:
+            for dx, dy, colour in COLON:
+                points[(position + dx, dy)] = colour
+            return position + 2, points
+    raise ValueError(f'{text!r} : le libellé et son deux-points dépassent {maximum} pixels.')
+
+
 def _paint(font, text, tiles, page):
-    width, points = _layout(text)
     maximum = len(tiles) * 8
+    width, pixels = _layout(text, maximum)
     if width > maximum:
         raise ValueError(f'{text!r} : {width} pixels pour un maximum de {maximum}.')
     base = 0x100 if page == 0 else 0x200
-    pixels = {}
-    for x, y in points:
-        pixels[x, y] = 3
-        if x - 1 >= 0:
-            pixels.setdefault((x - 1, y), 2)
-        if y + 1 < 8:
-            pixels.setdefault((x, y + 1), 2)
     for y in range(8):
         for x in range(maximum):
             address = (tiles[x // 8] - base) * 16 + (y % 8) * 2
@@ -96,8 +131,8 @@ def validate_text(identifier, text):
         raise ValueError('Panneau de statut : affichage en capitales, saisir le texte en capitales.')
     unknown = sorted(set(text) - LETTERS)
     if unknown:
-        raise ValueError('Panneau de statut : lettres A-Z et espaces seulement, sans accents (8 px).')
-    width, _ = _layout(text)
+        raise ValueError('Panneau de statut : lettres A-Z, espaces et deux-points seulement, sans accents (8 px).')
+    width, _ = _layout(text, maximum(identifier))
     if width > maximum(identifier):
         raise ValueError(f'Panneau de statut : {width} pixels pour un maximum de {maximum(identifier)}.')
     return text.encode('utf-8'), [width]
@@ -119,6 +154,9 @@ def entries(rom, jp=None):
                      'FAIBLE tient en 21 px sur 24 ; accent impossible en 8 px.')
         if key in ('FGUARD', 'BGUARD'):
             note += (' Fガード = défense de face ; Bガード = défense du dos et des côtés.')
+        if key in ('ATTACK', 'FGUARD', 'BGUARD'):
+            note += (' Deux-points final possible dans les deux derniers pixels de la dernière '
+                     'tuile ; l\'espacement des mots est resserré au besoin.')
         alignment = 'none'
         if jp is not None:
             alignment = 'manual_reference'

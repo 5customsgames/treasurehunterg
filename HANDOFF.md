@@ -57,7 +57,9 @@ champs et 3575 brouillons français.
 
 - Dix libellés éditables dans « HUD / panneau de statut » : H000..H009 →
   NIV, PV, SP, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, FAIBLE.
-  Deux-points retirés ; ACT et EXP restent inchangés (déjà corrects).
+  Deux-points retirés en alpha32 ; le candidat alpha33 les rétablit sur
+  ATTAQUE:, GARDE AV: et GARDE AR: (voir la section alpha33 ci-dessous) ;
+  ACT et EXP restent inchangés (déjà corrects).
 - Sémantique validée sur le japonais (`work/apply_hud_semantics.py`, trace
   conservé) : H002 garde **SP** (ressource propre du jeu, japonais HUD « SP »,
   potion SP ; pas « PM ») ; H009 **FAIBLE** pour 弱点 (21 px sur 24, remplace
@@ -91,7 +93,8 @@ champs et 3575 brouillons français.
   le ZIP alpha31 sous `verification_panneau_statut31.json`, aperçu sous
   `apercu_panneau_statut_fr.png`.
 - Démontré dans l'éditeur (test Tk headless `smoke_hud_editor31.py`) : la
-  catégorie liste les dix champs, ATTAQUE 28/32 px, SP 8/8, FAIBLE 21/24.
+  catégorie liste les dix champs, ATTAQUE 28/32 px, SP 8/8, FAIBLE 21/24
+  (32/32 px pour ATTAQUE:/GARDE AV:/GARDE AR: dans le candidat alpha33).
 - Garde de régression démontrée : restaurer les neuf chaînes françaises
   pré-correction (D02FC69, D02FCBE, D0A2E8B, D0A4185, D0A41C0, I095/I099
   description+battle_use) et vider les dix champs HUD reconstruit exactement le
@@ -156,6 +159,32 @@ inchangé.
 - Preuves et sources : `thg_bottom_bar.py`, `package_alpha32.py`,
   `verification_paquet_alpha32.json`, `verification_portee_alpha32.json`.
 
+## Candidat alpha33 : deux-points HUD (non empaqueté)
+
+Le projet courant rétablit les deux-points après ATTAQUE, GARDE AV et GARDE AR
+(H003/H005/H007), comme le panneau anglais. Les libellés restent dans leurs
+quatre tuiles : un deux-points de deux pixels avec ombre basse est peint dans
+les deux derniers pixels de la dernière tuile ; GARDE AV:/GARDE AR: resserrent
+l’espace entre les mots de 3 à 2 px pour tenir en 32 px. Carte, page1, chiffres
+et valeurs inchangés. Alpha32 reste figée : aucun ZIP/IPS/manifeste alpha33
+n’a été créé.
+
+- Build pipeline : `3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee`
+  (`work/hud_colons33_candidate.sfc`), 3575 champs insérés, f0 1851/2462.
+  Diff vs alpha32 : cinq tuiles page0 (0x14A,0x16A,0x16B,0x17E,0x17F), le flux
+  f0 recompressé et le checksum ; carte et page1 identiques.
+- Preuve native : `work/emulation/hud_colons33_53500_dump` (script hud31_53500,
+  état 52340, frame 53500), exit 0, 53820 frames ; 31/31 tuiles, 0 échec ;
+  valeurs/icônes identiques au run alpha31 `hud_sp_faible_r2_53500_dump` ;
+  rapport `research/reports/hud_colons33.json`, images `hud_colons33_native.png`
+  et `hud_colons33_closeup.png`, script `verify_hud_colons33.py`.
+- Garde : remettre ATTAQUE/GARDE AV/GARDE AR sans deux-points et reconstruire
+  reproduit alpha32 `d1178b68…` à l’octet près.
+- Éditeur : un deux-points final est accepté pour le HUD ; les trois champs
+  affichent 32/32 px. La suite Tk complète n’a pas été relancée pour ce candidat.
+- Non testé : autres membres, valeurs à trois chiffres, CRT/matériel réel,
+  parcours complet avec le candidat.
+
 ## Tests actuels et limites
 
 - 33 contrôles structurels relancés après la correction de l'invariant
@@ -196,7 +225,9 @@ Aucune régression observée dans les scénarios explicitement testés.
 
 Commencer par REPRISE_LLM.md : reconstruction et état Git. L'alpha32 est
 empaquetée et vérifiée (extraction propre, reconstruction IPS/ROM à l'octet
-près). Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
+près). Le projet courant produit aussi le candidat alpha33 `3c09c0ec…`
+(deux-points HUD), prouvé nativement mais non empaqueté ; ne pas le confondre
+avec alpha32. Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
 anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
 idempotents. Après le commit de cette livraison, lancer
 `tools/verify_git_backup.py work/roms/en.sfc` et committer son rapport.
@@ -210,9 +241,9 @@ descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD
 (clôture documentaire) et anneaux colorés 0x14D..0x14F (écrasés par le
 moteur, indifférents à la langue) sont clos. Rechercher les véritables
 ressources et références japonaises avant d'ajouter des champs. Ne pas
-recommencer les trois commandes déjà intégrées, les dix libellés HUD ni la
-barre du bas. Continuer ensuite les lecteurs manquants, la relecture en
-contexte, les zones et le parcours complet.
+recommencer les trois commandes déjà intégrées, les dix libellés HUD, les
+deux-points HUD alpha33 déjà prouvés, ni la barre du bas. Continuer ensuite les
+lecteurs manquants, la relecture en contexte, les zones et le parcours complet.
 
 ## Historique ci-dessous
 

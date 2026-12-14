@@ -86625,9 +86625,9 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "ATTAQUE",
+      "french": "ATTAQUE:",
       "status": "reviewed",
-      "note": "Panneau de statut ligne 34, colonnes [2, 3, 4, 5] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
+      "note": "Panneau de statut ligne 34, colonnes [2, 3, 4, 5] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Deux-points final possible dans les deux derniers pixels de la dernière tuile ; l'espacement des mots est resserré au besoin. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },
     {
       "id": "H004.message",
@@ -86673,9 +86673,9 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "GARDE AV",
+      "french": "GARDE AV:",
       "status": "reviewed",
-      "note": "Panneau de statut ligne 35, colonnes [2, 3, 4, 5] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
+      "note": "Panneau de statut ligne 35, colonnes [2, 3, 4, 5] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Fガード = défense de face ; Bガード = défense du dos et des côtés. Deux-points final possible dans les deux derniers pixels de la dernière tuile ; l'espacement des mots est resserré au besoin. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },
     {
       "id": "H006.message",
@@ -86721,9 +86721,9 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "GARDE AR",
+      "french": "GARDE AR:",
       "status": "reviewed",
-      "note": "Panneau de statut ligne 36, colonnes [2, 3, 4, 5] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
+      "note": "Panneau de statut ligne 36, colonnes [2, 3, 4, 5] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Fガード = défense de face ; Bガード = défense du dos et des côtés. Deux-points final possible dans les deux derniers pixels de la dernière tuile ; l'espacement des mots est resserré au besoin. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },
     {
       "id": "H008.message",
