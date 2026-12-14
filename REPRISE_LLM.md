@@ -292,10 +292,12 @@ supposition ni déclarer le but global terminé.
 
 ## Vérification finale de cette sauvegarde
 
-La livraison alpha31 a été vérifiée par clone Git propre dans
+La livraison alpha32 a été vérifiée par clone Git propre dans
+`449c0e1f8c035f0fba348282e219d8e2d47b3b8f` : 69 empreintes du manifeste
+concordent après clone, le clone reconstruit l'IPS alpha32 publié à
+l'octet près et la ROM reconstruite égale `d1178b68…` (3/3 contrôles PASS,
+`research/reports/git_backup_verification.json`). Le commit qui ajoute ce
+rapport ne modifie pas le contenu de l'atelier testé. Constat historique
+précédent : alpha31 vérifiée dans
 `a931a31b67ad70a65135b8f8431ec584ea42812c` (66 empreintes, IPS/ROM alpha31
-`8b50ac64…`) : constat historique. La livraison alpha32 (ROM `d1178b68…`) est
-committée dans le commit courant ; le commit suivant lancera
-`tools/verify_git_backup.py work/roms/en.sfc` et ajoutera son constat (clone
-propre, 69 empreintes, reconstruction IPS/ROM exacte) sans modifier le
-contenu de l’atelier testé.
+`8b50ac64…`).
