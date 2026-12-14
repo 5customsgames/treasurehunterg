@@ -1348,7 +1348,7 @@
       "japanese": "<J:351>ガードは、正面のぼうぎょ力だ。\n<J:1CC>ガードは、うしろと横のぼうぎょ力だ。",
       "jp_alignment": "same_offset_identical_header",
       "jp_raw_hex": "fb51990ea72bc4f946f9472a5c144a47bd53c500f9cc990ea72bc4141d3c25fb942a5c144a47bd53c5ff",
-      "french": "FGUARD protège de face. BGUARD\nprotège de dos et de côté.",
+      "french": "La GARDE AV protège de face.\nLa GARDE AR : dos et côtés.",
       "status": "draft",
       "note": "Conseil de combat, événement0E00 : deux lignes visibles, 216 pixels par ligne. Référence japonaise prioritaire.",
       "category": "tutorials",
@@ -1395,7 +1395,7 @@
       "japanese": "相手の<J:1CC>ガードが<J:353>いのなら\nうしろからアタックしたほうがきくのだ。",
       "jp_alignment": "same_offset_identical_header",
       "jp_raw_hex": "f9d9d22af9cc990ea749fb53132a263800141d3c1738627198691d212f144918192a53c5ff",
-      "french": "Si sa BGUARD est faible, attaque\nton ennemi par-derrière !",
+      "french": "Si sa GARDE AR est faible,\nattaque par-derrière !",
       "status": "draft",
       "note": "Conseil de combat, événement0E00 : deux lignes visibles, 216 pixels par ligne. Référence japonaise prioritaire.",
       "category": "tutorials",
@@ -8281,7 +8281,7 @@
       "japanese": "アタックは　こうげきする力だ。\n<J:351>ガードは、正面のぼうぎょ力。\n<J:1CC>ガードは、うしろと横のぼうぎょ力。",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "627198692b111b144c181e3abd53c500fb51990ea72bc4f946f9472a5c144a47bdc500f9cc990ea72bc4141d3c25fb942a5c144a47bdc5ff",
-      "french": "L'ATQ mesure la force des coups.\nLa DEF av. protège de face,\net la DEF ar. protège...",
+      "french": "L'ATQ mesure la force des coups.\nLa GARDE AV protège de face,\net la GARDE AR protège...",
       "status": "draft",
       "note": "Lot Rouen/Iraat : brouillon confronté au japonais. Relecture en contexte et présentation en jeu à terminer.",
       "category": "tutorials",
@@ -10555,7 +10555,7 @@
       "japanese": "Xボタンを<J:126>せばステータス画面。\n十字キーの<J:25A><J:25B>で<J:35F>んでる人を変えて\n<J:1C0><J:1C1>で<J:1C2>きを変えるのだ。",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "f9c9ac718f3ef9261f586e740e716efa19f947c500f9baf9bb680e2afa5afa5b56fb5f3f563ad13ef9fd152400f9c0f9c156f9c2183ef9fd153a2a53c5ff",
-      "french": "X ouvre les statistiques. Gauche\net droite changent de personnage. L\net R le font tourner.",
+      "french": "X ouvre les statistiques.\nGauche et droite changent de\npersonnage. L et R changent\nle sens dans lequel",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire. Instruction JP X, croix gauche/droite, L/R. La seconde page anglaise est conservée comme petite confirmation.",
       "category": "tutorials",
@@ -10576,7 +10576,7 @@
       "japanese": "",
       "jp_alignment": "none",
       "jp_raw_hex": "",
-      "french": "C'est bien ça ?",
+      "french": "ils regardent.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "tutorials",
@@ -72943,7 +72943,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF av. +1",
+      "french": "GARDE AV +1",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72972,7 +72972,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF av. +1 / Ennemi : ATQ 56",
+      "french": "GARDE AV +1 / Ennemi : ATQ 56",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -73279,7 +73279,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF ar. +1",
+      "french": "GARDE AR +1",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -73308,7 +73308,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF ar. +1 / Ennemi : ATQ 51",
+      "french": "GARDE AR +1 / Ennemi : ATQ 51",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -86601,9 +86601,9 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "PM",
+      "french": "SP",
       "status": "reviewed",
-      "note": "Panneau de statut ligne 32, colonnes [20] ; 8 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. M compact pour tenir sur une tuile. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
+      "note": "Panneau de statut ligne 32, colonnes [20] ; 8 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. SP est la ressource propre au jeu (pouvoir spécial, pas des points de magie) ; le japonais et les dialogues français gardent SP. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },
     {
       "id": "H003.message",
@@ -86769,9 +86769,9 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "ELEM",
+      "french": "FAIBLE",
       "status": "reviewed",
-      "note": "Panneau de statut ligne 36, colonnes [17, 18, 19] ; 24 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Accent impossible sur 8 px : ELEM. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
+      "note": "Panneau de statut ligne 36, colonnes [17, 18, 19] ; 24 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. 弱点 = faiblesse ; la ligne montre les quatre types 火/氷/雷/物. FAIBLE tient en 21 px sur 24 ; accent impossible en 8 px. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     }
   ],
   "orphaned_entries": []

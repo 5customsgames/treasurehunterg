@@ -30,32 +30,28 @@ PRIORITY = 0x2000
 LABELS = (
     ('LV',       'H000.message', 'LV',       'NIV',     0, 31, (12, 13),           (0x101, 0x110),                                     'LV'),
     ('HP',       'H001.message', 'HP',       'PV',      0, 31, (20,),              (0x111,),                                           'HP'),
-    ('SP',       'H002.message', 'SP',       'PM',      0, 32, (20,),              (0x13B,),                                           'SP'),
+    ('SP',       'H002.message', 'SP',       'SP',      0, 32, (20,),              (0x13B,),                                           'SP'),
     ('ATTACK',   'H003.message', 'ATTACK',   'ATTAQUE', 0, 34, (2, 3, 4, 5),       (0x13C, 0x13D, 0x149, 0x14A),                       'アタック'),
     ('SPEED',    'H004.message', 'SPEED',    'VITESSE', 0, 34, (10, 11, 12, 13),   (0x14B, 0x14C, 0x15C, 0x15D),                       'すばやさ'),
     ('FGUARD',   'H005.message', 'FGUARD',   'GARDE AV', 0, 35, (2, 3, 4, 5),      (0x15E, 0x15F, 0x16A, 0x16B),                       'Fガード'),
     ('CRITICAL', 'H006.message', 'CRITICAL', 'CRITIQUE', 0, 35, (9, 10, 11, 12),   (0x16C, 0x16D, 0x16E, 0x16F),                       'つうれつ'),
     ('BGUARD',   'H007.message', 'BGUARD',   'GARDE AR', 0, 36, (2, 3, 4, 5),      (0x17C, 0x17D, 0x17E, 0x17F),                       'Bガード'),
     ('EVADE',    'H008.message', 'EVADE',    'ESQUIVE', 0, 36, (10, 11, 12, 13),   (0x18C, 0x18E, 0x18F, 0x19C),                       'かいひ'),
-    ('ELMT',     'H009.message', 'ELMT',     'ELEM',    0, 36, (17, 18, 19),       (0x19E, 0x19F, 0x1B0),                              '弱点'),
+    ('ELMT',     'H009.message', 'ELMT',     'FAIBLE',  0, 36, (17, 18, 19),       (0x19E, 0x19F, 0x1B0),                              '弱点'),
 )
 
 BY_ID = {label[1]: label for label in LABELS}
 LETTERS = frozenset('ABCDEFGHIJKLMNOPQRSTUVWXYZ ')
-COMPACT_KEYS = frozenset({'SP'})
 
 
-def _layout(text, compact=False):
+def _layout(text):
     points = set()
     cursor = 0
     for char in text:
         if char == ' ':
             cursor += 3
             continue
-        if compact and char == 'M':
-            pattern = ('101', '111', '111', '101', '101', '101', '101')
-        else:
-            pattern = PATTERNS[char]
+        pattern = PATTERNS[char]
         width = len(pattern[0])
         for y in range(7):
             for x in range(width):
@@ -65,8 +61,8 @@ def _layout(text, compact=False):
     return cursor, points
 
 
-def _paint(font, text, tiles, page, compact=False):
-    width, points = _layout(text, compact)
+def _paint(font, text, tiles, page):
+    width, points = _layout(text)
     maximum = len(tiles) * 8
     if width > maximum:
         raise ValueError(f'{text!r} : {width} pixels pour un maximum de {maximum}.')
@@ -101,7 +97,7 @@ def validate_text(identifier, text):
     unknown = sorted(set(text) - LETTERS)
     if unknown:
         raise ValueError('Panneau de statut : lettres A-Z et espaces seulement, sans accents (8 px).')
-    width, _ = _layout(text, compact=(BY_ID[identifier][0] in COMPACT_KEYS))
+    width, _ = _layout(text)
     if width > maximum(identifier):
         raise ValueError(f'Panneau de statut : {width} pixels pour un maximum de {maximum(identifier)}.')
     return text.encode('utf-8'), [width]
@@ -116,9 +112,13 @@ def entries(rom, jp=None):
                 f'{len(columns) * 8} pixels maximum, capitales sans accents (8 px). '
                 'Les valeurs numériques restent dans les colonnes suivantes.')
         if key == 'SP':
-            note += ' M compact pour tenir sur une tuile.'
+            note += (' SP est la ressource propre au jeu (pouvoir spécial, pas des points de magie) ; '
+                     'le japonais et les dialogues français gardent SP.')
         if key == 'ELMT':
-            note += ' Accent impossible sur 8 px : ELEM.'
+            note += (' 弱点 = faiblesse ; la ligne montre les quatre types 火/氷/雷/物. '
+                     'FAIBLE tient en 21 px sur 24 ; accent impossible en 8 px.')
+        if key in ('FGUARD', 'BGUARD'):
+            note += (' Fガード = défense de face ; Bガード = défense du dos et des côtés.')
         alignment = 'none'
         if jp is not None:
             alignment = 'manual_reference'
@@ -139,7 +139,14 @@ def entries(rom, jp=None):
 
 
 def apply(f0, f1, tilemap, rows):
-    """Peint les libellés français modifiés dans les tampons décompressés."""
+    """Peint les libellés français modifiés dans les tampons décompressés.
+
+    Un libellé est peint dès qu'il a un texte français, même identique à
+    l'anglais : la tuile harmonisée peut différer de la cellule de base
+    (SP = 'SP' utilise la tuile 0x13B alors que la cellule anglaise vaut
+    0x7F). Peindre est idempotent ; un champ vide (garde de régression
+    alpha30) n'est jamais peint.
+    """
     by_id = {row['id']: row for row in rows}
     font0 = bytearray(f0)
     font1 = bytearray(f1)
@@ -147,10 +154,10 @@ def apply(f0, f1, tilemap, rows):
     for key, identifier, english, french, page, row, columns, tiles, japanese in LABELS:
         row_data = by_id.get(identifier)
         text = (row_data or {}).get('french') or ''
-        if not text or text == english:
+        if not text:
             continue
         font = font0 if page == 0 else font1
-        _paint(font, text, tiles, page, compact=(key in COMPACT_KEYS))
+        _paint(font, text, tiles, page)
         for column, tile in zip(columns, tiles):
             struct.pack_into('<H', map_bytes, row * 64 + column * 2, PRIORITY | tile)
         if key == 'CRITICAL':

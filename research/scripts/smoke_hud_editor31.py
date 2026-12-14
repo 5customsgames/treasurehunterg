@@ -1,8 +1,8 @@
 """Smoke test the HUD category inside the real Tk editor (headless window).
 
 Opens projet_fr.json, filters on « HUD / panneau de statut », checks that the
-ten rows are listed, then validates ATTAQUE (28/32) and PM (8/8, compact M).
-No modal dialog and no save; writes nothing.
+ten rows are listed, then validates ATTAQUE (28/32), SP (8/8) and FAIBLE
+(21/24). No modal dialog and no save; writes nothing.
 """
 import sys
 import tkinter as tk
@@ -35,5 +35,10 @@ editor.select()
 editor.check()
 assert editor.validation.get().startswith('Panneau de statut : 8 px / maximum 8'), editor.validation.get()
 
-print('PASS: editor lists 10 HUD rows; ATTAQUE 28/32; PM 8/8 compact')
+editor.tree.selection_set('H009.message')
+editor.select()
+editor.check()
+assert editor.validation.get().startswith('Panneau de statut : 21 px / maximum 24'), editor.validation.get()
+
+print('PASS: editor lists 10 HUD rows; ATTAQUE 28/32; SP 8/8; FAIBLE 21/24')
 root.destroy()
