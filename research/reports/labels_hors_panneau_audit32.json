@@ -2,21 +2,44 @@
   "audit": "libellés anglais restants hors du panneau de statut",
   "version": "alpha32-audit (rapport seulement, aucune modification de ROM)",
   "date": "2026-12-14",
+  "revision": "r2 — complété après inspection des montages de runs alpha29 (montage_alpha30_battle_*.png, zooms)",
   "sources": {
     "en_sha256": "aa330a62 (base EN Metalhawk v1.0b2, figée)",
     "fixture_run": "hud_sp_faible_r2_53500",
     "fixture_frame": 53500,
     "fixture_rom": "work/hud_sp_faible_r2.sfc (candidat alpha31, SHA 8b50ac64…)",
     "vram_dump": "work/emulation/hud_sp_faible_r2_53500_dump/snesVideoRam.bin",
-    "ppu_state": "work/emulation/hud_sp_faible_r2_53500_dump/ppu_state.txt"
+    "alpha29_runs": "work/emulation/alpha30_battle_{select,control}_{2,3,4} (ROM réelle d2f50ab8 = alpha29, d'après run_manifest.json), alpha30_battle_commands_hold, alpha25_natural_battle_menu, alpha18_combat_window_v2"
   },
   "perimeter": [
     "barre d'action du bas (nom du personnage + HP/ACT + valeurs + points colorés)",
-    "fenêtre EXAMINER / examen d'ennemi",
-    "menu de bataille (rappel : déjà traduit, preuve alpha25/alpha30)",
+    "fenêtre de statut en bataille (cible ALLIÉS/EXAMINER) — observée pour la première fois",
+    "liste de cibles (fenêtre gauche RED/BLUE)",
+    "bandeau de bataille (BATTLE!! + annonces)",
+    "menu de bataille (rappel : déjà traduit)",
     "libellés hérités ATTAK/POWER/GUARD (clôture documentaire)"
   ],
   "demonstrated": {
+    "status_window_in_battle": {
+      "observation": "work/zoom_alpha30_battle_select_2_53500.png et zoom_alpha30_battle_select_3_53600.png (run alpha29) : fenêtre de statut EN ANGLAIS au-dessus de la carte — nom « BLUE », LV:1, ACT:8, EXP:8, HP 52/52, SP, ATTACK:20, SPEED:14, FGUARD:17, CRITICAL:4, BGUARD:16, EVADE:22, ELM:T + icônes",
+      "identity": "c'est la même famille de libellés que le panneau de statut H000..H009 (tuiles bitmap page0), donc couverte par alpha31",
+      "alpha31_proof": "work/emulation/hud_sp_faible_r2_53500_dump/frame53500.png montre la même fenêtre en français : NIV, PV, SP, ATTAQUE, VITESSE, GARDE AV, GARDE AR, CRITIQUE, ESQUIVE, FAIBLE — aucun run supplémentaire nécessaire pour cette fenêtre",
+      "conclusion": "fenêtre EXAMINER/ALLIÉS : libellés déjà traduits en alpha31 ; les noms (personnage ou ennemi) restent dynamiques"
+    },
+    "target_list_window": {
+      "observation": "work/zoom_alpha30_battle_select_2_53500.png : fenêtre gauche avec « RED » et « BLUE » + icônes",
+      "contents": "noms de cibles uniquement (tuiles moitiés dynamiques), aucun autre libellé ; les noms sont des noms propres (voir name_is_dynamic)",
+      "conclusion": "rien à traduire hormis la politique des noms propres"
+    },
+    "name_is_dynamic": {
+      "observation": "« RED » observé dans alpha30_battle_control_4/frame53800 et select_4/frame53700, « BLUE » dans select_2/53400 et natmenu/54000",
+      "conclusion": "le nom de la barre du bas est écrit par le moteur selon le personnage actif (pas une étiquette fixe) ; le modèle DF9BB2 lignes 2-3 fournit les tuiles par défaut. Politique des noms propres à trancher (recommandation : conserver RED/BLUE, noms propres)"
+    },
+    "battle_mode_bottom_bar": {
+      "observation": "work/zoom_alpha30_battle_select_4_52900.png et zoom_alpha30_battle_control_4_52900.png : en bataille, la barre du bas devient une bande orange avec portraits + « HP 99 » / « HP 62 »",
+      "contents": "libellé « HP » = mêmes tuiles police page0 t040/t041 que la barre d'exploration ; valeurs dynamiques",
+      "conclusion": "la proposition PV s'appliquerait aussi à ce mode ; non couvert par alpha31"
+    },
     "bottom_bar_pipeline": {
       "layer": "UI = Mesen layers[2] (BG2), tilemap byte 0x8000 (mot 0x4000), tuiles 8x8, vscroll 492",
       "screen_position": "rows carte 23-24 affichées en y≈204-219 à la frame 53500 (vscroll 492 mod 256 = 236)",
@@ -25,15 +48,8 @@
         "scan tilemap runtime 0x8000 : row 23 c08/c09 = 0x2140/0x2141 ; row 24 c08-c10 = 0x2142-0x2144",
         "correspondance octets : tuiles carte 0x140-0x144 = page0 t040-t044 = glyphes H, P, A, C, T (rendu ASCII vérifié)",
         "chiffres : t050='0', t052='2', t056='6', t058='8' ; barre oblique t047",
-        "capture rows25_27.png : « BLUE | HP 62/62 | ACT 8/8 | 02 04 06 » avec points bleu/jaune/rouge"
+        "capture work/zoom_bar53400.png : « BLUE | HP 62/62 | ACT 8/8 | (anneau bleu)02 (anneau jaune)04 (anneau rouge)06 » + jauge ACT verte"
       ]
-    },
-    "bottom_bar_contents": {
-      "name": "« BLUE » = nom du personnage actif, tuiles carte 0x160-0x167 (rows 23-24, c02-c05), glyphe double rangée ; absent des 2804 entrées de dialogue de projet_fr.json (recherche texte complète)",
-      "hp_label": "« HP » tuiles 0x140/0x141 (page0 t040/t041), row 23 c08-c09 — ENCORE ANGLAIS dans alpha31",
-      "act_label": "« ACT » tuiles 0x142-0x144 (page0 t042-t044), row 24 c08-c10 — conservé tel quel (décision HUD)",
-      "values": "« 62/62 » et « 8/8 » : chiffres t052/t056/t058 + barre t047, indifférents à la langue",
-      "action_dots": "« 02/04/06 » : chiffres t052/t054/t056 ; le « 0 » préfixé utilise les tuiles runtime 0x14D-0x14F (différentes de la police statique page0 t04D-04F = blobs pleins) avec bits attribut 0x3000/0x5000/0x9000 (palettes bleu/jaune/rouge) — indifférent à la langue"
     },
     "alpha31_does_not_cover_bottom_bar": {
       "code": "thg_hud_status.apply() n'écrit que les lignes 31-36 du modèle (LABELS H000-H009) ; les lignes 2-3 (barre du bas) ne sont jamais peintes",
@@ -41,7 +57,21 @@
       "tile_sets_distinct": "les tuiles des libellés du panneau (0x101-0x1B0) sont différentes des tuiles de la barre du bas (0x140-0x144, 0x160-0x167) : deux jeux de glyphes séparés dans page0",
       "conclusion": "la barre d'action du bas reste intégralement en anglais dans alpha31 (HP, ACT, nom)"
     },
-    "battle_menu": "menu de bataille (5 commandes) déjà entièrement en français — preuve alpha25 (work/evidence/alpha25_battle_menu_hold/frame53500.png) et corrections alpha30 ; hors périmètre de cet audit",
+    "rings_are_graphical": {
+      "observation": "tuiles runtime 0x14D/0x14E/0x14F (VRAM 0xD4D0/0xD4E0/0xD4F0, frame 53500) = formes d'anneaux troués identiques, palettes distinctes ; la police statique page0 t04D-04F = blobs pleins (différentes)",
+      "conclusion": "les « 0 » colorés des points 02/04/06 sont des tuiles d'indicateur écritees par le moteur à l'exécution ; purely graphiques, indifférents à la langue — item clos (démontré)"
+    },
+    "battle_banner_still_english": {
+      "observation": "work/zoom_alpha30_battle_select_4_52400.png (run alpha29) : « BATTLE!! » (bitmap) + « Grid level 1 » + « Let's kick some ass! » en anglais",
+      "inventory": "N000/N001 (assets 773/774 de projet_fr.json, famille battle_announcements) ont des brouillons français (« Niveau de grille », « Éliminez tous les monstres ! »), status draft, actifs",
+      "rom_probe": "les octets français encodés existent dans a29/a31 aux offsets 161962/161989 (juste après les originaux 161728/161940), mais l'affichage reste anglais : le recâblage des pointeurs natifs n'a jamais été terminé (battle_announcements_audit28.json : « Not integrated; static pointer evidence only »)",
+      "conclusion": "annonces de bataille = anglais restant connu et inventorié, intégration en attente ; ce n'est pas un oubli d'extraction"
+    },
+    "battle_banner_bitmap": {
+      "observation": "« BATTLE!! » = bitmap stylisé (asset W000.message, famille battle_banner, offset 3141674) ; listé « unresolved » dans battle_announcements_audit28.json",
+      "conclusion": "décision éditoriale requise (recommandation : conserver « BATTLE!! » tel quel, bannière onomatopéique stylisée ; sinon repaint bitmap coûteux)"
+    },
+    "battle_menu": "menu de bataille (5 commandes) re-confirmé entièrement en français dans work/zoom_alpha30_battle_select_4_53400.png : OBJETS / TALENTS / ALLIÉS / EXAMINER / FIN TOUR — hors périmètre de cet audit",
     "attak_power_guard": {
       "origin": "apparaissent uniquement dans la doc alpha30 (commit 2cff8ef, HANDOFF.md/REPRISE_LLM.md) comme exemples hérités non identifiés",
       "rom_search": "aucune occurrence possible par recherche ASCII : le moteur encode le texte en codes glyphes (thg_codec) et les libellés UI sont des tuiles bitmap prérendues ; les captures existantes ne les montrent jamais",
@@ -49,25 +79,28 @@
     }
   },
   "assumed": {
-    "blue_is_proper_noun": "« BLUE » est supposé être le nom propre du personnage (nom pré-rendu en tuiles, pas une chaîne de dialogue) ; politique des noms propres à trancher (probable : conserver)",
-    "examiner_reuses_font": "la fenêtre EXAMINER réutiliserait probablement la même police page0 (t040-t059) ; non vérifié",
-    "jp_bottom_bar": "la barre du bas JP afficherait vraisemblablement le nom en kana et HP/ACT en latin ; non vérifié (pas de capture JP)"
+    "examiner_enemy_variant": "la variante EXAMINER sur ennemi réutiliserait la même fenêtre de statut et les mêmes tuiles bitmap (donc couverte par alpha31) ; les noms d'ennemis viendraient de la banque de textes (bestiaire) — non vérifié capture par capture",
+    "jp_bottom_bar": "la barre du bas JP afficherait vraisemblablement le nom en kana et HP/ACT en latin ; non vérifié (pas de capture JP)",
+    "hp_pv_width": "le repassage des tuiles 0x140/0x141 en « PV » aurait la même largeur (2 tuiles) ; non prouvé par un rendu"
   },
   "untested": [
-    "fenêtre EXAMINER / examen d'ennemi : jamais observée dans aucune capture existante — nécessite un run Mesen dédié (nouveau nom de run) pour capturer et auditer ses libellés",
-    "autres fenêtres non observées (description d'objet en combat, boutique, etc.) : non auditées dans cette passe",
-    "fit du repassage des tuiles 0x140/0x141 en « PV » dans la barre du bas (largeur identique 2 tuiles, mais non prouvé par un rendu)",
-    "comportement du « 0 » runtime 0x14D-0x14F (écriture dynamique non tracée)"
+    "boutique, description d'objet en bataille, autres fenêtres non observées : non auditées dans cette passe",
+    "variante EXAMINER ennemi : run Mesen dédié possible mais non requis pour les libellés (mêmes tuiles)",
+    "recâblage des pointeurs des annonces N000/N001 (trace du renderer natif rapide) : toujours ouvert depuis audit28",
+    "comportement exact de l'écriture runtime des anneaux 0x14D-0x14F (shape prouvée, écrasement non tracé)"
   ],
   "proposals_fr": {
-    "bottom_bar_HP": "proposer « PV » pour cohérence avec le panneau de statut (2 tuiles, même largeur que « HP ») ; décision éditoriale en attente",
+    "bottom_bar_HP": "proposer « PV » pour cohérence avec le panneau de statut et la fenêtre de bataille (2 tuiles, même largeur que « HP ») ; décision éditoriale en attente",
     "bottom_bar_ACT": "« ACT » inchangé (décision HUD validée)",
-    "name": "nom « BLUE » inchangé en attendant la politique des noms propres (pré-rendu en tuiles, repaint coûteux)",
-    "values_and_digits": "inchangés (indifférents à la langue)"
+    "name": "noms RED/BLUE inchangés en attendant la politique des noms propres (dynamiques, repaint coûteux)",
+    "values_and_digits_and_rings": "inchangés (indifférents à la langue)",
+    "announcements": "utiliser les brouillons N000/N001 existants quand le recâblage des pointeurs sera fait",
+    "battle_bitmap": "conserver « BATTLE!! » (recommandation), décision en attente"
   },
   "next": [
-    "run Mesen dédié pour capturer la fenêtre EXAMINER (nouveau nom de run)",
-    "trancher HP→PV barre du bas et politique des noms propres, puis repaint des tuiles 0x140/0x141 si validé",
+    "trancher HP→PV barre du bas (deux modes : exploration et bataille) et politique des noms propres, puis repaint des tuiles 0x140/0x141 si validé",
+    "recâbler les annonces N000/N001 (trace native du renderer rapide) — travail distinct, hérité d'audit28",
+    "auditer boutique / description d'objet / autres fenêtres non observées",
     "relire les zones et parcours complets avec les lecteurs disponibles"
   ]
 }

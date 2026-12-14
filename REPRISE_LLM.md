@@ -205,14 +205,20 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 3. Le panneau de statut est intégré et livré en alpha31 avec sa sémantique
    validée sur le japonais (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR,
    ROM `8b50ac64…`, preuve native frame53500 0 échec, régression alpha30 à
-   l'octet près). Audit hors panneau fait (`research/reports/
+   l'octet près). Audit hors panneau r2 fait (`research/reports/
    labels_hors_panneau_audit32.json`) : la barre d'action du bas (DF9BB2
    lignes 2-3 → runtime rows 23-24, vscroll 492) reste en anglais — « HP »
-   (tuiles 0x140/0x141) non couvert par alpha31, proposition « PV » en
-   attente de décision ; « ACT » inchangé ; nom « BLUE » = nom propre
-   pré-rendu, politique à trancher ; chiffres indifférents. ATTAK/POWER/GUARD
-   clos : doc alpha30 uniquement, jamais observés dans le jeu. Fenêtre
-   EXAMINER jamais capturée : run Mesen dédié nécessaire. Ne pas refaire
+   (tuiles 0x140/0x141, aussi en mode bataille avec portraits) non couvert
+   par alpha31, proposition « PV » en attente de décision ; « ACT » inchangé ;
+   nom dynamique (RED et BLUE observés) = noms propres, politique à trancher ;
+   anneaux colorés 0x14D-0x14F = indicateurs graphiques écrits par le moteur,
+   clos. Fenêtre de statut en bataille (ATTACK/FGUARD/BGUARD/EVADE/ELM en
+   alpha29) = famille H000..H009 déjà traduite en alpha31 (preuve frame53500
+   en français), aucun run supplémentaire requis. Bandeau de bataille
+   (« BATTLE!! », « Grid level 1 », « Let's kick some ass! ») encore anglais :
+   brouillons N000/N001 inventoriés mais pointeurs natifs jamais recâblés
+   (audit28 « Not integrated ») — travail distinct à faire. ATTAK/POWER/GUARD
+   clos : doc alpha30 uniquement, jamais observés dans le jeu. Ne pas refaire
    H000..H009.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
