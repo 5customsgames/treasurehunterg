@@ -63,6 +63,10 @@ police d’inventaire conservent ces commandes après fermeture. Les 69 contrôl
 dédiés couvrent le premier combat et certains menus ; le jeu reste incomplet.
 
 Le chantier source après alpha30 ajoute dix libellés du panneau de statut
-(NIV, PV, PM, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, ELEM).
-Ils sont vérifiés nativement à la frame 53500 et ne modifient pas alpha30 quand
-on vide ces champs, mais ils ne sont pas encore dans un paquet distribué.
+(NIV, PV, SP, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, FAIBLE).
+La sémantique est validée sur le japonais (SP = pouvoir spécial propre au jeu ;
+FAIBLE pour 弱点 ; GARDE AV/GARDE AR pour Fガード/Bガード) et harmonisée dans les
+tutoriels et graines associées. Le candidat local `8b50ac64…` est prouvé
+naturellement à la frame 53500 (0 échec) et vider ces champs reconstruit alpha30
+à l'octet près ; ils ne sont pas encore dans un paquet distribué. Glossaire :
+`outputs/treasure_hunter_fr/GLOSSAIRE.md`.

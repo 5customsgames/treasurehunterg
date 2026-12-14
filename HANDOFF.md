@@ -1,6 +1,6 @@
 # Reprise du projet Treasure Hunter G FR
 
-État du 13 décembre 2026. **Lire ce guide, puis REPRISE_LLM.md avant toute action.**
+État du 14 décembre 2026. **Lire ce guide, puis REPRISE_LLM.md avant toute action.**
 
 ## Objectif et état réel
 
@@ -54,32 +54,61 @@ L'alpha30 reste la référence compilée `8b90491c…` ; vider les dix champs HU
 reconstruit son binaire à l'octet près (garde de régression ci-dessous).
 
 - Dix libellés éditables dans « HUD / panneau de statut » : H000..H009 →
-  NIV, PV, PM, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, ELEM.
+  NIV, PV, SP, ATTAQUE, VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, FAIBLE.
   Deux-points retirés ; ACT et EXP restent inchangés (déjà corrects).
+- Sémantique validée sur le japonais (`work/apply_hud_semantics.py`, trace
+  conservé) : H002 garde **SP** (ressource propre du jeu, japonais HUD « SP »,
+  potion SP ; pas « PM ») ; H009 **FAIBLE** pour 弱点 (21 px sur 24, remplace
+  ELEM) ; Fガード/Bガード → **GARDE AV / GARDE AR** harmonisés dans le HUD,
+  les tutoriels (D02FC69, D02FCBE, D0A2E8B), le tutoriel de contrôles
+  (D0A4185, D0A41C0) et les deux graines de garde (I095/I099 description et
+  battle_use). Glossaire : `outputs/treasure_hunter_fr/GLOSSAIRE.md`.
 - Ressources : page0 `DF8020` (tuiles de carte `0x100..0x1FF`) et modèle
-  `DF9BB2`, lignes31..36. ELEM utilise les tuiles libres `0x19E/0x19F/0x1B0`.
+  `DF9BB2`, lignes31..36. SP utilise la tuile `0x13B` ; FAIBLE utilise les
+  tuiles libres `0x19E/0x19F/0x1B0`. La tuile deux-points `0x148` et les
+  chiffres `0x50..0x59` restent intacts ; mots de carte avec le bit `0x2000`.
   La page1 `DF89BE` n'est pas touchée, donc la copie de police d'inventaire en
   banque3F reste identique.
-- Démontré sur la ROM reconstruite (`a01e34e24c37…7220`) : exécution native
-  frame53500, 31/31 tuiles de glyphes identiques octet pour octet, mots de carte
-  corrects, toutes les cellules de valeurs identiques au run alpha30. La ROM ne
-  diffère de `reprise_alpha30.sfc` que par `DF8020`, `DF9BB2` et la somme de
-  contrôle ; `DF89BE` et la banque3F sont inchangées.
-- Démontré dans l'éditeur réel (test Tk headless) : la catégorie liste les dix
-  champs, ATTAQUE mesure 28/32 px et PM 8/8 avec M compact.
-- Garde de régression démontrée : vider les dix champs HUD et reconstruire donne
-  exactement le binaire alpha30 `8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1` ;
+- **Bug corrigé le 14 décembre** : le build `work/hud_sp_faible.sfc`
+  (`17aec60a…`) ne peignait pas SP — la condition « texte français identique à
+  l'anglais » de `thg_hud_status.apply()` sautait H002 (SP == SP), laissant la
+  cellule de carte anglaise `0x217F` au lieu de `0x213B`. Corrigé : un libellé
+  est peint dès qu'il a un texte français, même identique à l'anglais. Le
+  candidat corrigé `work/hud_sp_faible_r2.sfc` (SHA256
+  `8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078`) ne
+  diffère du build fautif que par la cellule SP (1 octet de ressource carte +
+  la tuile glyphe `0x13B`) ; il est identique à hud31 pour cette tuile.
+- Démontré sur le candidat corrigé `8b50ac64…` : exécution native
+  `work/emulation/hud_sp_faible_r2_53500_dump` (script hud31_53500 éprouvé,
+  état52340, dump frame53500), sortie 0, frame 53820, SHA ROM confirmé.
+  Vérification `verify_hud_semantics32.py` : 31/31 tuiles de glyphes identiques
+  octet pour octet, **0 échec** mot de carte / cellule de valeur / cellule
+  deux-points. La ROM ne diffère de `reprise_alpha30.sfc` que par `DF8020`,
+  `DF9BB2` et la somme de contrôle ; `DF89BE` et la banque3F inchangées.
+  Rapport : `research/reports/hud_labels_semantics32.json` (+2 PNG).
+- Démontré dans l'éditeur (test Tk headless `smoke_hud_editor31.py`) : la
+  catégorie liste les dix champs, ATTAQUE 28/32 px, SP 8/8, FAIBLE 21/24.
+- Garde de régression démontrée : restaurer les neuf chaînes françaises
+  pré-correction (D02FC69, D02FCBE, D0A2E8B, D0A4185, D0A41C0, I095/I099
+  description+battle_use) et vider les dix champs HUD reconstruit exactement le
+  binaire alpha30 `8b90491ccaca11c3a1caf90f3526faa8bd559c959a4d446237edcedcb3703eb1` ;
   aucune retouche française antérieure n'a bougé.
 - Supposé : réutiliser des tuiles vides et non référencées de la page0 est sûr
-  hors du panneau ; le biseau 1px approxime le style manuel d'origine.
+  hors du panneau ; le biseau 1px approxime le style manuel d'origine ; la
+  tuile `0x13B` libre convient à SP comme elle convenait à PM.
 - Non testé : autres contextes du panneau (valeurs longues, variantes d'icônes
   élémentaires), interaction manuelle complète de l'éditeur (clic, édition,
-  sauvegarde) au-delà du test Tk headless, CRT/matériel réel. Ne pas présenter
-  le prototype page1 comme un test du binaire alpha30.
-- Preuves : `research/reports/hud_labels_editor31.json`,
-  `hud_labels_editor_build_native.png`, `research/scripts/verify_hud_editor31.py`,
+  sauvegarde) au-delà du test Tk headless, CRT/matériel réel. Les runs
+  intermédiaires `hud_sp_faible_53500` (sans dump) et `hud_sp_faible_53500_dump`
+  (build fautif `17aec60a…`) ne sont pas des preuves du candidat corrigé ; le
+  candidat historique hud31 `a01e34e2…` (PM/ELEM) non plus. Ne pas présenter
+  un prototype comme un test du binaire alpha30.
+- Preuves : `research/reports/hud_labels_semantics32.json`,
+  `hud_labels_semantics32_native.png`, `hud_labels_semantics32_closeup.png`,
+  `research/scripts/verify_hud_semantics32.py`,
   `research/scripts/check_hud_alpha30_regression.py`,
   `research/scripts/smoke_hud_editor31.py` ; module `thg_hud_status.py`.
+  Historique : `hud_labels_editor31.json`, `verify_hud_editor31.py`.
 
 ## Tests actuels et limites
 
@@ -107,11 +136,18 @@ Aucune régression observée dans les scénarios explicitement testés.
 ## Prochaine action utile
 
 Commencer par REPRISE_LLM.md : reconstruction et état Git. Le panneau de statut
-est fait (section HUD) ; poursuivre l’audit des autres libellés encore anglais,
-dont ATTAK/POWER/GUARD s’ils existent hors du panneau. Rechercher leurs véritables
-ressources et références japonaises avant d’ajouter des champs. Ne pas recommencer
-les trois commandes déjà intégrées ni les dix libellés HUD. Continuer ensuite les
-lecteurs manquants, la relecture en contexte, les zones et le parcours complet.
+est fait avec sa sémantique validée (section HUD, candidat `8b50ac64…`, preuve
+native 0 échec). Prochaine étape : préparer l'alpha31 reproductible — empaqueteur
+explicitement versionné après revue, régénérer `manifest_files.json` et
+`etat_projet.json`, reconstruire IPS et ROM à l'octet près depuis le ZIP extrait,
+puis seulement `tools/verify_git_backup.py`. Ne pas relancer l'ancien
+empaqueteur alpha30 ni les outils snapshot/reconstruction avant le nouveau
+manifeste. Ensuite poursuivre l'audit des autres libellés encore anglais, dont
+ATTAK/POWER/GUARD s'ils existent hors du panneau. Rechercher leurs véritables
+ressources et références japonaises avant d'ajouter des champs. Ne pas
+recommencer les trois commandes déjà intégrées ni les dix libellés HUD.
+Continuer ensuite les lecteurs manquants, la relecture en contexte, les zones et
+le parcours complet.
 
 ## Historique ci-dessous
 

@@ -1,4 +1,4 @@
-# Procédure de reprise LLM — alpha30, 13 décembre 2026
+# Procédure de reprise LLM — alpha30, 14 décembre 2026
 
 ## 1. Contrat et ordre de lecture
 
@@ -60,13 +60,21 @@ python -X utf8 outputs/treasure_hunter_fr/thg_project.py build work/roms/en.sfc 
 Get-FileHash work/candidat_hud.sfc -Algorithm SHA256
 ```
 
-Attendu avec les dix champs HUD remplis : SHA
-`a01e34e24c375259882c24bb74845161aae4681048e11c4a7eb8d8b495dc7220`, source-only,
-PAS la livraison alpha30. Cette ROM ne diffère de `work/reprise_alpha30.sfc` que
-par `DF8020`, `DF9BB2` et la somme de contrôle.
+Attendu avec les dix champs HUD remplis (sémantique validée SP/FAIBLE/GARDE) :
+SHA `8b50ac64955ad2e47e05d5965381ce7aa8a43ddb5537829c5d10557d280a8078`,
+source-only, PAS la livraison alpha30. Cette ROM ne diffère de
+`work/reprise_alpha30.sfc` que par `DF8020`, `DF9BB2` et la somme de contrôle.
+Historique local (non reproductible depuis les sources courantes) :
+`a01e34e2…` = candidat hud31 d'avant la correction sémantique (PM/ELEM),
+`17aec60a…` = build fautif où `apply()` sautait SP (texte français identique à
+l'anglais) et laissait la cellule carte `0x217F`. Les deux sont conservés pour
+traçabilité ; seul `8b50ac64…` est prouvé nativement (run
+`work/emulation/hud_sp_faible_r2_53500_dump`, vérification 0 échec).
 
-Pour reproduire alpha30 à l'octet près depuis les sources courantes, vider
-`H000..H009.message.french` puis reconstruire. Le script suivant le fait en
+Pour reproduire alpha30 à l'octet près depuis les sources courantes, restaurer
+les neuf chaînes françaises pré-correction sémantique (D02FC69, D02FCBE,
+D0A2E8B, D0A4185, D0A41C0, I095/I099 description+battle_use) et vider
+`H000..H009.message.french`, puis reconstruire. Le script suivant le fait en
 mémoire et exige l'identité :
 
 ```powershell
@@ -173,11 +181,13 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 - Bestiaire :10octets/80px ; inventaire96px ; compétences100px ; autres familles
   ont leurs propres limites. Ne pas généraliser la largeur d’une autre famille.
 - HUD / panneau de statut : mots entiers, capitales sans accents, deux-points
-  retirés ; largeur = nombre de colonnes ×8, `PM` en M compact. Ne jamais toucher
-  la tuile deux-points `0x148` partagée ni les chiffres`0x50..0x59` ; écrire les
-  mots de carte avec le bit`0x2000`. ELEM = tuiles page0 libres
-  `0x19E/0x19F/0x1B0` ; garder `DF89BE` intact pour ne pas perturber la copie de
-  police d’inventaire en banque3F.
+  retirés ; largeur = nombre de colonnes ×8. SP tient sur la tuile `0x13B`
+  (8 px) ; FAIBLE = tuiles page0 libres `0x19E/0x19F/0x1B0` (21 px sur 24).
+  Ne jamais toucher la tuile deux-points `0x148` partagée ni les chiffres
+  `0x50..0x59` ; écrire les mots de carte avec le bit `0x2000`. `apply()` peint
+  tout libellé ayant un texte français, même identique à l'anglais (cas SP) :
+  ne pas réintroduire un saut sur égalité de texte. Garder `DF89BE` intact pour
+  ne pas perturber la copie de police d'inventaire en banque3F.
 - AnnonceN000 : conserver la variable <F8:0401F30100> et les DEUX espaces avant.
   <F8:1E> doit rester au début. Helper : appel natif d’abord, interception ciblée.
 - W000 :96px, compression592/114, transparence réelle et cédille limitéeY29.
@@ -191,10 +201,12 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    binaire compilé alpha30 ; comparer aux contrôles alpha29 déjà documentés.
    Les actions connues ont été testées sur prototype seulement. Examiner chaque
    panneau, pas uniquement un hash final ou une image transitoire.
-3. Le panneau de statut est intégré (dix libellés HUD, preuve native frame53500,
-   régression alpha30 à l'octet près). Auditer les autres libellés encore anglais,
-   dont ATTAK/POWER/GUARD s'ils existent hors du panneau : identifier pointeurs,
-   ressources, alias et limites ; vérifier le japonais. Ne pas refaire H000..H009.
+3. Le panneau de statut est intégré avec sa sémantique validée sur le japonais
+   (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR, candidat `8b50ac64…`, preuve
+   native frame53500 0 échec, régression alpha30 à l'octet près). Auditer les
+   autres libellés encore anglais, dont ATTAK/POWER/GUARD s'ils existent hors du
+   panneau : identifier pointeurs, ressources, alias et limites ; vérifier le
+   japonais. Ne pas refaire H000..H009.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
 5. Relire le français en contexte, uniformiser glossaire/noms et parcourir zones,

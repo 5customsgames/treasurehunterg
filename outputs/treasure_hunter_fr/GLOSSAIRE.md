@@ -1,0 +1,72 @@
+# Glossaire — Treasure Hunter G FR
+
+Terminologie validée pour la traduction française. Méthode : le japonais sert à
+vérifier le sens, l'anglais v1.0b2 Metalhawk est la base technique seulement.
+Chaque entrée indique sa source et son état (voir « Démontré / supposé / non
+testé » en bas). Ce glossaire accompagne `thg_hud_status.py` et
+`projet_fr.json` ; il ne certifie pas la relecture en contexte du jeu complet.
+
+## Panneau de statut (HUD) — libellés H000..H009
+
+Règles d'écriture : mots entiers, capitales sans accents (police 8 px),
+deux-points retirés. Largeur maximale = nombre de colonnes × 8 px.
+
+| Clé | Anglais | Français | Japonais | Largeur | Notes |
+|---|---|---|---|---|---|
+| H000 | LV | NIV | LV | 16 px (2 colonnes) | Niveau. |
+| H001 | HP | PV | HP | 8 px | Points de vie. |
+| H002 | SP | SP | SP | 8 px (tuile `0x13B`) | **Pas « PM »** : SP est la ressource propre au jeu (pouvoir spécial, augmenté à l'église, restauré par les potions SP, dépensé en combat), comme le HUD japonais. Les dialogues français gardent SP. |
+| H003 | ATTACK | ATTAQUE | アタック | 32 px (mesuré 28) | |
+| H004 | SPEED | VITESSE | すばやさ | 32 px | |
+| H005 | FGUARD | GARDE AV | Fガード | 32 px | Fガード = défense de face. |
+| H006 | CRITICAL | CRITIQUE | つうれつ | 32 px | L'ancien deux-points de la colonne 13 est effacé. |
+| H007 | BGUARD | GARDE AR | Bガード | 32 px | Bガード = défense du dos et des côtés. |
+| H008 | EVADE | ESQUIVE | かいひ | 32 px | |
+| H009 | ELMT | FAIBLE | 弱点 | 24 px (mesuré 21) | **Pas « ELEM »** : 弱点 = faiblesse ; la ligne montre les quatre types 火/氷/雷/物. Accent impossible en 8 px. |
+
+`ACT` et `EXP` restent inchangés (déjà corrects dans la base).
+
+## Termes dérivés harmonisés
+
+- **GARDE AV / GARDE AR** : traduisent Fガード / Bガード partout — HUD,
+  tutoriels et graines associées :
+  - D02FC69 (conseil de garde), D02FCBE (attaque par-derrière),
+    D0A2E8B (statistiques : « DEF av./DEF ar. » remplacé par GARDE AV/GARDE AR) ;
+  - D0A4185/D0A41C0 (tutoriel des contrôles : L et R changent le sens de garde) ;
+  - I095/I099 (graines de garde directionnelle : « GARDE AV +1 »,
+    « GARDE AR +1 » dans description et battle_use).
+- **SP** : conservé tel quel dans les dialogues et tutoriels, comme le japonais.
+- **FAIBLE** : pour 弱点 ; ne pas réutiliser « ELEM » (anglicisme vague).
+
+## Ressources graphiques associées (démontré)
+
+- SP : tuile page0 libre `0x13B` ; FAIBLE : tuiles libres `0x19E/0x19F/0x1B0`.
+- Tuile deux-points `0x148` et chiffres `0x50..0x59` : intactes, partagées.
+- Mots de carte écrits avec le bit `0x2000` ; page1 `DF89BE` non touchée
+  (copie de police d'inventaire en banque3F identique).
+- Carte compressée : 1561/1585 octets — 24 octets de marge ; toute retouche
+  doit repasser la vérification de capacité.
+
+## Démontré / supposé / non testé
+
+- **Démontré** : références japonaises de chaque libellé (HUD japonais et
+  textes sources) ; rendu natif du candidat `8b50ac64…` à la frame 53500
+  (31/31 tuiles de glyphes, 0 échec mot de carte/valeur/deux-points, run
+  `work/emulation/hud_sp_faible_r2_53500_dump`) ; régression alpha30 à
+  l'octet près avec les champs HUD vidés ; largeurs mesurées dans l'éditeur
+  (ATTAQUE 28/32, SP 8/8, FAIBLE 21/24).
+- **Supposé** : les tuiles libres page0 réutilisées sont sûres hors du panneau ;
+  le biseau 1 px approxime le style manuel d'origine.
+- **Non testé** : relecture en contexte de l'ensemble des dialogues utilisant
+  ces termes ; autres contextes du panneau (valeurs longues, variantes
+  d'icônes élémentaires) ; interaction manuelle complète de l'éditeur ;
+  CRT/matériel réel. Ces termes restent des choix éditoriaux à revérifier lors
+  de la relecture complète.
+
+## Historique des décisions
+
+- 13 décembre 2026 : catégorie HUD créée (dix libellés, premiers choix PM/ELEM).
+- 14 décembre 2026 : validation sémantique sur le japonais — SP (pas PM),
+  FAIBLE (pas ELEM), GARDE AV/GARDE AR harmonisés ; bug de peinture SP corrigé
+  (`apply()` peignait tout texte français, même identique à l'anglais) ;
+  candidat `8b50ac64…` prouvé nativement, 0 échec.
