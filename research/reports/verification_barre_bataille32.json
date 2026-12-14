@@ -1,0 +1,54 @@
+{
+  "titre": "Barre du bas de bataille « PV » démontrée nativement sur l'alpha32 canonique",
+  "version": "alpha32",
+  "date": "2026-12-14",
+  "statut": "démontré",
+  "objet": "Dernière preuve manquante de l'alpha32 : la bande orange de portraits du mode bataille (frames 52630-53030) peint « PV » au lieu de « HP ». Preuve produite sur l'artefact canonique d1178b68, avec un contrôle alpha29 apparié (d2f50ab8).",
+  "methode": {
+    "route": "work/emulation/alpha29_banner_full_battle/run.lua réutilisé octet pour octet ; seule la racine de sortie est substituée (runner work/run_bottom_bar_pv32_battle.py)",
+    "savestate": "work/emulation/alpha25_cave_junction_east/route.state (SHA256 68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87), chargé à la frame 51930",
+    "sequence": "51930 savestate ; 51930-52340 haut maintenu ; 52300-52500 écran « COMBAT ! / Niveau de grille 1 / Éliminez tous les monstres ! » ; 52630-53030 champ de bataille à grille + bande de portraits en bas ; 53100+ barre d'exploration",
+    "capture": "PPM toutes les 10 frames à partir de 52170 (266 captures par run)",
+    "arret": "complete.txt == 54820 et exit 0 pour les deux runs"
+  },
+  "runs": {
+    "controle_alpha29": {
+      "rom": "work/git_alpha29_rebuilt.sfc",
+      "rom_sha256": "d2f50ab89c2cdd9b9593fbe308043367d70a0ec422c902f18a2c383da1340341",
+      "run_dir": "work/emulation/bottom_bar_pv32_battle_control",
+      "run_lua_sha256": "fbde2a73f0e91794c9c956f5d7b80fa33475ff69929ac36c64adb7f0c0409e26",
+      "resultat": "bande « HP 99 / HP 62 » sur toutes les frames 52630-53030"
+    },
+    "alpha32_canonique": {
+      "rom": "work/git_alpha32_rebuilt.sfc",
+      "rom_sha256": "d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33",
+      "run_dir": "work/emulation/bottom_bar_pv32_battle_alpha32",
+      "run_lua_sha256": "4db62b67308d0cdf5bd72ddd5dfd4af5316d3218bc8a741c26a103b025e05ed8",
+      "resultat": "bande « PV 99 / PV 62 » sur les mêmes frames"
+    }
+  },
+  "comparaison": {
+    "frames_capturees": 266,
+    "frames_differentes": 231,
+    "bande_52630_53030": "même scène de bataille des deux côtés (mêmes sprites, mêmes positions, mêmes portraits, mêmes chiffres 99/62) ; dans la bande, la seule différence est « HP » -> « PV »",
+    "hors_bande": "la texture animée du sol diffère par phases à certaines frames, indépendamment de la ROM : deux runs alpha29 (ancien alpha29_banner_full_battle et nouveau contrôle) diffèrent aussi à ces frames, et sont bit-identiques à la frame 52900",
+    "frame_reference": "52900 : bit-identique entre l'ancien run alpha29 et le nouveau contrôle (déterminisme) ; le contrôle y montre « HP 99 / HP 62 », l'alpha32 « PV 99 / PV 62 »"
+  },
+  "preuves_visuelles": [
+    "research/evidence/battle_bar_pv_vs_hp_52900.png (comparaison annotée, bande à la frame 52900)",
+    "research/evidence/bottom_bar_pv32_battle_alpha32/frame52900.png (alpha32, frame complète)",
+    "research/evidence/bottom_bar_pv32_battle_alpha32/frame52630.png",
+    "research/evidence/bottom_bar_pv32_battle_alpha32/frame53030.png",
+    "research/evidence/bottom_bar_pv32_battle_alpha32/zoom_battle_bar_pv_52900.png",
+    "research/evidence/bottom_bar_pv32_battle_alpha32/frame53500.png (bonus : barre d'exploration « PV 62/62 » + panneau de statut français)",
+    "research/evidence/bottom_bar_pv32_battle_control/frame52900.png",
+    "research/evidence/bottom_bar_pv32_battle_control/zoom_battle_bar_hp_52900.png"
+  ],
+  "conclusion": "La barre du bas de bataille peint « PV » nativement sur l'artefact alpha32 canonique d1178b68, aux mêmes frames où le contrôle alpha29 d2f50ab8 peint « HP ». Le dernier point « inféré » de l'alpha32 (barre de bataille) est désormais démontré.",
+  "limites": [
+    "émulation Mesen 2.1.1, pas de matériel réel",
+    "preuve sur la route de bataille démontrée (état alpha25_cave_junction_east) ; les fenêtres de commandes ATTACK/SKILL/ITEM ne sont pas re-testées ici (cf. audit30/31)",
+    "la barre JP n'est pas capturée (assumed d'audit r4 inchangé)"
+  ],
+  "alpha32_intact": "Aucun fichier de pipeline, ZIP, IPS ou manifeste alpha32 n'a été modifié ; la ROM testée est exactement l'artefact canonique (SHA256 d1178b68...). Le candidat c8a52327 (même contenu hors 4 octets de checksum) avait déjà montré « PV » sur la bande de portraits à la frame 52900 (bottom_bar_pv32_53500_dump) ; cette passe fournit la capture bataille directe sur le canonique avec contrôle apparié."
+}

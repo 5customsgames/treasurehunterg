@@ -139,16 +139,20 @@ inchangé.
   portraits frame 52900 « PV 99 » / « PV 62 » ; panneau de statut français
   intact ; CHR runtime 0x140/0x141 == P/V non écrasé par le moteur.
   Aperçu : `apercu_barre_actions_pv.png`.
-- Inféré, non capturé sur le candidat : barre du bas en bataille — la
-  barre de bataille référence 0x140/0x141 (dump alpha29 row 23 c08/c09),
-  tilemap == alpha31 inchangé, CHR runtime == statique en bataille ;
-  capture native à faire.
+- Démontré nativement sur le canonique `d1178b68…` : barre du bas en
+  bataille — runs `bottom_bar_pv32_battle_alpha32` + contrôle alpha29
+  `d2f50ab8…`, frames 52630-53030 « PV 99 »/« PV 62 » contre « HP 99 »/
+  « HP 62 » au contrôle (frame 52900 bit-identique entre l'ancien run
+  alpha29 et le nouveau contrôle) ; preuve
+  `research/evidence/battle_bar_pv_vs_hp_52900.png`, rapport
+  `research/reports/verification_barre_bataille32.json`.
 - Matrice de régression démontrée à l'octet près : drapeau actif + champs
   HUD remplis = `d1178b68…` (alpha32) ; drapeau absent ou faux + champs HUD
   présents = alpha31 `8b50ac64…` ; drapeau absent ou faux + champs HUD
   vidés = alpha30 `8b90491c…`.
-- Audit r4 : `research/reports/labels_hors_panneau_audit32.json`, livré
-  dans le ZIP sous `verification_barre_actions32.json`.
+- Audit r5 : `research/reports/labels_hors_panneau_audit32.json` (le ZIP
+  alpha32 figé contient la version r4 sous
+  `verification_barre_actions32.json`).
 - Preuves et sources : `thg_bottom_bar.py`, `package_alpha32.py`,
   `verification_paquet_alpha32.json`, `verification_portee_alpha32.json`.
 
@@ -196,10 +200,11 @@ près). Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
 anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
 idempotents. Après le commit de cette livraison, lancer
 `tools/verify_git_backup.py work/roms/en.sfc` et committer son rapport.
-Ensuite suivre la liste « next » de l'audit r4
+Ensuite suivre la liste « next » de l'audit r5
 (`labels_hors_panneau_audit32.json`) : trancher la politique des noms
 propres (RED/BLUE et le bandeau « BATTLE!! » conservés pour l'instant,
-décisions en attente) ; capturer nativement la barre du bas en bataille ;
+décisions en attente) ; la barre du bas en bataille est démontrée
+nativement sur le canonique (rien à capturer) ;
 recâbler les annonces N000/N001 (brouillons français existants, pointeurs
 natifs jamais recâblés — hérité de l'audit28) ; auditer boutique,
 descriptions d'objets et autres fenêtres non observées. ATTAK/POWER/GUARD

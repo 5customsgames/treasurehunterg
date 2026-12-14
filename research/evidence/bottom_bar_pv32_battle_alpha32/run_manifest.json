@@ -1,0 +1,14 @@
+{
+  "rom_sha256": "d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33",
+  "rom_path": "C:\\Users\\UniKennY\\Documents\\Codex\\2026-12-01\\on-x20\\work\\git_alpha32_rebuilt.sfc",
+  "script_sha256": "4db62b67308d0cdf5bd72ddd5dfd4af5316d3218bc8a741c26a103b025e05ed8",
+  "base_script": "work/emulation/alpha29_banner_full_battle/run.lua",
+  "mesen_sha256": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "expected_frames": 54820,
+  "mode": "bottom_bar_pv32_battle_alpha32",
+  "timeout_seconds": 120,
+  "load_state_sha256": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "load_state_frame": 51930,
+  "exit_code": 0,
+  "completed_frames": "54820"
+}

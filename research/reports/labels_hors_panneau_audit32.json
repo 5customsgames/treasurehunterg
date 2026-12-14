@@ -2,7 +2,7 @@
   "audit": "libellés anglais restants hors du panneau de statut",
   "version": "alpha32-audit (rapport d'audit ; le candidat PV32 décrit ici est adopté en alpha32 via bottom_bar_pv)",
   "date": "2026-12-14",
-  "revision": "r4 — adoption PV32 intégrée au pipeline (drapeau projet bottom_bar_pv, module thg_bottom_bar.py) ; r3 = candidat PV32 + preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
+  "revision": "r5 — barre du bas de bataille « PV » démontrée nativement sur l'artefact canonique d1178b68 (runs bottom_bar_pv32_battle_alpha32 + contrôle alpha29, rapport verification_barre_bataille32.json) ; r4 = adoption PV32 intégrée au pipeline (drapeau projet bottom_bar_pv, module thg_bottom_bar.py) ; r3 = candidat PV32 + preuve native (run bottom_bar_pv32_53500_dump) ; r2 = inspection des montages alpha29",
   "sources": {
     "en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b (base EN Metalhawk v1.0b2, figée)",
     "fixture_run": "hud_sp_faible_r2_53500",
@@ -108,7 +108,16 @@
       "vram_runtime_53500": "CHR 0x140 == P natif et 0x141 == V natif (le moteur ne les a pas écrasées) ; tuiles voisines 0x142 (A) et 0x156 (6) intactes",
       "conclusion": "« PV » démontré nativement sur la barre d'action d'exploration ET sur la barre de portraits ; panneau de statut inchangé"
     },
-    "barre_de_bataille": "inférée, non capturée nativement sur le candidat : la barre du bas de bataille référence 0x140/0x141 (dump alpha29 row 23 c08/c09), le tilemap du candidat == alpha31 (inchangé), et le CHR 0x140/0x141 runtime==statique en bataille (alpha29) ; donc la barre de bataille peindra les mêmes bitmaps P/V. Chaîne de faits démontrés menant à une infère solide, mais pas de capture bataille directe du candidat."
+    "barre_de_bataille": "démontrée nativement sur l'artefact canonique alpha32 (SHA d1178b68...) : run bottom_bar_pv32_battle_alpha32 (route alpha29_banner_full_battle, savestate 68757d37... chargé à la frame 51930, complete.txt 54820, exit 0) avec contrôle alpha29 d2f50ab8 (run bottom_bar_pv32_battle_control) ; frames 52630-53030 : « PV 99 / PV 62 » contre « HP 99 / HP 62 » au contrôle ; preuve research/evidence/battle_bar_pv_vs_hp_52900.png ; rapport research/reports/verification_barre_bataille32.json",
+    "preuve_native_canonique": {
+      "run": "work/emulation/bottom_bar_pv32_battle_alpha32 (runner work/run_bottom_bar_pv32_battle.py, base alpha29_banner_full_battle/run.lua)",
+      "rom_sha256": "d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33",
+      "controle": "work/emulation/bottom_bar_pv32_battle_control, ROM alpha29 d2f50ab8..., même route, même savestate",
+      "frames": "savestate 51930 -> stop 54820, complete.txt == '54820', exit 0 (les deux runs)",
+      "bande_bataille": "52630-53030 : contrôle « HP 99 / HP 62 », alpha32 « PV 99 / PV 62 » ; mêmes portraits, mêmes chiffres, mêmes sprites ; à la frame 52900 le contrôle est bit-identique à l'ancien run alpha29 (déterminisme)",
+      "bonus_exploration": "frame 53500 alpha32 : barre d'exploration « PV 62/62 » + panneau de statut français, sur le même run",
+      "conclusion": "la chaîne d'inférence d'audit r4 est remplacée par une capture bataille directe du canonique"
+    }
   },
   "assumed": {
     "examiner_enemy_variant": "la variante EXAMINER sur ennemi réutiliserait la même fenêtre de statut et les mêmes tuiles bitmap (donc couverte par alpha31) ; les noms d'ennemis viendraient de la banque de textes (bestiaire) — non vérifié capture par capture",
@@ -130,7 +139,6 @@
   },
   "next": [
     "trancher la politique des noms propres (RED/BLUE conservés pour l'instant ; le candidat PV32 est adopté en alpha32)",
-    "capturer nativement la barre du bas en bataille sur le candidat PV32 (inférée mais non capturée) pour compléter la preuve",
     "recâbler les annonces N000/N001 (trace native du renderer rapide) — travail distinct, hérité d'audit28",
     "auditer boutique / description d'objet / autres fenêtres non observées",
     "relire les zones et parcours complets avec les lecteurs disponibles"

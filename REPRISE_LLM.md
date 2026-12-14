@@ -134,8 +134,13 @@ aucun champ éditeur) ; preuve native HUD frame 53500, 31/31 tuiles, 0 échec ;
 preuve native barre du bas sur le candidat `c8a52327…` : barre d'exploration
 (53500 « PV 62/62 » / « ACT 8/8 ») et barre de portraits (52900 « PV 99 »/
 « PV 62 »), run `bottom_bar_pv32_53500_dump`, complet 53820, exit 0 ; barre
-de bataille inférée, non capturée. Paquet alpha32 extrait : hashes et
-reconstruction exacte vérifiés (69 empreintes). Consulter les JSON plutôt que
+de bataille démontrée nativement sur le canonique `d1178b68…` (runs
+`bottom_bar_pv32_battle_alpha32` + contrôle alpha29 `d2f50ab8…` : frames
+52630-53030 « PV 99 »/« PV 62 » contre « HP 99 »/« HP 62 », frame 52900
+bit-identique entre l'ancien run alpha29 et le nouveau contrôle ; rapport
+`research/reports/verification_barre_bataille32.json`).
+Paquet alpha32 extrait : hashes et reconstruction exacte vérifiés
+(69 empreintes). Consulter les JSON plutôt que
 sommer tous les rapports historiques.
 
 Sur la machine d’origine, après lecture des scripts :
@@ -223,10 +228,11 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 3. Le panneau de statut est intégré et livré en alpha31 avec sa sémantique
    validée sur le japonais (dix libellés HUD, SP/FAIBLE/GARDE AV-GARDE AR,
    ROM `8b50ac64…`, preuve native frame53500 0 échec, régression alpha30 à
-   l'octet près). Audit hors panneau r4 fait (`research/reports/
-   labels_hors_panneau_audit32.json`, livré dans le ZIP comme
-   `verification_barre_actions32.json`) : la barre d'action du bas (DF9BB2
-   lignes 2-3 → runtime rows 23-24, vscroll 492) était en anglais — « HP »
+   l'octet près). Audit hors panneau r5 fait (`research/reports/
+   labels_hors_panneau_audit32.json` ; le ZIP alpha32 figé contient la
+   version r4 sous `verification_barre_actions32.json`) : la barre d'action
+   du bas (DF9BB2 lignes 2-3 → runtime rows 23-24, vscroll 492) était en
+   anglais — « HP »
    (tuiles 0x140/0x141, aussi en mode bataille avec portraits) non couvert
    par alpha31. PV32 **adopté en alpha32** : module `thg_bottom_bar.py` et
    drapeau projet `bottom_bar_pv` ; reconstruction canonique `d1178b68…`,
@@ -241,8 +247,11 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    barre d'exploration (53500 « PV 62/62 » / « ACT 8/8 ») ET la barre de
    portraits (52900 « PV 99 »/« PV 62 »), panneau de statut intact, CHR
    runtime 0x140/0x141 == P/V non écrasé par le moteur ; barre de bataille
-   inférée (mêmes tuiles, tilemap inchangé, runtime==statique alpha29) mais
-   non capturée sur le candidat ; « ACT » inchangé ;
+   démontrée nativement sur le canonique `d1178b68…` (mêmes tuiles, tilemap
+   inchangé) : runs `bottom_bar_pv32_battle_alpha32` + contrôle alpha29
+   `d2f50ab8…`, frames 52630-53030 « PV 99 »/« PV 62 » contre « HP 99 »/« HP 62 »,
+   frame 52900 bit-identique au contrôle (`research/reports/
+   verification_barre_bataille32.json`) ; « ACT » inchangé ;
    nom dynamique (RED et BLUE observés) = noms propres, politique à trancher ;
    anneaux colorés 0x14D-0x14F = indicateurs graphiques écrits par le moteur,
    clos. Fenêtre de statut en bataille (ATTACK/FGUARD/BGUARD/EVADE/ELM en
