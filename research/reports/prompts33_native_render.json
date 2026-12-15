@@ -1,0 +1,946 @@
+{
+ "proof": "Native render proof for the 28 prompts33 FE roots (6 inn, 18 trade, 2 gate, 2 quest): first-dialog harness, two-arm batch, 56 runs",
+ "status": "demonstrated: 56/56 runs exit 0 at 3600 frames; 28/28 native decode of the French bytes in both arms; 28/28 visible window with the French text and the FF terminator, persistent 3100-3600; the FE terminator never keeps a window open (0/28 arm-A roots show a dialog window at frames 3200-3600)",
+ "date": "2026-12-15",
+ "sources": {
+  "base_rom": "work/prompts33.sfc",
+  "base_sha256": "58df73df924351ad8756ad20fadc1fd00f0bdbc57b6b2f32f97c358dfe8b00e6",
+  "en_rom": "work/roms/en.sfc",
+  "en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "audit": "research/reports/unobserved_prompts33.json",
+  "jobs": "work/prompts33_native_jobs.json",
+  "diag_builder": "work/prepare_prompts33_native.py",
+  "batch_script": "work/batch_prompts33_native.py",
+  "mesen_driver": "work/run_mesen.py",
+  "batch_output": "work/prompts33_native_renders.json",
+  "investigation": [
+   "work/investigate_armA_windows.py",
+   "work/investigate_armA2.py",
+   "work/investigate_armA3.py",
+   "work/investigate_armA4.py",
+   "work/investigate_armA5.py"
+  ]
+ },
+ "method": {
+  "harness": "Mesen 2.1.1 isolated driver work/run_mesen.py, mode first_dialog, 3600 frames, decoder hook 0x84e3b8, PNG snapshots every 100 frames; same harness family accepted in alpha05/alpha08",
+  "arm_a": "as-built diagnostic ROM: the first-dialog root slot at ROM 0xA1BC3 (CPU 0x949BC3) is overwritten with F8 06 + LE3 jump to the relocated root; the chain ends on the preserved FE byte at end_offset-1. Expectation from the 09BE60 model: native decode, no persistent window",
+  "arm_b": "FF variant: same ROM with the chain final terminator jump (5 bytes) retargeted to the preserved FF byte at ROM 0xA1BDD (CPU 0x949BDD), checksum recomputed, chain re-verified to rebuild the French encoding and end at the FF target. Expectation: native decode AND visible window",
+  "decode_criterion": "trace shows the slot read, the root read (F8 06 prefix) and a first-segment read whose bytes equal the French encoding prefix (p.encode(french) split by token_chunks)",
+  "window_detector": "dialog-blue pixel count per frame (B>110, R<70, G<70, y>=140); calibrated: open box ~8100-9100, closed box exactly 0, post-dialog solid band ~9834; threshold 1000 applied at frame03100",
+  "sustained_criterion": "arm A: no dialog-blue count in 1000..9000 at frames 3200..3600 for any root; arm B: dialog-blue >1000 at every sampled frame 3100..3600"
+ },
+ "terminator_finding": {
+  "statement": "the byte at the chain terminator target is the sole trigger of window persistence for this consumer: FE -> the window closes and never persists; FF -> the window stays open with the rendered text. The FE behavior is native engine behavior, not a relocation-builder defect",
+  "evidence": [
+   {
+    "run": "work/emulation/prompts33_control_first_dialog",
+    "rom_sha256": "58df73df924351ad8756ad20fadc1fd00f0bdbc57b6b2f32f97c358dfe8b00e6",
+    "result": "untouched prompts33 candidate: first-dialog window open (8176 dialog-blue) and sustained 3100-3600; its terminator is the preserved FF"
+   },
+   {
+    "run": "work/emulation/baseline_en_first_dialog",
+    "rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+    "result": "untouched English ROM: window open (8389) and sustained 3100-3600"
+   },
+   {
+    "run": "work/emulation/prompts33_inplace_fe_control",
+    "rom_sha256": "d2544eda9a83ff0b181de02da70976b1c7156c1d4bdd6d91d634fdbf3c67abe2",
+    "result": "en.sfc with the first-dialog slot redirected to the ORIGINAL in-place FE-terminated English entry at 0x09BE60, no relocation: no window at any frame (0 dialog-blue at 3100) -> FE termination cannot keep this consumer window open; native engine behavior, not a builder defect"
+   },
+   {
+    "run": "work/emulation/prompts33_bisect3_Y_ctrlchain_feterm",
+    "rom_sha256": "40506f89a63c45d9c015a13cac239a7e6be58447eafa117726545158f85cc191",
+    "result": "control chain + French text + FE terminator jump: no window (0 at 3100)"
+   },
+   {
+    "run": "work/emulation/prompts33_bisect3_Z_diagchain_ffterm",
+    "rom_sha256": "3b2eb8025a0389e0047f2f1fb33e6087329ba54a147382aecc9012ed0c896e2b",
+    "result": "diag chain + French text + FF terminator jump: window open (8364) and sustained 3100-3600"
+   }
+  ]
+ },
+ "batch_results": {
+  "runs_total": 56,
+  "run_failures": 0,
+  "counts": {
+   "armA_total": 28,
+   "armA_window": 5,
+   "armA_decode": 28,
+   "armB_total": 28,
+   "armB_window": 28,
+   "armB_decode": 28
+  },
+  "armA_finding": "28/28 native decode; 0/28 keep a window open at 3200-3600; 23/28 are already closed at the frame-3100 snapshot; 5/28 are still mid-dialog at frame 3100",
+  "armB_finding": "28/28 native decode; 28/28 window visible with the French text and persistent 3100-3600 (min dialog-blue 8140)",
+  "frame3100_exception": {
+   "offsets": [
+    "0A2675",
+    "0A6F59",
+    "0B9C6D",
+    "191B2D",
+    "09ECDF"
+   ],
+   "observation": "for these 5, arm-A frame03100 is pixel-identical to arm-B frame03100 (PIL ImageChops.difference bbox None) and shows the root French text, while the no-window control 09BE60 differs from the control frame (bbox (3,77,253,182))",
+   "mechanism": "trace: the FE terminator read happens at frame 3096-3104 for these 5 (window close not complete at the snapshot) versus 3028-3089 for the 23 no-window roots; the split is perfect across all 28",
+   "conclusion": "frame 3100 is a single snapshot that catches mid-dialog stragglers; the reliable arm-A criterion is the sustained check (no dialog window at 3200-3600), which is 0/28",
+   "frames_saved": "work/emulation/prompts33_armA_investigate/"
+  },
+  "post_dialog_screen": "all 28 arm-A runs converge at frames 3300-3600 to a uniform solid blue band (rows 77-179, no text pixels; dialog-blue 9834, transition samples 0/9838); it is not a text dialog"
+ },
+ "roots": [
+  {
+   "offset": "01793E",
+   "id": "D01793E",
+   "kind": "trade",
+   "role": "vente : « Got anything for me? »",
+   "french": "Quelque chose pour moi ?",
+   "enc_bytes": 24,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "01794D",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_01793E.sfc",
+    "rom_sha256": "2fc2240345fc81b3acd235b25131d4df15b701617771c80efcfc64f9e6111b23",
+    "run_dir": "work\\emulation\\prompts33_native_01793E",
+    "decode": true,
+    "fe_read_frame": 3034,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_01793E.sfc",
+    "rom_sha256": "dc2f457d13dc68f500a2542482fd296d4b589c64de40244313ef759e9f811a9a",
+    "run_dir": "work\\emulation\\prompts33_ffvar_01793E",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8974,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09BE60",
+   "id": "D09BE60",
+   "kind": "inn",
+   "role": "Sebia : accueil et prix",
+   "french": "Bienvenue à l'auberge de Sebia.\nCe sera <F8:04025E0170> Giv d'avance.",
+   "enc_bytes": 60,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09BE8E",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09BE60.sfc",
+    "rom_sha256": "9f4d29df84786589aebe9d9519d6a879d80d8794e2f39cb10e52fe2a5beaabf0",
+    "run_dir": "work\\emulation\\prompts33_native_09BE60",
+    "decode": true,
+    "fe_read_frame": 3064,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09BE60.sfc",
+    "rom_sha256": "3b2eb8025a0389e0047f2f1fb33e6087329ba54a147382aecc9012ed0c896e2b",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09BE60",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8364,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09BEC1",
+   "id": "D09BEC1",
+   "kind": "inn",
+   "role": "Sebia : confirmation",
+   "french": "<F8:04025E0170> Giv d'avance,\ns'il vous plaît. Vous restez ?",
+   "enc_bytes": 51,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09BEE3",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09BEC1.sfc",
+    "rom_sha256": "adf3599a28b4c6a2ffb2a2171e20477f6fd1fca36105791e351a61e19f7d76fb",
+    "run_dir": "work\\emulation\\prompts33_native_09BEC1",
+    "decode": true,
+    "fe_read_frame": 3055,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09BEC1.sfc",
+    "rom_sha256": "bc19126f028cfda0f0fcbdeb1f6976be842ec091a303da3087a9d44f58afbed2",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09BEC1",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8618,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09BF5B",
+   "id": "D09BF5B",
+   "kind": "inn",
+   "role": "Akrass : accueil et prix",
+   "french": "Bienvenue à l'auberge d'Akrass.\nVous resterez avec nous ? Ce sera\n<F8:04025E0170> Giv d'avance.",
+   "enc_bytes": 86,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09BF91",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09BF5B.sfc",
+    "rom_sha256": "9d3eb85fbfb7bd84c3a067a6dafa9f088c07ad279ea9a32d5936e870ba396261",
+    "run_dir": "work\\emulation\\prompts33_native_09BF5B",
+    "decode": true,
+    "fe_read_frame": 3089,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09BF5B.sfc",
+    "rom_sha256": "effd1d28b7fe7eaa7508123337cf9bbb220d2e0512f9f902a62caf4e02aa08ca",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09BF5B",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8140,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09BFBB",
+   "id": "D09BFBB",
+   "kind": "inn",
+   "role": "Akrass : confirmation",
+   "french": "<F8:04025E0170> Giv par nuit. D'accord ?",
+   "enc_bytes": 31,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09BFD8",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09BFBB.sfc",
+    "rom_sha256": "8a32c416b30338e8d5527187ae57950c9ae0787a6bd8f44ad9e79044f038fba3",
+    "run_dir": "work\\emulation\\prompts33_native_09BFBB",
+    "decode": true,
+    "fe_read_frame": 3036,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09BFBB.sfc",
+    "rom_sha256": "d135a28d6441172e12ef83216222de1ad9b4cd1eb8d0338bc4ca95c4e07f2c5b",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09BFBB",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 9002,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09BFF8",
+   "id": "D09BFF8",
+   "kind": "inn",
+   "role": "Ravi : prix par nuit",
+   "french": "Et si c'était <F8:04025E0170> Giv la nuit ?",
+   "enc_bytes": 34,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09C00B",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09BFF8.sfc",
+    "rom_sha256": "46717d68bec5e8c5c3162f0c1a4b0badd691eaf75ac4f8adde465e1a0a4d9072",
+    "run_dir": "work\\emulation\\prompts33_native_09BFF8",
+    "decode": true,
+    "fe_read_frame": 3039,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09BFF8.sfc",
+    "rom_sha256": "b3cd330fde3d7cc1ee456c7ff0cc69e118b435be38b4855b3b9a14f54504e45a",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09BFF8",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8977,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09C010",
+   "id": "D09C010",
+   "kind": "inn",
+   "role": "dormir maintenant ?",
+   "french": "Vous allez dormir maintenant ?",
+   "enc_bytes": 30,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09C01D",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09C010.sfc",
+    "rom_sha256": "9792743ae298a7695922b65ab4730557695a968ed8e84461141ab4d4f99b1eed",
+    "run_dir": "work\\emulation\\prompts33_native_09C010",
+    "decode": true,
+    "fe_read_frame": 3040,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09C010.sfc",
+    "rom_sha256": "d0ab81a92dce62bd837ff7b38fe67c69656b95e2ebc0a87adaf004167ca9d25b",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09C010",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8832,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09D5A6",
+   "id": "D09D5A6",
+   "kind": "quest",
+   "role": "prisonnier évadé : aide",
+   "french": "Quelqu'un a forcé le mur et\ns'est enfui ! Pourriez-vous le\nrattraper pour moi ?",
+   "enc_bytes": 79,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09D5DA",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09D5A6.sfc",
+    "rom_sha256": "c899d3e8d82ecded164eac775f1b323e329680c8457275ea6057f3f1eb967ef2",
+    "run_dir": "work\\emulation\\prompts33_native_09D5A6",
+    "decode": true,
+    "fe_read_frame": 3087,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09D5A6.sfc",
+    "rom_sha256": "8f17b28305f43a49619175d5e394b99ff4a78911856662aaa3db477a87594538",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09D5A6",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8348,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "09ECDF",
+   "id": "D09ECDF",
+   "kind": "quest",
+   "role": "chèvre : accompagner ?",
+   "french": "Je crois que ma petite chèvre\nest quelque part dans cette forêt.\nJe peux venir avec vous ?",
+   "enc_bytes": 90,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "09ED0F",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_09ECDF.sfc",
+    "rom_sha256": "3fc7690e8e2a6f113c96e13d372a14537d2c28766b50c793f0abb195f339b70e",
+    "run_dir": "work\\emulation\\prompts33_native_09ECDF",
+    "decode": true,
+    "fe_read_frame": 3098,
+    "window_3100": true,
+    "blue_3100": 8182,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_09ECDF.sfc",
+    "rom_sha256": "e1e08d4e2e75fc7735f12df5ba3202ea41f4a34cfc9b7a6ac6bd572d7b365a8d",
+    "run_dir": "work\\emulation\\prompts33_ffvar_09ECDF",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8182,
+    "window_persistent_3100_3600": true
+   },
+   "armA_note": "transient: the window with the French text is still on screen at frame 3100 (FE read at frame 3098, close not complete at the snapshot) and closed by frame 3200; arm-A and arm-B frame03100 are pixel-identical"
+  },
+  {
+   "offset": "0A2641",
+   "id": "D0A2641",
+   "kind": "trade",
+   "role": "vente de grenouille : offre",
+   "french": "Quelle belle grenouille ! Vous\nvoulez la vendre ?",
+   "enc_bytes": 49,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0A2656",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0A2641.sfc",
+    "rom_sha256": "32df7317aa411f380f5b5d4ee6ac2f4e5a7ec55410dcd6012c721e52e9cedebf",
+    "run_dir": "work\\emulation\\prompts33_native_0A2641",
+    "decode": true,
+    "fe_read_frame": 3058,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0A2641.sfc",
+    "rom_sha256": "cb1e7ca75e0a026e48831ac612629458150583cdc48f01a792ef656da5031003",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0A2641",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8462,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "0A2675",
+   "id": "D0A2675",
+   "kind": "trade",
+   "role": "vente de grenouille : 10 Giv",
+   "french": "Le cours des grenouilles est de\n10 Giv pièce. Vous en avez <F8:04015D0170>,\ndonc... <F8:04035E0170> Giv, ça vous va ?",
+   "enc_bytes": 99,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0A26A5",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0A2675.sfc",
+    "rom_sha256": "0327f5bada5da6952229035fbaad81b385b402593c33ea6102d7953ccebde6b8",
+    "run_dir": "work\\emulation\\prompts33_native_0A2675",
+    "decode": true,
+    "fe_read_frame": 3097,
+    "window_3100": true,
+    "blue_3100": 8293,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0A2675.sfc",
+    "rom_sha256": "9de24bfa981d5ebe41bbcd185f427ca81435495ce9e25afec84e4a81bcec8d95",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0A2675",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8293,
+    "window_persistent_3100_3600": true
+   },
+   "armA_note": "transient: the window with the French text is still on screen at frame 3100 (FE read at frame 3097, close not complete at the snapshot) and closed by frame 3200; arm-A and arm-B frame03100 are pixel-identical"
+  },
+  {
+   "offset": "0A6DD2",
+   "id": "D0A6DD2",
+   "kind": "trade",
+   "role": "vente : extrait de grenouille",
+   "french": "<F8:1652> : un extrait de\ngrenouilles qui aide à guérir.\nÇa vous dit ?",
+   "enc_bytes": 64,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0A6E05",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0A6DD2.sfc",
+    "rom_sha256": "e5faa7342efc6426eeef5d7eb3c38c9cc1ad6854a77ed5e41d51436db62df7b1",
+    "run_dir": "work\\emulation\\prompts33_native_0A6DD2",
+    "decode": true,
+    "fe_read_frame": 3080,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0A6DD2.sfc",
+    "rom_sha256": "c69cfecc790fb64d7aefe0ff1075402df62c311e24ca10495ac97e5db8a2271a",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0A6DD2",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8302,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "0A6F59",
+   "id": "D0A6F59",
+   "kind": "trade",
+   "role": "vente : remède",
+   "french": "C'est le remède universel :\n<F8:1652> ! S'il brûle, c'est\nqu'il marche ! Ça vous dit ?",
+   "enc_bytes": 80,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0A6F82",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0A6F59.sfc",
+    "rom_sha256": "d826ccdf9ea36a1fe572091d20dda1b27c44c1fe40f409da88be44668abb47f1",
+    "run_dir": "work\\emulation\\prompts33_native_0A6F59",
+    "decode": true,
+    "fe_read_frame": 3096,
+    "window_3100": true,
+    "blue_3100": 8341,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0A6F59.sfc",
+    "rom_sha256": "22c4787246e42a2452855fb5f883ed0305ae590c3e8a733884366d1d29ea696f",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0A6F59",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8341,
+    "window_persistent_3100_3600": true
+   },
+   "armA_note": "transient: the window with the French text is still on screen at frame 3100 (FE read at frame 3096, close not complete at the snapshot) and closed by frame 3200; arm-A and arm-B frame03100 are pixel-identical"
+  },
+  {
+   "offset": "0A74C5",
+   "id": "D0A74C5",
+   "kind": "trade",
+   "role": "vente de grenouille : offre",
+   "french": "Alors, une affaire pour moi ?",
+   "enc_bytes": 29,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0A74D4",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0A74C5.sfc",
+    "rom_sha256": "15c6a2f2701b4c1ea645900d0b1075bcd20bbb2dbc08aad68de055471836fd3d",
+    "run_dir": "work\\emulation\\prompts33_native_0A74C5",
+    "decode": true,
+    "fe_read_frame": 3039,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0A74C5.sfc",
+    "rom_sha256": "7846401e9c4a3d6e705c8aafad41a9c59addc1e771c0d39cf2df0df329c2610a",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0A74C5",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8912,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "0A74EE",
+   "id": "D0A74EE",
+   "kind": "trade",
+   "role": "vente de grenouille : 15 Giv",
+   "french": "Le cours est de 15 Giv par\ngrenouille. Vous en avez <F8:04015D0170>.\n<F8:04035E0170> Giv, ça vous va ?",
+   "enc_bytes": 84,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0A751E",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0A74EE.sfc",
+    "rom_sha256": "a9ab68a522a83cd397c478b4c6c73b62baf0dede48eb139f33a6f6d331f3a4e3",
+    "run_dir": "work\\emulation\\prompts33_native_0A74EE",
+    "decode": true,
+    "fe_read_frame": 3082,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0A74EE.sfc",
+    "rom_sha256": "2c8c9a4baaef2cb5999c1d1f2cff2f0abde162d6be4ac56fff5952d7d6e4a529",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0A74EE",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8450,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "0B9C54",
+   "id": "D0B9C54",
+   "kind": "trade",
+   "role": "Galgaga : « this frog? »",
+   "french": "Cette grenouille ?",
+   "enc_bytes": 18,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0B9C5F",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0B9C54.sfc",
+    "rom_sha256": "e47063c1a3711873769773383bb217557032adf13c29e2226d087b0c851d7413",
+    "run_dir": "work\\emulation\\prompts33_native_0B9C54",
+    "decode": true,
+    "fe_read_frame": 3028,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0B9C54.sfc",
+    "rom_sha256": "56dc52f052fbbcfd8714beaa7bb71ffce9b97410b452023d92caafa9bdac7998",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0B9C54",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 9119,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "0B9C6D",
+   "id": "D0B9C6D",
+   "kind": "trade",
+   "role": "Galgaga : échange Hi-potion",
+   "french": "Allons donc... Laisse-moi voir\nce que je peux t'offrir... euh...\nune Potion extrême. Ça te dit ?",
+   "enc_bytes": 96,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "0B9C8C",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_0B9C6D.sfc",
+    "rom_sha256": "4e325591d72cb7db4cc13b7898755bfda40b27210d34df2eec9c5cdf4e163326",
+    "run_dir": "work\\emulation\\prompts33_native_0B9C6D",
+    "decode": true,
+    "fe_read_frame": 3104,
+    "window_3100": true,
+    "blue_3100": 8324,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_0B9C6D.sfc",
+    "rom_sha256": "400d361ef7b2d3ebba021ba6b1ce6824cf505c63e95279f07123364cf0ec8e95",
+    "run_dir": "work\\emulation\\prompts33_ffvar_0B9C6D",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8324,
+    "window_persistent_3100_3600": true
+   },
+   "armA_note": "transient: the window with the French text is still on screen at frame 3100 (FE read at frame 3104, close not complete at the snapshot) and closed by frame 3200; arm-A and arm-B frame03100 are pixel-identical"
+  },
+  {
+   "offset": "191492",
+   "id": "D191492",
+   "kind": "trade",
+   "role": "vente groupée : confirmation",
+   "french": "Hihihihi. Je prends vos\n<F8:04015D0170> <F8:1642>ensemble. Vous\nme les vendez pour <F8:04035E0170> Giv ?",
+   "enc_bytes": 80,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "1914C4",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_191492.sfc",
+    "rom_sha256": "1b33f23d036d148ee8a9fccd56bb48e2f5de8909774924e43dfe385a283266fe",
+    "run_dir": "work\\emulation\\prompts33_native_191492",
+    "decode": true,
+    "fe_read_frame": 3083,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_191492.sfc",
+    "rom_sha256": "30aa71b2f2fb2f4a7859e8cc9efd3319ff0def45957ea88c2fd57f9691d69a34",
+    "run_dir": "work\\emulation\\prompts33_ffvar_191492",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8401,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "191552",
+   "id": "D191552",
+   "kind": "trade",
+   "role": "vente : 280 Giv par objet",
+   "french": "Pour <F8:04015D0170> <F8:1602>, je vous\noffre <F8:04035E0170> Giv. D'accord ?",
+   "enc_bytes": 53,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "191578",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_191552.sfc",
+    "rom_sha256": "c362acb4dcadadb4b8ed5ab9a08f58607b1f4c6c51a5e4b34be13aabce0ae37b",
+    "run_dir": "work\\emulation\\prompts33_native_191552",
+    "decode": true,
+    "fe_read_frame": 3055,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_191552.sfc",
+    "rom_sha256": "66b57eeede6fdfe2a7c847504d8f49b57b717fa8b25f65dd0696826acb594b5d",
+    "run_dir": "work\\emulation\\prompts33_ffvar_191552",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8588,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "19167D",
+   "id": "D19167D",
+   "kind": "trade",
+   "role": "marchand : achat ou vente ?",
+   "french": "Vous achetez, ou vous vendez ?",
+   "enc_bytes": 30,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "191691",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_19167D.sfc",
+    "rom_sha256": "1aa227767a91a5993d17cfdef8f9d0e89abcce5711e8f10d718b50ea2da58b40",
+    "run_dir": "work\\emulation\\prompts33_native_19167D",
+    "decode": true,
+    "fe_read_frame": 3040,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_19167D.sfc",
+    "rom_sha256": "e88d2cba96e9d19503e8825ea0b0a4f5cac979d688de695babbb73be0d2fbf19",
+    "run_dir": "work\\emulation\\prompts33_ffvar_19167D",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8877,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "1916C0",
+   "id": "D1916C0",
+   "kind": "trade",
+   "role": "marchand : 5 pour 100 Giv",
+   "french": "5 pour 100 Giv. Alors ?",
+   "enc_bytes": 23,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "1916D1",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_1916C0.sfc",
+    "rom_sha256": "18ca54e7b3d17fb7d442c46773133ccee308438dd8dafeb53f4564ae902c71ec",
+    "run_dir": "work\\emulation\\prompts33_native_1916C0",
+    "decode": true,
+    "fe_read_frame": 3033,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_1916C0.sfc",
+    "rom_sha256": "3768a84e9d7bfbd0134eaf9bd5a741aa33ea09aaa9e8567aef52a8ffe9ac0989",
+    "run_dir": "work\\emulation\\prompts33_ffvar_1916C0",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 9052,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "19177E",
+   "id": "D19177E",
+   "kind": "trade",
+   "role": "vente : 8 Giv par grenouille",
+   "french": "Une grenouille à 8 Giv, c'est le\ncours. Vous en avez <F8:04015D0170>, alors\n<F8:04035E0170> Giv, ça vous va ?",
+   "enc_bytes": 91,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "1917AF",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_19177E.sfc",
+    "rom_sha256": "d0ab74f795beaddd7f83a887ef229942b45d733f736e2fab5cbfb79859b24c7e",
+    "run_dir": "work\\emulation\\prompts33_native_19177E",
+    "decode": true,
+    "fe_read_frame": 3089,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_19177E.sfc",
+    "rom_sha256": "86b28248c243df3e5aa7af072252abb4bc195d3ea04de4e6434aa0a440f36d93",
+    "run_dir": "work\\emulation\\prompts33_ffvar_19177E",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8329,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "191831",
+   "id": "D191831",
+   "kind": "trade",
+   "role": "vente : bottes puantes",
+   "french": "Vous semblez avoir <F8:04015D0170> paires,\ndonc <F8:04035E0170> Giv, ça vous va ?",
+   "enc_bytes": 63,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "191855",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_191831.sfc",
+    "rom_sha256": "a712c9cab0e9b04da68d971102ab39e6e834d8764fecc0f3cfb4ceb2a03ee937",
+    "run_dir": "work\\emulation\\prompts33_native_191831",
+    "decode": true,
+    "fe_read_frame": 3062,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_191831.sfc",
+    "rom_sha256": "8b1a58987ed90ceb64ea6052115d47b7f13e5cfb64cc384ccce82fd88ec6d4d8",
+    "run_dir": "work\\emulation\\prompts33_ffvar_191831",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8454,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "191933",
+   "id": "D191933",
+   "kind": "trade",
+   "role": "vente : 1200 Giv",
+   "french": "Je vous en supplie ! Donnez-moi\nvotre <F8:164B>.\nJe vous donne 1200 Giv !",
+   "enc_bytes": 67,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "191951",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_191933.sfc",
+    "rom_sha256": "9a4788a92e468e733e41ea0dfce0cd12e1634fefd625d6c2b26b3f838a47e1d4",
+    "run_dir": "work\\emulation\\prompts33_native_191933",
+    "decode": true,
+    "fe_read_frame": 3080,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_191933.sfc",
+    "rom_sha256": "d33c0bf063018a9caa7b1d3b024b03c88b98171d1bf8d020df6874dfaa992837",
+    "run_dir": "work\\emulation\\prompts33_ffvar_191933",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8511,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "191AA4",
+   "id": "D191AA4",
+   "kind": "trade",
+   "role": "vente : total",
+   "french": "<F8:04015D0170> grenouilles pour\n<F8:04035E0170> Giv. Ça vous va ?",
+   "enc_bytes": 48,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "191ACE",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_191AA4.sfc",
+    "rom_sha256": "1d4c478a8bd7e9badadbb326cfda54c1633d6cd68cf805c729c7d405376eef3f",
+    "run_dir": "work\\emulation\\prompts33_native_191AA4",
+    "decode": true,
+    "fe_read_frame": 3047,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_191AA4.sfc",
+    "rom_sha256": "9c1c1d74cd8e4c861c821346298f4fc8161748b65486b335090748f2b8941a41",
+    "run_dir": "work\\emulation\\prompts33_ffvar_191AA4",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8752,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "191B2D",
+   "id": "D191B2D",
+   "kind": "trade",
+   "role": "vente : poupée 1220 Giv",
+   "french": "Vous n'achetez pas une poupée ?\nC'est l'invention du Dr Hello :\n<F8:1677> ! Pour 1220 Giv !",
+   "enc_bytes": 85,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "191B5A",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_191B2D.sfc",
+    "rom_sha256": "b12454942e1fbcd30fefe1a51b20ed148d743131e9fd55150dd1569dd7b97909",
+    "run_dir": "work\\emulation\\prompts33_native_191B2D",
+    "decode": true,
+    "fe_read_frame": 3104,
+    "window_3100": true,
+    "blue_3100": 8201,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_191B2D.sfc",
+    "rom_sha256": "86463856808aeaa39867596748c197b718ce1dd0803b19b7969be9492ab0a24b",
+    "run_dir": "work\\emulation\\prompts33_ffvar_191B2D",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8201,
+    "window_persistent_3100_3600": true
+   },
+   "armA_note": "transient: the window with the French text is still on screen at frame 3100 (FE read at frame 3104, close not complete at the snapshot) and closed by frame 3200; arm-A and arm-B frame03100 are pixel-identical"
+  },
+  {
+   "offset": "1933E7",
+   "id": "D1933E7",
+   "kind": "gate",
+   "role": "porte : Hi-potion",
+   "french": "Une Potion extrême, et vous\npassez. C'est mon énergie.",
+   "enc_bytes": 54,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "193414",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_1933E7.sfc",
+    "rom_sha256": "375dc0be317d0219faafa2b308aed3112fcfdc7aac495aac1bc87fba64017e7e",
+    "run_dir": "work\\emulation\\prompts33_native_1933E7",
+    "decode": true,
+    "fe_read_frame": 3063,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_1933E7.sfc",
+    "rom_sha256": "f2ff40e1ad7f1d872af1339ad399de49822ee57de1ec38cbdd7337277f62810f",
+    "run_dir": "work\\emulation\\prompts33_ffvar_1933E7",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8388,
+    "window_persistent_3100_3600": true
+   }
+  },
+  {
+   "offset": "193535",
+   "id": "D193535",
+   "kind": "gate",
+   "role": "porte : « Are you a bother? »",
+   "french": "Vous venez me déranger ?",
+   "enc_bytes": 24,
+   "chunks": 1,
+   "terminator": "FE",
+   "term_pos": "193543",
+   "armA": {
+    "rom": "work\\diagnostics\\prompts33_native_193535.sfc",
+    "rom_sha256": "5a37eb1d61d51c40ccc12e861c9a4dbe0f19f47853070b681aa7d627f5ad0bda",
+    "run_dir": "work\\emulation\\prompts33_native_193535",
+    "decode": true,
+    "fe_read_frame": 3034,
+    "window_3100": false,
+    "blue_3100": 0,
+    "window_at_3200_3600": false
+   },
+   "armB": {
+    "rom": "work\\diagnostics\\prompts33_ffvar_193535.sfc",
+    "rom_sha256": "f869878adf7b0b5bfcbb678639b8397255519371f1d373926fbe34277f930f95",
+    "run_dir": "work\\emulation\\prompts33_ffvar_193535",
+    "decode": true,
+    "window_3100": true,
+    "blue_3100": 8971,
+    "window_persistent_3100_3600": true
+   }
+  }
+ ],
+ "limits": [
+  "First-dialog consumer only: the harness renders each root through the first-dialog code path of the game (slot 0xA1BC3). The real inn/trade/gate/quest scene triggers and their own window consumers remain unproven; no capture route for those scenes exists.",
+  "Arm B retargets the terminator jump to the preserved FF byte (0xA1BDD): it proves the engine natively renders and sustains the French text when the chain ends in FF. The as-built roots end in FE, where the window never persists; arm B is therefore a render-capability proof, not a proof of the in-game scene flow.",
+  "The <F8:04..> price placeholder renders \"0 Giv\" in the opening scene (uninitialized variable): visible in the 09BE60/09BEC1/09BF5B frames. Documented proof limit, not a translation defect.",
+  "26 of 28 roots have no 3-byte LE/BE CPU address candidate anywhere in the ROM (the engine reaches them by another mechanism, untested); 2 have BE byte-sequence candidates only (0A2675 -> 25BFDC, 09ECDF -> 2D94C7), unverified and probably false positives.",
+  "Diagnostic and FF-variant ROMs are proof-only: never committed, never distributed.",
+  "Single-frame snapshot caveat: frame03100 catches mid-dialog states (the 5 exception roots); the sustained 3200-3600 check is the reliable arm-A criterion.",
+  "The post-dialog uniform blue band is not a text dialog; no window content is claimed for it."
+ ]
+}

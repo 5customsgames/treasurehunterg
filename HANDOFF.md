@@ -280,8 +280,10 @@ Frères différés (non traduits, non construits) :
   octets ou l'analyse de son consommateur ; traitement non tranché.
 
 Non testé : aucune exécution native en boutique, auberge ou porte ; la preuve
-native de ces fenêtres reste en attente d'une route de capture. La police 8 px
-de la liste d'articles/prix/Giv reste non identifiée.
+native de ces fenêtres reste en attente d'une route de capture (la preuve
+native via le consommateur first_dialog concerne les vingt-huit prompts non
+observés, voir la section Implémentation des 28 prompts ; pas les racines
+boutique). La police 8 px de la liste d'articles/prix/Giv reste non identifiée.
 
 ## Audit des fenêtres non observées (ROM/script, non natif)
 
@@ -311,7 +313,9 @@ Limites démontrées :
   et probablement faux positifs. Le moteur atteint donc ces racines par un
   autre mécanisme (référence relative ou calcul à l'exécution) : non testé ;
 - sens japonais vérifié au même décalage dans `jp.sfc` ; aucune capture native
-  d'auberge, de vente ou de porte n'existe.
+  des scènes réelles d'auberge, de vente ou de porte n'existe (la preuve
+  native des racines via le consommateur first_dialog est venue après coup,
+  voir la section Implémentation des 28 prompts).
 
 Preuves : `research/reports/unobserved_prompts33.json` (0 échec) et
 `research/scripts/audit_unobserved_prompts33.py`.
@@ -376,9 +380,41 @@ le seuil ≥6 de `candidates()`) et `0B9CD5` (« Badam », terminateur FE, 5
 caractères alphabétiques, indice onomatopéique/effet sonore à côté des prompts
 de Galgaga plutôt qu'une invite de conversation).
 
-Non testé : aucune exécution native en auberge, transaction, porte ou quête —
-la preuve native des 28 racines reste en attente d'une route de capture. Le
-moteur atteint 26 des 28 racines par un mécanisme autre qu'un pointeur CPU
+Preuve native des 28 racines (batch deux bras, 56 exécutions, 0 échec, rapport
+curé `research/reports/prompts33_native_render.json`) : chaque racine passe par
+le consommateur first_dialog du jeu (slot de racine ROM 0xA1BC3 réécrit en
+saut `F8 06` vers la racine relocalisée), Mesen 2.1.1, 3600 images, hook
+décodeur 0x84e3b8. Bras A : ROM diagnostique telle que construite, terminateur
+FE préservé ; bras B : variante FF (saut terminateur réorienté vers l'octet FF
+préservé 0xA1BDD, checksum recalculé, chaîne re-vérifiée jusqu'à la cible FF).
+Démontré : 28/28 décodage natif des octets français dans les deux bras (trace
+slot → racine → premier segment conforme à `p.encode`) ; 28/28 fenêtre visible
+avec le texte français au bras B, persistante 3100–3600 ; au bras A, 0/28
+racine ne garde une fenêtre ouverte après 3200 — 23/28 déjà fermées à
+l'instantané frame 3100, 5/28 encore en plein dialogue à cet instantané
+(lecture du terminateur FE aux frames 3096–3104 contre 3028–3089 pour les 23
+autres ; coupe parfaite sur les 28) et fermées à 3200 : frame 3100 est un
+instantané qui capture des résidus, le critère fiable du bras A est la
+vérification soutenue 3200–3600. Pour ces 5 racines, frame 3100 bras A et bras
+B identiques au pixel (`ImageChops.difference` bbox None) et montrant le texte
+français. Le terminateur est le seul déclencheur de persistance de la fenêtre
+pour ce consommateur — FE : la fenêtre se ferme et ne persiste jamais ; FF :
+elle reste ouverte — comportement natif du moteur et non défaut du builder :
+contrôle en place sur l'entrée anglaise FE d'origine sans relocalisation
+(`d2544eda…`, aucune fenêtre), bisect Y chaîne contrôle + terminateur FE
+(`40506f89…`, aucune fenêtre), bisect Z chaîne diag + terminateur FF
+(`3b2eb802…`, fenêtre), candidate intact (`58df73df…`, fenêtre persistante
+8176) et baseline EN (`aa330a62…`, fenêtre persistante 8389). Détecteur de
+fenêtre calibré : bleu dialogue ~8100–9100 ouverte, 0 fermée, bande
+post-dialogue pleine ~9834 sans texte. Limites démontrées : consommateur
+first_dialog seul (les déclencheurs réels auberge/transaction/porte/quête et
+leurs fenêtres restent sans preuve) ; la variante FF prouve la capacité de
+rendu, pas le flux de scène en jeu ; `<F8:04…>` affiche «0 Giv» en scène
+d'ouverture (variable non initialisée) ; ROM diagnostiques et variantes FF
+preuve seule, jamais committées.
+
+Non testé : les déclencheurs réels en auberge, transaction, porte ou quête ;
+le moteur atteint 26 des 28 racines par un mécanisme autre qu'un pointeur CPU
 3 octets (aucun candidat dans toute la ROM) ; comme le builder ne réécrit que
 le slot de racine en place, un tel mécanisme continue de fonctionner s'il lit
 via le layout `0F`+texte — non testé. Les frères différés de boutique
@@ -453,7 +489,9 @@ vingt-huit prompts FE curés (auberges, transactions, portes, quêtes), aucun
 pointeur CPU 3 octets retrouvé pour 26 d'entre eux
 (`unobserved_prompts33.json`, 0 échec), puis traduits et construits dans le
 candidat prompts33 (`prompts33_candidate.json`, diff intégralement classifié,
-chaîne de sauts et codes d'accent démontrés) ; aucune capture native n'existe ;
+chaîne de sauts et codes d'accent démontrés) ; preuve native des 28 racines
+via le consommateur first_dialog (batch deux bras, 56 exécutions, 0 échec :
+28/28 décodage et fenêtre française persistante au FF, 0/28 au FE) ;
 politique des noms propres tranchée : Red/Blue conservés (`naming_policy33.json`,
 0 échec) ; la barre du bas en bataille est démontrée nativement sur le
 canonique (rien à capturer) ; les annonces N000/N001 et le bandeau
@@ -465,10 +503,12 @@ ressources et références japonaises avant d'ajouter des champs. Ne pas
 recommencer les trois commandes déjà intégrées, les dix libellés HUD, les
 deux-points HUD alpha33 déjà prouvés, ni la barre du bas ; les cinq racines
 boutique et les vingt-huit prompts non observés sont déjà traduits et
-construits. Reprendre ensuite par le traitement des frères différés de
-boutique (`09E076`, `09E0FC`, `01514B`) et des voisins hors périmètre
-(`193442`, `0B9CD5`) ; la preuve native de boutique/auberges/portes reste en
-attente d'une route de capture. Continuer ensuite les lecteurs manquants, la
+construits, et les vingt-huit ont une preuve native via le consommateur
+first_dialog (`prompts33_native_render.json`, 0 échec). Reprendre ensuite par
+le traitement des frères différés de boutique (`09E076`, `09E0FC`, `01514B`)
+et des voisins hors périmètre (`193442`, `0B9CD5`) ; la preuve native des
+scènes réelles boutique/auberges/portes reste en attente d'une route de
+capture. Continuer ensuite les lecteurs manquants, la
 relecture en contexte, les zones et le parcours complet.
 
 ## Historique ci-dessous

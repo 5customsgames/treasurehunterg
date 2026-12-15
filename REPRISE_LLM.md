@@ -87,8 +87,13 @@ candidat alpha33 seul ne touche que la police page0 des trois libellés
 carte, page1 et valeurs sont identiques à alpha32. Preuve native des
 deux-points : `work/emulation/hud_colons33_53500_dump`, frame 53500, complet
 53820, exit 0, 31/31 tuiles, 0 échec ; rapport
-`research/reports/hud_colons33.json`. Aucune preuve native pour boutique,
-auberge ou porte : pas de route de capture.
+`research/reports/hud_colons33.json`. Preuve native des vingt-huit prompts
+non observés (batch deux bras, 56 exécutions, 0 échec) : 28/28 décodage natif
+du français dans les deux bras, 28/28 fenêtre française persistante 3100–3600
+au terminateur FF, 0/28 persistante au FE (le FE ferme toujours la fenêtre ;
+5 racines encore ouvertes à l'instantané frame 3100, fermées à 3200) ; rapport
+`research/reports/prompts33_native_render.json`. Déclencheurs réels
+boutique/auberge/porte toujours sans route de capture.
 
 Incident de drapeau : le premier build boutique (`7b9bc303…`, somme `8CEA`)
 avait été produit avec `bottom_bar_pv=False` — `extract --refresh` retire
@@ -334,7 +339,10 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    pointeur CPU 3 octets trouvé pour 26 des 28 racines (deux candidats BE non
    vérifiés). Liste curée, pas exhaustive ; ne pas refaire cet audit. Les
    vingt-huit sont ensuite traduits et construits (candidat prompts33
-   `58df73df…`, rapport `prompts33_candidate.json`).
+   `58df73df…`, rapport `prompts33_candidate.json`), puis prouvés nativement
+   via le consommateur first_dialog (batch deux bras, 56 exécutions, 0 échec,
+   rapport `prompts33_native_render.json` : 28/28 décodage natif, 28/28
+   fenêtre française persistante au FF, 0/28 au FE) ; ne pas refaire le batch.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
    Les cinq racines boutique propres sont faites (candidat shop33 `d3d364f9…`,
@@ -344,8 +352,10 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    `58df73df…`, rapport `prompts33_candidate.json` ; aucun contrôle opaque
    parmi les 28, chaîne de sauts et codes d'accent démontrés). Trancher ensuite
    les frères différés `09E076`, `09E0FC` et `01514B` et les voisins hors
-   périmètre `193442`/`0B9CD5` ; prouver par capture native dès qu'une route
-   de capture existe (aucune aujourd'hui pour boutique/auberges/portes).
+   périmètre `193442`/`0B9CD5` ; prouver par capture native les déclencheurs
+   réels dès qu'une route de capture existe (aucune aujourd'hui pour
+   boutique/auberges/portes ; les vingt-huit racines ont déjà leur preuve
+   native via first_dialog, `prompts33_native_render.json`).
 5. Relire le français en contexte, uniformiser glossaire/noms et parcourir zones,
    dialogues, combats et vraies sauvegardes/chargements. CONTINUE réel non certifié.
 6. Prouver l’extraction complète avant de donner un pourcentage global.
