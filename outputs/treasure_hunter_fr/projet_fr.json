@@ -74,6 +74,27 @@
       "family": "events"
     },
     {
+      "id": "D01793E",
+      "offset": 96574,
+      "length": 15,
+      "raw_hex": "183a3f11fd8111313a3d1138300bfe",
+      "english": "Got anything for me?",
+      "references": [
+        "FD:81"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "もちものを<J:11B>い取ります。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "3422342a3ef91b13f91e39301ec5fe",
+      "french": "Quelque chose pour moi ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : « Got anything for me? » après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (156 px, 1 ligne). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D017980",
       "offset": 96640,
       "length": 13,
@@ -3365,6 +3386,30 @@
       "family": "events"
     },
     {
+      "id": "D09BE60",
+      "offset": 638560,
+      "length": 46,
+      "raw_hex": "fabc113f3a113f33301124302d342c111a393947111a3f463737002d3011f804025e017011183441113439f719fe",
+      "english": "Welcome to the Sebia Inn. It'll\nbe <F8:04025E0170> Giv in advance. OK? ",
+      "references": [
+        "FA:BC",
+        "F7:19"
+      ],
+      "controls": [
+        "<F8:04025E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "セビアのやどやへ　ようこそ。\n<F8:04025E0170><J:0B3><J:0B4>、前金でいただきます。\nよろしいですか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "6fa9622a3557352e1137141b20c500f804025e0170b3b4c4f93af95a5613215318301ec500373c1d13561e170bfe",
+      "french": "Bienvenue à l'auberge de Sebia.\nCe sera <F8:04025E0170> Giv d'avance.",
+      "status": "draft",
+      "note": "Racine auberge curée (manifeste dialog_source_roots) : Sebia : accueil et prix après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:04025E0170> conservée. Largeur validée (193/169 px, 2 lignes). « OK? » anglais omis : la limite de lignes (2, d'après l'anglais) interdit « D'accord ? » sans dépasser 224 px. Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D09BE93",
       "offset": 638611,
       "length": 34,
@@ -3383,6 +3428,31 @@
       "french": "Ah, c'est vous ! Reposez-vous tant\nque vous voulez.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D09BEC1",
+      "offset": 638657,
+      "length": 34,
+      "raw_hex": "f804025e017011183441113439112c2f412c392e304811fb824700f90111f71a11fe",
+      "english": "<F8:04025E0170> Giv in advance, please.\nWill you be staying?  ",
+      "references": [
+        "FB:82",
+        "F9:01",
+        "F7:1A"
+      ],
+      "controls": [
+        "<F8:04025E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "前金で<F8:04025E0170><J:0B3><J:0B4>おねがいします。\nおとまりになりますか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f93af95a56f804025e0170b3b4162949131d301ec50016253039272639301e170bfe",
+      "french": "<F8:04025E0170> Giv d'avance,\ns'il vous plaît. Vous restez ?",
+      "status": "draft",
+      "note": "Racine auberge curée : Sebia : confirmation après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:04025E0170> conservée. Largeur validée (121/181 px, 2 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -3439,6 +3509,32 @@
       "family": "events"
     },
     {
+      "id": "D09BF5B",
+      "offset": 638811,
+      "length": 54,
+      "raw_hex": "fabc113f3a113f33301112363d2c3e3e111a39394711f90100443a40112d30113e3f2c4434393211fd0a11403e0b111a3f46f71c11fe",
+      "english": "Welcome to the Akrass Inn. Will\nyou be staying with us? It's  <F8:04025E0170>\nGiv, in advance. ",
+      "references": [
+        "FA:BC",
+        "F9:01",
+        "FD:0A",
+        "F7:1C"
+      ],
+      "controls": [
+        "<F8:04025E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "水の<J:37B>アクラスの<J:0EB>屋へようこそ。\nしゅくはくは<F8:04025E0170><J:0B3><J:0B4>となっております\nおとまりになりますか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "fa722afb7b6269886e2aebe72e37141b20c5001d46192b192bf804025e0170b3b4252648241639301e0016253039272639301e170bfe",
+      "french": "Bienvenue à l'auberge d'Akrass.\nVous resterez avec nous ? Ce sera\n<F8:04025E0170> Giv d'avance.",
+      "status": "draft",
+      "note": "Racine auberge curée : Akrass : accueil et prix après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:04025E0170> conservée. Largeur validée (193/207/121 px, 3 lignes). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D09BF96",
       "offset": 638870,
       "length": 33,
@@ -3463,6 +3559,29 @@
       "family": "events"
     },
     {
+      "id": "D09BFBB",
+      "offset": 638907,
+      "length": 29,
+      "raw_hex": "f804025e017011183441113b303d11fd9b4711201c0b111111111111fe",
+      "english": "<F8:04025E0170> Giv per night. OK?      ",
+      "references": [
+        "FD:9B"
+      ],
+      "controls": [
+        "<F8:04025E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "いっぱく<F8:04025E0170><J:0B3><J:0B4>でございます。\nよろしいですか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "13485d19f804025e0170b3b4564d4e13301ec500373c1d13561e170bfe",
+      "french": "<F8:04025E0170> Giv par nuit. D'accord ?",
+      "status": "draft",
+      "note": "Racine auberge curée : Akrass : confirmation après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:04025E0170> conservée. Largeur validée (187 px, 1 ligne). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D09BFDD",
       "offset": 638941,
       "length": 24,
@@ -3481,6 +3600,51 @@
       "french": "Ce n'est pas une auberge, mais\nvous pouvez passer la nuit ici.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D09BFF8",
+      "offset": 638968,
+      "length": 19,
+      "raw_hex": "193a4211462d3a403f11f804025e0170f71ffe",
+      "english": "How 'bout <F8:04025E0170> Giv a night? ",
+      "references": [
+        "F7:1F"
+      ],
+      "controls": [
+        "<F8:04025E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "ひとばん<F8:04025E0170><J:0B3><J:0B4>でどうだい？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "2c25583ff804025e0170b3b456571453130bfe",
+      "french": "Et si c'était <F8:04025E0170> Giv la nuit ?",
+      "status": "draft",
+      "note": "Racine auberge curée : Ravi : prix par nuit après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:04025E0170> conservée. Largeur validée (203 px, 1 ligne). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D09C010",
+      "offset": 638992,
+      "length": 13,
+      "raw_hex": "123d3011443a4011fd0ff720fe",
+      "english": "Are you going to sleep now? ",
+      "references": [
+        "FD:0F",
+        "F7:20"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "おやすみになられますか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "16351e312726383b301e170bfe",
+      "french": "Vous allez dormir maintenant ?",
+      "status": "draft",
+      "note": "Racine auberge curée : dormir maintenant ? après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (196 px, 1 ligne). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -4155,6 +4319,28 @@
       "french": "Les monstres causent une pénurie.\nLes prix ont doublé. Désolé !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D09D5A6",
+      "offset": 644518,
+      "length": 52,
+      "raw_hex": "243a38302d3a2f44112d403e3f302f11fd4c113f333000422c3737112c392f11303e2e2c3b302f0c11143a40372f11443af737fe",
+      "english": "Somebody busted through the\nwall and escaped! Could you catch\nhim for me? ",
+      "references": [
+        "FD:4C",
+        "F7:37"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "壁をやぶって<J:0F1>げた悪いヤツがいるんだ\nどうか、お願いだ。その悪いヤツを\nつかまえてくれないか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "fa183e355a4824f14c21f95113857349133a3f5300571417c416f9ab1353c5202af9511385733e002317301524193b2613170bfe",
+      "french": "Quelqu'un a forcé le mur et\ns'est enfui ! Pourriez-vous le\nrattraper pour moi ?",
+      "status": "draft",
+      "note": "Racine quête curée : prisonnier évadé : aide après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (171/187/127 px, 3 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -5136,6 +5322,34 @@
       "french": "Marilyn ?",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D09ECDF",
+      "offset": 650463,
+      "length": 48,
+      "raw_hex": "1a11fd1c11384411fd1211323a2c3f11343e11343900fd0111fd6b11fb584711142c39111a11fd2100fb4811f76111fe",
+      "english": "I think my little goat is in\nthis forest somewhere. Can I come\nalong with you?  ",
+      "references": [
+        "FD:1C",
+        "FD:12",
+        "FD:01",
+        "FD:6B",
+        "FB:58",
+        "FD:21",
+        "FB:48",
+        "F7:61"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "子ヤギなんだ。この森のどこかにいると\n思うんだけど。\nおにーちゃんたちについていってもいい？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "b7859a263f53c51b2afa3e2a571b1727133a2500e0143f531a57c50016270e22453f2122272313241348243413130bfe",
+      "french": "Je crois que ma petite chèvre\nest quelque part dans cette forêt.\nJe peux venir avec vous ?",
+      "status": "draft",
+      "note": "Racine quête curée : chèvre : accompagner ? après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (182/210/162 px, 3 lignes). Registre juvénile (voix d'enfant). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -7538,6 +7752,31 @@
       "family": "events"
     },
     {
+      "id": "D0A2641",
+      "offset": 665153,
+      "length": 21,
+      "raw_hex": "fd0d463e112c11fb974bfda711fdb04711f7c311fe",
+      "english": "That's a fine-looking frog. You\nlooking to sell?  ",
+      "references": [
+        "FD:0D",
+        "FB:97",
+        "FD:A7",
+        "FD:B0",
+        "F7:C3"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "お、<F8:1678>じゃないか。\n<J:11F>ってくれるのか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "16c4f81678fd0617c500f91f4824193b3a2a170bfe",
+      "french": "Quelle belle grenouille ! Vous\nvoulez la vendre ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente de grenouille : offre après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (189/116 px, 2 lignes). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A2662",
       "offset": 665186,
       "length": 10,
@@ -7555,6 +7794,33 @@
       "french": "Peuh... Radin !",
       "status": "draft",
       "note": "Lot Rouen/Iraat : brouillon confronté au japonais. Relecture en contexte et présentation en jeu à terminer.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A2675",
+      "offset": 665205,
+      "length": 48,
+      "raw_hex": "fd1e48113f333011fd0f113b3d342e3011313a3d11fdc800343e11020111183441112c3b34302e304711f7c50b1111fe",
+      "english": "Well, the going price for frogs\nis 10 Giv apiece. You've got  <F8:04015D0170>\nfrogs there, so... how's  <F8:04035E0170> Giv?  ",
+      "references": [
+        "FD:1E",
+        "FD:0F",
+        "FD:C8",
+        "F7:C5"
+      ],
+      "controls": [
+        "<F8:04015D0170>",
+        "<F8:04035E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "1<F8:1678>10<J:0B3><J:0B4>、\nきみが<J:0D7>ってるのは、<F8:04015D0170><F8:1678>だから、\n<F8:04035E0170><J:0B3><J:0B4>でいいかね？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "02f816780201b3b4c400183149fd113a2a2bc4f804015d0170f81678531738c400f804035e0170b3b456131317290bfe",
+      "french": "Le cours des grenouilles est de\n10 Giv pièce. Vous en avez <F8:04015D0170>,\ndonc... <F8:04035E0170> Giv, ça vous va ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente de grenouille : 10 Giv après événement 0F, terminateur FE. JP au même offset, même sens ; 2 commandes <F8:04015D0170>, <F8:04035E0170> conservées. Largeur validée (192/190/210 px, 3 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -12927,6 +13193,35 @@
       "family": "events"
     },
     {
+      "id": "D0A6DD2",
+      "offset": 683474,
+      "length": 51,
+      "raw_hex": "fd1e4811fd0111fd05463e11f816522c392f11343f463e112c390030433f3d2c2e3f11fd1611fdc811f6b911fd0711343f0bfe",
+      "english": "Well, this here's <F8:1652>and it's an\nextract from frogs that's good for\nhealing. How about it?",
+      "references": [
+        "FD:1E",
+        "FD:01",
+        "FD:05",
+        "FD:16",
+        "FD:C8",
+        "F6:B9",
+        "FD:07"
+      ],
+      "controls": [
+        "<F8:1652>"
+      ],
+      "confidence": "candidate",
+      "japanese": "<F8:1652>は、タラリタラリと\n<F8:1678>から取った油だ。\nすぐにHP回復できるぞ。<J:11B>っていきな",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f816522bc47188897188892500f816781738f91e4821f97c53c5001e4b27f97df97ef97ff98056183a52c5f91b4824131826fe",
+      "french": "<F8:1652> : un extrait de\ngrenouilles qui aide à guérir.\nÇa vous dit ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : extrait de grenouille après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:1652> conservée. Largeur validée (196/186/83 px, 3 lignes). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A6E22",
       "offset": 683554,
       "length": 41,
@@ -13082,6 +13377,32 @@
       "french": "Quoi !? Alors, du balai !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A6F59",
+      "offset": 683865,
+      "length": 41,
+      "raw_hex": "1a3f463e113f3330112c37374bfa8f11fd1d4b2f3d40324800f816520c11f6c34211fd0711343f0bfe",
+      "english": "It's the all-healing wonder-drug,\n<F8:1652>! The burnin' means it's\nworkin'! How about it?",
+      "references": [
+        "FA:8F",
+        "FD:1D",
+        "F6:C3",
+        "FD:07"
+      ],
+      "controls": [
+        "<F8:1652>"
+      ],
+      "confidence": "candidate",
+      "japanese": "ピッとぬってパッとなおる\nHP回復のクスリ、<F8:1652>だ。\n<J:11B>っていきな。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "ae9825284824ad982526163a00f97df97ef97ff9802a696e89c4f8165253c500f91b4824131826c5fe",
+      "french": "C'est le remède universel :\n<F8:1652> ! S'il brûle, c'est\nqu'il marche ! Ça vous dit ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : remède après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:1652> conservée. Largeur validée (162/209/174 px, 3 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -13568,6 +13889,27 @@
       "family": "events"
     },
     {
+      "id": "D0A74C5",
+      "offset": 685253,
+      "length": 15,
+      "raw_hex": "243a4811323a3f112c394411f6dbfe",
+      "english": "So, got any deals for me? ",
+      "references": [
+        "F6:DB"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "<F8:1678>を<J:11F>ってくれないか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f816783ef91f4824193b2613170bfe",
+      "french": "Alors, une affaire pour moi ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente de grenouille : offre après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (184 px, 1 ligne). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A74E0",
       "offset": 685280,
       "length": 6,
@@ -13584,6 +13926,32 @@
       "french": "Rentre chez toi.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A74EE",
+      "offset": 685294,
+      "length": 48,
+      "raw_hex": "25333011fd0f113b3d342e3011343e11020611183441113b303d00fdb048112c392f11443a4046413011323a3ff6ddfe",
+      "english": "The going price is 15 Giv per\nfrog, and you've got  <F8:04015D0170>. Is  <F8:04035E0170>\nGiv a deal? ",
+      "references": [
+        "FD:0F",
+        "FD:B0",
+        "F6:DD"
+      ],
+      "controls": [
+        "<F8:04015D0170>",
+        "<F8:04035E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "1<F8:1678>15<J:0B3><J:0B4>でどうだ？\n<F8:04015D0170><F8:1678><J:0D7>ってるようだから、\n<F8:04035E0170><J:0B3><J:0B4>でいいだろ？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "02f816780206b3b4565714530b00f804015d0170f81678fd113a3714531738c400f804035e0170b3b4561313533c0bfe",
+      "french": "Le cours est de 15 Giv par\ngrenouille. Vous en avez <F8:04015D0170>.\n<F8:04035E0170> Giv, ça vous va ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente de grenouille : 15 Giv après événement 0F, terminateur FE. JP au même offset, même sens ; 2 commandes <F8:04015D0170>, <F8:04035E0170> conservées. Largeur validée (158/182/168 px, 3 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -28868,6 +29236,48 @@
       "french": "Une grenouille prodige ! Tu me la\ndonnes ?",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0B9C54",
+      "offset": 760916,
+      "length": 11,
+      "raw_hex": "3f33343e11313d3a320bfe",
+      "english": "this frog?",
+      "references": [],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "",
+      "jp_alignment": "none",
+      "jp_raw_hex": "",
+      "french": "Cette grenouille ?",
+      "status": "draft",
+      "note": "Racine marchand curée : Galgaga : « this frog? » après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (112 px, 1 ligne). Prolongation de D0B9C43 déjà traduite ; tutoiement de Galgaga conservé. Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0B9C6D",
+      "offset": 760941,
+      "length": 31,
+      "raw_hex": "203311fd21113a39474747111d303f113830113e303011fd03111a00f367fe",
+      "english": "Oh come on... Let me see what I\ncan offer you... ehr... here's a\nHi-potion. How about it? ",
+      "references": [
+        "FD:21",
+        "FD:03",
+        "F3:67"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "くれよ、くれよ。\n<F8:167E>をあげるからさ。\nな、な、いいだろ？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "193b37c4193b37c500f8167e3e124c3a17381cc50026c426c41313533c0bfe",
+      "french": "Allons donc... Laisse-moi voir\nce que je peux t'offrir... euh...\nune Potion extrême. Ça te dit ?",
+      "status": "draft",
+      "note": "Racine marchand curée : Galgaga : échange Hi-potion après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (186/185/192 px, 3 lignes). « Hi-potion » rendue par « Potion extrême » (glossaire). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -56321,6 +56731,35 @@
       "family": "events"
     },
     {
+      "id": "D191492",
+      "offset": 1643666,
+      "length": 50,
+      "raw_hex": "193433343334333447111a11fd1a11fd2511fd060011f804015d017011f81642fb3647112834373711443a40003e30eeeffe",
+      "english": "Hihihihi. I will take your\n <F8:04015D0170> <F8:1642>together. Will you\nsell it all for  <F8:04035E0170> Giv?",
+      "references": [
+        "FD:1A",
+        "FD:25",
+        "FD:06",
+        "FB:36",
+        "EE:EF"
+      ],
+      "controls": [
+        "<F8:04015D0170>",
+        "<F8:1642>",
+        "<F8:04035E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "ひひひひ。<F8:1642>を\n<F8:04015D0170>コ<J:0D7>っちょるじゃないか。\nぜんぶで<F8:04035E0170><J:0B3><J:0B4>で<J:11F>ってくれぬか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "2c2c2c2cc5f816423e00f804015d01706bd74822473afd0617c500513f5a56f804035e0170b3b456f91f4824193b28170bfe",
+      "french": "Hihihihi. Je prends vos\n<F8:04015D0170> <F8:1642>ensemble. Vous\nme les vendez pour <F8:04035E0170> Giv ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente groupée : confirmation après événement 0F, terminateur FE. JP au même offset, même sens ; 3 commandes <F8:04015D0170>, <F8:1642>, <F8:04035E0170> conservées. Largeur validée (148/216/214 px, 3 lignes). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D1914D6",
       "offset": 1643734,
       "length": 9,
@@ -56386,6 +56825,32 @@
       "french": "J'achète <F8:1602> à 280 Giv\nl'unité. Vendez-moi les\n<F8:1602> que vous trouvez !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D191552",
+      "offset": 1643858,
+      "length": 38,
+      "raw_hex": "173a3d1111f804015d017011f816021a46373711fd3511443a400011f804035e017011eef3fe",
+      "english": "For  <F8:04015D0170> <F8:1602>I'll give you\n <F8:04035E0170> Giv. Is it a deal? ",
+      "references": [
+        "FD:35",
+        "EE:F3"
+      ],
+      "controls": [
+        "<F8:04015D0170>",
+        "<F8:1602>",
+        "<F8:04035E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "<F8:1602><F8:04015D0170>本、<F8:04035E0170><J:0B3><J:0B4>で\n<J:11B>い取りますけど、いかが？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f81602f804015d0170f972c4f804035e0170b3b45600f91b13f91e39301e1a57c41317490bfe",
+      "french": "Pour <F8:04015D0170> <F8:1602>, je vous\noffre <F8:04035E0170> Giv. D'accord ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : 280 Giv par objet après événement 0F, terminateur FE. JP au même offset, même sens ; 3 commandes <F8:04015D0170>, <F8:1602>, <F8:04035E0170> conservées. Largeur validée (212/188 px, 2 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -56511,6 +56976,48 @@
       "family": "events"
     },
     {
+      "id": "D19167D",
+      "offset": 1644157,
+      "length": 20,
+      "raw_hex": "123d3011443a40112d40443439324811f0f711fe",
+      "english": "Are you buying, or selling?  ",
+      "references": [
+        "F0:F7"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "お<J:182>さん、<J:11B>うのかね<J:11F>るのかね。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "16f9821c3fc4f91b142a1729f91f3a2a1729c5fe",
+      "french": "Vous achetez, ou vous vendez ?",
+      "status": "draft",
+      "note": "Racine marchand curée : marchand : achat ou vente ? après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (193 px, 1 ligne). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D1916C0",
+      "offset": 1644224,
+      "length": 17,
+      "raw_hex": "0611313a3d110201011118344147f0f8fe",
+      "english": "5 for 100 Giv. Well? ",
+      "references": [
+        "F0:F8"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "5<J:1B3>で100<J:0B3><J:0B4>だ。いいかね？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "06f9b356020101b3b453c5131317290bfe",
+      "french": "5 pour 100 Giv. Alors ?",
+      "status": "draft",
+      "note": "Racine marchand curée : marchand : 5 pour 100 Giv après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (140 px, 1 ligne). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D1916FA",
       "offset": 1644282,
       "length": 14,
@@ -56597,6 +57104,33 @@
       "family": "events"
     },
     {
+      "id": "D19177E",
+      "offset": 1644414,
+      "length": 49,
+      "raw_hex": "0211fdb011313a3d11091118344111343e113f333011fd0f003d2c3f3047112a3a4011fd0b1111f804015d017011f0fdfe",
+      "english": "1 frog for 8 Giv is the going\nrate. You have  <F8:04015D0170> frogs, so how's\n<F8:04035E0170> Giv? ",
+      "references": [
+        "FD:B0",
+        "FD:0F",
+        "FD:0B",
+        "F0:FD"
+      ],
+      "controls": [
+        "<F8:04015D0170>",
+        "<F8:04035E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "1<F8:1678>8<J:0B3><J:0B4>が相<J:112>だ。\n<F8:04015D0170><F8:1678>、<J:0D7>ってるようだから\n<F8:04035E0170><J:0B3><J:0B4>でどうだね。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "02f8167809b3b449f9d9f91253c500f804015d0170f81678c4fd113a371453173800f804035e0170b3b45657145329c5fe",
+      "french": "Une grenouille à 8 Giv, c'est le\ncours. Vous en avez <F8:04015D0170>, alors\n<F8:04035E0170> Giv, ça vous va ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : 8 Giv par grenouille après événement 0F, terminateur FE. JP au même offset, même sens ; 2 commandes <F8:04015D0170>, <F8:04035E0170> conservées. Largeur validée (193/187/168 px, 3 lignes). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D1917C1",
       "offset": 1644481,
       "length": 13,
@@ -56665,6 +57199,33 @@
       "french": "Quelle puanteur ! Vous me cédez\n<F8:1651> ?",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D191831",
+      "offset": 1644593,
+      "length": 36,
+      "raw_hex": "1a3f11fdde11fd0411443a4011fd0b1111f804015d0170113b2c343d3e48003e3aef02fe",
+      "english": "It looks like you have  <F8:04015D0170> pairs,\nso how's  <F8:04035E0170> Giv?",
+      "references": [
+        "FD:DE",
+        "FD:04",
+        "FD:0B",
+        "EF:02"
+      ],
+      "controls": [
+        "<F8:04015D0170>",
+        "<F8:04035E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "<F8:04015D0170>ソク<J:0D7>ってるようですから、\n<F8:04035E0170><J:0B3><J:0B4>でいかがですか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f804015d01707069fd113a3714561e1738c400f804035e0170b3b456131749561e170bfe",
+      "french": "Vous semblez avoir <F8:04015D0170> paires,\ndonc <F8:04035E0170> Giv, ça vous va ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : bottes puantes après événement 0F, terminateur FE. JP au même offset, même sens ; 2 commandes <F8:04015D0170>, <F8:04035E0170> conservées. Largeur validée (190/201 px, 2 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -56783,6 +57344,29 @@
       "french": "Oooh ! Ça me travaille ! Ma tête\ndéborde de fantasmes ! Je n'en peux\nplus !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier. JP fantasmes/imaginations envahissantes, pas délire clinique explicitement nommé.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D191933",
+      "offset": 1644851,
+      "length": 30,
+      "raw_hex": "1a4638112d30323234393211443a400c11283a39ef080101111834410cfe",
+      "english": "I'm begging you! Won't you give\nme your <F8:164B>. I'll give you\n1200 Giv!",
+      "references": [
+        "EF:08"
+      ],
+      "controls": [
+        "<F8:164B>"
+      ],
+      "confidence": "candidate",
+      "japanese": "たのむよ、<F8:164B>を\nゆずってくれないか。1200<J:0B3><J:0B4>だすよ",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "212a3237c4f8164b3e0036504824193b261317c502030101b3b4531e37fe",
+      "french": "Je vous en supplie ! Donnez-moi\nvotre <F8:164B>.\nJe vous donne 1200 Giv !",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : 1200 Giv après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:164B> conservée. Largeur validée (202/141/153 px, 3 lignes). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -56933,6 +57517,31 @@
       "family": "events"
     },
     {
+      "id": "D191AA4",
+      "offset": 1645220,
+      "length": 42,
+      "raw_hex": "11f804015d017011fdc811313a3d1111f804035e0170111834414711193a42463e11fd000b00111111fe",
+      "english": " <F8:04015D0170> frogs for  <F8:04035E0170> Giv. How's that?\n   ",
+      "references": [
+        "FD:C8",
+        "FD:00"
+      ],
+      "controls": [
+        "<F8:04015D0170>",
+        "<F8:04035E0170>"
+      ],
+      "confidence": "candidate",
+      "japanese": "<F8:1678><J:11B>います。\n<F8:04015D0170><J:1B3>ですと<F8:04035E0170><J:0B3><J:0B4>です。\nよろしいですか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f81678f91b13301ec500f804015d0170f9b3561e25f804035e0170b3b4561ec500373c1d13561e170bfe",
+      "french": "<F8:04015D0170> grenouilles pour\n<F8:04035E0170> Giv. Ça vous va ?",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : total après événement 0F, terminateur FE. JP au même offset, même sens ; 2 commandes <F8:04015D0170>, <F8:04035E0170> conservées. Largeur validée (130/169 px, 2 lignes). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D191AE0",
       "offset": 1645280,
       "length": 38,
@@ -56980,6 +57589,30 @@
       "french": "Alors, à bientôt.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D191B2D",
+      "offset": 1645357,
+      "length": 45,
+      "raw_hex": "283a39463f11443a40112d4044112c112f3a37370b111a3f463e11153d4700fd59463e1134394130393fef12fe",
+      "english": "Won't you buy a doll? It's Dr.\nHello's invention, <F8:1677>!\nOnly 1220 Giv! ",
+      "references": [
+        "FD:59",
+        "EF:12"
+      ],
+      "controls": [
+        "<F8:1677>"
+      ],
+      "confidence": "candidate",
+      "japanese": "人形を<J:11B>わないか？\nハロー大博士の発明<J:17A>、<F8:1677>！\n1220<J:0B3><J:0B4>でいいよ。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "d1f9f13ef91b3d2613170b007b8c0ed4f9f2f95d2afa32f94af97ac4f816770c0002030301b3b456131337c5fe",
+      "french": "Vous n'achetez pas une poupée ?\nC'est l'invention du Dr Hello :\n<F8:1677> ! Pour 1220 Giv !",
+      "status": "draft",
+      "note": "Racine marchand curée : vente : poupée 1220 Giv après événement 0F, terminateur FE. JP au même offset, même sens ; 1 commande <F8:1677> conservée. Largeur validée (199/189/207 px, 3 lignes). « Dr. Hello » rendu par « Dr Hello » sans point (convention) ; « Seulement » omis pour la largeur. Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -58083,6 +58716,27 @@
       "family": "events"
     },
     {
+      "id": "D1933E7",
+      "offset": 1651687,
+      "length": 45,
+      "raw_hex": "1a112c381131403037302f112d441119344b3b3a3f343a393e471118344130003830113a3930112c392fef40fe",
+      "english": "I am fueled by Hi-potions. Give\nme one and I will let you pass. ",
+      "references": [
+        "EF:40"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "ワタクシは<F8:167E>が\nえねるぎーゲンだから　<F8:167E>を\nクレるのナラ　とおしてアゲヤンショ。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "8d71696d2bf8167e490015293a4a0e9c8f53173811f8167e3e00698b3a2a76881125161d24629c858f6d97c5fe",
+      "french": "Une Potion extrême, et vous\npassez. C'est mon énergie.",
+      "status": "draft",
+      "note": "Racine garde curée : porte : Hi-potion après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (172/154 px, 2 lignes). Pas de capture native ; scène à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D193422",
       "offset": 1651746,
       "length": 10,
@@ -58146,6 +58800,27 @@
       "french": "Je suis là pour éliminer ceux qui\nperturbent les recherches du\ndocteur.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D193535",
+      "offset": 1652021,
+      "length": 14,
+      "raw_hex": "123d3011443a40112c11ef4411fe",
+      "english": "Are you a bother?  ",
+      "references": [
+        "EF:44"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "キサマはジャマするモノか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "686c802b9f95801e3a847a170bfe",
+      "french": "Vous venez me déranger ?",
+      "status": "draft",
+      "note": "Racine garde curée : porte : « Are you a bother? » après événement 0F, terminateur FE. JP au même offset, même sens ; aucune référence. Largeur validée (155 px, 1 ligne). Pas de capture native ; scène à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"

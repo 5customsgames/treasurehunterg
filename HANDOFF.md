@@ -1,6 +1,6 @@
 # Reprise du projet Treasure Hunter G FR
 
-État du 14 décembre 2026. **Lire ce guide, puis REPRISE_LLM.md avant toute action.**
+État du 15 décembre 2026. **Lire ce guide, puis REPRISE_LLM.md avant toute action.**
 
 ## Objectif et état réel
 
@@ -316,6 +316,76 @@ Limites démontrées :
 Preuves : `research/reports/unobserved_prompts33.json` (0 échec) et
 `research/scripts/audit_unobserved_prompts33.py`.
 
+## Implémentation des 28 prompts non observés (candidat prompts33)
+
+Les vingt-huit racines FE curées de l'audit (six auberges, dix-huit
+transactions, deux portes, deux quêtes) sont traduites et construites, en
+réutilisant le mécanisme de relocalisation existant (aucune mécanique
+nouvelle). Brouillons français finaux passés par `validate_translation`
+(ordre des jetons identique à l'EN, pas de `F8:06`/`F8:08`, pas de FF/FE
+encodés, largeurs 216/224 px, nombre de lignes ≤ min(4, lignes EN)) : 0
+échec. Registres : vouvoiement aux auberges, marchands, gardes et quêtes ;
+tutoiement de Galgaga (`0B9C54`/`0B9C6D`, prolongation de `D0B9C43` déjà
+traduite) ; registre juvénile pour la chèvre de `09ECDF`. Cas particuliers :
+`09BE60` (Sebia) — « OK? » anglais omis, la limite de 2 lignes interdit
+« D'accord ? » sans dépasser 224 px ; `0B9C6D` — « Potion extrême » selon le
+glossaire ; `191B2D` — « Dr Hello » sans point, « Seulement » omis pour la
+largeur. La devise « Giv » et les jetons d'icônes/valeurs sont conservés
+exactement ; les espaces de garniture finaux anglais sont supprimés.
+
+Démontré :
+
+- manifeste `dialog_source_roots.json` étendu de manière additions-only :
+  2779 → 2807 décalages décimaux (triés, uniques) et 8 → 36 entrées
+  `fe_evidence` ; format CRLF/ASCII/sans saut de ligne final préservé
+  (57 insertions + 1 suppression de virgule) ;
+- `extract --refresh` produit 2837 dialogues ; les 28 nouvelles lignes sont
+  présentes avec `japanese`/`jp_raw_hex` et
+  `jp_alignment="same_offset_candidate"` ; `bottom_bar_pv` réajouté en
+  dernière clé (Formule A) avant construction, confirmé par build.json ;
+- candidat `work/prompts33.sfc` SHA256
+  `58df73df924351ad8756ad20fadc1fd00f0bdbc57b6b2f32f97c358dfe8b00e6` (somme
+  `E1D3`, 3608 champs traduits contre 3580, 6400 avertissements), construit
+  sur `shop33_candidate.sfc` (`d3d364f9…`) ; ROM/IPS jamais committés ;
+  rapport curé `research/reports/prompts33_candidate.json` ;
+- vérification structurelle des 28 racines réussie : saut `F8 06` + adresse
+  CPU LE 3 octets conforme à `pc_to_cpu(segment)`, remplissage `0x11` et
+  terminateur FE préservés, texte français relocalisé redécodé à l'identique
+  après mappage des codes d'accent (`<BYTE:xx>` → glyphes 0xB0..0xCF) et
+  troncature au premier jeton de chaîne `<F8:06…>` ;
+- diff octet à octet contre le candidat shop33 entièrement classifié, 0 plage
+  inexpliquée sur 9211 : 169 fragments de racines (les 28 spans couverts, 1 à
+  11 plages chacun), 1 checksum (`0x7FDC`), 6368 plages d'allocation
+  (≥ `0x360000`), 2673 plages d'adresses de sauts réadressées, 0 plage du
+  flux d'interface ;
+- delta d'avertissements exactement +56 (2 par nouvelle racine), 0 supprimé ;
+- structure de la chaîne de sauts démontrée dans le builder (`thg_project.py`) :
+  chaque segment alloué = `len(segment)+5`, texte + saut 5 octets vers le
+  segment suivant ou la position du terminateur FE (`end = offset+length-1`) ;
+  aucun FF nécessaire entre segments adjacents packés et le moteur ne lit
+  jamais au-delà du saut (le texte adjacent apparent de `D19177E` est le
+  segment voisin `D1917C1`, inoffensif) ;
+- aller-retour des accents `<BYTE:xx>` démontré comme comportement établi et
+  non défaut : `thg_codec.py` définit `ACCENTS`/`FR_CODES` (codes glyphe
+  0xB0..0xCF dérivés de la police existante) ; 1852 brouillons préexistants
+  les utilisent déjà.
+
+Voisins hors périmètre, vérifiés au niveau octet dans la ROM puis laissés
+intacts : `193442` (« Pass. », terminateur FF, 4 caractères alphabétiques sous
+le seuil ≥6 de `candidates()`) et `0B9CD5` (« Badam », terminateur FE, 5
+caractères alphabétiques, indice onomatopéique/effet sonore à côté des prompts
+de Galgaga plutôt qu'une invite de conversation).
+
+Non testé : aucune exécution native en auberge, transaction, porte ou quête —
+la preuve native des 28 racines reste en attente d'une route de capture. Le
+moteur atteint 26 des 28 racines par un mécanisme autre qu'un pointeur CPU
+3 octets (aucun candidat dans toute la ROM) ; comme le builder ne réécrit que
+le slot de racine en place, un tel mécanisme continue de fonctionner s'il lit
+via le layout `0F`+texte — non testé. Les frères différés de boutique
+(`09E076`, `09E0FC`, `01514B`) restent non traduits et non construits. La
+police 8 px de la liste d'articles/prix/Giv reste non identifiée ; les
+fenêtres auberge/transaction peuvent l'utiliser.
+
 ## Tests actuels et limites
 
 - 33 contrôles structurels relancés après la correction de l'invariant
@@ -356,8 +426,9 @@ Aucune régression observée dans les scénarios explicitement testés.
 
 Commencer par REPRISE_LLM.md : reconstruction et état Git. L'alpha32 est
 empaquetée et vérifiée (extraction propre, reconstruction IPS/ROM à l'octet
-près). Le projet courant produit le candidat shop33 `d3d364f9…` (cinq racines
-boutique traduites, construit sur le candidat alpha33 `3c09c0ec…`
+près). Le projet courant produit le candidat prompts33 `58df73df…` (vingt-huit
+racines FE d'auberges, transactions, portes et quêtes traduites, construit
+sur shop33 `d3d364f9…` lui-même construit sur le candidat alpha33 `3c09c0ec…`
 deux-points HUD, prouvé nativement mais non empaquetés) ; ne pas les confondre
 avec alpha32. Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
 anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
@@ -376,11 +447,13 @@ est auditée au niveau ROM/script et cinq racines FE propres sont désormais
 traduites et construites dans le candidat shop33 (`shop33_candidate.json`,
 diff intégralement classifié) ; trois frères différés : `09E076` (chaîne de
 sauts du prêtre non testée), `09E0FC` (racine opaque `<BYTE:0F>`), `01514B`
-(inline sans consommateur localisé) ; aucune capture native n'existe ; les
+(inline sans consommateur localisé) ; les
 fenêtres non observées sont à leur tour auditées au niveau ROM/script :
 vingt-huit prompts FE curés (auberges, transactions, portes, quêtes), aucun
 pointeur CPU 3 octets retrouvé pour 26 d'entre eux
-(`unobserved_prompts33.json`, 0 échec) ;
+(`unobserved_prompts33.json`, 0 échec), puis traduits et construits dans le
+candidat prompts33 (`prompts33_candidate.json`, diff intégralement classifié,
+chaîne de sauts et codes d'accent démontrés) ; aucune capture native n'existe ;
 politique des noms propres tranchée : Red/Blue conservés (`naming_policy33.json`,
 0 échec) ; la barre du bas en bataille est démontrée nativement sur le
 canonique (rien à capturer) ; les annonces N000/N001 et le bandeau
@@ -390,14 +463,13 @@ les descriptions d'objets à auditer. ATTAK/POWER/GUARD
 moteur, indifférents à la langue) sont clos. Rechercher les véritables
 ressources et références japonaises avant d'ajouter des champs. Ne pas
 recommencer les trois commandes déjà intégrées, les dix libellés HUD, les
-deux-points HUD alpha33 déjà prouvés, ni la barre du bas. Reprendre ensuite
-l'implémentation des prompts : curer les vingt-huit fenêtres non observées avec
-le même mécanisme (vérifier d'abord chacune l'absence de contrôle opaque, comme
-pour `09E0FC`), trancher le traitement des frères différés de boutique
-(`09E076`, `09E0FC`, `01514B`), construire un nouveau candidat ; la preuve
-native de boutique/auberges reste en attente d'une route de capture. Continuer
-ensuite les lecteurs manquants, la relecture en contexte, les zones et le
-parcours complet.
+deux-points HUD alpha33 déjà prouvés, ni la barre du bas ; les cinq racines
+boutique et les vingt-huit prompts non observés sont déjà traduits et
+construits. Reprendre ensuite par le traitement des frères différés de
+boutique (`09E076`, `09E0FC`, `01514B`) et des voisins hors périmètre
+(`193442`, `0B9CD5`) ; la preuve native de boutique/auberges/portes reste en
+attente d'une route de capture. Continuer ensuite les lecteurs manquants, la
+relecture en contexte, les zones et le parcours complet.
 
 ## Historique ci-dessous
 

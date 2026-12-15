@@ -1,0 +1,659 @@
+{
+ "build": "Unobserved prompts candidate: 28 curated FE event roots (6 inn, 18 trade, 2 gate, 2 quest) in French",
+ "status": "new candidate; alpha32 ZIP/IPS/manifest remain frozen and unchanged",
+ "sources": {
+  "base_rom": "work/roms/en.sfc",
+  "base_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "jp_rom": "work/roms/jp.sfc",
+  "jp_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "prev_candidate_rom": "work\\shop33_candidate.sfc",
+  "prev_candidate_sha256": "d3d364f9b3fb2fc61cac15438132e696de05742aaf567fe523ed73c23f8a3926",
+  "candidate_rom": "work\\prompts33.sfc",
+  "candidate_sha256": "58df73df924351ad8756ad20fadc1fd00f0bdbc57b6b2f32f97c358dfe8b00e6",
+  "project": "outputs\\treasure_hunter_fr\\projet_fr.json",
+  "roots_manifest": "outputs\\treasure_hunter_fr\\dialog_source_roots.json"
+ },
+ "roots": [
+  {
+   "id": "D09BE60",
+   "decimal_offset": 638560,
+   "kind": "inn",
+   "role": "Sebia : accueil et prix",
+   "terminator": "FE",
+   "english": "Welcome to the Sebia Inn. It'll\nbe <F8:04025E0170> Giv in advance. OK? ",
+   "japanese": "セビアのやどやへ　ようこそ<J:0C5>\n<F8:04025E0170><J:0B3><J:0B4><J:0C4><J:13A><J:15A>でいただきます<J:0C5>\nよろしいですか？",
+   "french": "Bienvenue à l'auberge de Sebia.\nCe sera <F8:04025E0170> Giv d'avance.",
+   "width_px": [
+    193,
+    169
+   ],
+   "max_allowed_px": [
+    216,
+    224
+   ],
+   "lines": 2
+  },
+  {
+   "id": "D09BEC1",
+   "decimal_offset": 638657,
+   "kind": "inn",
+   "role": "Sebia : confirmation",
+   "terminator": "FE",
+   "english": "<F8:04025E0170> Giv in advance, please.\nWill you be staying?  ",
+   "japanese": "<J:13A><J:15A>で<F8:04025E0170><J:0B3><J:0B4>おねがいします<J:0C5>\nおとまりになりますか？",
+   "french": "<F8:04025E0170> Giv d'avance,\ns'il vous plaît. Vous restez ?",
+   "width_px": [
+    121,
+    181
+   ],
+   "max_allowed_px": [
+    216,
+    224
+   ],
+   "lines": 2
+  },
+  {
+   "id": "D09BF5B",
+   "decimal_offset": 638811,
+   "kind": "inn",
+   "role": "Akrass : accueil et prix",
+   "terminator": "FE",
+   "english": "Welcome to the Akrass Inn. Will\nyou be staying with us? It's  <F8:04025E0170>\nGiv, in advance. ",
+   "japanese": "<J:272>の<J:37B>アクラスの<J:0EB><J:0E7>へようこそ<J:0C5>\nしゅくはくは<F8:04025E0170><J:0B3><J:0B4>となっております\nおとまりになりますか？",
+   "french": "Bienvenue à l'auberge d'Akrass.\nVous resterez avec nous ? Ce sera\n<F8:04025E0170> Giv d'avance.",
+   "width_px": [
+    193,
+    207,
+    121
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D09BFBB",
+   "decimal_offset": 638907,
+   "kind": "inn",
+   "role": "Akrass : confirmation",
+   "terminator": "FE",
+   "english": "<F8:04025E0170> Giv per night. OK?      ",
+   "japanese": "いっぱく<F8:04025E0170><J:0B3><J:0B4>でございます<J:0C5>\nよろしいですか？",
+   "french": "<F8:04025E0170> Giv par nuit. D'accord ?",
+   "width_px": [
+    187
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D09BFF8",
+   "decimal_offset": 638968,
+   "kind": "inn",
+   "role": "Ravi : prix par nuit",
+   "terminator": "FE",
+   "english": "How 'bout <F8:04025E0170> Giv a night? ",
+   "japanese": "ひとばん<F8:04025E0170><J:0B3><J:0B4>でどうだい？",
+   "french": "Et si c'était <F8:04025E0170> Giv la nuit ?",
+   "width_px": [
+    203
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D09C010",
+   "decimal_offset": 638992,
+   "kind": "inn",
+   "role": "dormir maintenant ?",
+   "terminator": "FE",
+   "english": "Are you going to sleep now? ",
+   "japanese": "おやすみになられますか？",
+   "french": "Vous allez dormir maintenant ?",
+   "width_px": [
+    196
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D01793E",
+   "decimal_offset": 96574,
+   "kind": "trade",
+   "role": "vente : « Got anything for me? »",
+   "terminator": "FE",
+   "english": "Got anything for me?",
+   "japanese": "もちものを<J:11B>い<J:11E>ります<J:0C5>",
+   "french": "Quelque chose pour moi ?",
+   "width_px": [
+    156
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D0A2641",
+   "decimal_offset": 665153,
+   "kind": "trade",
+   "role": "vente de grenouille : offre",
+   "terminator": "FE",
+   "english": "That's a fine-looking frog. You\nlooking to sell?  ",
+   "japanese": "お<J:0C4><F8:1678>じゃないか<J:0C5>\n<J:11F>ってくれるのか？",
+   "french": "Quelle belle grenouille ! Vous\nvoulez la vendre ?",
+   "width_px": [
+    189,
+    116
+   ],
+   "max_allowed_px": [
+    216,
+    224
+   ],
+   "lines": 2
+  },
+  {
+   "id": "D0A2675",
+   "decimal_offset": 665205,
+   "kind": "trade",
+   "role": "vente de grenouille : 10 Giv",
+   "terminator": "FE",
+   "english": "Well, the going price for frogs\nis 10 Giv apiece. You've got  <F8:04015D0170>\nfrogs there, so... how's  <F8:04035E0170> Giv?  ",
+   "japanese": "1<F8:1678>10<J:0B3><J:0B4><J:0C4>\nきみが<J:0D7>ってるのは<J:0C4><F8:04015D0170><F8:1678>だから<J:0C4>\n<F8:04035E0170><J:0B3><J:0B4>でいいかね？",
+   "french": "Le cours des grenouilles est de\n10 Giv pièce. Vous en avez <F8:04015D0170>,\ndonc... <F8:04035E0170> Giv, ça vous va ?",
+   "width_px": [
+    192,
+    190,
+    210
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D0A6DD2",
+   "decimal_offset": 683474,
+   "kind": "trade",
+   "role": "vente : extrait de grenouille",
+   "terminator": "FE",
+   "english": "Well, this here's <F8:1652>and it's an\nextract from frogs that's good for\nhealing. How about it?",
+   "japanese": "<F8:1652>は<J:0C4>タラリタラリと\n<F8:1678>から<J:11E>った<J:17C>だ<J:0C5>\nすぐに<J:17D><J:17E><J:17F><J:180>できるぞ<J:0C5><J:11B>っていきな",
+   "french": "<F8:1652> : un extrait de\ngrenouilles qui aide à guérir.\nÇa vous dit ?",
+   "width_px": [
+    196,
+    186,
+    83
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D0A6F59",
+   "decimal_offset": 683865,
+   "kind": "trade",
+   "role": "vente : remède",
+   "terminator": "FE",
+   "english": "It's the all-healing wonder-drug,\n<F8:1652>! The burnin' means it's\nworkin'! How about it?",
+   "japanese": "ピッとぬってパッとなおる\n<J:17D><J:17E><J:17F><J:180>のクスリ<J:0C4><F8:1652>だ<J:0C5>\n<J:11B>っていきな<J:0C5>",
+   "french": "C'est le remède universel :\n<F8:1652> ! S'il brûle, c'est\nqu'il marche ! Ça vous dit ?",
+   "width_px": [
+    162,
+    209,
+    174
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D0A74C5",
+   "decimal_offset": 685253,
+   "kind": "trade",
+   "role": "vente de grenouille : offre",
+   "terminator": "FE",
+   "english": "So, got any deals for me? ",
+   "japanese": "<F8:1678>を<J:11F>ってくれないか？",
+   "french": "Alors, une affaire pour moi ?",
+   "width_px": [
+    184
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D0A74EE",
+   "decimal_offset": 685294,
+   "kind": "trade",
+   "role": "vente de grenouille : 15 Giv",
+   "terminator": "FE",
+   "english": "The going price is 15 Giv per\nfrog, and you've got  <F8:04015D0170>. Is  <F8:04035E0170>\nGiv a deal? ",
+   "japanese": "1<F8:1678>15<J:0B3><J:0B4>でどうだ？\n<F8:04015D0170><F8:1678><J:0D7>ってるようだから<J:0C4>\n<F8:04035E0170><J:0B3><J:0B4>でいいだろ？",
+   "french": "Le cours est de 15 Giv par\ngrenouille. Vous en avez <F8:04015D0170>.\n<F8:04035E0170> Giv, ça vous va ?",
+   "width_px": [
+    158,
+    182,
+    168
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D0B9C54",
+   "decimal_offset": 760916,
+   "kind": "trade",
+   "role": "Galgaga : « this frog? »",
+   "terminator": "FE",
+   "english": "this frog?",
+   "japanese": "っくり<J:0C5>くれるのか？",
+   "french": "Cette grenouille ?",
+   "width_px": [
+    112
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D0B9C6D",
+   "decimal_offset": 760941,
+   "kind": "trade",
+   "role": "Galgaga : échange Hi-potion",
+   "terminator": "FE",
+   "english": "Oh come on... Let me see what I\ncan offer you... ehr... here's a\nHi-potion. How about it? ",
+   "japanese": "くれよ<J:0C4>くれよ<J:0C5>\n<F8:167E>をあげるからさ<J:0C5>\nな<J:0C4>な<J:0C4>いいだろ？",
+   "french": "Allons donc... Laisse-moi voir\nce que je peux t'offrir... euh...\nune Potion extrême. Ça te dit ?",
+   "width_px": [
+    186,
+    185,
+    192
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D191492",
+   "decimal_offset": 1643666,
+   "kind": "trade",
+   "role": "vente groupée : confirmation",
+   "terminator": "FE",
+   "english": "Hihihihi. I will take your\n <F8:04015D0170> <F8:1642>together. Will you\nsell it all for  <F8:04035E0170> Giv?",
+   "japanese": "ひひひひ<J:0C5><F8:1642>を\n<F8:04015D0170>コ<J:0D7>っちょるじゃないか<J:0C5>\nぜんぶで<F8:04035E0170><J:0B3><J:0B4>で<J:11F>ってくれぬか？",
+   "french": "Hihihihi. Je prends vos\n<F8:04015D0170> <F8:1642>ensemble. Vous\nme les vendez pour <F8:04035E0170> Giv ?",
+   "width_px": [
+    148,
+    216,
+    214
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D191552",
+   "decimal_offset": 1643858,
+   "kind": "trade",
+   "role": "vente : 280 Giv par objet",
+   "terminator": "FE",
+   "english": "For  <F8:04015D0170> <F8:1602>I'll give you\n <F8:04035E0170> Giv. Is it a deal? ",
+   "japanese": "<F8:1602><F8:04015D0170><J:172><J:0C4><F8:04035E0170><J:0B3><J:0B4>で\n<J:11B>い<J:11E>りますけど<J:0C4>いかが？",
+   "french": "Pour <F8:04015D0170> <F8:1602>, je vous\noffre <F8:04035E0170> Giv. D'accord ?",
+   "width_px": [
+    212,
+    188
+   ],
+   "max_allowed_px": [
+    216,
+    224
+   ],
+   "lines": 2
+  },
+  {
+   "id": "D19167D",
+   "decimal_offset": 1644157,
+   "kind": "trade",
+   "role": "marchand : achat ou vente ?",
+   "terminator": "FE",
+   "english": "Are you buying, or selling?  ",
+   "japanese": "お<J:182>さん<J:0C4><J:11B>うのかね<J:11F>るのかね<J:0C5>",
+   "french": "Vous achetez, ou vous vendez ?",
+   "width_px": [
+    193
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D1916C0",
+   "decimal_offset": 1644224,
+   "kind": "trade",
+   "role": "marchand : 5 pour 100 Giv",
+   "terminator": "FE",
+   "english": "5 for 100 Giv. Well? ",
+   "japanese": "5<J:1B3>で100<J:0B3><J:0B4>だ<J:0C5>いいかね？",
+   "french": "5 pour 100 Giv. Alors ?",
+   "width_px": [
+    140
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D19177E",
+   "decimal_offset": 1644414,
+   "kind": "trade",
+   "role": "vente : 8 Giv par grenouille",
+   "terminator": "FE",
+   "english": "1 frog for 8 Giv is the going\nrate. You have  <F8:04015D0170> frogs, so how's\n<F8:04035E0170> Giv? ",
+   "japanese": "1<F8:1678>8<J:0B3><J:0B4>が<J:1D9><J:112>だ<J:0C5>\n<F8:04015D0170><F8:1678><J:0C4><J:0D7>ってるようだから\n<F8:04035E0170><J:0B3><J:0B4>でどうだね<J:0C5>",
+   "french": "Une grenouille à 8 Giv, c'est le\ncours. Vous en avez <F8:04015D0170>, alors\n<F8:04035E0170> Giv, ça vous va ?",
+   "width_px": [
+    193,
+    187,
+    168
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D191831",
+   "decimal_offset": 1644593,
+   "kind": "trade",
+   "role": "vente : bottes puantes",
+   "terminator": "FE",
+   "english": "It looks like you have  <F8:04015D0170> pairs,\nso how's  <F8:04035E0170> Giv?",
+   "japanese": "<F8:04015D0170>ソク<J:0D7>ってるようですから<J:0C4>\n<F8:04035E0170><J:0B3><J:0B4>でいかがですか？",
+   "french": "Vous semblez avoir <F8:04015D0170> paires,\ndonc <F8:04035E0170> Giv, ça vous va ?",
+   "width_px": [
+    190,
+    201
+   ],
+   "max_allowed_px": [
+    216,
+    224
+   ],
+   "lines": 2
+  },
+  {
+   "id": "D191933",
+   "decimal_offset": 1644851,
+   "kind": "trade",
+   "role": "vente : 1200 Giv",
+   "terminator": "FE",
+   "english": "I'm begging you! Won't you give\nme your <F8:164B>. I'll give you\n1200 Giv!",
+   "japanese": "たのむよ<J:0C4><F8:164B>を\nゆずってくれないか<J:0C5>1200<J:0B3><J:0B4>だすよ",
+   "french": "Je vous en supplie ! Donnez-moi\nvotre <F8:164B>.\nJe vous donne 1200 Giv !",
+   "width_px": [
+    202,
+    141,
+    153
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D191AA4",
+   "decimal_offset": 1645220,
+   "kind": "trade",
+   "role": "vente : total",
+   "terminator": "FE",
+   "english": " <F8:04015D0170> frogs for  <F8:04035E0170> Giv. How's that?\n   ",
+   "japanese": "<F8:1678><J:11B>います<J:0C5>\n<F8:04015D0170><J:1B3>ですと<F8:04035E0170><J:0B3><J:0B4>です<J:0C5>\nよろしいですか？",
+   "french": "<F8:04015D0170> grenouilles pour\n<F8:04035E0170> Giv. Ça vous va ?",
+   "width_px": [
+    130,
+    169
+   ],
+   "max_allowed_px": [
+    216,
+    224
+   ],
+   "lines": 2
+  },
+  {
+   "id": "D191B2D",
+   "decimal_offset": 1645357,
+   "kind": "trade",
+   "role": "vente : poupée 1220 Giv",
+   "terminator": "FE",
+   "english": "Won't you buy a doll? It's Dr.\nHello's invention, <F8:1677>!\nOnly 1220 Giv! ",
+   "japanese": "<J:0D1><J:1F1>を<J:11B>わないか？\nハロー<J:0D4><J:1F2><J:15D>の<J:232><J:14A><J:17A><J:0C4><F8:1677>！\n1220<J:0B3><J:0B4>でいいよ<J:0C5>",
+   "french": "Vous n'achetez pas une poupée ?\nC'est l'invention du Dr Hello :\n<F8:1677> ! Pour 1220 Giv !",
+   "width_px": [
+    199,
+    189,
+    207
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D1933E7",
+   "decimal_offset": 1651687,
+   "kind": "gate",
+   "role": "porte : Hi-potion",
+   "terminator": "FE",
+   "english": "I am fueled by Hi-potions. Give\nme one and I will let you pass. ",
+   "japanese": "ワタクシは<F8:167E>が\nえねるぎーゲンだから　<F8:167E>を\nクレるのナラ　とおしてアゲヤンショ<J:0C5>",
+   "french": "Une Potion extrême, et vous\npassez. C'est mon énergie.",
+   "width_px": [
+    172,
+    154
+   ],
+   "max_allowed_px": [
+    216,
+    224
+   ],
+   "lines": 2
+  },
+  {
+   "id": "D193535",
+   "decimal_offset": 1652021,
+   "kind": "gate",
+   "role": "porte : « Are you a bother? »",
+   "terminator": "FE",
+   "english": "Are you a bother?  ",
+   "japanese": "キサマはジャマするモノか？",
+   "french": "Vous venez me déranger ?",
+   "width_px": [
+    155
+   ],
+   "max_allowed_px": [
+    216
+   ],
+   "lines": 1
+  },
+  {
+   "id": "D09D5A6",
+   "decimal_offset": 644518,
+   "kind": "quest",
+   "role": "prisonnier évadé : aide",
+   "terminator": "FE",
+   "english": "Somebody busted through the\nwall and escaped! Could you catch\nhim for me? ",
+   "japanese": "<J:218>をやぶって<J:0F1>げた<J:151>いヤツがいるんだ\nどうか<J:0C4>お<J:1AB>いだ<J:0C5>その<J:151>いヤツを\nつかまえてくれないか？",
+   "french": "Quelqu'un a forcé le mur et\ns'est enfui ! Pourriez-vous le\nrattraper pour moi ?",
+   "width_px": [
+    171,
+    187,
+    127
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  },
+  {
+   "id": "D09ECDF",
+   "decimal_offset": 650463,
+   "kind": "quest",
+   "role": "chèvre : accompagner ?",
+   "terminator": "FE",
+   "english": "I think my little goat is in\nthis forest somewhere. Can I come\nalong with you?  ",
+   "japanese": "<J:0B7>ヤギなんだ<J:0C5>この<J:23E>のどこかにいると\n<J:0E0>うんだけど<J:0C5>\nおにーちゃんたちについていってもいい？",
+   "french": "Je crois que ma petite chèvre\nest quelque part dans cette forêt.\nJe peux venir avec vous ?",
+   "width_px": [
+    182,
+    210,
+    162
+   ],
+   "max_allowed_px": [
+    216,
+    224,
+    224
+   ],
+   "lines": 3
+  }
+ ],
+ "deferred_siblings": [
+  {
+   "id": "09E076",
+   "reason": "priest continuation; French D09E046 already ends with the complete « Que désirez-vous ? », EN splits the question across D09E046+09E076, JP has one root D09E046 containing the full question. An empty French would pass validate_translation and the short path is structurally possible, but the jump chain is untested — deferred to avoid unproven risk."
+  },
+  {
+   "id": "09E0FC",
+   "reason": "internal <BYTE:0F> makes decoded['opaque'] non-empty, candidates() skips opaque roots unconditionally; needs extraction-logic change or byte-level analysis of the 9a 0f prefix (same position in JP)."
+  },
+  {
+   "id": "01514B",
+   "reason": "inline FF-terminated string, no event root, no located pointer/consumer, no build path; needs an in-place <=17-byte writer or consumer analysis. Treatment undecided."
+  }
+ ],
+ "out_of_scope_neighbours": [
+  {
+   "offset": "193442",
+   "text": "Pass.",
+   "terminator": "FF",
+   "reason": "FF-terminated inline string next to the two gate prompts; 4 alpha characters, below the >=6 candidate threshold; not in the curated manifest, no build path. Left untouched."
+  },
+  {
+   "offset": "0B9CD5",
+   "text": "Badam",
+   "terminator": "FE",
+   "reason": "FE-terminated, 5 alpha characters, below the >=6 candidate threshold; onomatopoeic/SFX-like cue next to the Galgaga trade prompts rather than a conversation prompt. Left untouched."
+  }
+ ],
+ "audit_reference": "research/reports/unobserved_prompts33.json (28 curated prompts, 0 failures; pointer_search: 26 roots without any 3-byte LE/BE CPU address candidate, 2 unverified BE byte-sequence candidates recorded as probable false positives)",
+ "translation_notes": [
+  "Registers: inns, merchants, gate guards and quest NPCs use vouvoiement (vous); Galgaga (0B9C54/0B9C6D) tutoie (tu), prolongation of the already translated D0B9C43; the goat of 09ECDF keeps a youthful register.",
+  "Currency « Giv » is never translated; icon and value tokens (<F8:16xx>, <F8:18>, <F8:04...>) and the <F8:1677> doll reference are preserved exactly; English trailing padding spaces are dropped.",
+  "Hi-potion is rendered « Potion extrême » per the existing glossary (0B9C6D, 1933E7).",
+  "09BE60 (Sebia inn): the English « OK? » is dropped — the 2-line cap (min(4, EN lines)) leaves no room and « D’accord ? » would exceed 224 px on line 2.",
+  "191B2D: « Dr. Hello » becomes « Dr Hello » without the period (established convention); « Seulement » (EN \"Only\") omitted for width.",
+  "Accented letters use the established accent glyph codes 0xB0-0xCF (thg_codec.py ACCENTS/FR_CODES, derived from the existing font); 1852 pre-existing drafts already use them."
+ ],
+ "diff_audit": {
+  "baseline_rom": "work\\shop33_candidate.sfc",
+  "baseline_sha256": "d3d364f9b3fb2fc61cac15438132e696de05742aaf567fe523ed73c23f8a3926",
+  "candidate_rom": "work\\prompts33.sfc",
+  "candidate_sha256": "58df73df924351ad8756ad20fadc1fd00f0bdbc57b6b2f32f97c358dfe8b00e6",
+  "total_ranges": 9211,
+  "classification": {
+   "root_spans": 169,
+   "checksum": 1,
+   "allocation_shift": 6368,
+   "jump_address_realignment": 2673,
+   "recompressed_interface_stream": 0,
+   "unexplained": 0
+  },
+  "root_coverage": "all 28 spans carry >=1 diff range (1-11 ranges per root)",
+  "notes": "Strict per-range check passed: every range is inside one of the 28 relocated root spans, the builder-written checksum at 0x7FDC, the reallocation region >=0x360000, or the address part of an unchanged F8 06 jump. Zero unexplained ranges. bottom_bar_pv=true keeps the interface stream at 0x2F822B-0x2F875B untouched, as in the shop33 candidate."
+ },
+ "structural_verification": {
+  "all_28_roots_passed": true,
+  "checks": [
+   "root slot = jump F8 06 + 3-byte little-endian CPU address, equal to pc_to_cpu(relocated segment)",
+   "0x11 padding up to the FE terminator preserved; FE terminator byte untouched",
+   "relocated French decodes back exactly after mapping <BYTE:xx> accent glyph codes (0xB0-0xCF) and truncating at the first <F8:06...> chain token",
+   "jump-chain packing demonstrated in the builder (thg_project.py): each segment is text + 5-byte jump to the following segment or to the FE position (end = offset+length-1); adjacent packed segments need no FF between them, and the engine never reads past the jump",
+   "accent glyph codes are established behavior (thg_codec.py ACCENTS/FR_CODES, glyph codes derived from the existing font; 1852 pre-existing drafts already use them)"
+  ]
+ },
+ "warning_delta": {
+  "previous_candidate": "shop33",
+  "delta": "+56",
+  "breakdown": "2 per new root: \"racine non observée en émulateur\" + \"traduction non marquée relue\"",
+  "removed": 0
+ },
+ "build_stats": {
+  "fields_inserted": 3608,
+  "fields_inserted_prev": 3580,
+  "dialogs": 2837,
+  "dialogs_prev": 2809,
+  "warnings": 6400,
+  "warnings_prev": 6344,
+  "checksum": "E1D3",
+  "bottom_bar_pv": true
+ },
+ "demonstrated": [
+  "Manifest extended additions-only: 2779 -> 2807 decimal offsets (sorted, unique) and 8 -> 36 fe_evidence entries; CRLF/ASCII/trailing-}+CRLF format preserved (diff: 57 insertions + 1 comma deletion on the previous last entry)",
+  "extract --refresh produced 2837 dialogues; all 28 new rows present with japanese/jp_raw_hex and jp_alignment=\"same_offset_candidate\"",
+  "28 French drafts pass validate_translation (token order, no F8:06/F8:08, widths 216/224 px, line count <= min(4, EN lines)); 0 failures",
+  "bottom_bar_pv re-added as the LAST key (Formula A byte-exact writer) after the refresh dropped it; build.json confirms bottom_bar_pv=true",
+  "Candidate 58df73df... built: checksum E1D3, 3608 fields, 6400 warnings",
+  "Structural verification of all 28 roots passed: jump address, 0x11 padding, FE terminator, exact round-trip decode including accent glyph codes",
+  "Byte-diff vs shop33 fully classified: 9211 ranges = 169 root fragments + 1 checksum + 6368 allocation + 2673 jump-address + 0 stream + 0 unexplained; all 28 spans covered",
+  "Warning delta exactly +56 (2 per new root), 0 removed",
+  "Jump-chain relocation structure demonstrated in the builder source (thg_project.py token_chunks / jump(following) / end = offset+length-1)",
+  "Accent <BYTE:xx> round-trip demonstrated: thg_codec.py defines ACCENTS/FR_CODES (codes 0xB0-0xCF derived from the existing font)"
+ ],
+ "assumed": [
+  "The 28 roots reach the same in-place jump relocation path as all other dialog roots (same relocation pattern; no native capture)",
+  "The engine reaches 26 of the 28 roots by a mechanism other than a 3-byte LE/BE CPU pointer (no candidate found anywhere in the ROM); the builder only rewrites the root slot in place, so any such mechanism keeps working if it reads through the 0F+text layout — untested",
+  "The 2 BE byte-sequence candidates (0A2675 -> 25BFDC, 09ECDF -> 2D94C7) are probable false positives; no consumer identified",
+  "Inn/trade/gate/quest windows render the relocated text through the same dialog runner as the shops (same relocation pattern, not natively observed)"
+ ],
+ "untested": [
+  "No native emulator run at an inn, trade, gate or quest window — native proof of any of these 28 roots remains pending",
+  "The deferred siblings (09E076, 09E0FC, 01514B) and the out-of-scope neighbours (193442, 0B9CD5) are not translated and not built",
+  "The 8 px shop-list renderer source is still unidentified; the inn/trade windows may use it"
+ ]
+}
