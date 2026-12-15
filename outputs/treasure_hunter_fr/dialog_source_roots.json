@@ -155,8 +155,12 @@
     644709,
     644805,
     644850,
+    644874,
     644922,
     644954,
+    645059,
+    645127,
+    645145,
     645266,
     645316,
     645331,
@@ -168,6 +172,7 @@
     645515,
     645544,
     645589,
+    645622,
     645683,
     645704,
     645732,
@@ -2781,7 +2786,12 @@
   "fe_evidence": {
     "0F35D1": "Casino question continuation after 0F, FE terminator. Native reader 84:E3C8 compares FE, 84:E3DB clears bit02 of18C0 before common return. Original FE is preserved; original following event remains at0F35D5.",
     "batch_16": "Manual EN/JP review of door, queen, spy reward, Falua song, frog trader, casino entry/rules/prizes and passcode prompts; native FE behavior established at0F35D1. Original FE and following event bytes retained. Natural scene behavior remains to verify.",
-    "1932F7": "Laboratory guard dialogue continuation after1932BB; literal EN Toad, JP F8:167F Great Frog. Text follows event0F, FE terminator retained; original scene still to validate."
+    "1932F7": "Laboratory guard dialogue continuation after1932BB; literal EN Toad, JP F8:167F Great Frog. Text follows event0F, FE terminator retained; original scene still to validate.",
+    "09D70A": "Shop stock reminder after event 0F, FE terminator. JP same offset, same meaning (have-not -> get it here); item reference <F8:1678> preserved. Standard event-root jump relocation. No native shop capture; scene still to validate.",
+    "09D7C3": "Shop lot-price confirmation after event 0F, FE terminator. JP zenbu-de ... ii ka? at the same offset; number command <F8:04035E0170> preserved. Standard event-root jump relocation. No native shop capture.",
+    "09D807": "Shop recipient prompt, variant A, after event 0F, FE terminator. JP dare ga tsunda ne? at the same offset; item reference <F8:18> preserved. Standard event-root jump relocation. No native shop capture.",
+    "09D819": "Shop recipient prompt, variant B, after event 0F, FE terminator. JP dare ga tsu no? at the same offset; item reference <F8:18> preserved. Standard event-root jump relocation. No native shop capture.",
+    "09D9F6": "Shop total confirmation after event 0F, FE terminator. JP zenbu-de ... sore de ii ka? at the same offset; number command <F8:04035E0170> preserved. EN is a single line, so the French is kept to one line (195 px <= 216). Standard event-root jump relocation. No native shop capture."
   },
   "reviewed_short_offsets": [
     1657550

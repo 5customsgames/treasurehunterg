@@ -60,14 +60,37 @@ python -X utf8 outputs/treasure_hunter_fr/thg_project.py build work/roms/en.sfc 
 Get-FileHash work/candidat_hud.sfc -Algorithm SHA256
 ```
 
+Avertissement : après tout `extract --refresh`, vérifier que `bottom_bar_pv`
+existe toujours dans `projet_fr.json` — le refresh le retire silencieusement ;
+le réajouter en dernière clé (écriture Formule A : `crlf(json.dumps(d, indent=2,
+ensure_ascii=False))`, sans saut de ligne final) avant de construire, sinon la
+barre du bas régresse vers HP au lieu de PV.
+
 Avec le drapeau `bottom_bar_pv` actif (projet_fr.json), les dix champs HUD
-remplis et les deux-points HUD, le build courant donne SHA
-`3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee` : c’est le
-**candidat alpha33, non empaqueté**. Il ne touche que la police page0 des trois
-libellés (ATTAQUE:, GARDE AV:, GARDE AR:), le flux f0 recompressé et le
-checksum ; carte, page1 et valeurs sont identiques à alpha32. Preuve native :
-`work/emulation/hud_colons33_53500_dump`, frame 53500, complet 53820, exit 0,
-31/31 tuiles, 0 échec ; rapport `research/reports/hud_colons33.json`.
+remplis, les deux-points HUD et les cinq racines boutique traduites, le build
+courant donne SHA
+`d3d364f9b3fb2fc61cac15438132e696de05742aaf567fe523ed73c23f8a3926` : c'est le
+**candidat shop33, non empaqueté**, construit sur le candidat alpha33
+`3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee` (deux-points
+HUD) ; il ajoute cinq racines FE relocalisées (`D09D70A`, `D09D7C3`, `D09D807`,
+`D09D819`, `D09D9F6`), 3580 champs traduits (contre 3575), diff intégralement
+classifié contre `hud_colons33_candidate.sfc` (0 plage inexpliquée, 0 plage de
+flux d'interface — la barre du bas PV est identique à la base) ; rapport
+`research/reports/shop33_candidate.json`. Le candidat alpha33 seul ne touche que
+la police page0 des trois libellés (ATTAQUE:, GARDE AV:, GARDE AR:), le flux f0
+recompressé et le checksum ; carte, page1 et valeurs sont identiques à alpha32.
+Preuve native des deux-points : `work/emulation/hud_colons33_53500_dump`,
+frame 53500, complet 53820, exit 0, 31/31 tuiles, 0 échec ; rapport
+`research/reports/hud_colons33.json`. Aucune preuve native boutique : pas de
+route de capture.
+
+Incident de drapeau : le premier build boutique (`7b9bc303…`, somme `8CEA`)
+avait été produit avec `bottom_bar_pv=False` — `extract --refresh` retire
+silencieusement le drapeau de `projet_fr.json` alors que HEAD le portait.
+Drapeau restauré en dernière clé de premier niveau (Formule A, round-trip
+vérifié), puis reconstruction ; contre-preuve : build invalide vs build final =
+2 checksums + 31 plages de flux d'interface uniquement. L'artefact invalide a
+été écrasé et jamais committé.
 
 La livraison alpha32 reste figée à
 `d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33`. Pour la
@@ -131,9 +154,9 @@ Dans outputs/treasure_hunter_fr/ :
 - manifest_files.json : hashes exacts des 69 fichiers livrés, pas des anciens ZIPs.
 - verification_portee_alpha32.json : distinction tests actuels / historiques
   (un rapport est courant si une empreinte SHA256 égale la reconstruction
-  `d1178b68…` (alpha32), le candidat prouvé `c8a52327…` ou le candidat alpha33
-  `3c09c0ec…`, sinon il est historique). La copie figée alpha32 n’est pas
-  modifiée par le candidat.
+  `d1178b68…` (alpha32), le candidat prouvé `c8a52327…`, le candidat alpha33
+  `3c09c0ec…` ou le candidat shop33 `d3d364f9…`, sinon il est historique). La
+  copie figée alpha32 n'est pas modifiée par les candidats.
 
 research/scripts conserve les scripts de work/ ; research/reports les rapports ;
 research/evidence les captures/manifests/Lua sélectionnés. SNAPSHOT.json décrit
@@ -286,13 +309,18 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    du candidat alpha33 (`3c09c0ec…`) : ATTAQUE:/GARDE AV:/GARDE AR: prouvés
    nativement frame53500 (31/31, 0 échec, `hud_colons33.json`) ; non
    empaquetés. Ne pas refaire H000..H009. Audit boutique r7 (ROM/script, pas de
-   capture native) : huit chaînes anglaises identifiées et absentes du projet
-   (`09D70A`, `09D7C3`, `09D807`, `09D819`, `09D9F6`, `09E076`, `09E0FC`,
-   `01514B`), identiques à l'octet près dans l'EN, alpha32 et le candidat
-   alpha33 ; voir `research/reports/boutique_prompts33.json` (0 échec) et
-   `research/scripts/audit_shop_prompts33.py`. Les sept racines FE sont hors du
-   manifeste curé ; `01514B` est inline sans pointeur localisé. La police 8 px
-   de la liste/prix/Giv reste non identifiée. Audit des fenêtres non observées
+   capture native) : huit chaînes anglaises identifiées (`09D70A`, `09D7C3`,
+   `09D807`, `09D819`, `09D9F6`, `09E076`, `09E0FC`, `01514B`), identiques à
+   l'octet près dans l'EN, alpha32 et le candidat alpha33 ; voir
+   `research/reports/boutique_prompts33.json` (0 échec) et
+   `research/scripts/audit_shop_prompts33.py`. Cinq racines FE propres sont
+   désormais curées, traduites et construites dans le candidat shop33
+   `d3d364f9…` (manifeste `dialog_source_roots.json` étendu, diff intégralement
+   classifié, rapport `research/reports/shop33_candidate.json`) ; trois frères
+   différés non traduits : `09E076` (chaîne de sauts du prêtre non testée),
+   `09E0FC` (racine opaque `<BYTE:0F>`, ignorée par `candidates()`), `01514B`
+   (inline sans pointeur ni consommateur localisé). La police 8 px de la
+   liste/prix/Giv reste non identifiée. Audit des fenêtres non observées
    (ROM/script, `unobserved_prompts33.json`, 0 échec) : vingt-huit prompts FE
    curés — six auberges, dix-huit transactions, deux portes, deux quêtes —
    absents du projet et identiques dans l'EN, alpha32 et alpha33 ; aucun
@@ -300,11 +328,13 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
    vérifiés). Liste curée, pas exhaustive ; ne pas refaire cet audit.
 4. Ajouter des champs à la bonne catégorie, contrôles source/bornes et validation
    de largeur ; vérifier retouche isolée, champ vide, échanges inventaire/menus.
-   Commencer par les prompts de boutique r7 : curer les sept racines FE et les
-   relocaliser avec le mécanisme existant, ou traduire `01514B` en place sur
-   17 octets au plus ; ensuite les vingt-huit prompts FE non observés
-   (auberges, transactions, portes, quêtes) ; prouver par capture native dès
-   qu'une route de capture existe (aucune aujourd'hui pour boutique/auberges).
+   Les cinq racines boutique propres sont faites (candidat shop33 `d3d364f9…`,
+   rapport `shop33_candidate.json`). Poursuivre par les vingt-huit prompts FE
+   non observés (auberges, transactions, portes, quêtes) avec le même mécanisme
+   de relocalisation, en vérifiant d'abord chacune l'absence de contrôle opaque
+   (cas `09E0FC`) ; trancher ensuite les frères différés `09E076`, `09E0FC` et
+   `01514B` ; prouver par capture native dès qu'une route de capture existe
+   (aucune aujourd'hui pour boutique/auberges).
 5. Relire le français en contexte, uniformiser glossaire/noms et parcourir zones,
    dialogues, combats et vraies sauvegardes/chargements. CONTINUE réel non certifié.
 6. Prouver l’extraction complète avant de donner un pourcentage global.
@@ -312,8 +342,10 @@ Aucune automatisation d’entrées du bureau n’est nécessaire : utiliser le p
 ## 8. Prochaine livraison et sauvegarde
 
 Ne pas réexécuter un ancien empaqueteur pour « mettre à jour » le paquet courant.
-La prochaine livraison doit inclure le candidat alpha33 (deux-points HUD) et son
-rapport `hud_colons33.json` ; ne pas réutiliser `package_alpha32.py`.
+La prochaine livraison doit inclure le candidat alpha33 (deux-points HUD,
+`3c09c0ec…`) et le candidat shop33 (prompts boutique, `d3d364f9…`) avec leurs
+rapports respectifs `hud_colons33.json` et `shop33_candidate.json` ; ne pas
+réutiliser `package_alpha32.py`.
 Préparer un nouveau script explicitement versionné après revue. Recréer le manifeste
 à partir de la liste de fichiers voulue, extraire le nouveau ZIP et reconstruire
 IPS/ROM à l’octet près. Garder les anciennes archives. Aucun ROM/save dans le ZIP.

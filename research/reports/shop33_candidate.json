@@ -1,0 +1,159 @@
+{
+ "build": "Shop prompts candidate: 5 curated event roots (purchase/stock, buy price, give item x2, total) in French",
+ "status": "new candidate; alpha32 ZIP/IPS/manifest remain frozen and unchanged",
+ "sources": {
+  "base_rom": "work/roms/en.sfc",
+  "base_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "jp_rom": "work/roms/jp.sfc",
+  "jp_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "prev_candidate_rom": "work\\hud_colons33_candidate.sfc",
+  "prev_candidate_sha256": "3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee",
+  "candidate_rom": "work\\shop33_candidate.sfc",
+  "candidate_sha256": "d3d364f9b3fb2fc61cac15438132e696de05742aaf567fe523ed73c23f8a3926",
+  "project": "outputs\\treasure_hunter_fr\\projet_fr.json",
+  "roots_manifest": "outputs\\treasure_hunter_fr\\dialog_source_roots.json"
+ },
+ "roots": [
+  {
+   "id": "D09D70A",
+   "decimal_offset": 644874,
+   "role": "purchase: stock reminder",
+   "terminator": "FE",
+   "english": "Don't have a <F8:1678>? Get it\nhere!       ",
+   "japanese": "<F8:0F>がいないので\nしたら、ここで<FE:01>",
+   "french": "Vous n'avez pas <F8:1678> ?\nVous en trouverez ici !",
+   "width_px": [213, 145],
+   "max_allowed_px": [216, 224],
+   "lines": 2
+  },
+  {
+   "id": "D09D7C3",
+   "decimal_offset": 645059,
+   "role": "buy: total price confirmation",
+   "terminator": "FE",
+   "english": "It will cost <F8:04035E0170> Giv\naltogether. OK?",
+   "japanese": "<F8:04035E0170>ギル\nかかります。宜しいですか？",
+   "french": "Ce sera <F8:04035E0170> Giv pour\nl'ensemble. D'accord ?",
+   "width_px": [163, 130],
+   "max_allowed_px": [216, 224],
+   "lines": 2
+  },
+  {
+   "id": "D09D807",
+   "decimal_offset": 645127,
+   "role": "give item: recipient prompt",
+   "terminator": "FE",
+   "english": "Who will receive the <F8:18>?",
+   "japanese": "<F8:18>は誰に<FE:01>？",
+   "french": "Qui reçoit <F8:18> ?",
+   "width_px": [179],
+   "max_allowed_px": [216],
+   "lines": 1
+  },
+  {
+   "id": "D09D819",
+   "decimal_offset": 645145,
+   "role": "give item: recipient prompt (second instance)",
+   "terminator": "FE",
+   "english": "Who will receive the <F8:18>?",
+   "japanese": "<F8:18>は誰に<FE:01>？",
+   "french": "Qui reçoit <F8:18> ?",
+   "width_px": [179],
+   "max_allowed_px": [216],
+   "lines": 1
+  },
+  {
+   "id": "D09D9F6",
+   "decimal_offset": 645622,
+   "role": "sell: total received confirmation",
+   "terminator": "FE",
+   "english": "You will receive <F8:04035E0170> Giv\nfor it. OK?",
+   "japanese": "<F8:04035E0170>ギル\n受け取ります。宜しいですか？",
+   "french": "Total : <F8:04035E0170> Giv. D'accord ?",
+   "width_px": [195],
+   "max_allowed_px": [216],
+   "lines": 1
+  }
+ ],
+ "deferred_siblings": [
+  {
+   "id": "09E076",
+   "reason": "priest continuation; French D09E046 already ends with the complete « Que désirez-vous ? », EN splits the question across D09E046+09E076, JP has one root D09E046 containing the full question. An empty French would pass validate_translation and the short path is structurally possible, but the jump chain is untested — deferred to avoid unproven risk."
+  },
+  {
+   "id": "09E0FC",
+   "reason": "internal <BYTE:0F> makes decoded['opaque'] non-empty, candidates() skips opaque roots unconditionally; needs extraction-logic change or byte-level analysis of the 9a 0f prefix (same position in JP)."
+  },
+  {
+   "id": "01514B",
+   "reason": "inline FF-terminated string, no event root, no located pointer/consumer, no build path; needs an in-place <=17-byte writer or consumer analysis. Treatment undecided."
+  }
+ ],
+ "diff_audit": {
+  "baseline_rom": "work\\hud_colons33_candidate.sfc",
+  "baseline_sha256": "3c09c0ecdd485e0a8469ff84c9b9635ea37680945270285020cf6b18ea63a7ee",
+  "candidate_rom": "work\\shop33_candidate.sfc",
+  "candidate_sha256": "d3d364f9b3fb2fc61cac15438132e696de05742aaf567fe523ed73c23f8a3926",
+  "total_ranges": 8334,
+  "classification": {
+   "shop_root_spans": 20,
+   "checksum": 1,
+   "allocation_shift": 5825,
+   "jump_address_realignment": 2488,
+   "recompressed_interface_stream": 0,
+   "unexplained": 0
+  },
+  "notes": "Strict per-range check passed on the final build: all 8334 ranges are inside a relocated shop root (20), the builder-written checksum at 0x7FDC (1), the reallocation region >=0x360000 (5825), or the address part of an F8 06 jump whose opcode is unchanged (2488). Zero unexplained ranges. Unlike the discarded first build, the interface stream at 0x2F822B-0x2F875B is not recompressed here: bottom_bar_pv=true keeps the bottom bar identical to the baseline, so the 31 stream ranges vanished. Cross-check: invalid flag-off build 7b9bc303 vs this build = exactly 33 ranges (2 checksum + 31 stream), proving the flag was the only difference."
+ },
+ "flag_restoration": {
+  "incident": "The first shop build 7b9bc3034e5609bde4433dfb42c83ea4d6fdae30d0b1bed1e4fb889ab4660e82 (checksum 8CEA) was produced with bottom_bar_pv=False: 'extract --refresh' silently dropped the flag from projet_fr.json even though HEAD carried it.",
+  "resolution": "Flag restored as the LAST top-level key using the byte-exact writer crlf(json.dumps(d, indent=2, ensure_ascii=False)) with no trailing newline (Formula A, round-trip verified; +26 bytes = the line + CRLF), then rebuilt with the flag ON.",
+  "evidence": "New build.json bottom_bar_pv=True; diff vs the invalid build = exactly 2 checksum + 31 interface-stream ranges; diff vs hud_colons33 has 0 stream ranges, i.e. the bottom bar is canonical. The invalid artifacts were overwritten by the valid ones and never committed.",
+  "lesson": "After every 'extract --refresh', re-add bottom_bar_pv=true (last key, Formula A) before building, or the bottom bar regresses to HP instead of PV."
+ },
+ "structural_verification": {
+  "all_5_roots_passed": true,
+  "checks": [
+   "jump F8 06 + 3-byte LE CPU address matches pc_to_cpu(segment)",
+   "0x11 padding preserved",
+   "FE terminator preserved",
+   "relocated text decodes back to the exact French + appended return command",
+   "cedilla maps to 0xBE (established mapping, already used in 105 existing drafts)"
+  ]
+ },
+ "warning_delta": {
+  "previous_candidate": "hud_colons33",
+  "delta": "+10",
+  "breakdown": "2 per new root: 'racine non observée en émulateur' + 'traduction non marquée relue'",
+  "removed": 0
+ },
+ "build_stats": {
+  "fields_inserted": 3580,
+  "fields_inserted_prev": 3575,
+  "dialogs": 2809,
+  "dialogs_prev": 2804,
+  "warnings": 6344,
+  "checksum": "8CA5"
+ },
+ "demonstrated": [
+  "5 new rows D09D70A, D09D7C3, D09D807, D09D819, D09D9F6 present in projet_fr.json after extract --refresh",
+  "D09E076 correctly absent from the refreshed project",
+  "French drafts pass validate_translation with conservative width counting",
+  "Structural verification of all 5 roots passed (jump, padding, terminator, round-trip decode)",
+  "Byte-diff vs hud_colons33 fully classified: 8334 ranges = 20 shop roots + 1 checksum + 5825 allocation + 2488 jump-address + 0 stream + 0 unexplained",
+  "Checksum 0x7FDC written by builder per thg_project.py lines 749-752",
+  "Warning delta exactly +10 (2 per new root), 0 removed",
+  "bottom_bar_pv flag loss found after the first build, restored as last key (Formula A), rebuilt with flag ON; invalid 7b9bc303 artifacts overwritten, never committed"
+ ],
+ "assumed": [
+  "The 5 shop roots use the same in-place jump relocation path as all other dialog roots",
+  "The appended return command at the end of each relocated shop text is consumed correctly by the shop dialog runner (same relocation pattern as all other dialog roots, not natively observed)",
+  "The 0xBE cedilla mapping is correct for the shop 8 px renderer (same mapping as 105 existing drafts)"
+ ],
+ "untested": [
+  "No native emulator run at a shop, inn, or gate — native proof of any of these windows remains pending",
+  "The 3 deferred siblings (09E076, 09E0FC, 01514B) are not translated and not built",
+  "The shop 8 px renderer source is still unidentified",
+  "Casino UI strings beyond the covered 0F1866 welcome are not located"
+ ]
+}

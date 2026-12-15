@@ -208,6 +208,81 @@ reste donc au niveau ROM/script et remplace la ligne « boutique non auditée »
   `research/scripts/audit_shop_prompts33.py` ; vue d'ensemble r7 dans
   `labels_hors_panneau_audit32.json`.
 
+## Implémentation boutique r7 (candidat shop33)
+
+Les cinq racines FE propres de la boutique sont traduites et construites, en
+réutilisant le mécanisme de relocalisation existant (aucune mécanique
+nouvelle). Décalages décimaux, textes et largeurs validées par
+`validate_translation` (comptage conservateur) :
+
+- `D09D70A` (644874, stock) : « Vous n'avez pas \<F8:1678\> ? / Vous en
+  trouverez ici ! » — 213/145 px, 2 lignes ;
+- `D09D7C3` (645059, prix total) : « Ce sera \<F8:04035E0170\> Giv pour /
+  l'ensemble. D'accord ? » — 163/130 px, 2 lignes ;
+- `D09D807` (645127) et `D09D819` (645145, destinataire) : « Qui reçoit
+  \<F8:18\> ? » — 179 px, 1 ligne ;
+- `D09D9F6` (645622, total reçu) : « Total : \<F8:04035E0170\> Giv. D'accord ? »
+  — 195 px, 1 ligne.
+
+Démontré :
+
+- cinq nouvelles lignes dans `projet_fr.json` après `extract --refresh`
+  (2809 dialogues, 3580 champs traduits contre 3575) ; `D09E076` correctement
+  absent ; manifeste `dialog_source_roots.json` étendu de manière
+  additions-only (5 décalages décimaux triés + 5 entrées `fe_evidence`,
+  2774 → 2779) ;
+- vérification structurelle des cinq racines réussie : saut `F8 06` + adresse
+  CPU LE 3 octets conforme à `pc_to_cpu(segment)`, remplissage `0x11`,
+  terminateur FE préservé, texte relocalisé redécodé à l'identique (+ commande
+  de retour ajoutée), cédille → `0xBE` (mappage établi, déjà utilisé dans 105
+  brouillons) ;
+- diff octet à octet contre `hud_colons33_candidate.sfc` entièrement classifié,
+  0 plage inexpliquée sur 8334 : 20 plages de racines boutique, 1 checksum
+  (`0x7FDC`, écrit par le builder, lignes 749-752 de `thg_project.py`), 5825
+  plages d'allocation (≥ `0x360000`, décalage de réallocation), 2488 plages
+  d'adresses de sauts réadressées (opcode `F8 06` inchangé), 0 plage du flux
+  d'interface (la barre du bas PV est identique à la base) ;
+- delta d'avertissements exactement +10 contre le candidat `hud_colons33`
+  (2 par nouvelle racine : « racine non observée en émulateur » + « traduction
+  non marquée relue »), 0 supprimé ; 6344 avertissements au total.
+
+Candidat : `work/shop33_candidate.sfc` SHA256
+`d3d364f9b3fb2fc61cac15438132e696de05742aaf567fe523ed73c23f8a3926` (somme de
+contrôle `8CA5`), construit sur `hud_colons33_candidate.sfc`
+(`3c09c0ec…`) ; ROM/IPS jamais committés ; rapport curé
+`research/reports/shop33_candidate.json`.
+
+Incident et avertissement : le premier build (`7b9bc303…`, somme `8CEA`) avait
+été produit avec `bottom_bar_pv=False` — `extract --refresh` retire
+silencieusement ce drapeau de `projet_fr.json` alors que HEAD le portait.
+Drapeau restauré en dernière clé de premier niveau (écriture exacte Formule A :
+`crlf(json.dumps(d, indent=2, ensure_ascii=False))`, sans saut de ligne final ;
+round-trip vérifié, +26 octets), puis reconstruction. Contre-preuve : build
+invalide vs build final = exactement 2 checksums + 31 plages du flux
+d'interface ; build final vs `hud_colons33` = 0 plage de flux. **Après chaque
+`extract --refresh`, réajouter `bottom_bar_pv: true` (dernière clé, Formule A)
+avant de construire**, sinon la barre du bas régresse vers HP au lieu de PV.
+
+Frères différés (non traduits, non construits) :
+
+- `09E076` : suite du prêtre — le français `D09E046` se termine déjà par la
+  question complète « Que désirez-vous ? » ; l'anglais EN scinde la question
+  entre `D09E046`+`09E076`, le japonais a une seule racine `D09E046` contenant
+  la question entière. Un français vide passerait `validate_translation` et le
+  chemin court est structurellement possible, mais la chaîne de sauts n'est pas
+  testée : différé pour éviter un risque non prouvé ;
+- `09E0FC` : le `<BYTE:0F>` interne rend `decoded['opaque']` non vide et
+  `candidates()` ignore inconditionnellement les racines opaques ; exige un
+  changement de logique d'extraction ou une analyse au niveau octet du préfixe
+  `9a 0f` (même position en japonais) ;
+- `01514B` : chaîne inline terminée FF sans racine `0F`, sans pointeur ni
+  consommateur localisé, sans chemin de build ; exige un writer en place ≤17
+  octets ou l'analyse de son consommateur ; traitement non tranché.
+
+Non testé : aucune exécution native en boutique, auberge ou porte ; la preuve
+native de ces fenêtres reste en attente d'une route de capture. La police 8 px
+de la liste d'articles/prix/Giv reste non identifiée.
+
 ## Audit des fenêtres non observées (ROM/script, non natif)
 
 Même méthode que l'audit boutique, étendue aux autres fenêtres sans capture
@@ -281,8 +356,9 @@ Aucune régression observée dans les scénarios explicitement testés.
 
 Commencer par REPRISE_LLM.md : reconstruction et état Git. L'alpha32 est
 empaquetée et vérifiée (extraction propre, reconstruction IPS/ROM à l'octet
-près). Le projet courant produit aussi le candidat alpha33 `3c09c0ec…`
-(deux-points HUD), prouvé nativement mais non empaqueté ; ne pas le confondre
+près). Le projet courant produit le candidat shop33 `d3d364f9…` (cinq racines
+boutique traduites, construit sur le candidat alpha33 `3c09c0ec…`
+deux-points HUD, prouvé nativement mais non empaquetés) ; ne pas les confondre
 avec alpha32. Ne pas relancer `package_alpha32.py`, `package_alpha31.py` ni les
 anciens empaqueteurs : ce sont des scripts de création ponctuelle, non
 idempotents. `tools/verify_git_backup.py work/roms/en.sfc` ne passe qu'aux
@@ -296,11 +372,15 @@ depuis l'historique) ; le rapport `git_backup_verification.json` reste celui de
 occurrence réussie attendue au commit d'empaquetage alpha33.
 Ensuite suivre la liste « next » de l'audit r7
 (`labels_hors_panneau_audit32.json` / `boutique_prompts33.json`) : la boutique
-est auditée au niveau ROM/script (huit prompts anglais identifiés, aucun
-couvert par le projet) mais aucune capture native n'existe ; les fenêtres non
-observées sont à leur tour auditées au niveau ROM/script : vingt-huit prompts
-FE curés (auberges, transactions, portes, quêtes), aucun pointeur CPU 3 octets
-retrouvé pour 26 d'entre eux (`unobserved_prompts33.json`, 0 échec) ;
+est auditée au niveau ROM/script et cinq racines FE propres sont désormais
+traduites et construites dans le candidat shop33 (`shop33_candidate.json`,
+diff intégralement classifié) ; trois frères différés : `09E076` (chaîne de
+sauts du prêtre non testée), `09E0FC` (racine opaque `<BYTE:0F>`), `01514B`
+(inline sans consommateur localisé) ; aucune capture native n'existe ; les
+fenêtres non observées sont à leur tour auditées au niveau ROM/script :
+vingt-huit prompts FE curés (auberges, transactions, portes, quêtes), aucun
+pointeur CPU 3 octets retrouvé pour 26 d'entre eux
+(`unobserved_prompts33.json`, 0 échec) ;
 politique des noms propres tranchée : Red/Blue conservés (`naming_policy33.json`,
 0 échec) ; la barre du bas en bataille est démontrée nativement sur le
 canonique (rien à capturer) ; les annonces N000/N001 et le bandeau
@@ -311,9 +391,11 @@ moteur, indifférents à la langue) sont clos. Rechercher les véritables
 ressources et références japonaises avant d'ajouter des champs. Ne pas
 recommencer les trois commandes déjà intégrées, les dix libellés HUD, les
 deux-points HUD alpha33 déjà prouvés, ni la barre du bas. Reprendre ensuite
-l'implémentation des prompts : curer les racines FE (boutique puis fenêtres
-non observées), traduire `01514B` en place, construire un nouveau candidat ;
-la preuve native de boutique reste en attente d'une route de capture. Continuer
+l'implémentation des prompts : curer les vingt-huit fenêtres non observées avec
+le même mécanisme (vérifier d'abord chacune l'absence de contrôle opaque, comme
+pour `09E0FC`), trancher le traitement des frères différés de boutique
+(`09E076`, `09E0FC`, `01514B`), construire un nouveau candidat ; la preuve
+native de boutique/auberges reste en attente d'une route de capture. Continuer
 ensuite les lecteurs manquants, la relecture en contexte, les zones et le
 parcours complet.
 
