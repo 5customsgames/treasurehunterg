@@ -110,13 +110,13 @@ def add_apostrophe():
 
 FR_A = {
     0: "Le monde entier est", 2: "une aventure.",
-    8: "Telles \u00e9taient les paroles du", 10: "grand chasseur de tr\u00e9sors,", 12: "Gamrius VI.",
+    8: "Telles \u00e9taient les paroles", 10: "c\u00e9l\u00e8bres du chasseur de", 12: "tr\u00e9sors, Gamrius VI.",
     20: "Or, des centaines d'ann\u00e9es ont", 22: "pass\u00e9 depuis les grandes", 24: "guerres d'autrefois.",
     32: "Dans ce monde", 34: "o\u00f9 il n'y avait que de petites", 36: "escarmouches entre pays",
     38: "voisins, les chances de vivre", 40: "une aventure palpitante", 42: "semblaient quasi nulles.",
-    48: "Voici l'histoire de deux", 50: "fr\u00e8res, d'une myst\u00e9rieuse",
-    52: "fille et d'un \u00e9trange singe,", 54: "partis \u00e0 l'aventure dans un",
-    56: "monde qui, \u00e0 l'insu de tous,", 58: "allait changer radicalement.",
+    48: "Voici l'aventure de deux", 50: "fr\u00e8res, d'une myst\u00e9rieuse",
+    52: "fille et d'un \u00e9trange singe,", 54: "quand, \u00e0 l'insu de tous,",
+    56: "une \u00e9poque allait finir.", 58: "",
 }
 needed = sorted({c for s in FR_A.values() for c in s if c not in TOP})
 for c in needed:
@@ -215,7 +215,7 @@ ips = bytearray(b'PATCH')
 for a, b in runs:
     ips += struct.pack('>I', a)[1:] + struct.pack('>H', b - a) + bytes(rom[a:b])
 ips += b'EOF'
-ipsp = OUTD / 'intro_cine_fr_v2.ips'
+ipsp = OUTD / 'intro_cine_fr_v4.ips'
 ipsp.write_bytes(bytes(ips))
 print('IPS: %d enreg., %d octets, %d modifies -> %s' % (len(runs), len(ips), len(diffs), ipsp.name))
 
@@ -278,6 +278,6 @@ out = Image.new('RGB', (256 * SC, H), (60, 0, 60))
 y = 0
 for im in imgs:
     out.paste(im, (0, y)); y += im.height + 6
-pngp = OUTD / 'intro_fr_v2_preview.png'
+pngp = OUTD / 'intro_fr_v4_preview.png'
 out.save(pngp)
 print('(d) PNG: %s (%d bandes, %dx%d)' % (pngp, len(bands), out.width, out.height))

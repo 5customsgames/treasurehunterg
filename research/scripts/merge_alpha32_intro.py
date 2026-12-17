@@ -11,7 +11,7 @@ import intro_lz
 
 EN = BASE / 'roms' / 'en.sfc'
 A32 = TRANS / 'outputs' / 'treasure_hunter_fr' / 'treasure_hunter_fr_alpha32.ips'
-INTRO = BASE / 'build_intro' / 'intro_cine_fr_v3.ips'
+INTRO = BASE / 'build_intro' / 'intro_cine_fr_v4.ips'
 OUT = BASE / 'build_intro' / 'thg_alpha32_intro_fr.sfc'
 
 def parse_ips(path):
@@ -81,9 +81,10 @@ TBL = 0x160000
 def stream_off(buf, idx):
     return TBL + (struct.unpack_from('<H', buf, TBL + 2 * idx)[0] - 0x8000)
 
-ptr0 = struct.unpack_from('<H', rom, TBL)[0]
+# taille de table lue sur la ROM d'origine : le pointeur idx0 patche n'a plus la meme valeur
+ptr0 = struct.unpack_from('<H', orig, TBL)[0]
 nent = (ptr0 - 0x8000) // 2
-print('table AC:8000 (%#x): %d entrees' % (ptr0, nent))
+print('table AC:8000 (origine %#x): %d entrees' % (ptr0, nent))
 for idx in (0, 3):
     o = stream_off(rom, idx)
     d, used = intro_lz.decode(bytes(rom), o)
@@ -92,7 +93,7 @@ for idx in (0, 3):
 # police attendue a 0x1673F8, tilemap a 0x160016
 oF = stream_off(rom, 0); oA = stream_off(rom, 3)
 print('police idx0 @ %#06x attendu 0x1673F8: %s' % (oF, oF == 0x1673F8))
-print('tilemap idx3 @ %#06x attendu 0x160016: %s' % (oA, oA == 0x160016))
+print('tilemap idx3 @ %#06x attendu 0x160FAA (v4 tient dans le slot d\'origine): %s' % (oA, oA == 0x160FAA))
 
 # decodage tilemap FR : lignes de tuiles
 tmA, _ = intro_lz.decode(bytes(rom), oA)
