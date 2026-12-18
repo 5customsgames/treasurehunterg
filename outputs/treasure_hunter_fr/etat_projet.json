@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.32",
-  "date_client": "2026-12-14",
+  "version": "alpha 0.33",
+  "date_client": "2026-12-18",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "d1178b6859434b3f468b8f0210ab96ca52dab75837a5a61b251b6173fe6adf33",
+  "built_rom_sha256": "592389623b6efbf46c5c067e0a8af14dedd535e5aa3690d86cd8922e77ea9de1",
   "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
@@ -48,7 +48,7 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3575,
+  "total_french_drafts": 3608,
   "menus": {
     "extracted_entries": 80,
     "french_drafts": 79,
@@ -258,5 +258,16 @@
     "proper_names": "RED/BLUE kept pending the proper-name policy decision",
     "glossary": "GLOSSAIRE.md",
     "all_contexts_verified": false
+  },
+  "alpha33": {
+    "retouches": "11 dialogues (tranche 1) + 32 assets + 6 dialogues (tranche 2), relus face au japonais ; 15 champs inactifs confirmés vides",
+    "editeur": "nouvelles catégories « Crédits de fin » et « Intro », textes dans projet_fr.json (sections credits/intro), validation live ≤32/≤30 caractères",
+    "cinema": "intro FR v4 et crédits FR v1 fournis comme IPS séparés (hors pipeline éditeur) ; fusion via merge_patch_alpha33.py",
+    "rom_complete": {
+      "sha256": "4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851",
+      "composition": "texte alpha33 + intro_cine_fr_v4 + credits_cine_fr_v1, zéro chevauchement"
+    },
+    "verifie": "intro FR capturée et lue dans Mesen sur la ROM complète (S1/S2/S4/S5, accents) ; éditeur 73 checks headless ; reconstruction octet près",
+    "non_verifie": "crédits de fin en jeu (fin de partie non atteinte) ; dialogue/menu en jeu sur alpha33 ; tranche 3 des dialogues (1780-2670) pas encore relue"
   }
 }

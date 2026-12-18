@@ -1,4 +1,4 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.32
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.33
 État du 14 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
@@ -107,7 +107,7 @@ thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : re
 thg_hud_status.py : libellés du panneau de statut (H000..H009).
 thg_bottom_bar.py : repassage de la barre d'action du bas (« PV »).
 GLOSSAIRE.md : termes validés et preuves (SP, FAIBLE, GARDE AV/AR).
-treasure_hunter_fr_alpha32.ips : patch de cette version de travail.
+treasure_hunter_fr_alpha33.ips : patch texte de cette version de travail.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
@@ -261,3 +261,17 @@ capture à faire. Les noms RED/BLUE attendent la décision sur les noms propres.
 Les annonces de bataille N000/N001 ont des brouillons français mais leurs
 pointeurs natifs ne sont pas encore recâblés ; les autres libellés graphiques
 et le jeu complet restent à traiter.
+
+ALPHA 0.33 — RETOUCHES DE TRADUCTION ET CRÉDITS/INTRO ÉDITABLES
+43 retouches appliquées après relecture face au japonais (11 dialogues tranche 1,
+32 assets), puis 6 retouches supplémentaires (dialogues tranche 2, 890 entrées relues).
+L'éditeur gagne deux catégories : « Crédits de fin » et « Intro ». Leurs textes vivent
+dans projet_fr.json (sections credits et intro) et se valident en direct (longueur et
+caractères disponibles). L'IPS compilé depuis l'éditeur couvre la portion texte du jeu ;
+l'intro et les crédits de fin sont fournis en plus comme intro_cine_fr_v4.ips et
+credits_cine_fr_v1.ips, à fusionner dans cet ordre avec merge_patch_alpha33.py
+(python merge_patch_alpha33.py en.sfc texte.ips intro.ips credits.ips sortie.sfc).
+La ROM alpha33 complète (texte + intro + crédits) a été capturée dans Mesen : intro en
+français lisible et conforme (scènes 1, 2, 4, 5, accents vérifiés). Non testé : crédits
+de fin en jeu (il faut finir le jeu), dialogues/menu en jeu sur cette version, et la
+tranche 3 des dialogues (indices 1780-2670) reste à relire.

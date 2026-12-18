@@ -1,0 +1,14 @@
+{
+  "version": "alpha33",
+  "payload_files": 75,
+  "checks": [
+    "All extracted SHA256 hashes match",
+    "No ROM/save/emulator in archive",
+    "Extracted toolkit reproduces published IPS and canonical text ROM byte-for-byte",
+    "Full merged ROM (text+intro+credits) intro verified natively in Mesen"
+  ],
+  "zip_sha256": "d8b5693c0b40ee69f95c99da5154cb5a8e69e4375bbee0e565be6911d7dbed98",
+  "built_text_rom_sha256": "592389623b6efbf46c5c067e0a8af14dedd535e5aa3690d86cd8922e77ea9de1",
+  "full_rom_sha256": "4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851",
+  "limits": "Reproducible incomplete alpha; credits not verified in game; dialogue tranche 3 pending; not full translation certification"
+}

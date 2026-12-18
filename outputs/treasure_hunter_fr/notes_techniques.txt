@@ -457,3 +457,13 @@ corps identiques, preuve native transposable. Régressions : drapeau éteint
 + HUD = alpha31 à l'octet près ; drapeau éteint + HUD vidés = alpha30 à
 l'octet près. check_project.py : invariant checksum corrigé (sonde
 FF FF 00 00) + saut hud_status, 33/33 PASS. Glossaire client : GLOSSAIRE.md.
+
+Alpha33 : retouches 11+32+6 dans projet_fr.json (statuses reviewed). Editeur : categories
+'credits' et 'intro' (thg_project.validate_screen_line, ≤32/≤30 caracteres, jeu fixe
+A-Z a-z espace . , ' a e e u) ; sections credits/intro de projet_fr.json avant bottom_bar_pv
+(formule A : CRLF, indent 2, sans newline final). Cinéma hors pipeline : intro_cine_fr_v4.ips
+(research/scripts/intro_fr_build_v2.py lit desormais projet_fr.json, octets identiques a la
+baseline) et credits_cine_fr_v1.ips (tilemap idx4 0x1619cd, 2330 o comp., tient dans le slot
+d'origine ; police accents 0x67-0x6B). Fusion : merge_patch_alpha33.py, controle de
+chevauchement, ROM complete 4da69526 (4 Mo). Preuve Mesen : intro lue aux frames 600/900/
+1500/1700/2100. Reconstruction canonique texte 59238962, IPS c8620e47.
