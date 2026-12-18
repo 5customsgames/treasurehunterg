@@ -61,11 +61,23 @@
     "Overflowing reflow preserves the exact original edit",
     "Save succeeds in isolated test project",
     "Full glossary name is saved separately from game name",
-    "External project change prevents overwrite"
+    "External project change prevents overwrite",
+    "End credits expose one editable line per credit cell of the project",
+    "End credit line loads its text and the 32-character limit",
+    "End credits reject a line longer than 32 characters",
+    "End credits reject forbidden characters",
+    "Typing in an end credit marks the project dirty",
+    "End credit edits are written back to the project section",
+    "Intro exposes one editable line per intro cell of the project",
+    "Intro line loads its text and the 30-character limit",
+    "Intro rejects a line longer than 30 characters",
+    "Intro rejects forbidden characters",
+    "Typing in an intro line marks the project dirty",
+    "Intro edits are written back to the project section"
   ],
   "files_sha256": {
-    "thg_editor.py": "369a36bcff6573f1b094f002b2fe2e553f601f525fec7918721ca54272d5aa52",
-    "thg_project.py": "b9e138c43e0068ffb613d5662edf80ee9b2dd51097409c19d9fa812d0bf039a6",
+    "thg_editor.py": "576101c085df739d34061a9fcaf51829c5a4240fd91c624a7471ab92f53e7f78",
+    "thg_project.py": "e24a05acfaac908df292bcb964decaac842537a5f643a8b2e8b33b62faf7301e",
     "thg_codec.py": "73ea0f4c8065b32bc340463a94ff241c8f59b0978b7be98f7055879642996fe1",
     "thg_graphics.py": "998ec88bc8b9c39af011bb3d38666bd1cd52d551206054927c8fdb02158c56cc",
     "thg_title.py": "7353aa68e1b0245783a4347ee512e5410f427ed4108908118f9afc58655bbe09",
@@ -78,7 +90,7 @@
     "thg_credits.py": "8b9307b671c8fda494d52f52e1cb4e98e77688a1091b9b82a1b14e3de7807b59",
     "thg_places.py": "922e903a92c154af1d9433a19187ac7d6458ade1ed27b7fdf1160a2b048c37f7",
     "thg_lz.py": "b6f4a5e0fcc70fb8e82262a01f87edff397e0cd2d6f15964454f2b4cd0da3b0e",
-    "projet_fr.json": "00f6fba82f3cd2b418936330473beb9fa953a460bd41b092188f01f005f4af3b"
+    "projet_fr.json": "b7ed6b4f0c39b1556df4b9c93f64640e35d9ca750ad40274f41d2db4a965478f"
   },
   "limitations": "No certification of every visual layout or native file dialog."
 }

@@ -78,7 +78,8 @@ def candidates(rom):
 
 CATEGORIES={'dialogues':'Dialogues','items':'Objets','equipment':'Équipements',
             'key_items':'Objets clés','bestiary':'Ennemis / bestiaire',
-            'skills':'Compétences','places':'Lieux','menus':'Menus','tutorials':'Tutoriels','combat_messages':'Messages de combat','hud':'HUD / panneau de statut'}
+            'skills':'Compétences','places':'Lieux','menus':'Menus','tutorials':'Tutoriels','combat_messages':'Messages de combat','hud':'HUD / panneau de statut',
+            'credits':'Crédits de fin','intro':'Intro'}
 
 
 def inventory_entries(rom,jp=None,kanji=None):
@@ -505,6 +506,29 @@ def validate_translation(row,rom,font):
     if len(widths)>line_limit:
         raise ValueError(f"{row['id']} : {len(widths)} lignes pour un cadre limité à {line_limit} lignes. Redimensionnement du cadre à analyser.")
     return raw,widths
+
+
+SCREEN_LINE_CHARS=set("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz .,'àèéù")
+CREDITS_LINE_MAX=32
+INTRO_LINE_MAX=30
+
+
+def validate_screen_line(row):
+    """Crédits de fin (tilemap idx4) et intro (idx3) : une cellule centrée par rang.
+
+    Police de tuiles figée : accents limités à à è é ù (apostrophe fabriquée au
+    build), ponctuation limitée à . et ,. Les guillemets des rangs 0 et 3 des
+    crédits sont ajoutés par credits_build.py et ne figurent pas dans le texte.
+    """
+    text=row['french']
+    maximum=CREDITS_LINE_MAX if row.get('family')=='credits' else INTRO_LINE_MAX
+    label=('Crédit de fin rang ' if row.get('family')=='credits' else 'Intro rang ')+row['id'].split('.',1)[1]
+    if len(text)>maximum:
+        raise ValueError(f"{label} : {len(text)} caractères pour un maximum de {maximum} par ligne ; raccourcir la ligne.")
+    bad=[c for c in dict.fromkeys(text) if c not in SCREEN_LINE_CHARS]
+    if bad:
+        raise ValueError(f"{label} : caractère(s) interdit(s) {' '.join('«'+c+'»' for c in bad)} ; seuls A-Z, a-z, espace, point, virgule, apostrophe, à, è, é, ù sont disponibles.")
+    return len(text)
 
 
 def make_ips(before,after):

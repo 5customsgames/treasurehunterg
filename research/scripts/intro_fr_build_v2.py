@@ -1,10 +1,12 @@
 # v2 : IPS seul (pas de .sfc), + verifications (b)-(f). Copie de la logique de intro_fr_build.py (non modifie).
-import sys, struct
+# Textes FR lus dans projet_fr.json (section "intro", cles = rangs tilemap), edite dans l'atelier Tkinter.
+import sys, struct, json
 sys.dont_write_bytecode = True
 from collections import Counter
 from pathlib import Path
 
 BASE = Path(r'C:\Users\UniKennY\Documents\Codex\2026-12-01\on-x20\work')
+PROJET = Path(__file__).resolve().parents[2] / 'outputs' / 'treasure_hunter_fr' / 'projet_fr.json'
 sys.path.insert(0, str(BASE))
 import intro_lz
 
@@ -108,16 +110,7 @@ def add_apostrophe():
     n = pool.pop(0); put_tile(n, t)
     TOP["'"] = n; BOT["'"] = 0
 
-FR_A = {
-    0: "Le monde entier est", 2: "une aventure.",
-    8: "Telles \u00e9taient les paroles", 10: "c\u00e9l\u00e8bres du chasseur de", 12: "tr\u00e9sors, Gamrius VI.",
-    20: "Or, des centaines d'ann\u00e9es ont", 22: "pass\u00e9 depuis les grandes", 24: "guerres d'autrefois.",
-    32: "Dans ce monde", 34: "o\u00f9 il n'y avait que de petites", 36: "escarmouches entre pays",
-    38: "voisins, les chances de vivre", 40: "une aventure palpitante", 42: "semblaient quasi nulles.",
-    48: "Voici l'aventure de deux", 50: "fr\u00e8res, d'une myst\u00e9rieuse",
-    52: "fille et d'un \u00e9trange singe,", 54: "quand, \u00e0 l'insu de tous,",
-    56: "une \u00e9poque allait finir.", 58: "",
-}
+FR_A = {int(k): v for k, v in json.loads(PROJET.read_text(encoding='utf-8'))['intro']['lines'].items()}
 needed = sorted({c for s in FR_A.values() for c in s if c not in TOP})
 for c in needed:
     if c == "'": add_apostrophe()

@@ -9,7 +9,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import ttk,filedialog,messagebox
 from thg_codec import load_rom,french_font
-from thg_project import build_project,make_ips,validate_translation,validate_asset,wrap_dialogue,CATEGORIES
+from thg_project import build_project,make_ips,validate_translation,validate_asset,wrap_dialogue,CATEGORIES,validate_screen_line,CREDITS_LINE_MAX,INTRO_LINE_MAX
 
 HERE=Path(__file__).resolve().parent
 
@@ -35,7 +35,7 @@ class Editor:
                               ('Choisir la ROM EN',self.choose_rom),('Exporter un patch IPS',self.export)]:
             ttk.Button(toolbar,text=label,command=command).pack(side='left',padx=(0,8))
         ttk.Label(root,textvariable=self.rom_path,padding=(12,0,12,4),foreground='#555555').pack(fill='x')
-        ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus, lieux et HUD séparés. Validation en jeu encore partielle.',
+        ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus, lieux, HUD, crédits de fin et intro séparés. Validation en jeu encore partielle.',
                   padding=(12,2,12,8),foreground='#73540b').pack(fill='x')
         body=ttk.Panedwindow(root,orient='horizontal');body.pack(fill='both',expand=True,padx=10)
         left=ttk.Frame(body);right=ttk.Frame(body);body.add(left,weight=2);body.add(right,weight=3)
@@ -123,6 +123,9 @@ class Editor:
         if self.current and self.project:
             row=self.rows[self.current]
             row.update(french=self.fr.get('1.0','end-1c'),status=self.status.get(),note=self.note.get('1.0','end-1c'))
+            if row.get('family') in ('credits','intro'):
+                self.project[row['family']]['lines'][row['id'].split('.',1)[1]]=row['french']
+                return
             if row.get('kind')=='name':row['canonical_french']=self.canonical_name.get()
 
     def reflow(self):
@@ -149,7 +152,7 @@ class Editor:
         self.field_filter.set('Tous les champs');self.role_filter.set('Tous les rôles')
         category=next((key for key,label in CATEGORIES.items() if label==self.category.get()),None)
         values=('Tous les champs','Répliques') if category in ('dialogues','tutorials') else ('Tous les champs','Noms') if category=='bestiary' else ('Tous les champs','Noms','Descriptions') if category=='skills' else ('Tous les champs','Noms','Descriptions','Effets en combat') if category in ('items','equipment','key_items') else ('Tous les champs','Noms') if category=='places' else ('Tous les champs','Noms','Descriptions','Effets en combat','Répliques')
-        if category in ('menus','combat_messages','hud'):values=('Tous les champs','Messages')
+        if category in ('menus','combat_messages','hud','credits','intro'):values=('Tous les champs','Messages')
         elif category is None:values=(*values,'Messages')
         self.fields_widget.configure(values=values)
         self.roles_widget.configure(state='readonly' if category in (None,'bestiary') else 'disabled')
@@ -158,6 +161,8 @@ class Editor:
     def check(self):
         if not self.current:return
         row=dict(self.rows[self.current]);row['french']=self.fr.get('1.0','end-1c')
+        if row.get('family') in ('credits','intro'):
+            self.screen_line_status(row);return
         if not row.get('active',True):
             self.validation.set('Champ de remplissage ou inutilisé : conserver la valeur source.');return
         if not row['french']:self.validation.set('Vide : le texte anglais sera conservé.');return
@@ -190,11 +195,36 @@ class Editor:
             self.validation.set(f"{len(raw)} octets · {measure} : {', '.join('?' if w is None else str(w) for w in widths)} px. Affichage en émulateur à vérifier.")
         except ValueError as exc:self.validation.set(str(exc))
 
+    def screen_line_status(self,row):
+        key=row['id'].split('.',1)[1]
+        if not row['french']:
+            self.validation.set(f"Rang {key} : ligne vide, elle restera vierge à l'écran.");return
+        try:
+            count=validate_screen_line(row)
+        except ValueError as exc:
+            self.validation.set(str(exc));return
+        maximum=CREDITS_LINE_MAX if row.get('family')=='credits' else INTRO_LINE_MAX
+        detail=' ; guillemets des rangs 0 et 3 ajoutés automatiquement au build.' if row.get('family')=='credits' else '.'
+        self.validation.set(f"Rang {key} : {count} caractères / {maximum} · ligne centrée, police de tuiles d'origine{detail}")
+
+    def screen_rows(self,category):
+        """Lignes synthétiques des sections projet « credits » et « intro » : une ligne par cellule."""
+        rows=[]
+        for key,text in (self.project.get(category) or {}).get('lines',{}).items():
+            rows.append(dict(id=f"{category}.{key}",kind='message',family=category,category=category,
+                             english='',japanese='',french=text,status='draft',note='',subject='',
+                             active=True,confidence='none',jp_alignment='none',offset=0))
+        return rows
+
     def refresh(self):
         if self.project is None:return
         self.stash();selected=self.current;needle=self.query.get().casefold();kind=self.filter.get()
         category=next((key for key,label in CATEGORIES.items() if label==self.category.get()),None)
-        all_rows=self.project['entries']+self.project.get('assets',[])
+        if category in ('credits','intro'):
+            all_rows=self.screen_rows(category)
+            for row in all_rows:self.rows[row['id']]=row
+        else:
+            all_rows=self.project['entries']+self.project.get('assets',[])
         field={'Noms':'name','Descriptions':'description','Effets en combat':'battle_use','Répliques':'dialog','Messages':'message'}.get(self.field_filter.get())
         role={'Ennemis':'enemy','Personnages':'character','Objets invoqués':'summoned_object','Emplacements réservés':'placeholder'}.get(self.role_filter.get())
         self.tree.delete(*self.tree.get_children())
@@ -252,8 +282,13 @@ class Editor:
             parent=self.rows.get(f"{prefix}{row['record_id']:03d}.name",{})
             subject=parent.get('canonical_french') or parent.get('french') or subject
         subject=re.sub(r'<ICON:[0-9A-Fa-f]+>','',subject).strip()
-        alignment={'tilemap_index':'lié par table de tuiles','record_pointer':'lié par table','observed':'lu en jeu','same_offset_candidate':'à vérifier','none':'non aligné'}.get(row['jp_alignment'],row['jp_alignment'])
-        self.meta.configure(text=f"{CATEGORIES.get(row.get('category','dialogues'))} · {subject+' · ' if subject else ''}{field} · {role}\n{row['id']} · ROM {row['offset']:06X} · Japonais : {alignment}",justify='left',anchor='w',wraplength=700)
+        if row.get('family') in ('credits','intro'):
+            screen='crédits de fin, tuiles idx4' if row.get('family')=='credits' else 'intro, tuiles idx3'
+            limit=CREDITS_LINE_MAX if row.get('family')=='credits' else INTRO_LINE_MAX
+            self.meta.configure(text=f"{CATEGORIES[row['family']]} · {screen} · {limit} caractères maximum par ligne\n{row['id']} · police de tuiles d'origine, pas d'alignement japonais",justify='left',anchor='w',wraplength=700)
+        else:
+            alignment={'tilemap_index':'lié par table de tuiles','record_pointer':'lié par table','observed':'lu en jeu','same_offset_candidate':'à vérifier','none':'non aligné'}.get(row['jp_alignment'],row['jp_alignment'])
+            self.meta.configure(text=f"{CATEGORIES.get(row.get('category','dialogues'))} · {subject+' · ' if subject else ''}{field} · {role}\n{row['id']} · ROM {row['offset']:06X} · Japonais : {alignment}",justify='left',anchor='w',wraplength=700)
         self.loading=False;self.check()
 
     def open_project(self,path):
