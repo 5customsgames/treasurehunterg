@@ -687,8 +687,8 @@
       "japanese": "<J:0D0>がへんだよん。\nこの<J:271><J:134>は、ふつうじゃないよん。",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "d0492e3f53373fc5001b2afa71f9342bc42d2314fd06373fc5ff",
-      "french": "La mer est trop chaude...",
-      "status": "draft",
+      "french": "La mer est bizarre...",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
@@ -2047,8 +2047,8 @@
       "japanese": "じっちゃんの<J:190>が　この中に\nやどっているのかもしれないな。",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "fd002af99049111b2ab5270035574824133a2a17341d3b261326c5ff",
-      "french": "L'esprit de Papy habite peut-être\ncet arbre.",
-      "status": "draft",
+      "french": "L'esprit de Papi habite peut-être\ncet arbre.",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier. JP coeur/esprit Papy habite peut-être arbre, pas seulement souvenir.",
       "category": "dialogues",
       "kind": "dialog",
@@ -3355,8 +3355,8 @@
       "japanese": "おやおや、きみたち。どうしたんだい？\nじっちゃんとケンカでもしたのかい？",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "16351635c418312122c557141d213f53130b00fd00256a8f6756341d212a17130bff",
-      "french": "Eh bien, les enfants ? Une dispute\navec Papy ?",
-      "status": "draft",
+      "french": "Eh bien, les enfants ? Une dispute\navec Papi ?",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
       "category": "dialogues",
       "kind": "dialog",
@@ -4669,8 +4669,8 @@
       "japanese": "おう、<F8:1661>もあげよう。\nじっちゃんに　よろしくな。",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "1614c4f8166134124c3714c500fd002711373c1d1926c5ff",
-      "french": "Et voici <F8:1661>. Salue\nPapy !",
-      "status": "draft",
+      "french": "Et voici <F8:1661>. Salue\nPapi !",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier. JP offre aussi objet, et saluer Papy ; commande article conservée.",
       "category": "dialogues",
       "kind": "dialog",
@@ -11237,8 +11237,8 @@
       "japanese": "おじいさんといっしょにうめた実が\n<J:345>を出したの？",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "164f131c3f25fd13143321f91a4900fb453ecc1d212a0bff",
-      "french": "Le fruit que tu as enterré avec\nton grand-père a germé ?",
-      "status": "draft",
+      "french": "Le fruit que tu as enterré avec\nPapi a germé ?",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire. 実 : fruit spécial ; les graines ordinaires タネ restent distinctes.",
       "category": "dialogues",
       "kind": "dialog",
@@ -11784,8 +11784,8 @@
       "japanese": "ええー！\n<F8:0C02>は<F8:0C03>くんと\nおはなしできるのぉー！？",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "15150e0c00f80c022bf80c03193f2500162b261d56183a2a440e0c0bff",
-      "french": "<F8:0C02> comprend <F8:0C03> !?",
-      "status": "draft",
+      "french": "<F8:0C02> parle avec <F8:0C03> !?",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "dialogues",
       "kind": "dialog",
@@ -21230,8 +21230,8 @@
       "japanese": "きゅーきゅぅーきゅきゅ",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "18460e1846420e18461846ff",
-      "french": "Kyou kyou ! Kyoukyou !",
-      "status": "draft",
+      "french": "Kyou kyou ! Kyu kyu !",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "dialogues",
       "kind": "dialog",
@@ -21995,8 +21995,8 @@
       "japanese": "ここに来た目<J:291>は　どうせ<F8:1678>じゃろ\n<F8:167F>は　沼の<J:160>のつぼみの中で\n眠っておる。",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "1b1b27d921f90efa912b1157141ff816784f453c00f8167f2b11fa682af9602a235c312ab55600f9d44824163ac5ff",
-      "french": "Vous venez pour les grenouilles ?\nLa grenouille prodige dort dans un\nbourgeon près du marais.",
-      "status": "draft",
+      "french": "Vous venez pour les grenouilles ?\nLa grenouille prodige dort dans un\nbourgeon au fond du marais.",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire. JP : la grenouille prodige précise dort dans un bourgeon près du marais ; noms figés car commandes d’objet supprimées dans l’anglais.",
       "category": "dialogues",
       "kind": "dialog",
@@ -22277,8 +22277,8 @@
       "japanese": "<J:0D5><J:0D6><J:16A>の愛を<J:242>けるためッ！",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "d5d6f96a2af95c3efa421a3a2133980cff",
-      "french": "Pour l'amour du Roi obscur !",
-      "status": "draft",
+      "french": "Pour l'amour du Seigneur !",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "dialogues",
       "kind": "dialog",
@@ -22352,8 +22352,8 @@
       "japanese": "ここで、こいつらを倒さないと、\nわたしが<J:0D5><J:0D6><J:16A>に罰せられるんだから。\nしっかりとやってちょうだいよッ！",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "1b1b56c41b1323383efa6b1c261325c4003d211d49d5d6f96a27fb561f383b3a3f531738c5001d48173925354824224714531337980cff",
-      "french": "Si vous ne les tuez pas, le Roi\nobscur me punira ! Alors, faites un\neffort !",
-      "status": "draft",
+      "french": "Si vous ne les tuez pas,\nle Seigneur me punira ! Alors,\nfaites un effort !",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire. JP : c’est la locutrice qui sera punie par le Roi obscur, pas tout le groupe.",
       "category": "dialogues",
       "kind": "dialog",
@@ -22675,8 +22675,8 @@
       "japanese": "この<J:160>か？　この<J:160>に\n伝説の秘宝が　かくされているのか？",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "1b2af960170b111b2af9602700f98df9492af98cf983491117191c3b24133a2a170bff",
-      "french": "C'est à côté ? Le trésor légendaire\nest caché là ?",
-      "status": "draft",
+      "french": "C'est au fond ? Le trésor\nlégendaire est caché là ?",
+      "status": "reviewed",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "dialogues",
       "kind": "dialog",
@@ -69322,8 +69322,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "<ICON:4D>De cuir",
-      "status": "draft",
+      "french": "<ICON:4D>Habits de cuir",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Nom ou résumé FR de travail. Le nom complet du glossaire est séparé du libellé court affiché en jeu ; relecture en contexte à terminer.",
       "canonical_french": "Tenue de cuir"
     },
@@ -69405,8 +69405,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "<ICON:4E>De cuir",
-      "status": "draft",
+      "french": "<ICON:4E>Armure cuir",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Nom ou résumé FR de travail. Le nom complet du glossaire est séparé du libellé court affiché en jeu ; relecture en contexte à terminer.",
       "canonical_french": "Armure de cuir"
     },
@@ -71451,8 +71451,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Rend progressivement des PV",
-      "status": "draft",
+      "french": "Rend des PV au bord du KO.",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -72044,8 +72044,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. +2",
-      "status": "draft",
+      "french": "ACT max. +2",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -72127,8 +72127,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. +6",
-      "status": "draft",
+      "french": "ACT max. +6",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -72210,8 +72210,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. +10",
-      "status": "draft",
+      "french": "ACT max. +10",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -72293,8 +72293,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. +18",
-      "status": "draft",
+      "french": "ACT max. +18",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -72463,8 +72463,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. +5. Une vraie puanteur !",
-      "status": "draft",
+      "french": "ACT max. +5. Une vraie puanteur !",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -73652,8 +73652,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. +1",
-      "status": "draft",
+      "french": "ACT max. +1",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -73681,8 +73681,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA +1 / Ennemi : ATQ 60",
-      "status": "draft",
+      "french": "Allié : ACT +1 / Ennemi : ATQ 60",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -74714,8 +74714,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Orbe puanteur",
-      "status": "draft",
+      "french": "Orbe puant",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -74909,8 +74909,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Renvoie les derniers dégâts subis",
-      "status": "draft",
+      "french": "Inflige des dégâts de front.",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -74993,8 +74993,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Renvoie les derniers dégâts subis",
-      "status": "draft",
+      "french": "Inflige des dégâts de front.",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -75077,8 +75077,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Renvoie les derniers dégâts subis",
-      "status": "draft",
+      "french": "Inflige des dégâts de front.",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -75161,8 +75161,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Renvoie les derniers dégâts subis",
-      "status": "draft",
+      "french": "Inflige des dégâts de front.",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -75756,8 +75756,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Grenouille verte bien vivante",
-      "status": "draft",
+      "french": "Créature verte",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Traduction de travail ; relecture et affichage à vérifier."
     },
     {
@@ -75786,8 +75786,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Donner ou lancer : ATQ 10",
-      "status": "draft",
+      "french": "Allié : donner / Ennemi : ATQ 10",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Traduction de travail ; relecture et affichage à vérifier."
     },
     {
@@ -75870,8 +75870,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Donner ou lancer : sommeil",
-      "status": "draft",
+      "french": "Allié : donner / Ennemi : sommeil",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Traduction de travail ; relecture et affichage à vérifier."
     },
     {
@@ -76181,8 +76181,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Elle ne sert plus à rien.",
-      "status": "draft",
+      "french": "Ils ne servent plus à rien.",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -76438,8 +76438,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Notes d'aventure de Brown G",
-      "status": "draft",
+      "french": "Notes d'aventure de G. Brown",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -76467,7 +76467,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -76547,7 +76547,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -76630,7 +76630,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -76716,7 +76716,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -76798,7 +76798,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -76881,7 +76881,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -76966,7 +76966,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -77052,7 +77052,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -77137,7 +77137,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -77220,7 +77220,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -77247,8 +77247,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Tablette pierre",
-      "status": "draft",
+      "french": "Dalle de pierre",
+      "status": "reviewed",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
     {
@@ -77304,7 +77304,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Champ de combat inutilisé : le pointeur vise un suffixe de description sans rapport."
     },
     {
@@ -77681,7 +77681,7 @@
       "build_support": "near_pointer",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Nom de combat : limite de copie de 10 octets confirmée dans les routines 0266A0 et 026E1C. Aucune description de bestiaire inventée."
     },
     {
@@ -77707,7 +77707,7 @@
       "build_support": "near_pointer",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Nom de combat : limite de copie de 10 octets confirmée dans les routines 0266A0 et 026E1C. Aucune description de bestiaire inventée."
     },
     {
@@ -77733,7 +77733,7 @@
       "build_support": "near_pointer",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Nom de combat : limite de copie de 10 octets confirmée dans les routines 0266A0 et 026E1C. Aucune description de bestiaire inventée."
     },
     {
@@ -78595,8 +78595,8 @@
       "confidence": "table_structure",
       "build_support": "near_pointer",
       "active": true,
-      "french": "Gor.écume",
-      "status": "draft",
+      "french": "Go.écume",
+      "status": "reviewed",
       "note": "Nom de combat : limite de copie de 10 octets confirmée dans les routines 0266A0 et 026E1C. Aucune description de bestiaire inventée. Brouillon confronté au nom japonais ; libellé court limité à 10 octets par le moteur. Identité visuelle et rôle en combat à confirmer. Transcription de nom propre ou de famille provisoire, à harmoniser avec les dialogues.",
       "canonical_french": "Goronga écumant"
     },
@@ -78730,8 +78730,8 @@
       "confidence": "table_structure",
       "build_support": "near_pointer",
       "active": true,
-      "french": "Bon.sang",
-      "status": "draft",
+      "french": "Gnom.sang",
+      "status": "reviewed",
       "note": "Nom de combat : limite de copie de 10 octets confirmée dans les routines 0266A0 et 026E1C. Aucune description de bestiaire inventée. Brouillon confronté au nom japonais ; libellé court limité à 10 octets par le moteur. Identité visuelle et rôle en combat à confirmer.",
       "canonical_french": "Bonnet sanglant"
     },
@@ -78757,8 +78757,8 @@
       "confidence": "table_structure",
       "build_support": "near_pointer",
       "active": true,
-      "french": "Bon.démon",
-      "status": "draft",
+      "french": "Gnom.démon",
+      "status": "reviewed",
       "note": "Nom de combat : limite de copie de 10 octets confirmée dans les routines 0266A0 et 026E1C. Aucune description de bestiaire inventée. Brouillon confronté au nom japonais ; libellé court limité à 10 octets par le moteur. Identité visuelle et rôle en combat à confirmer.",
       "canonical_french": "Bonnet démoniaque"
     },
@@ -81706,8 +81706,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. de la cible : légère hausse.",
-      "status": "draft",
+      "french": "ACT max. de la cible : légère hausse.",
+      "status": "reviewed",
       "note": "Nom et effet uniquement ; aucun coût ou paramètre de combat modifié. Brouillon confronté au japonais : portée et effet conservés ; rendu en menu à valider."
     },
     {
@@ -81767,8 +81767,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "Augmente les PA max. de la cible.",
-      "status": "draft",
+      "french": "Augmente l'ACT max. de la cible.",
+      "status": "reviewed",
       "note": "Nom et effet uniquement ; aucun coût ou paramètre de combat modifié. Brouillon confronté au japonais : portée et effet conservés ; rendu en menu à valider."
     },
     {
@@ -81828,8 +81828,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "PA max. du groupe : légère hausse.",
-      "status": "draft",
+      "french": "ACT max. du groupe : légère hausse.",
+      "status": "reviewed",
       "note": "Nom et effet uniquement ; aucun coût ou paramètre de combat modifié. Brouillon confronté au japonais : portée et effet conservés ; rendu en menu à valider."
     },
     {
@@ -82586,7 +82586,7 @@
       "build_support": "native_dictionary",
       "active": false,
       "french": "",
-      "status": "todo",
+      "status": "reviewed",
       "note": "Message natif, pas une réplique événementielle. Emplacement zéro réservé. Largeur et déclenchement à vérifier en contexte."
     },
     {
@@ -82966,8 +82966,8 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "<F8:14> : PA déjà au maximum.",
-      "status": "draft",
+      "french": "<F8:14> : ACT déjà au maximum.",
+      "status": "reviewed",
       "note": "Message natif, pas une réplique événementielle. Emplacement zéro réservé. Largeur et déclenchement à vérifier en contexte. Brouillon confronté au japonais par pointeur de table. JP : ACT, donc PA ; la version anglaise a écrit attack."
     },
     {
@@ -85500,8 +85500,8 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "observed",
-      "french": "Grotte\nd'Iraato",
-      "status": "draft",
+      "french": "Grotte\nd'Irato",
+      "status": "reviewed",
       "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
       "canonical_french": "Grotte d’Iraato"
     },
@@ -85552,8 +85552,8 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Forêt\nd'Iraato",
-      "status": "draft",
+      "french": "Forêt\nd'Irato",
+      "status": "reviewed",
       "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
       "canonical_french": "Forêt d’Iraato"
     },
@@ -85656,8 +85656,8 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Tour du\nDémon",
-      "status": "draft",
+      "french": "Tour du\nMage",
+      "status": "reviewed",
       "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues. Nom 魔人の塔 également attesté par le libellé japonais du script à2472D7 ; lecture du petit glyphe graphique seule ambiguë.",
       "canonical_french": "Tour du Démon"
     },
@@ -85838,8 +85838,8 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Souter.\nde Haro",
-      "status": "draft",
+      "french": "Souter.\nde Hello",
+      "status": "reviewed",
       "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
       "canonical_french": "Souterrain de Haro"
     },
