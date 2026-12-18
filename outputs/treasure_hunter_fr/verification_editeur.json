@@ -50,7 +50,7 @@
     "5CUSTOMS is an independently editable centered credit line",
     "Native yes/no labels are editable in Menus with separate option widths",
     "Reserved menu message zero is read-only",
-    "Menu message uses PA from Japanese source",
+    "Menu message uses ACT per assets review (alpha33)",
     "Save locations have their own category, separate from menu messages",
     "Locations expose the two-line label, its own limit and an unrestricted glossary name",
     "Location width violations are reported while editing",
@@ -64,12 +64,12 @@
     "External project change prevents overwrite"
   ],
   "files_sha256": {
-    "thg_editor.py": "38122b465ebb3b1b44cbe1e919eda39bfbc39d8077a7aa26637aab81470100f8",
-    "thg_project.py": "d186c47cbd15c0617865e72d82ea7f994b0259e760cebc45525cfac6e888147f",
+    "thg_editor.py": "369a36bcff6573f1b094f002b2fe2e553f601f525fec7918721ca54272d5aa52",
+    "thg_project.py": "b9e138c43e0068ffb613d5662edf80ee9b2dd51097409c19d9fa812d0bf039a6",
     "thg_codec.py": "73ea0f4c8065b32bc340463a94ff241c8f59b0978b7be98f7055879642996fe1",
     "thg_graphics.py": "998ec88bc8b9c39af011bb3d38666bd1cd52d551206054927c8fdb02158c56cc",
     "thg_title.py": "7353aa68e1b0245783a4347ee512e5410f427ed4108908118f9afc58655bbe09",
-    "thg_interface.py": "997c6f50b207caa1fc36b4ef35d0bd1dada8df931b9f15cf2cde06f0c53938bb",
+    "thg_interface.py": "781ed062accb0e1f5ec2acc2f827eb86770932883c74ab03616a84e218dfe2ae",
     "thg_inventory_commands.py": "680ecbfcec4b132a8380d63ee347dd5f383bf07dc2c54792cbb0e167e8b635a4",
     "thg_battle_tutorials.py": "0359b52a743cdd462d21c086214ee015cb49edff81e1dc2dad4b39508ba2c287",
     "thg_battle_announcements.py": "76e2000f21cacc1a2733616b083d12966a91469b655de7325ef52d185fc606ae",
@@ -78,7 +78,7 @@
     "thg_credits.py": "8b9307b671c8fda494d52f52e1cb4e98e77688a1091b9b82a1b14e3de7807b59",
     "thg_places.py": "922e903a92c154af1d9433a19187ac7d6458ade1ed27b7fdf1160a2b048c37f7",
     "thg_lz.py": "b6f4a5e0fcc70fb8e82262a01f87edff397e0cd2d6f15964454f2b4cd0da3b0e",
-    "projet_fr.json": "138a8fe52c4dd3261e7714df1d27bebbb6b8b19bf2ad6d270a575aae3446cf87"
+    "projet_fr.json": "00f6fba82f3cd2b418936330473beb9fa953a460bd41b092188f01f005f4af3b"
   },
   "limitations": "No certification of every visual layout or native file dialog."
 }
