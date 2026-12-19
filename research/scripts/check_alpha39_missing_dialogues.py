@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Validate the eight Alpha 39 dialogue additions against both original ROMs."""
-import argparse, json, hashlib
+import argparse, json, hashlib, sys
 from pathlib import Path
+PROJECT_DIR=Path(__file__).resolve().parents[2]/'outputs'/'treasure_hunter_fr'
+sys.path.insert(0,str(PROJECT_DIR))
 from thg_codec import load_rom, french_font
 from thg_project import validate_translation, build_project, make_ips, apply_ips
 
@@ -14,7 +16,7 @@ def main():
     args=ap.parse_args()
     _,us=load_rom(args.english)
     _,jp=load_rom(args.japanese,True)
-    project_path=Path(__file__).resolve().parents[2]/'outputs'/'treasure_hunter_fr'/'projet_fr.json'
+    project_path=PROJECT_DIR/'projet_fr.json'
     project=json.loads(project_path.read_text(encoding='utf-8'))
     rows={e['id']:e for e in project['entries']}
     assert EXPECTED <= set(rows)
