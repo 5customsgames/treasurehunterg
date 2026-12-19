@@ -1,11 +1,11 @@
 {
-  "version": "alpha 0.38",
+  "version": "alpha 0.39",
   "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
-  "dialog_candidates": 2804,
+  "built_rom_sha256": "12bdc38d175784b9db75a14b7638d68b03a71279990236262589609874844c09",
+  "dialog_candidates": 2845,
   "inventory": {
     "records": 138,
     "fields": 414,
@@ -23,7 +23,7 @@
     "natural_dynamic_encounter_verified": false
   },
   "dialogs": {
-    "french_drafts": 2804,
+    "french_drafts": 2845,
     "whole_script_certified": false,
     "tutorials_classified": 166,
     "curated_fe_entries": 18,
@@ -35,10 +35,10 @@
     "Other bitmap/HUD labels and text engines beyond the status panel and bottom bar; exhaustive coverage unproven"
   ],
   "remaining_work": [
-    "Prove complete extraction across all text engines",
-    "Translate remaining graphics and text paths",
-    "Review French terminology, story fidelity and layouts in original contexts",
-    "Verify original zones, exchanges, all menus and battles, and a full game playthrough"
+    "Revoir manuellement les 184 candidats non indexés signalés par audit_unlisted_event_text.py",
+    "Prouver l’extraction complète de tous les moteurs de texte",
+    "Relire les traductions françaises en contexte et vérifier les scènes, échanges, menus et combats",
+    "Effectuer un parcours complet du jeu"
   ],
   "abilities": {
     "slots": 40,
@@ -48,7 +48,7 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3608,
+  "total_french_drafts": 3662,
   "menus": {
     "extracted_entries": 80,
     "french_drafts": 79,
@@ -313,5 +313,41 @@
     },
     "validation": "95 tests éditeur PASS ; 7 tests IPS synthétiques PASS ; quatre exports réels vérifiés avec les deux ROM fournies, ZIP et en-têtes copieurs ; les deux patchs IPS reconstruisent la ROM française identique octet pour octet.",
     "limits": "Aucune validation sur console physique ni parcours complet du jeu ; les 6352 avertissements du build ne valent pas certification de traduction."
+  },
+  "alpha39": {
+    "new_dialogues": [
+      "D0A1F40",
+      "D0A253A",
+      "D0A273E",
+      "D0A2BF0",
+      "D0A2FF2",
+      "D0A30A0",
+      "D0A3691",
+      "D0A3F20"
+    ],
+    "screenshot_dialogue": {
+      "id": "D0A1F40",
+      "offset": "0x0A1F40",
+      "english": "Do you think we should go?",
+      "japanese": "たしかめに行ってみるか？",
+      "french": "On devrait aller voir ?",
+      "status": "draft",
+      "line_width_px": 145,
+      "max_line_width_px": 216
+    },
+    "unindexed_candidate_scan": {
+      "candidate_count": 184,
+      "automatic_import": false,
+      "note": "Candidats non confirmés ; revue événementielle et capture en jeu requises."
+    },
+    "exports": {
+      "us_ips_sha256": "3ff99a1eff3040fe62d3803ede19fb100f44dfc4456b9aa09ab90fdf398abb3b",
+      "jp_ips_sha256": "da364f75fe09b8044fcaef8fcbea7bcfebd1bb4ec0c0d219946cf6bbe07fd760",
+      "french_rom_sha256": "12bdc38d175784b9db75a14b7638d68b03a71279990236262589609874844c09",
+      "us_ips_size": 350510,
+      "jp_ips_size": 1231016
+    },
+    "verification": "Huit nouvelles lignes validées par le contrôle de largeur du moteur. Les IPS US et JP ont chacun été réappliqués et reconstruisent la même ROM française de 4 Mio. Le test ciblé de l’éditeur affiche D0A1F40 dans Dialogues.",
+    "limits": "La régression complète check_editor.py a expiré dans l’environnement de validation ; le test ciblé de l’éditeur et les sept tests IPS synthétiques ont réussi. Aucun parcours complet ni test sur console physique."
   }
 }
