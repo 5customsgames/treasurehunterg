@@ -39,7 +39,9 @@ def candidates(rom):
     supplement=Path(__file__).with_name('observed_short_roots.json')
     short_observed=set(json.loads(supplement.read_text(encoding='utf-8'))['offsets']) if supplement.exists() else set()
     roots_file=Path(__file__).with_name('dialog_source_roots.json')
-    short_curated=set(json.loads(roots_file.read_text(encoding='utf-8')).get('reviewed_short_offsets',[])) if roots_file.exists() else set()
+    evidence=json.loads(roots_file.read_text(encoding='utf-8')) if roots_file.exists() else {}
+    short_curated=set(evidence.get('reviewed_short_offsets',[]))
+    manual_specs=evidence.get('manual_roots',[])
     for event in range(0x300000):
         if rom[event]!=15:continue
         start=event+1
@@ -63,12 +65,40 @@ def candidates(rom):
         if disjoint and row['offset']<disjoint[-1]['offset']+disjoint[-1]['length']:
             continue
         disjoint.append(row)
-    manifest=Path(__file__).with_name('dialog_source_roots.json')
-    if manifest.exists():
-        evidence=json.loads(manifest.read_text(encoding='utf-8'))
-        if evidence['source_sha256']!=SOURCE_SHA256:raise ValueError('Manifeste des répliques incompatible.')
-        allowed=set(evidence['offsets'])
+    if evidence:
+        if evidence.get('source_sha256')!=SOURCE_SHA256:
+            raise ValueError('Manifeste des répliques incompatible.')
+        allowed=set(evidence.get('offsets',[]))
         disjoint=[e for e in disjoint if e['offset'] in allowed]
+        manual_rows=[]
+        for spec in manual_specs:
+            start=int(spec['offset'])
+            raw=bytes.fromhex(spec['raw_hex'])
+            prefix=bytes.fromhex(spec.get('prefix_hex',''))
+            if prefix and (start<len(prefix) or rom[start-len(prefix):start]!=prefix):
+                raise ValueError(f'Préfixe de racine manuelle incompatible : {spec.get("id",hex(start))}.')
+            if rom[start:start+len(raw)]!=raw:
+                raise ValueError(f'Signature de racine manuelle incompatible : {spec.get("id",hex(start))}.')
+            decoded=decoder.decode(start,limit=len(raw))
+            if decoded['length']!=len(raw) or decoded['terminator']!=int(spec['terminator'],16):
+                raise ValueError(f'Terminateur de racine manuelle incompatible : {spec.get("id",hex(start))}.')
+            if decoded['text']!=spec['english'] or decoded['opaque']:
+                raise ValueError(f'Décodage de racine manuelle incompatible : {spec.get("id",hex(start))}.')
+            manual_rows.append(dict(
+                id=spec.get('id',f'D{start:06X}'),offset=start,length=decoded['length'],
+                raw_hex=raw.hex(),english=decoded['text'],references=decoded['refs'],
+                controls=decoded['controls'],confidence=spec.get('confidence','observed'),
+                japanese='',jp_alignment='none',jp_raw_hex='',french='',status='todo',
+                note=spec.get('note',''),manual_root=True))
+        for manual in manual_rows:
+            a=manual['offset'];b=a+manual['length']
+            if any(a<e['offset']+e['length'] and e['offset']<b for e in disjoint):
+                raise ValueError(f'Chevauchement de racine manuelle : {manual["id"]}.')
+            disjoint.append(manual)
+        disjoint.sort(key=lambda row:row['offset'])
+        for previous,current in zip(disjoint,disjoint[1:]):
+            if previous['offset']+previous['length']>current['offset']:
+                raise ValueError(f'Chevauchement entre racines : {previous["id"]} / {current["id"]}.')
     classification_file=Path(__file__).with_name('dialog_categories.json')
     classifications={}
     if classification_file.exists():

@@ -1,0 +1,115 @@
+{
+  "version": "alpha42-wakeup-dialogues",
+  "base_alpha41_sha256": "df0914af1e17e534fdf35f5d5d44f5d895b1d4219489d04813b2bbf0f306ee7e",
+  "target_sha256": "b4ea16418ee3d7978ba11759e5af49f8aef8449acf8eebc381b015b344e3846d",
+  "target_size": 4194304,
+  "checksum": "1FEE",
+  "dialogues_added": 3,
+  "changes": [
+    {
+      "id": "D18FCB2",
+      "offset": 1637554,
+      "length": 23,
+      "english": "Your name is <F8:0C00>-G, isn't it? ",
+      "french": "Tu t'appelles <F8:0C00>-G ?",
+      "encoded_length": 21,
+      "segment": 3706592,
+      "jump_back": 1637576,
+      "widths": [
+        157
+      ],
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A1D20",
+      "offset": 662816,
+      "length": 16,
+      "english": "I said\nGET UP!!!!",
+      "french": "J'AI DIT :\nDEBOUT !!!!",
+      "encoded_length": 22,
+      "segment": 3706624,
+      "jump_back": 662831,
+      "widths": [
+        56,
+        67
+      ],
+      "terminator": "FE"
+    },
+    {
+      "id": "D0AC054",
+      "offset": 704596,
+      "length": 6,
+      "english": "UP!!!",
+      "french": "DEBOUT !!!",
+      "encoded_length": 10,
+      "segment": 3706656,
+      "jump_back": 704601,
+      "widths": [
+        62
+      ],
+      "terminator": "FF"
+    }
+  ],
+  "allocations": [
+    [
+      3706592,
+      26
+    ],
+    [
+      3706624,
+      27
+    ],
+    [
+      3706656,
+      15
+    ]
+  ],
+  "delta_ips": {
+    "size": 173,
+    "sha256": "d2ec07e111003d1ceac443536c27ab36d6832f90e03c596b86a57f192db258ce",
+    "round_trip_from_alpha41": true
+  },
+  "us_ips": {
+    "size": 363245,
+    "sha256": "fc887f5f6a3e9227aa1cbd719f27e01ee9ea6b80cfafe395608f161ff679b04d",
+    "composition": "Alpha41 US IPS + Alpha42 delta, merged without duplicate offsets"
+  },
+  "jp_ips": {
+    "size": 1232664,
+    "sha256": "63f10e0478613b6a4f07f173bf1da10cd98ac9e1ebd099adefbb8958c845c59f",
+    "composition": "Alpha41 JP IPS + Alpha42 delta, merged without duplicate offsets"
+  },
+  "audit_summary": {
+    "uploaded_candidates": 184,
+    "valid_fe_roots_already_in_alpha41_project": 38,
+    "valid_fe_root_added_in_alpha42": "D18FCB2",
+    "malformed_fe_candidate_rejected": "D1CD111",
+    "same_raw_bytes_as_japanese_false_positive_candidates": 142,
+    "different_ff_candidates_rejected_pending_trace": [
+      "D16C196",
+      "D1EDD8E"
+    ],
+    "manual_screenshot_roots_added": [
+      "D0A1D20",
+      "D0AC054"
+    ],
+    "note": "The Alpha41 report's 154/146 figures refer to a separate full-scan subset; this uploaded JSON contains 184 rows. They are not interchangeable."
+  },
+  "validation": {
+    "source_signatures": "PASS",
+    "source_text_decode": "PASS",
+    "french_encoding": "PASS",
+    "line_widths": "PASS",
+    "root_jumps": "PASS",
+    "jump_back_targets": "PASS",
+    "alpha41_delta_round_trip": "PASS",
+    "composite_ips_records": "PASS",
+    "fresh_us_jp_round_trip": "NOT RUN: original source ROMs were not included in this turn",
+    "emulator_validation": "NOT RUN"
+  },
+  "limits": [
+    "Deux racines manuelles hors 0F sont protégées par signatures brutes et terminateurs ; le préfixe 7F 22 8E 10 de UP!!! est conservé.",
+    "Les IPS complets sont composés des patches Alpha41 déjà validés et du delta Alpha42.",
+    "Une vérification visuelle dans Mesen reste nécessaire pour confirmer le rendu des deux flux non-0F."
+  ]
+}

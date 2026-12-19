@@ -1,7 +1,7 @@
 {
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
-  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu.",
+  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion.",
   "offsets": [
     96553,
     96574,
@@ -2369,6 +2369,7 @@
     1636907,
     1637099,
     1637537,
+    1637554,
     1637589,
     1637611,
     1637721,
@@ -2955,6 +2956,21 @@
       "decoded_sha256": "dad2a48a9aea9c9a820ffca0fe4f11ddfe1227a6d0c8a27beb8a3bcf1d6b13c4",
       "native_run": "alpha19_native_codec",
       "french_was_empty": true
+    },
+    {
+      "id": "D1CD111",
+      "offset": 1888529,
+      "reason": "Faux positif FE : séquence de données/arguments F8:00 ; décodage anglais et japonais incohérent, suffixe 82 FE après le terminateur apparent."
+    },
+    {
+      "id": "D16C196",
+      "offset": 1491350,
+      "reason": "Fragment FF mêlant octets de contrôle/binaire et fin de texte accidentelle ; pas de racine de dialogue indépendante."
+    },
+    {
+      "id": "D1EDD8E",
+      "offset": 2022798,
+      "reason": "Fragment de référence dictionnaire F7:FC/FF, pas de réplique autonome."
     }
   ],
   "reviewed_unindexed_roots": [
@@ -3164,6 +3180,11 @@
       "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; conserver la variable du nom du personnage."
     },
     {
+      "id": "D18FCB2",
+      "offset": 1637554,
+      "evidence": "Marqueur 0F/FE présent ; texte anglais lisible avec variable de nom <F8:0C00> ; japonais lisible au même offset. Racine absente du catalogue précédent, ajoutée en Alpha42."
+    },
+    {
       "id": "D194C31",
       "offset": 1657905,
       "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « それでも行くのですかぁぁぁ？ »."
@@ -3182,6 +3203,40 @@
       "id": "D1F7926",
       "offset": 2062630,
       "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « あんたたちも修行していくかね？ »."
+    }
+  ],
+  "manual_roots": [
+    {
+      "id": "D0A1D20",
+      "offset": 662816,
+      "prefix_hex": "",
+      "raw_hex": "1a11fd55001816251126210c0c0c0cfe",
+      "terminator": "FE",
+      "english": "I said\nGET UP!!!!",
+      "confidence": "observed",
+      "note": "Capture utilisateur : scène de réveil. Flux de texte hors marqueur 0F ; terminateur FE vérifié."
+    },
+    {
+      "id": "D0AC054",
+      "offset": 704596,
+      "prefix_hex": "7f228e10",
+      "raw_hex": "26210c0c0cff",
+      "terminator": "FF",
+      "english": "UP!!!",
+      "confidence": "observed",
+      "note": "Capture utilisateur. Le préfixe non textuel 7F 22 8E 10 est conservé ; le flux textuel débute à +4."
+    }
+  ],
+  "reviewed_manual_roots": [
+    {
+      "id": "D0A1D20",
+      "offset": 662816,
+      "evidence": "Capture utilisateur ; scène de réveil ; texte anglais décodé et terminateur FE vérifiés."
+    },
+    {
+      "id": "D0AC054",
+      "offset": 704596,
+      "evidence": "Capture utilisateur ; préfixe 7F 22 8E 10 conservé ; texte UP!!! et terminateur FF vérifiés."
     }
   ]
 }

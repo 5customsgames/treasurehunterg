@@ -2,7 +2,7 @@
   "format": "thg-fr-dialogs-1",
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
-  "scope": "Event-0F candidates plus guarded event-0E00 battle tutorials; complete text coverage remains unproven.",
+  "scope": "Event-0F candidates plus guarded event-0E00 battle tutorials and two guarded manual non-0F roots observed in-game; complete text coverage remains unproven.",
   "categories": {
     "dialogues": {
       "label": "Dialogues",
@@ -7415,6 +7415,28 @@
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
+    },
+    {
+      "id": "D0A1D20",
+      "offset": 662816,
+      "length": 16,
+      "raw_hex": "1a11fd55001816251126210c0c0c0cfe",
+      "english": "I said\nGET UP!!!!",
+      "references": [
+        "FD:55"
+      ],
+      "controls": [],
+      "confidence": "observed",
+      "japanese": "",
+      "jp_alignment": "none",
+      "jp_raw_hex": "",
+      "french": "J'AI DIT :\nDEBOUT !!!!",
+      "status": "draft",
+      "note": "Racine manuelle observée dans la capture utilisateur (scène de réveil). Flux non précédé de 0F ; signature source exacte et terminateur FE vérifiés.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events",
+      "manual_root": true
     },
     {
       "id": "D0A1D5B",
@@ -21408,6 +21430,26 @@
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
+    },
+    {
+      "id": "D0AC054",
+      "offset": 704596,
+      "length": 6,
+      "raw_hex": "26210c0c0cff",
+      "english": "UP!!!",
+      "references": [],
+      "controls": [],
+      "confidence": "observed",
+      "japanese": "",
+      "jp_alignment": "none",
+      "jp_raw_hex": "",
+      "french": "DEBOUT !!!",
+      "status": "draft",
+      "note": "Racine manuelle observée dans la capture utilisateur. Le préfixe 7F 22 8E 10 est conservé ; le texte commence à +4 et se termine par FF.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events",
+      "manual_root": true
     },
     {
       "id": "D0AC183",
@@ -55669,6 +55711,31 @@
       "french": "Toi ! Oui, toi !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D18FCB2",
+      "offset": 1637554,
+      "length": 23,
+      "raw_hex": "fd8811fde311343e11f80c004b184811343e3946ee98fe",
+      "english": "Your name is <F8:0C00>-G, isn't it? ",
+      "references": [
+        "FD:88",
+        "FD:E3",
+        "EE:98"
+      ],
+      "controls": [
+        "<F8:0C00>"
+      ],
+      "confidence": "candidate",
+      "japanese": "おまえ、\n<J:0B3>・<F8:0C00>って名前だってな。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "163015c400b3fb71f80c004824f904f93a53482426c5fe",
+      "french": "Tu t'appelles <F8:0C00>-G ?",
+      "status": "draft",
+      "note": "Racine 0F/FE lisible et alignée avec le japonais au même offset. Traduction concise ; affichage réel à confirmer en émulateur.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
