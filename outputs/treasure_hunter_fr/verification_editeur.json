@@ -84,7 +84,7 @@
     "The English reference of an end credit is read-only",
     "Intro exposes the original English reference in the source tab and the meta panel",
     "A cell without an English reference is reported as an empty row",
-    "Single-IPS kit build reproduces the verified reference ROM 88C94AEC byte-for-byte",
+    "Single-IPS kit build reproduces the verified reference ROM ED79BF40 byte-for-byte",
     "Historical IPS union still reproduces the verified merged ROM alpha33 4DA69526 byte-for-byte",
     "Single-IPS build equals the alpha33 merge outside the three interface resource spans and the recalculated SNES checksum (HUD/interface fix confined to these spans)",
     "Full IPS carries records over the intro tilemap, credits grid and relocated intro font zones"
@@ -96,7 +96,7 @@
     "thg_codec.py": "73ea0f4c8065b32bc340463a94ff241c8f59b0978b7be98f7055879642996fe1",
     "thg_graphics.py": "998ec88bc8b9c39af011bb3d38666bd1cd52d551206054927c8fdb02158c56cc",
     "thg_title.py": "7353aa68e1b0245783a4347ee512e5410f427ed4108908118f9afc58655bbe09",
-    "thg_interface.py": "781ed062accb0e1f5ec2acc2f827eb86770932883c74ab03616a84e218dfe2ae",
+    "thg_interface.py": "d68aa837a184be8b53b3c644ba67fc72817de55e4cdfe6780602a22c2bef0a7e",
     "thg_inventory_commands.py": "680ecbfcec4b132a8380d63ee347dd5f383bf07dc2c54792cbb0e167e8b635a4",
     "thg_battle_tutorials.py": "0359b52a743cdd462d21c086214ee015cb49edff81e1dc2dad4b39508ba2c287",
     "thg_battle_announcements.py": "76e2000f21cacc1a2733616b083d12966a91469b655de7325ef52d185fc606ae",
@@ -106,7 +106,7 @@
     "thg_places.py": "922e903a92c154af1d9433a19187ac7d6458ade1ed27b7fdf1160a2b048c37f7",
     "thg_places_banners.py": "980a02d4241cf63846f85020462e6ca0ec9a3d5187296d13912365e6a02df7f1",
     "thg_lz.py": "b6f4a5e0fcc70fb8e82262a01f87edff397e0cd2d6f15964454f2b4cd0da3b0e",
-    "projet_fr.json": "4671dcd318a47e856236006f33e52b1f4a66e3491c61fae4198bb78b6df56277"
+    "projet_fr.json": "39e5b57163b5befed3e00392a231e7df2b8c88a486deb3510b4234a51d2a60fc"
   },
   "limitations": "No certification of every visual layout or native file dialog."
 }

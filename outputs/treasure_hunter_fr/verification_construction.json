@@ -42,8 +42,8 @@
     "A banner row with accents or digits is rejected"
   ],
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_sha256": "88c94aec7ae418ba2a7ece0646b7bdf3eecf6793bd474801af99b27be5d58a44",
-  "patch_sha256": "24ba1253da90fb7eb3f06f13c071a941aaa0884769cf293c89a2af64e5a13387",
+  "built_sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
+  "patch_sha256": "44f0237ef05062ee6f0e53fd362c62241b6c0ec859397748dcde1ddbe768e96a",
   "counts": {
     "translated": 3654,
     "dialog_translated": 2837,

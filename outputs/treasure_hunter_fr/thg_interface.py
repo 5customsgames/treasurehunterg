@@ -96,8 +96,16 @@ def glyph(ch, compact=False):
 
 
 def layout(text, compact=False):
+    # Le curseur démarre toujours à la colonne 1 : la colonne d'ombre gauche du
+    # premier glyphe est ainsi peinte (comme la police native, par exemple la
+    # tuile 0xC0 dont la colonne 0 est à l'index 2). En mode compact le départ
+    # à 0 élaguait cette première colonne de contour (bug réglages alpha34+).
+    # La largeur retournée est l'étendue réelle des pixels (le dernier écart
+    # inter-lettres n'est pas compté) : les mots pleine largeur (COMBAT,
+    # COURSE) gardent alors leurs deux bords, l'ombre droite étant élaguée
+    # comme chez le natif (dernière tuile 0xCF sans colonne d'ombre droite).
     points = set()
-    cursor = 0 if compact else 1
+    cursor = 1
     for ch in text:
         if ch == ' ':
             cursor += 3
@@ -105,7 +113,7 @@ def layout(text, compact=False):
         width, shape = glyph(ch, compact)
         points.update((cursor+x, y) for x, y in shape)
         cursor += width + 1
-    return cursor, points
+    return cursor - 1, points
 
 
 def validate_text(identifier, text):

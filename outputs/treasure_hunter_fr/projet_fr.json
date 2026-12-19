@@ -88077,7 +88077,7 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "NIV",
+      "french": "NIV:",
       "status": "reviewed",
       "note": "Panneau de statut ligne 31, colonnes [12, 13] ; 16 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },

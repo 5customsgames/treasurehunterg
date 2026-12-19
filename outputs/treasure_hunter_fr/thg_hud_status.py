@@ -11,8 +11,9 @@ sont remplies par le moteur avec les valeurs numériques. Les libellés sont don
 peints à l'intérieur de leurs cellules, sans jamais déborder sur les valeurs.
 
 Chaque libellé porte un deux-points final peint dans les deux derniers pixels
-de sa dernière tuile (ATTAQUE:, VITESSE:, GARDE AV:, CRITIQUE:, GARDE AR:,
-ESQUIVE:), comme les cellules deux-points 0x148 de l'anglais ; l'espacement
+de sa dernière tuile (NIV:, ATTAQUE:, VITESSE:, GARDE AV:, CRITIQUE:,
+GARDE AR:, ESQUIVE:), comme les cellules deux-points 0x148 de l'anglais ;
+l'espacement
 des mots est resserré juste assez pour que le texte et le deux-points tiennent.
 Les libellés droits se terminent tous sur la colonne 13 (valeurs en 14), les
 libellés gauches sur la colonne 5 : le tableau reste aligné.
