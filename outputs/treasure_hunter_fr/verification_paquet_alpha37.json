@@ -1,0 +1,15 @@
+{
+  "version": "alpha37",
+  "payload_files": 81,
+  "checks": [
+    "All extracted SHA256 hashes match",
+    "No ROM/save/emulator in archive",
+    "Extracted toolkit reproduces published complete IPS and ROM byte-for-byte",
+    "Fresh rebuild from source matches published IPS 44F0237E and ROM ED79BF40",
+    "Base identity gate active: US accepted, JP/unknown refused before any patch (thg_bases.py)"
+  ],
+  "zip_sha256": "959a33bf0e7f31bf66d115cfc34c0a8ac603bb7fcbc6786cbaa4b42aeae9463e",
+  "built_rom_sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
+  "ips_sha256": "44f0237ef05062ee6f0e53fd362c62241b6c0ec859397748dcde1ddbe768e96a",
+  "limits": "Credits not verified in game; dialogue tranche 3 pending; place banners consumer unobserved; not full translation certification"
+}

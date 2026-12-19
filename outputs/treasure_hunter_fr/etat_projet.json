@@ -1,5 +1,5 @@
 {
-  "version": "alpha 0.36",
+  "version": "alpha 0.37",
   "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
@@ -286,6 +286,12 @@
     "hud": "NIV: avec deux-points (px 14-15), tableau aligné, carré noir absent ; VITESSE:/CRITIQUE:/ESQUIVE: conservés",
     "menu": "Contour gauche complet sur les libellés repeints de l'écran réglages (layout démarre le curseur en colonne 1 comme le natif) ; ombre droite élaguée comme le natif",
     "verifie": "Captures Mesen lues par l'architecte sur build frais ED79BF40 (réglages zoom x4 + HUD) ; check_editor 87 PASS ; check_project PASS ; reconstruction octet près depuis le kit extrait",
+    "non_verifie": "écran inventaire non re-capturé (banque 0x3F8000 hérite du contour) ; crédits de fin en jeu ; tranche 3 des dialogues ; annonces N000/N001 ; bannières de lieux (consommateur non observé)"
+  },
+  "alpha37": {
+    "bases": "Identification des bases ROM avant patch (thg_bases.py : SHA256+CRC32+checksum en-tête 0x7FDC-0x7FDD+taille) ; US 41FF68C7/5B07 seule base compilable, JP 3CCEED49/23A8 reconnue puis refusée",
+    "refus": "La compilation et la CLI refusent la base JP et toute base non reconnue, sans contournement ; éditeur : identité affichée au chargement, export désactivé pour JP/inconnu",
+    "verifie": "check_editor 95 PASS ; check_project 44 PASS ; reconstruction fraîche depuis la source identique à ED79BF40/44F0237E ; kit extrait recompile à l'octet près",
     "non_verifie": "écran inventaire non re-capturé (banque 0x3F8000 hérite du contour) ; crédits de fin en jeu ; tranche 3 des dialogues ; annonces N000/N001 ; bannières de lieux (consommateur non observé)"
   }
 }

@@ -1,4 +1,4 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.36
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.37
 État du 14 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
@@ -107,7 +107,7 @@ thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : re
 thg_hud_status.py : libellés du panneau de statut (H000..H009).
 thg_bottom_bar.py : repassage de la barre d'action du bas (« PV »).
 GLOSSAIRE.md : termes validés et preuves (SP, FAIBLE, GARDE AV/AR).
-treasure_hunter_fr_alpha36.ips : patch COMPLET (texte + intro + crédits) de cette version de travail.
+treasure_hunter_fr_alpha37.ips : patch COMPLET (texte + intro + crédits) de cette version de travail.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
