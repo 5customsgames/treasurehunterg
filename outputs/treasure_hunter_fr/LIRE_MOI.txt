@@ -1,3 +1,8 @@
+ALPHA 0.40 — CONTINUATION DE LA TRADUCTION
+La correction Alpha 39.1 de l’introduction et des crédits est conservée.
+Alpha 40 ajoute 30 racines de dialogue et révise les 28 noms de lieux du menu
+sauvegarde/chargement. Les bannières candidates non vérifiées restent inactives.
+
 CORRECTION ALPHA 0.39.1 — INTRO ET CRÉDITS DE FIN
 Le paquet Alpha 0.39 initial avait été compilé depuis un projet obsolète
 sans les sections « intro » et « credits ». Cette régression est corrigée :
@@ -5,7 +10,7 @@ le build 0.39.1 contient les 20 lignes de l'introduction et les 31 lignes
 des crédits de fin. Les tilemaps finales idx3 et idx4 ont été vérifiées.
 Le rapport verification_cinema_alpha39_1.json documente ces contrôles.
 
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.39.1
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.40
 État du 19 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
@@ -37,8 +42,8 @@ Les fichiers .sfc/.smc et les ZIP contenant une seule ROM sont acceptés.
 Le japonais reste la référence éditoriale. Pour obtenir un patch JP → FR, l'atelier compile d'abord la version française depuis la base US, puis calcule un IPS entre la ROM japonaise originale et cette ROM française finale. Le patch JP agrandit l'image de 3 à 4 Mio ; son application recrée exactement la même ROM française que le patch US.
 
 CATÉGORIES ET BROUILLONS
-3 662 champs comportent une proposition française dans le catalogue :
-- Dialogues : 2 845 répliques retenues, dont 166 dans Tutoriels.
+3 693 champs comportent une proposition française dans le catalogue :
+- Dialogues : 2 875 répliques retenues, dont 166 dans Tutoriels.
   Ce catalogue n'est pas un script exhaustif certifié.
 - Objets : 45 fiches ; équipements : 81 ; objets clés : 12.
   Nom, description et effet en combat séparés : 403 champs actifs.
@@ -59,6 +64,11 @@ CATÉGORIES ET BROUILLONS
   Ils ne renomment pas les lieux cités dans les dialogues ni tous les autres
   écrans du jeu. Quatre cases vides de la table restent intactes.
 Les 11 champs de remplissage d'inventaire restent également intacts.
+Alpha 40 ajoute 30 racines de dialogue sélectionnées manuellement ; elles restent à
+relire en contexte de jeu. Les 28 noms de lieux du menu de sauvegarde/chargement
+ont été révisés et vérifiés dans la ROM. Les 47 bannières candidates d'autres
+écrans sont traduites en brouillon mais non activées : leur lecteur n'est pas
+encore identifié. Le glyphe japonais 王 (PB044) est désormais décodé comme « Roi ».
 Les compteurs de l'éditeur ne représentent pas un pourcentage du jeu complet.
 Tous les textes français sont encore des brouillons à relire en contexte.
 
