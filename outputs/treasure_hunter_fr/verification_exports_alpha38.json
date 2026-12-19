@@ -1,0 +1,58 @@
+{
+  "version": "alpha38",
+  "source_roms": {
+    "us": {
+      "sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "crc32": "41FF68C7",
+      "size": 4194304
+    },
+    "jp": {
+      "sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "crc32": "3CCEED49",
+      "size": 3145728
+    }
+  },
+  "french_target": {
+    "sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
+    "size": 4194304,
+    "identical_for_us_and_jp_rom_exports": true
+  },
+  "exports": {
+    "us_ips": {
+      "file": "treasure_hunter_fr_alpha38_us.ips",
+      "sha256": "44f0237ef05062ee6f0e53fd362c62241b6c0ec859397748dcde1ddbe768e96a",
+      "size": 359299,
+      "round_trip": "PASS"
+    },
+    "jp_ips": {
+      "file": "treasure_hunter_fr_alpha38_jp.ips",
+      "sha256": "a56217d9753b449c59bb60e4735c709ca0a867d83207dd7b448225cf321e7806",
+      "size": 1232587,
+      "round_trip": "PASS"
+    },
+    "us_rom": {
+      "sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
+      "size": 4194304
+    },
+    "jp_rom": {
+      "sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
+      "size": 4194304
+    }
+  },
+  "build": {
+    "translated_fields": 3654,
+    "warnings": 6352
+  },
+  "tests": {
+    "editor_regression": "95 PASS (xvfb-run -a python -X utf8 research/scripts/check_editor.py)",
+    "ips_synthetic": "7 PASS (research/scripts/check_ips_sizes.py)",
+    "editor_exports": "PASS: four editor export actions, raw SFC + ZIP sources, copier headers, button-state gating",
+    "cli_build": "PASS: generated US IPS, JP IPS, US ROM and JP ROM from the supplied original bases",
+    "round_trip": "PASS: US IPS and JP IPS each reconstruct the 4 MiB French target byte-for-byte"
+  },
+  "limits": [
+    "The full check_project.py regression script did not finish within the execution window and is not claimed as passed.",
+    "No physical-console test or complete game playthrough was performed.",
+    "The 6352 build warnings are not a translation certification; many concern drafts not marked reviewed."
+  ]
+}
