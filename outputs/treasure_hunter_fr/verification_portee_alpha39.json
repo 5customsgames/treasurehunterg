@@ -1,0 +1,10 @@
+{
+  "version": "alpha39",
+  "curated_dialogue_roots": 2845,
+  "new_roots_added": 8,
+  "project_assets": 833,
+  "unindexed_review_candidates": 184,
+  "unindexed_candidates_automatically_imported": 0,
+  "complete_game_text_coverage_proven": false,
+  "note": "The scan is deliberately conservative but still produces false positives. Every candidate requires event-script and in-game validation."
+}
