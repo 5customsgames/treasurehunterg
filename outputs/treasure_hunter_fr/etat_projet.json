@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.33",
-  "date_client": "2026-12-18",
+  "version": "alpha 0.34",
+  "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "592389623b6efbf46c5c067e0a8af14dedd535e5aa3690d86cd8922e77ea9de1",
+  "built_rom_sha256": "4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851",
   "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
@@ -269,5 +269,11 @@
     },
     "verifie": "intro FR capturée et lue dans Mesen sur la ROM complète (S1/S2/S4/S5, accents) ; éditeur 73 checks headless ; reconstruction octet près",
     "non_verifie": "crédits de fin en jeu (fin de partie non atteinte) ; dialogue/menu en jeu sur alpha33 ; tranche 3 des dialogues (1780-2670) pas encore relue"
+  },
+  "alpha34": {
+    "ips_complet": "L'IPS compilé par l'éditeur inclut désormais le texte ET le cinéma (intro v4, crédits v1) via thg_cine.py ; ROM reconstruite identique à thg_alpha33.sfc (4da69526…)",
+    "en_reference": "Références anglaises des lignes intro/crédits dans projet_fr.json (sections credits.en / intro.en) et affichées dans l'éditeur (onglet « Anglais »)",
+    "verifie": "ROM reconstruite == 4da69526 à l'octet près ; IPS = union des trois IPS historiques ; check_editor 80 PASS ; check_project 34 PASS ; reconstruction octet près depuis le kit extrait",
+    "non_verifie": "crédits de fin en jeu (fin de partie non atteinte) ; dialogues/menu en jeu ; tranche 3 des dialogues (1780-2670) pas encore relue ; annonces N000/N001 non recâblées"
   }
 }

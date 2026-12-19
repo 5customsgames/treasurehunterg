@@ -467,3 +467,17 @@ baseline) et credits_cine_fr_v1.ips (tilemap idx4 0x1619cd, 2330 o comp., tient 
 d'origine ; police accents 0x67-0x6B). Fusion : merge_patch_alpha33.py, controle de
 chevauchement, ROM complete 4da69526 (4 Mo). Preuve Mesen : intro lue aux frames 600/900/
 1500/1700/2100. Reconstruction canonique texte 59238962, IPS c8620e47.
+
+Alpha34 : thg_cine.py — apply_intro/apply_credits/apply_cinema portees des scripts standalone ;
+build_project les applique apres la somme de controle, zones dans allowed_write_spans, report
+'cinema'. IPS complet 32db3c7a (22328 enregistrements, 247787 octets), ROM 4da69526 =
+thg_alpha33.sfc. References EN : projet_fr.json credits.en/intro.en (decodage tilemap idx3 +
+transcription idx4), onglet « Anglais » dans l'editeur. check_editor 80 PASS, check_project
+34 PASS (check somme adapte au cinema). Paquet alpha34 remplace alpha33.
+
+Alpha34 : thg_cine.py — apply_intro/apply_credits/apply_cinema portees des scripts standalone ;
+build_project les applique apres la somme de controle, zones dans allowed_write_spans, report
+'cinema'. IPS complet 32db3c7a (22328 enregistrements, 247787 octets), ROM 4da69526 =
+thg_alpha33.sfc. References EN : projet_fr.json credits.en/intro.en (decodage tilemap idx3 +
+transcription idx4), onglet « Anglais » dans l'editeur. check_editor 80 PASS, check_project
+34 PASS (check somme adapte au cinema). Paquet alpha34 remplace alpha33.

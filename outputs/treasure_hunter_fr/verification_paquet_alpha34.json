@@ -1,0 +1,15 @@
+{
+  "version": "alpha34",
+  "payload_files": 74,
+  "checks": [
+    "All extracted SHA256 hashes match",
+    "No ROM/save/emulator in archive",
+    "Extracted toolkit reproduces published complete IPS and ROM byte-for-byte",
+    "Complete IPS covers text+intro+credits (union of the three historical IPS)",
+    "Intro verified natively in Mesen on the rebuilt ROM (identical bytes)"
+  ],
+  "zip_sha256": "290caa268382e6d83f2a912e7de59186a51de14d40678ff99e15b9aa1077c921",
+  "built_rom_sha256": "4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851",
+  "ips_sha256": "32db3c7aca6015e64ccbe5597fbfeb56ba49b3badf1fe905cc118c233ce39bbc",
+  "limits": "Credits not verified in game; dialogue tranche 3 pending; not full translation certification"
+}
