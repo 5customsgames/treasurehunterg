@@ -1,4 +1,4 @@
-TREASURE HUNTER G FR — NOTES TECHNIQUES ALPHA 0.39
+TREASURE HUNTER G FR — NOTES TECHNIQUES ALPHA 0.40
 Tous les offsets sont des offsets fichier sans en-tête copieur.
 
 SOURCES
