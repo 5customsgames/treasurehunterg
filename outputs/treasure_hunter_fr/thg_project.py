@@ -901,7 +901,7 @@ def build_project(rom,project):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__,epilog="Identité de la base vérifiée avant tout patch (SHA256 + CRC32 + checksum en-tête 0x7FDC) : seule la base US est acceptée ; la base JP et toute base inconnue ou corrompue sont refusées, sans option de contournement.")
+    parser=argparse.ArgumentParser(description=__doc__,epilog="La compilation française utilise obligatoirement la base US exacte. La ROM JP exacte peut être fournie séparément avec --japanese-base pour produire un IPS JP → FR ; elle ne sert pas de base au moteur de traduction.")
     sub=parser.add_subparsers(dest='command',required=True)
     ex=sub.add_parser('extract');ex.add_argument('english');ex.add_argument('project');ex.add_argument('--japanese');ex.add_argument('--trace',action='append',default=[]);ex.add_argument('--jp-trace',action='append',default=[]);ex.add_argument('--refresh',action='store_true')
     bu=sub.add_parser('build',description="Compile le projet en IPS. La ROM source doit être la base US exacte (SHA256 aa330a62…, CRC32 41FF68C7, checksum en-tête 5B07, 4 Mio) : la traduction FR repose sur ses tables de texte. Toute autre base — japonaise, inconnue ou corrompue — est refusée avant tout patch, sans option de contournement.")
@@ -955,6 +955,9 @@ def main():
             if apply_ips(rom,us_patch)!=result:
                 raise ValueError('Vérification interne du patch US échouée.')
             Path(args.ips).write_bytes(us_patch)
+            report['us_export']=dict(base_sha256=base['sha256'],source_size=len(rom),
+                target_size=len(result),ips_sha256=hashlib.sha256(us_patch).hexdigest(),
+                verification='application IPS égale à la ROM française finale, octet pour octet')
             if args.rom_output:Path(args.rom_output).write_bytes(header+result)
             if jp_ips_output:
                 jp_patch=make_ips(jp_rom,result)
