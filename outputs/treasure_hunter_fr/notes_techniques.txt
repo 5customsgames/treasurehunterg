@@ -1,4 +1,4 @@
-TREASURE HUNTER G FR — NOTES TECHNIQUES ALPHA 0.21
+TREASURE HUNTER G FR — NOTES TECHNIQUES ALPHA 0.39
 Tous les offsets sont des offsets fichier sans en-tête copieur.
 
 SOURCES
@@ -520,3 +520,15 @@ compilation. Tests : check_project 4 contrôles base (44 au total), check_editor
 Alpha37 : vérification d'identité des bases ROM avant patch (thg_bases.py : SHA256+CRC32+checksum en-tête 0x7FDC-0x7FDD+taille ; US 41FF68C7/5B07, JP 3CCEED49/23A8) ; refus explicite de la base JP et de toute base non reconnue à la compilation et au CLI, sans contournement. check_editor 95 PASS, check_project 44 PASS.
 
 Alpha38 : exports IPS US → FR et JP → FR dans l'éditeur. La base de compilation reste l'US exacte ; la JP exacte est chargée séparément comme source IPS. Le patch JP est make_ips(jp_originale, rom_fr_finale_us), réappliqué et comparé octet pour octet à la cible de 4 Mio. Les quatre actions de l'éditeur revalident les sources au moment de l'export. Les exports ROM complètes préservent l'éventuel en-tête copieur de 512 octets, y compris depuis un ZIP. Tests : check_editor 95 PASS ; check_ips_sizes 7 PASS ; check_editor_rom_exports PASS (quatre exports, ZIP/en-têtes, activation des boutons).
+
+
+ALPHA 0.39 — PASSE DE COUVERTURE CIBLÉE
+Huit racines événementielles 0F/FE ont été ajoutées à l'extraction après
+comparaison EN/JP : 0A1F40, 0A253A, 0A273E, 0A2BF0, 0A2FF2, 0A30A0,
+0A3691 et 0A3F20. Le texte de la capture est D0A1F40. Les huit entrées sont
+présentes dans projet_fr.json, classées Dialogues et marquées draft. Leurs
+largeurs sont validées par validate_translation ; le jeu reste à tester.
+Le script audit_unlisted_event_text.py produit une liste de candidats hors
+catalogue alignés avec le japonais. 184 candidats subsistent dans le rapport ;
+aucun n'est ajouté automatiquement car les marqueurs 0F peuvent être des
+fragments ou des données binaires. Une revue scène par scène reste nécessaire.
