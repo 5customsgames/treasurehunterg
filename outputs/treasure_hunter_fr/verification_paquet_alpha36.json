@@ -1,0 +1,14 @@
+{
+  "version": "alpha36",
+  "payload_files": 79,
+  "checks": [
+    "All extracted SHA256 hashes match",
+    "No ROM/save/emulator in archive",
+    "Extracted toolkit reproduces published complete IPS and ROM byte-for-byte",
+    "HUD/menu visual fixes verified natively on the rebuilt ROM (captures read by architect)"
+  ],
+  "zip_sha256": "fe33bd324bc6e1287c9936e116c7721082a644aae181a91fe5573f4411353427",
+  "built_rom_sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
+  "ips_sha256": "44f0237ef05062ee6f0e53fd362c62241b6c0ec859397748dcde1ddbe768e96a",
+  "limits": "Credits not verified in game; dialogue tranche 3 pending; place banners consumer unobserved; not full translation certification"
+}

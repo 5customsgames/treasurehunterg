@@ -489,3 +489,18 @@ colonne 13 ; CRITIQUE repointé colonnes 10-13, cellule 9 effacée (0x210F) ; EL
 0x19D au lieu de 0x1B0 (vierge de remplissage des cartes réglages/custom) et 0x1B0
 remise à zéro. Preuves natives : captures frame25200 (menu/réglages) lues sur 88C94AEC.
 Contour menu : non reproduit (style natif EN identique). check_editor 87 PASS.
+
+Alpha35 : thg_hud_status.py — fond des tuiles recâblées peint en index 1 (le moteur ne
+recolorise que les tuiles gérées 0x102-0x10F/0x120-0x1FF ; index 0 = carré noir sur
+0x101/0x110-0x11F) ; deux-points sur les six libellés, libellés droits finissant en
+colonne 13 ; CRITIQUE repointé colonnes 10-13, cellule 9 effacée (0x210F) ; ELMT tuile
+0x19D au lieu de 0x1B0 (vierge de remplissage des cartes réglages/custom) et 0x1B0
+remise à zéro. Preuves natives : captures frame25200 (menu/réglages) lues sur 88C94AEC.
+Contour menu : non reproduit (style natif EN identique). check_editor 87 PASS.
+
+Alpha36 : H000 = « NIV: » (deux-points px 14-15) ; thg_interface.layout curseur démarré en
+colonne 1 comme le natif → colonne d'ombre gauche complète sur les libellés repeints de
+l'écran réglages, ombre droite élaguée comme le natif. Banque 0x3F8000 (commandes
+d'inventaire, même ui.layout) hérite du contour, largeurs validées au build. Preuves
+natives : captures réglages zoom x4 + HUD lues par l'architecte sur ED79BF40.
+check_editor 87 PASS, check_project PASS.

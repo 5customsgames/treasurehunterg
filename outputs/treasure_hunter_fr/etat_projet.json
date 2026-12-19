@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.35",
+  "version": "alpha 0.36",
   "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "88c94aec7ae418ba2a7ece0646b7bdf3eecf6793bd474801af99b27be5d58a44",
+  "built_rom_sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
   "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
@@ -281,5 +281,11 @@
     "menu": "E fantômes de l'écran réglages éliminés (FAIBLE repeint en 0x19D, tuile vierge 0x1B0 remise à zéro) ; contour « manquant » du menu : non reproduit, style gris natif identique en anglais",
     "verifie": "Captures Mesen lues par l'architecte sur build frais 88C94AEC (panneau de statut + écran réglages) ; check_editor 87 PASS ; check_project PASS ; reconstruction octet près depuis le kit extrait",
     "non_verifie": "crédits de fin en jeu ; tranche 3 des dialogues (1780-2670) ; annonces N000/N001 ; bannières de lieux (consommateur non observé)"
+  },
+  "alpha36": {
+    "hud": "NIV: avec deux-points (px 14-15), tableau aligné, carré noir absent ; VITESSE:/CRITIQUE:/ESQUIVE: conservés",
+    "menu": "Contour gauche complet sur les libellés repeints de l'écran réglages (layout démarre le curseur en colonne 1 comme le natif) ; ombre droite élaguée comme le natif",
+    "verifie": "Captures Mesen lues par l'architecte sur build frais ED79BF40 (réglages zoom x4 + HUD) ; check_editor 87 PASS ; check_project PASS ; reconstruction octet près depuis le kit extrait",
+    "non_verifie": "écran inventaire non re-capturé (banque 0x3F8000 hérite du contour) ; crédits de fin en jeu ; tranche 3 des dialogues ; annonces N000/N001 ; bannières de lieux (consommateur non observé)"
   }
 }
