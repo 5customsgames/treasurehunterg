@@ -142,6 +142,7 @@ treasure_hunter_fr_alpha39.build.json : empreintes et vérification des deux exp
 verification_missing_dialogue_alpha39.json : preuve des huit dialogues ajoutés et des contrôles de largeur / reconstruction.
 audit_unlisted_event_text.py : outil de repérage de candidats anglais hors catalogue ; ses résultats exigent une revue manuelle et ne sont jamais importés automatiquement.
 check_alpha39_missing_dialogues.py : contrôle des huit nouvelles répliques et des reconstructions IPS US/JP.
+verification_portee_alpha39.json : périmètre et limites de l’audit de couverture.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
