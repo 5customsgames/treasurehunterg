@@ -439,3 +439,7 @@ Trois racines 0F auparavant absentes du catalogue sont maintenant référencées
 Limite importante : le descripteur ne stocke que l'offset texte sur 16 bits, pas la banque. Plusieurs banques peuvent donc donner une lecture plausible au même offset. Il faut une trace en jeu pour connaître la banque réellement sélectionnée. Le script Mesen research/scripts/trace_event_dialogue_banks.lua enregistre le pointeur 24 bits lu par le moteur, le PC/DBR et les variables de contexte. Charger une sauvegarde juste avant de parler à un PNJ, lancer ce script, effectuer l'interaction, puis transmettre les fichiers event_pointer_reader.tsv et event_pointer_setup.tsv.
 
 Aucune ROM n'est recompilée à cette étape : aucune traduction française nouvelle n'a encore été saisie.
+
+## Complément Alpha45 — quatrième racine référencée
+
+Le suivi des descripteurs a également confirmé D2DB3C7 : le même offset texte DB:B3C6/B3C7 est référencé quatre fois dans le tableau A0:B28E, avec le même pointeur sprite 83:C86D. La chaîne contient des retours à la ligne et des références dictionnaire ; son décodage anglais reste partiel. Elle est ajoutée au catalogue en todo, sans traduction automatique. Le total Alpha45 passe à quatre nouvelles racines candidates.

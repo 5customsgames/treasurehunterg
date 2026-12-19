@@ -67236,6 +67236,28 @@
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
+    },
+    {
+      "id": "D2DB3C7",
+      "offset": 2995143,
+      "length": 12,
+      "raw_hex": "003f81f71b06003e30eee0fe",
+      "english": "\ntJsecret, OK? 5\nsely 3\nleft.",
+      "references": [
+        "F7:1B",
+        "EE:E0"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "\nんミ<J:0F7>こ5\nをま<J:0EE><J:0E0>",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "003f81f71b06003e30eee0fe",
+      "french": "",
+      "status": "todo",
+      "note": "Racine référencée quatre fois dans le tableau A0:B28E : descripteurs A0:B2A3/A2AA/B2B1/B2B8 (01 00/80 C6/C7 B3 6D C8 83), texte DB:B3C6/B3C7, sprite 83:C86D. Le texte comporte des retours à la ligne et des références dictionnaire, mais le décodage anglais reste partiel ; conserver en todo et vérifier le contexte en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
     }
   ],
   "assets": [

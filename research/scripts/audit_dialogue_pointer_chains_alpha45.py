@@ -21,7 +21,7 @@ from thg_codec import Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view
 MAP_START = 0x2E1C8
 MAP_END = 0x2E786
 EXTRA_ARRAYS = [0x1C307]
-KNOWN_ROOTS = {0x061AB6, 0x1A53BA, 0x1B538C}
+KNOWN_ROOTS = {0x061AB6, 0x1A53BA, 0x1B538C, 0x2DB3C7}
 
 
 def descriptor_ok(rom, offset):

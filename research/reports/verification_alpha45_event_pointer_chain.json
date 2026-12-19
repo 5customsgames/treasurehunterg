@@ -153,6 +153,39 @@
         "sprite_pointer": "83:C8A1"
       },
       "status": "added_to_catalog_as_todo_candidate"
+    },
+    {
+      "id": "D2DB3C7",
+      "offset_hex": "2DB3C7",
+      "offset": 2995143,
+      "length": 12,
+      "terminator": "FE",
+      "english": "\ntJsecret, OK? 5\nsely 3\nleft.",
+      "japanese": "\nんミ<J:0F7>こ5\nをま<J:0EE><J:0E0>",
+      "raw_hex": "003f81f71b06003e30eee0fe",
+      "jp_raw_hex": "003f81f71b06003e30eee0fe",
+      "references": [
+        "F7:1B",
+        "EE:E0"
+      ],
+      "descriptor_pointer": {
+        "source_array": "10328E",
+        "source_records": [
+          "1032A3",
+          "1032AA",
+          "1032B1",
+          "1032B8"
+        ],
+        "record_hex": [
+          "0100c6b36dc883",
+          "0180c6b36dc883",
+          "0100c7b36dc883",
+          "0180c7b36dc883"
+        ],
+        "text_pointer": "DB:B3C6/B3C7",
+        "sprite_pointer": "83:C86D"
+      },
+      "status": "added_to_catalog_as_todo_candidate_with_partial_decode"
     }
   ],
   "unresolved_pointer_candidates": [
@@ -166,21 +199,6 @@
       "record_hex": "038087b0a1c883",
       "status": "do_not_promote_yet",
       "reason": "Très court et illisible sans contexte."
-    },
-    {
-      "id": "D2DB3C7",
-      "offset_hex": "2DB3C7",
-      "text_bank_candidate": "DB:B3C6",
-      "english_decode": "\\ntJsecret, OK? 5\\nsely 3\\nleft.",
-      "source_array": "10328E",
-      "source_records": [
-        "1032A3",
-        "1032AA",
-        "1032B1",
-        "1032B8"
-      ],
-      "status": "manual_review",
-      "reason": "Référencé quatre fois, mais décodage anglais incomplet/ambigu."
     },
     {
       "id": "D207F04",
@@ -209,9 +227,9 @@
   ],
   "validation": {
     "manifest_offsets_before": 2876,
-    "manifest_offsets_after": 2879,
+    "manifest_offsets_after": 2880,
     "project_entries_before": 2908,
-    "project_entries_after": 2911,
+    "project_entries_after": 2912,
     "new_roots_pass_project_alpha_filter": true,
     "new_roots_non_overlapping": true,
     "rom_rebuild": "NOT RUN — aucune traduction française nouvelle ; les trois entrées restent todo.",
