@@ -88173,7 +88173,7 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "VITESSE",
+      "french": "VITESSE:",
       "status": "reviewed",
       "note": "Panneau de statut ligne 34, colonnes [10, 11, 12, 13] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },
@@ -88221,7 +88221,7 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "CRITIQUE",
+      "french": "CRITIQUE:",
       "status": "reviewed",
       "note": "Panneau de statut ligne 35, colonnes [9, 10, 11, 12] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },
@@ -88269,7 +88269,7 @@
       "confidence": "observed",
       "build_support": "bitmap_hud",
       "active": true,
-      "french": "ESQUIVE",
+      "french": "ESQUIVE:",
       "status": "reviewed",
       "note": "Panneau de statut ligne 36, colonnes [10, 11, 12, 13] ; 32 pixels maximum, capitales sans accents (8 px). Les valeurs numériques restent dans les colonnes suivantes. Japonais de référence pour le sens : le panneau JP décale parfois la colonne de départ, ne pas aligner les indices de police EN/JP."
     },

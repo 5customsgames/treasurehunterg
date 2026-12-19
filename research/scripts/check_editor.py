@@ -181,7 +181,10 @@ app.project['intro']['en']['58']=saved_en;app.refresh()
 # dans un seul IPS, identique à la ROM fusionnée validée manuellement (alpha33).
 full=json.loads(Path('outputs/treasure_hunter_fr/projet_fr.json').read_text(encoding='utf-8'))
 full_rom,full_report=e.build_project(app.rom,full)
-check(e.hashlib.sha256(full_rom).hexdigest()=='4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851','Single-IPS kit build reproduces the verified merged ROM 4da69526 byte-for-byte')
+# Attente mise à jour (correctifs visuels alpha34+) : la ROM de référence du kit est
+# désormais 88C94AEC (carré noir HUD après NIV, deux-points/alignement du tableau de
+# statut, «E» fantômes des réglages par la tuile 0x1B0, tuile ELMT 0x19D).
+check(e.hashlib.sha256(full_rom).hexdigest()=='88c94aec7ae418ba2a7ece0646b7bdf3eecf6793bd474801af99b27be5d58a44','Single-IPS kit build reproduces the verified reference ROM 88C94AEC byte-for-byte')
 def _ips_records(data):
  recs=[];i=5
  while data[i:i+3]!=b'EOF':
@@ -191,7 +194,17 @@ full_ips=e.make_ips(app.rom,full_rom)
 merged=bytearray(app.rom)
 for f in ('treasure_hunter_fr_alpha33.ips','intro_cine_fr_v4.ips','credits_cine_fr_v1.ips'):
  for o,n,dat in _ips_records((Path('outputs/treasure_hunter_fr')/f).read_bytes()):merged[o:o+n]=dat
-check(bytes(merged)==bytes(full_rom),'Single-IPS build equals the manual merge of the three historical IPS files')
+# Attente mise à jour (correctifs visuels alpha34+) : les IPS historiques restent
+# verrouillés (paquet non régénéré), donc la fusion manuelle des trois IPS reproduit
+# encore alpha33 (4DA69526) ; le build mono-IPS courant en diffère uniquement dans
+# les trois zones de ressources d'interface (police HUD 0x2F8020, police interface
+# 0x2F89BE, carte interface 0x2F9BB2), où vivent les correctifs HUD/interface.
+check(e.hashlib.sha256(bytes(merged)).hexdigest()=='4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851','Historical IPS union still reproduces the verified merged ROM alpha33 4DA69526 byte-for-byte')
+# la somme de contrôle SNES 0x7FDC..0x7FDF (4 octets) est recalculee par le build,
+# pas par la fusion manuelle des IPS : zone autorisée avec les trois ressources.
+_spans=((0x2F8020,0x2F8020+0x89BE-0x8020),(0x2F89BE,0x2F89BE+0x941E-0x89BE),(0x2F9BB2,0x2F9BB2+0xA1E3-0x9BB2),(0x7FDC,0x7FE0))
+_diff=[o for o in range(len(full_rom)) if merged[o]!=full_rom[o]]
+check(len(_diff)>0 and all(any(a<=o<b for a,b in _spans) for o in _diff),'Single-IPS build equals the alpha33 merge outside the three interface resource spans and the recalculated SNES checksum (HUD/interface fix confined to these spans)')
 def _covers(recs,start,length):return any(a<start+length and a+ln>start for a,ln,_ in recs)
 cinema_recs=[r for r in _ips_records(full_ips) if 0x160000<=r[0]<0x168000]
 check(_covers(cinema_recs,0x160FAA,1602) and _covers(cinema_recs,0x1619CD,2330) and _covers(cinema_recs,0x1673F8,1968),'Full IPS carries records over the intro tilemap, credits grid and relocated intro font zones')

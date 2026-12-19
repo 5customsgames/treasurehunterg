@@ -84,8 +84,9 @@
     "The English reference of an end credit is read-only",
     "Intro exposes the original English reference in the source tab and the meta panel",
     "A cell without an English reference is reported as an empty row",
-    "Single-IPS kit build reproduces the verified merged ROM 4da69526 byte-for-byte",
-    "Single-IPS build equals the manual merge of the three historical IPS files",
+    "Single-IPS kit build reproduces the verified reference ROM 88C94AEC byte-for-byte",
+    "Historical IPS union still reproduces the verified merged ROM alpha33 4DA69526 byte-for-byte",
+    "Single-IPS build equals the alpha33 merge outside the three interface resource spans and the recalculated SNES checksum (HUD/interface fix confined to these spans)",
     "Full IPS carries records over the intro tilemap, credits grid and relocated intro font zones"
   ],
   "files_sha256": {
@@ -105,7 +106,7 @@
     "thg_places.py": "922e903a92c154af1d9433a19187ac7d6458ade1ed27b7fdf1160a2b048c37f7",
     "thg_places_banners.py": "980a02d4241cf63846f85020462e6ca0ec9a3d5187296d13912365e6a02df7f1",
     "thg_lz.py": "b6f4a5e0fcc70fb8e82262a01f87edff397e0cd2d6f15964454f2b4cd0da3b0e",
-    "projet_fr.json": "db625a805627080fb26f41a9e212ad65cd5adb4713a8dfad06554c5080743fea"
+    "projet_fr.json": "4671dcd318a47e856236006f33e52b1f4a66e3491c61fae4198bb78b6df56277"
   },
   "limitations": "No certification of every visual layout or native file dialog."
 }

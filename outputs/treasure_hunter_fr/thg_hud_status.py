@@ -10,10 +10,12 @@ Chaque libellé occupe une suite de cellules fixes ; les colonnes qui suivent
 sont remplies par le moteur avec les valeurs numériques. Les libellés sont donc
 peints à l'intérieur de leurs cellules, sans jamais déborder sur les valeurs.
 
-Un deux-points final (ATTAQUE:, GARDE AV:, GARDE AR:) est peint dans les deux
-derniers pixels de la dernière tuile du libellé, sans nouvelle cellule de carte ;
-l'espacement des mots est resserré juste assez pour que le texte et le
-deux-points tiennent dans la cellule.
+Chaque libellé porte un deux-points final peint dans les deux derniers pixels
+de sa dernière tuile (ATTAQUE:, VITESSE:, GARDE AV:, CRITIQUE:, GARDE AR:,
+ESQUIVE:), comme les cellules deux-points 0x148 de l'anglais ; l'espacement
+des mots est resserré juste assez pour que le texte et le deux-points tiennent.
+Les libellés droits se terminent tous sur la colonne 13 (valeurs en 14), les
+libellés gauches sur la colonne 5 : le tableau reste aligné.
 
 Les tuiles 0x148 (deux-points partagé) et 0x50..0x59 (chiffres) ne sont jamais
 modifiées. Le bit de priorité 0x2000 des mots de carte est conservé.
@@ -39,10 +41,13 @@ LABELS = (
     ('ATTACK',   'H003.message', 'ATTACK',   'ATTAQUE:', 0, 34, (2, 3, 4, 5),      (0x13C, 0x13D, 0x149, 0x14A),                       'アタック'),
     ('SPEED',    'H004.message', 'SPEED',    'VITESSE', 0, 34, (10, 11, 12, 13),   (0x14B, 0x14C, 0x15C, 0x15D),                       'すばやさ'),
     ('FGUARD',   'H005.message', 'FGUARD',   'GARDE AV:', 0, 35, (2, 3, 4, 5),     (0x15E, 0x15F, 0x16A, 0x16B),                       'Fガード'),
-    ('CRITICAL', 'H006.message', 'CRITICAL', 'CRITIQUE', 0, 35, (9, 10, 11, 12),   (0x16C, 0x16D, 0x16E, 0x16F),                       'つうれつ'),
+    ('CRITICAL', 'H006.message', 'CRITICAL', 'CRITIQUE', 0, 35, (10, 11, 12, 13),  (0x16C, 0x16D, 0x16E, 0x16F),                       'つうれつ'),
     ('BGUARD',   'H007.message', 'BGUARD',   'GARDE AR:', 0, 36, (2, 3, 4, 5),     (0x17C, 0x17D, 0x17E, 0x17F),                       'Bガード'),
     ('EVADE',    'H008.message', 'EVADE',    'ESQUIVE', 0, 36, (10, 11, 12, 13),   (0x18C, 0x18E, 0x18F, 0x19C),                       'かいひ'),
-    ('ELMT',     'H009.message', 'ELMT',     'FAIBLE',  0, 36, (17, 18, 19),       (0x19E, 0x19F, 0x1B0),                              '弱点'),
+    # 0x1A0 et 0x1B0 servent de tuiles « vierges » aux cartes d'autres écrans
+    # (réglages) : le moteur les pose en remplissage ; les peindre créerait des
+    # « E » fantômes. FAIBLE utilise donc 0x19D (vierge en anglais, non référencé).
+    ('ELMT',     'H009.message', 'ELMT',     'FAIBLE',  0, 36, (17, 18, 19),       (0x19E, 0x19F, 0x19D),                              '弱点'),
 )
 
 BY_ID = {label[1]: label for label in LABELS}
@@ -113,7 +118,12 @@ def _paint(font, text, tiles, page):
         for x in range(maximum):
             address = (tiles[x // 8] - base) * 16 + (y % 8) * 2
             mask = 128 >> (x % 8)
-            color = pixels.get((x, y), 0)
+            # Le fond des libellés est en index 1 (couleur du panneau), pas en
+            # index 0 : le moteur ne recolorise 0->1 que les tuiles qu'il gère
+            # (0x102..0x10F, 0x120..0x1FF) et laisse 0x101/0x110..0x11F telles
+            # quelles ; un fond index 0 y rendrait un carré noir (bug du «NIV»
+            # après traduction, la tuile 0x110 du «V» n'étant pas corrigée).
+            color = pixels.get((x, y), 1)
             for bit in (0, 1):
                 font[address + bit] = (font[address + bit] & (255 ^ mask)) | (mask if color & (1 << bit) else 0)
     return width
@@ -199,6 +209,8 @@ def apply(f0, f1, tilemap, rows):
         for column, tile in zip(columns, tiles):
             struct.pack_into('<H', map_bytes, row * 64 + column * 2, PRIORITY | tile)
         if key == 'CRITICAL':
-            # CRITIQUE occupe quatre tuiles : l'ancien deux-points de la colonne 13 est effacé.
-            struct.pack_into('<H', map_bytes, row * 64 + 13 * 2, 0x210F)
+            # CRITIQUE: occupe les colonnes 10 à 13 (aligné sur les deux-points
+            # peints des autres libellés droits) ; la cellule anglaise de la
+            # colonne 9, hors span, est effacée pour éviter un glyphe fantôme.
+            struct.pack_into('<H', map_bytes, row * 64 + 9 * 2, 0x210F)
     return font0, font1, map_bytes
