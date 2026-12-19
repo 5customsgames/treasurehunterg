@@ -1,4 +1,11 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.39
+CORRECTION ALPHA 0.39.1 — INTRO ET CRÉDITS DE FIN
+Le paquet Alpha 0.39 initial avait été compilé depuis un projet obsolète
+sans les sections « intro » et « credits ». Cette régression est corrigée :
+le build 0.39.1 contient les 20 lignes de l'introduction et les 31 lignes
+des crédits de fin. Les tilemaps finales idx3 et idx4 ont été vérifiées.
+Le rapport verification_cinema_alpha39_1.json documente ces contrôles.
+
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.39.1
 État du 19 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
