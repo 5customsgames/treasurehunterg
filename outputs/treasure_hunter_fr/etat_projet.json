@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.39",
+  "version": "alpha 0.39.1",
   "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "12bdc38d175784b9db75a14b7638d68b03a71279990236262589609874844c09",
+  "built_rom_sha256": "094778f9ee7d679a8a3eb0a17d1b78005ca520fefe995bc0f58386a536ccaaa7",
   "dialog_candidates": 2845,
   "inventory": {
     "records": 138,
@@ -349,5 +349,15 @@
     },
     "verification": "Huit nouvelles lignes validées par le contrôle de largeur du moteur. Les IPS US et JP ont chacun été réappliqués et reconstruisent la même ROM française de 4 Mio. Le test ciblé de l’éditeur affiche D0A1F40 dans Dialogues.",
     "limits": "La régression complète check_editor.py a expiré dans l’environnement de validation ; le test ciblé de l’éditeur et les sept tests IPS synthétiques ont réussi. Aucun parcours complet ni test sur console physique."
+  },
+  "alpha39_1": {
+    "regression_fix": "Le paquet alpha39 précédent utilisait un projet_fr.json obsolète sans sections credits et intro. Le build est maintenant reconstruit depuis le projet éditorial complet.",
+    "intro_lines": 20,
+    "credits_lines": 31,
+    "cinema_tilemap_validation": "PASS",
+    "us_ips_sha256": "0ac330d37adad12c708ea436c9b55f2e6f1444441295d6d763beae6552be1a1f",
+    "jp_ips_sha256": "2aface2a1eddf1ea49d6524a4e6dc3890942d8c77c8ff1b4756e4f8fcba5768d",
+    "french_rom_sha256": "094778f9ee7d679a8a3eb0a17d1b78005ca520fefe995bc0f58386a536ccaaa7",
+    "limits": "Aucun parcours intégral ni test sur console physique."
   }
 }
