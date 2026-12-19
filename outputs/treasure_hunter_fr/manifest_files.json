@@ -1,9 +1,9 @@
 {
-  "LIRE_MOI.txt": "c67e39c34226084dbd89393fdf2faa1f93ce5e4d8008cd756cee86b0dff31f44",
+  "LIRE_MOI.txt": "c443f08914aa1f99d16d8dc83eb3bd5fd5484c80541e1dc5e3d184cbc554ac69",
   "CREDITS.txt": "5d9f615a3a3977732e21bd4cc113ef761505ce75880447881d5c783aedd8a4f9",
   "Lancer_editeur.cmd": "2f748de35ecc018d8747bfe10eaa9f5e2e3fc0b69e9ed8c929578deff26509f3",
   "notes_techniques.txt": "fd5b71365412170ddd97d93d3221fa442dd9cbc3c2315e2668b94f686ee33251",
-  "etat_projet.json": "22c6eee7e4cba9f20223e057e9135c2b3ce97dda13b2e8404225bf481ea30f8a",
+  "etat_projet.json": "e521238ef93a04e6379bf646156af77e64be9f73ee38e5c3db40795cfb63bbb7",
   "inventaire_roms.json": "9124544bcf40da7bb8a60be69cc0ebd6ba4890cd63d43a88815305bfe502a205",
   "thg_tool.py": "55a8e0990bc72254882a7ecb577d75b994ba57420e87ac65e0e359a15e5532b0",
   "thg_codec.py": "73ea0f4c8065b32bc340463a94ff241c8f59b0978b7be98f7055879642996fe1",
@@ -82,7 +82,9 @@
   "verification_portee_alpha37.json": "ad04c6bcf6f28ee344525d42d84e91764932fc94b8ce76bc273ffcc18eb24b27",
   "audit_unlisted_event_text.py": "c539dc050ca67a9f6694e880cea35019bdd2e775420e2db3795404e6c0ca17eb",
   "check_alpha39_missing_dialogues.py": "a688f625361f5a8c39868a06f3b80232f06fe949759842a2e6e9f3fb4c453f1b",
-  "verification_missing_dialogue_alpha39.json": "a912fbcda9a268b0447cbaf317177ca4fd2349f4204c59fd28410784bb610885",
+  "verification_missing_dialogue_alpha39.json": "721ab11015596d5ec4fb1c465ccbc5bfe99b14adc37438218c99ae1f99aaded5",
   "verification_portee_alpha39.json": "68c0591cc47755b94c6b0801760b92652dde74471cbbc3c8eeefe1d103049bd8",
-  "treasure_hunter_fr_alpha39.build.json": "6edc97f8fb34f2aa27f6787a42e458fa5938aad7591d6750af6615dc0c451307"
+  "treasure_hunter_fr_alpha39.build.json": "94e99f6ca7680c303c04285dfce541ba2ff2e8a40252767388f51da54af10997",
+  "verification_cinema_alpha39_1.json": "4d0f0b13712a269eab27171ce187b98bfc34234e75f96f6252ae092fe8c8b24a",
+  "check_alpha39_cinema.py": "226acd47b281455f1d27580a5f7298ce71575e0c523c33d07fffa6f146f6ff27"
 }

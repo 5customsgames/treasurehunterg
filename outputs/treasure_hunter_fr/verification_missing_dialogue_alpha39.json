@@ -1,100 +1,45 @@
 {
-  "version": "alpha39",
-  "added_dialogues": [
-    {
-      "id": "D0A1F40",
-      "offset": "0x0A1F40",
-      "english": "Do you think we should go?",
-      "japanese": "たしかめに行ってみるか？",
-      "french": "On devrait aller voir ?",
-      "line_width_px": 145
-    },
-    {
-      "id": "D0A253A",
-      "offset": "0x0A253A",
-      "english": "Yeeeouch!",
-      "japanese": "あちちちちちちちぃっ！",
-      "french": "Aïe, ça brûle !",
-      "line_width_px": 89
-    },
-    {
-      "id": "D0A273E",
-      "offset": "0x0A273E",
-      "english": "Hey! You kids ready to go?",
-      "japanese": "おう！もう帰ってきたのか？",
-      "french": "Oh ! Vous êtes déjà de retour ?",
-      "line_width_px": 191
-    },
-    {
-      "id": "D0A2BF0",
-      "offset": "0x0A2BF0",
-      "english": "Alright! How about some training on how to use your action button?",
-      "japanese": "よし！バシバシについて教えよう！",
-      "french": "Bien ! Apprenons à utiliser le\\nbouton d'action !",
-      "line_width_px": [
-        189,
-        108
-      ]
-    },
-    {
-      "id": "D0A2FF2",
-      "offset": "0x0A2FF2",
-      "english": "Hey, want to know a secret?",
-      "japanese": "わたしのひみつを説明してほしいか？",
-      "french": "Tu veux connaître mon secret ?",
-      "line_width_px": 193
-    },
-    {
-      "id": "D0A30A0",
-      "offset": "0x0A30A0",
-      "english": "Shall I teach you how to hit enemies in their weak points?",
-      "japanese": "弱点の説明をしてほしいか？",
-      "french": "Tu veux que je t'explique\\nleurs points faibles ?",
-      "line_width_px": [
-        157,
-        138
-      ]
-    },
-    {
-      "id": "D0A3691",
-      "offset": "0x0A3691",
-      "english": "If you want it, you can have it.",
-      "japanese": "ほしいのなら、あげるよ。",
-      "french": "Si tu le veux, je te le donne.",
-      "line_width_px": 179
-    },
-    {
-      "id": "D0A3F20",
-      "offset": "0x0A3F20",
-      "english": "You guys are still gonna come around from now on, right?",
-      "japanese": "これからも、たくさん遊びに来てくれるよね。",
-      "french": "Vous viendrez nous voir souvent,\\nhein ?",
-      "line_width_px": [
-        210,
-        39
-      ]
-    }
+  "version": "alpha39.1",
+  "regression_fix": "Reconstruction depuis le projet éditorial complet : intro et crédits de fin réintégrés dans le build.",
+  "new_dialogues": [
+    "D0A1F40",
+    "D0A253A",
+    "D0A273E",
+    "D0A2BF0",
+    "D0A2FF2",
+    "D0A30A0",
+    "D0A3691",
+    "D0A3F20"
   ],
+  "source_roms": {
+    "us_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+    "jp_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005"
+  },
   "build": {
     "translated": 3662,
     "dialog_translated": 2845,
     "warnings": 6368,
     "target_size": 4194304,
-    "target_sha256": "12bdc38d175784b9db75a14b7638d68b03a71279990236262589609874844c09"
+    "target_sha256": "094778f9ee7d679a8a3eb0a17d1b78005ca520fefe995bc0f58386a536ccaaa7"
+  },
+  "cinema": {
+    "intro_lines": 20,
+    "credits_lines": 31,
+    "final_idx3_tilemap": "PASS",
+    "final_idx4_tilemap": "PASS"
   },
   "exports": {
-    "us_ips_size": 350510,
-    "us_ips_sha256": "3ff99a1eff3040fe62d3803ede19fb100f44dfc4456b9aa09ab90fdf398abb3b",
+    "us_ips_size": 359846,
+    "us_ips_sha256": "0ac330d37adad12c708ea436c9b55f2e6f1444441295d6d763beae6552be1a1f",
     "us_round_trip": "PASS",
-    "jp_ips_size": 1231016,
-    "jp_ips_sha256": "da364f75fe09b8044fcaef8fcbea7bcfebd1bb4ec0c0d219946cf6bbe07fd760",
+    "jp_ips_size": 1232616,
+    "jp_ips_sha256": "2aface2a1eddf1ea49d6524a4e6dc3890942d8c77c8ff1b4756e4f8fcba5768d",
     "jp_round_trip": "PASS",
     "both_rebuild_identical_target": true
   },
   "limits": [
-    "Full check_editor.py regression timed out; targeted editor check passed.",
-    "Seven synthetic IPS size-change tests passed.",
-    "No full game playthrough or physical-console test.",
-    "The unindexed scan produces candidates requiring manual validation."
+    "Aucun parcours intégral ni test sur console physique.",
+    "Les huit nouveaux dialogues restent des brouillons à relire en contexte.",
+    "Les 184 candidats non indexés sont des pistes à examiner, pas 184 dialogues confirmés."
   ]
 }

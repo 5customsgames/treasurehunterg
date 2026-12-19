@@ -1,18 +1,28 @@
 {
-  "version": "alpha39",
+  "version": "alpha39.1",
   "translated": 3662,
   "dialog_translated": 2845,
   "warnings": 6368,
   "target_size": 4194304,
-  "target_sha256": "12bdc38d175784b9db75a14b7638d68b03a71279990236262589609874844c09",
+  "target_sha256": "094778f9ee7d679a8a3eb0a17d1b78005ca520fefe995bc0f58386a536ccaaa7",
+  "cinema": {
+    "intro_lines": 20,
+    "credits_lines": 31,
+    "intro_tilemap_idx": 3,
+    "credits_tilemap_idx": 4,
+    "validation": "PASS — toutes les chaînes françaises sont présentes dans les tilemaps finales."
+  },
   "us_ips": {
-    "size": 350510,
-    "sha256": "3ff99a1eff3040fe62d3803ede19fb100f44dfc4456b9aa09ab90fdf398abb3b",
+    "file": "treasure_hunter_fr_alpha39_1_us.ips",
+    "size": 359846,
+    "sha256": "0ac330d37adad12c708ea436c9b55f2e6f1444441295d6d763beae6552be1a1f",
     "round_trip": "PASS"
   },
   "jp_ips": {
-    "size": 1231016,
-    "sha256": "da364f75fe09b8044fcaef8fcbea7bcfebd1bb4ec0c0d219946cf6bbe07fd760",
+    "file": "treasure_hunter_fr_alpha39_1_jp.ips",
+    "size": 1232616,
+    "sha256": "2aface2a1eddf1ea49d6524a4e6dc3890942d8c77c8ff1b4756e4f8fcba5768d",
     "round_trip": "PASS"
-  }
+  },
+  "regression_fix": "Le paquet Alpha 39 initial utilisait un projet obsolète dépourvu des sections credits et intro. Le build alpha39.1 est reconstruit depuis le projet éditorial complet."
 }
