@@ -16,11 +16,21 @@ from thg_project import build_project,make_ips,validate_translation,validate_ass
 HERE=Path(__file__).resolve().parent
 
 
+def rom_payload_with_header(source_path, target_rom, japanese=False):
+    """Return the target ROM with the source file's copier header, if present.
+
+    load_rom handles raw .sfc/.smc files and ZIP archives, validates the exact
+    expected source image, and returns the optional 512-byte header.
+    """
+    header, _ = load_rom(source_path, japanese)
+    return header + bytes(target_rom)
+
+
 class Editor:
     def __init__(self,root):
         self.root=root;self.project=None;self.path=None;self.current=None;self.rows={}
         self.loading=False;self.dirty=False;self.rom=None;self.font=None;self.base=None
-        self.loaded_hash=None
+        self.loaded_hash=None;self.jp_base=None
         root.title('Treasure Hunter G — Atelier français (prototype)')
         root.geometry('1250x820');root.minsize(1000,680)
         style=ttk.Style();style.theme_use('clam');style.configure('.',font=('Segoe UI',10))
@@ -41,9 +51,9 @@ class Editor:
         ttk.Label(root,textvariable=self.rom_path,padding=(12,0,12,2),foreground='#555555').pack(fill='x')
         ttk.Label(root,textvariable=self.rom_path_jp,padding=(12,0,12,4),foreground='#555555').pack(fill='x')
         exports=ttk.Frame(root,padding=(10,0,10,6));exports.pack(fill='x')
-        self.export_button=ttk.Button(exports,text='IPS US → FR',command=self.export)
+        self.export_button=ttk.Button(exports,text='IPS US → FR',command=self.export,state='disabled')
         self.export_button.pack(side='left',padx=(0,8))
-        self.export_us_rom_button=ttk.Button(exports,text='ROM française US',command=lambda:self.export_as('us_rom'))
+        self.export_us_rom_button=ttk.Button(exports,text='ROM française US',command=lambda:self.export_as('us_rom'),state='disabled')
         self.export_us_rom_button.pack(side='left',padx=(0,8))
         self.export_jp_button=ttk.Button(exports,text='IPS JP → FR',command=lambda:self.export_as('jp_ips'),state='disabled')
         self.export_jp_button.pack(side='left',padx=(0,8))
@@ -51,7 +61,7 @@ class Editor:
         self.export_jp_rom_button.pack(side='left',padx=(0,8))
         self.base_info=tk.StringVar(value='Aucune ROM chargée : la compilation exige la base US exacte (SHA256 + CRC32 + checksum en-tête vérifiés avant tout patch).')
         ttk.Label(root,textvariable=self.base_info,justify='left',padding=(12,0,12,4),foreground='#555555',wraplength=1210).pack(fill='x')
-        ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus, lieux, HUD, crédits de fin et intro inclus dans un même IPS. Validation en jeu encore partielle.',
+        ttk.Label(root,text='La compilation française utilise la base US. La ROM japonaise originale peut ensuite servir de source au patch IPS JP → FR. Validation en jeu encore partielle.',
                   padding=(12,2,12,8),foreground='#73540b').pack(fill='x')
         body=ttk.Panedwindow(root,orient='horizontal');body.pack(fill='both',expand=True,padx=10)
         left=ttk.Frame(body);right=ttk.Frame(body);body.add(left,weight=2);body.add(right,weight=3)
@@ -111,8 +121,7 @@ class Editor:
             if en and Path(en).exists():self.set_rom(en,quiet=True)
         default=HERE/'projet_fr.json'
         if default.exists():self.open_project(default)
-        self.export_button.configure(state='normal' if self.rom is not None else 'disabled')
-        self.export_us_rom_button.configure(state='normal' if self.rom is not None else 'disabled')
+        self.update_export_states()
 
     def source_tab(self,tabs,title):
         frame=ttk.Frame(tabs,padding=6);tabs.add(frame,text=title)
@@ -374,8 +383,7 @@ class Editor:
         self.path,self.loaded_hash=previous_path,previous_hash;return False
 
     def set_rom(self,path,quiet=False):
-        """Identifie la base de la ROM choisie avant tout usage : seule la base US est
-        chargeable et compilable ; la base JP et toute base inconnue sont refusées."""
+        """Load only the exact US translation base; JP is selected separately as IPS source."""
         base=None;error=None
         try:
             base=thg_bases.identify_path(path)
@@ -383,7 +391,8 @@ class Editor:
             error=str(exc)
         if error is None and base is not None and base['key']=='us':
             try:
-                _,self.rom=load_rom(path);self.font=french_font(self.rom)
+                _,self.rom=load_rom(path)
+                self.font=french_font(self.rom)
             except (ValueError,OSError) as exc:
                 error=str(exc);base=None
         else:
@@ -393,13 +402,22 @@ class Editor:
         self.base=base if error is None else None
         self.rom_path.set(str(path))
         text=thg_bases.describe(self.base)
-        if error is not None:text+='\nFichier illisible : '+error
-        text+='\nCompilation autorisée.' if accepted else '\n'+thg_bases.refusal(self.base)
+        if error is not None:text+='\\nFichier illisible : '+error
+        text+='\\nCompilation autorisée.' if accepted else '\\n'+thg_bases.refusal(self.base)
         self.base_info.set(text)
-        self.export_button.configure(state='normal' if accepted else 'disabled')
+        self.update_export_states()
         self.check()
         if not accepted and not quiet:
             messagebox.showerror('Base de ROM incompatible','ROM illisible : '+error if error is not None else thg_bases.refusal(self.base))
+
+    def update_export_states(self):
+        us_ready=self.rom is not None and self.base is not None and self.base.get('key')=='us'
+        jp_ready=self.jp_base is not None and self.jp_base.get('key')=='jp' and bool(self.rom_path_jp.get())
+        self.export_button.configure(state='normal' if us_ready else 'disabled')
+        self.export_us_rom_button.configure(state='normal' if us_ready else 'disabled')
+        jp_state='normal' if us_ready and jp_ready else 'disabled'
+        self.export_jp_button.configure(state=jp_state)
+        self.export_jp_rom_button.configure(state=jp_state)
 
     def choose_rom(self):
         path=filedialog.askopenfilename(filetypes=[('ROM ou ZIP','*.sfc *.smc *.zip'),('Tous','*.*')])
@@ -408,6 +426,9 @@ class Editor:
     def choose_japanese_rom(self):
         path=filedialog.askopenfilename(filetypes=[('ROM japonaise ou ZIP','*.sfc *.smc *.zip'),('Tous','*.*')])
         if not path:return
+        self.jp_base=None
+        self.rom_path_jp.set('')
+        self.update_export_states()
         try:
             base=thg_bases.identify_path(path)
             if base is None or base['key']!='jp':
@@ -415,25 +436,46 @@ class Editor:
             load_rom(path,True)
         except (ValueError,OSError) as exc:
             messagebox.showerror('ROM japonaise incompatible',str(exc));return
+        self.jp_base=base
         self.rom_path_jp.set(str(path))
-        self.export_jp_button.configure(state='normal')
-        self.export_jp_rom_button.configure(state='normal')
+        self.update_export_states()
 
     def export_as(self,kind):
-        if self.rom is None or self.base is None or self.base.get('key')!='us':
-            messagebox.showinfo('ROM américaine','Choisissez d’abord la ROM américaine exacte (base US).');return
-        jp_path=self.rom_path_jp.get()
-        jp_base=None
-        if kind.startswith('jp_'):
-            try:jp_base=thg_bases.identify_path(jp_path) if jp_path else None
-            except (ValueError,OSError):jp_base=None
-            if jp_base is None or jp_base['key']!='jp':
-                messagebox.showerror('ROM japonaise','Choisissez la ROM japonaise originale exacte avant cet export.');return
-        if not self.save():return
         extensions={'us_ips':('.ips','treasure_hunter_fr_us.ips'),
                     'us_rom':('.sfc','treasure_hunter_fr_us.sfc'),
                     'jp_ips':('.ips','treasure_hunter_fr_jp.ips'),
                     'jp_rom':('.sfc','treasure_hunter_fr_jp.sfc')}
+        if kind not in extensions:
+            messagebox.showerror('Export','Type d’export inconnu : '+str(kind));return
+        if self.rom is None or self.base is None or self.base.get('key')!='us':
+            messagebox.showinfo('ROM américaine','Choisissez d’abord la ROM américaine exacte (base US).');return
+        us_path=self.rom_path.get()
+        try:
+            current_us_base=thg_bases.identify_path(us_path)
+            if current_us_base is None or current_us_base['key']!='us':
+                self.set_rom(us_path,quiet=True)
+                raise ValueError(thg_bases.refusal(self.base))
+            _,current_us_rom=load_rom(us_path)
+            if current_us_rom!=self.rom:
+                raise ValueError('La ROM américaine a changé depuis son chargement. Rechargez-la avant l’export.')
+        except (ValueError,OSError) as exc:
+            messagebox.showerror('ROM américaine',str(exc));return
+
+        jp_path=self.rom_path_jp.get()
+        jp_base=None;jp_header=None;jp_rom=None
+        if kind.startswith('jp_'):
+            try:
+                jp_base=thg_bases.identify_path(jp_path) if jp_path else None
+                if jp_base is None or jp_base['key']!='jp':
+                    raise ValueError('Choisissez la ROM japonaise originale exacte avant cet export.')
+                jp_header,jp_rom=load_rom(jp_path,True)
+            except (ValueError,OSError) as exc:
+                self.jp_base=None
+                self.rom_path_jp.set('')
+                self.update_export_states()
+                messagebox.showerror('ROM japonaise',str(exc));return
+
+        if not self.save():return
         extension,initial=extensions[kind]
         if kind.endswith('_ips'):
             path=filedialog.asksaveasfilename(defaultextension=extension,filetypes=[('Patch IPS','*.ips')],initialfile=initial)
@@ -441,33 +483,33 @@ class Editor:
             path=filedialog.asksaveasfilename(defaultextension=extension,filetypes=[('ROM SNES','*.sfc')],initialfile=initial)
         if not path:return
         try:
-            source_paths={self.path.resolve(),Path(self.rom_path.get()).resolve()}
+            source_paths={self.path.resolve(),Path(us_path).resolve()}
             if jp_path:source_paths.add(Path(jp_path).resolve())
             output=Path(path).resolve()
             report_path=Path(path).with_suffix('.build.json').resolve() if kind.endswith('_ips') else None
             if output in source_paths or (report_path and report_path in source_paths) or report_path==output:
                 raise ValueError('La sortie et son rapport doivent être distincts des sources.')
+
             result,report=build_project(self.rom,self.project)
             if kind=='us_ips':
                 payload=make_ips(self.rom,result)
                 from thg_project import apply_ips
                 if apply_ips(self.rom,payload)!=result:raise ValueError('Vérification IPS US échouée.')
+                report['us_export']=dict(base_sha256=self.base['sha256'],source_size=len(self.rom),
+                    target_size=len(result),ips_sha256=hashlib.sha256(payload).hexdigest(),
+                    verification='réapplication identique à la ROM française finale, octet pour octet')
             elif kind=='us_rom':
-                header=Path(self.rom_path.get()).read_bytes()
-                if len(header)%0x8000==512:header=header[:512]
-                else:header=b''
-                payload=header+result
+                payload=rom_payload_with_header(us_path,result,False)
             elif kind=='jp_ips':
-                _,jp_rom=load_rom(jp_path,True)
                 payload=make_ips(jp_rom,result)
                 from thg_project import apply_ips
                 if apply_ips(jp_rom,payload)!=result:raise ValueError('Vérification IPS JP échouée.')
                 report['japanese_export']=dict(base_sha256=jp_base['sha256'],source_size=len(jp_rom),
-                    target_size=len(result),verification='réapplication identique à la ROM française finale, octet pour octet')
+                    target_size=len(result),ips_sha256=hashlib.sha256(payload).hexdigest(),
+                    verification='réapplication identique à la ROM française finale, octet pour octet')
             else:
-                raw=Path(jp_path).read_bytes()
-                header=raw[:512] if len(raw)%0x8000==512 else b''
-                payload=header+result
+                payload=jp_header+result
+
             Path(path).write_bytes(payload)
             if report_path:report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
             messagebox.showinfo('Export terminé',f'{kind}: fichier créé ({len(payload):,} octets).')
