@@ -1,7 +1,7 @@
 {
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
-  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion. Alpha43 ajoute quinze racines FE non indexées après revue du contexte local et signatures dans Alpha42 ; quatorze répliques parentes sont resegmentées pour éviter les répétitions. Les routes d'événement et l'alignement JP restent à confirmer en émulateur. Alpha44 : les deux ROMs sources exactes ont été fournies et leurs SHA-256 correspondent aux signatures attendues. Re-scan 0F avec comparaison JP : 145 candidats non indexés restants, tous octet-pour-octet identiques entre les ROMs ; aucun n'a été promu automatiquement. Les 20 candidats FE en attente ont été examinés : 2 fragments imbriqués et 18 faux positifs/flux de contrôle. Treize racines supplémentaires où seul l'anglais porte 0F sont des fragments courts de quatre octets, sans boîte autonome.",
+  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion. Alpha43 ajoute quinze racines FE non indexées après revue du contexte local et signatures dans Alpha42 ; quatorze répliques parentes sont resegmentées pour éviter les répétitions. Les routes d'événement et l'alignement JP restent à confirmer en émulateur. Alpha44 : les deux ROMs sources exactes ont été fournies et leurs SHA-256 correspondent aux signatures attendues. Re-scan 0F avec comparaison JP : 145 candidats non indexés restants, tous octet-pour-octet identiques entre les ROMs ; aucun n'a été promu automatiquement. Les 20 candidats FE en attente ont été examinés : 2 fragments imbriqués et 18 faux positifs/flux de contrôle. Treize racines supplémentaires où seul l'anglais porte 0F sont des fragments courts de quatre octets, sans boîte autonome. Alpha45 : découverte statique d'une chaîne de pointeurs d'objets/dialogues. Table AD 90 à 02E1C8 (102 entrées, 86 pointeurs non nuls) vers des tableaux de descripteurs de 7 octets ; trois racines supplémentaires référencées sont ajoutées comme candidates. Le pointeur texte n'embarque que 16 bits : la banque effective dépend du contexte et doit être confirmée à l'exécution.",
   "offsets": [
     96553,
     96574,
@@ -121,6 +121,7 @@
     393029,
     393092,
     393151,
+    400054,
     610260,
     610302,
     611368,
@@ -2726,6 +2727,7 @@
     1670512,
     1670579,
     1670804,
+    1725370,
     1732620,
     1732633,
     1732648,
@@ -2844,6 +2846,7 @@
     1767222,
     1767761,
     1767852,
+    1790860,
     1799141,
     1863295,
     1863318,
@@ -2932,7 +2935,8 @@
     "0AD716": "Marqueur 0F/FE présent, texte anglais lisible via F4:19 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD716. Alignement japonais et route d'événement active non revérifiés dans cette session.",
     "0AD782": "Marqueur 0F/FE présent, texte anglais lisible via F4:1D ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD782. Alignement japonais et route d'événement active non revérifiés dans cette session.",
     "0B1947": "Marqueur 0F/FE présent, texte anglais lisible via F4:7C ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B1947. Alignement japonais et route d'événement active non revérifiés dans cette session.",
-    "0B5092": "Marqueur 0F/FE présent, texte anglais lisible via F3:03 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B5092. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    "0B5092": "Marqueur 0F/FE présent, texte anglais lisible via F3:03 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B5092. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "061AB6": "FE-terminated root confirmed by a 7-byte dialogue descriptor at 83:C457 (04 80 B5 9A 41 C8 83), text pointer 8C:9AB5, sprite pointer 83:C841. Japanese stream has unidentified kanji 0F1 and 0D0; context still requires in-game verification."
   },
   "reviewed_short_offsets": [
     666928,
@@ -2940,7 +2944,8 @@
     992669,
     997625,
     1008304,
-    1657550
+    1657550,
+    1725370
   ],
   "short_evidence": {
     "194ACE": "Three-byte FF stream after194A9B. Decodes again. and completes come again in preceding dialogue. Explicit manual source review, not emulator observation.",
@@ -2948,7 +2953,8 @@
     "0B9CD5": "Racine courte FE, 0F présent dans les deux ROMs ; « Badam » / japonais « たらーり », onomatopée après échange de potion. Ajoutée au catalogue, adaptation française brouillon.",
     "0F259D": "Seconde racine courte FE du même effet « Badam » / « たらーり » après échange de potion. Ajoutée au catalogue, adaptation française brouillon.",
     "0F38F9": "Racine courte FE, 0F présent dans les deux ROMs ; « Next... » / japonais « つぎ…… », progression. Ajoutée au catalogue, traduction brouillon.",
-    "0F62B0": "Racine courte FE, 0F présent dans les deux ROMs ; « Yeouch! » / japonais « あちちち！ », interjection de chaleur. Ajoutée au catalogue, traduction brouillon."
+    "0F62B0": "Racine courte FE, 0F présent dans les deux ROMs ; « Yeouch! » / japonais « あちちち！ », interjection de chaleur. Ajoutée au catalogue, traduction brouillon.",
+    "1A53BA": "Three-byte FF-terminated text root referenced by descriptor A0:C38D (04 80 B9 D3 41 C8 83), text pointer B4:D3B9, sprite pointer 83:C841. Fragmentary wording; retain as todo."
   },
   "rejected_roots": [
     {
@@ -3600,6 +3606,57 @@
       ],
       "classification": "not_promoted_same_raw_bytes",
       "reason": "Les 145 candidats restants du scan 0F/alignement JP ont tous les mêmes octets bruts aux mêmes offsets dans les deux ROMs ; les décodages anglais sont des fragments, des données ou des faux positifs sans racine indépendante démontrée. Conservés dans le rapport pour réexamen, aucune traduction ajoutée."
+    },
+    {
+      "version": "alpha45-event-pointer-map",
+      "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "candidate_count": 3,
+      "ids": [
+        "D061AB6",
+        "D1A53BA",
+        "D1B538C"
+      ],
+      "classification": "promoted_pointer_verified_candidate",
+      "reason": "Trois racines 0F/texte jusque-là absentes du catalogue sont référencées par des descripteurs de dialogue de 7 octets (mode, flags, pointeur texte 16 bits, pointeur sprite 24 bits). Elles passent le filtre canonique alpha de thg_project.candidates et ne se chevauchent pas. Le contexte de banque reste à confirmer par trace Mesen."
+    }
+  ],
+  "pointer_verified_roots": [
+    {
+      "id": "D061AB6",
+      "offset": 400054,
+      "source_array": "01C307",
+      "source_record": "01C457",
+      "source_record_cpu": "83:C457",
+      "record_hex": "0480b59a41c883",
+      "text_pointer": "8C:9AB5",
+      "marker_offset": "061AB5",
+      "sprite_pointer": "83:C841",
+      "classification": "pointer_verified_candidate"
+    },
+    {
+      "id": "D1A53BA",
+      "offset": 1725370,
+      "source_array": "10437F",
+      "source_record": "10438D",
+      "source_record_cpu": "A0:C38D",
+      "record_hex": "0480b9d341c883",
+      "text_pointer": "B4:D3B9",
+      "marker_offset": "1A53B9",
+      "sprite_pointer": "83:C841",
+      "classification": "pointer_verified_candidate"
+    },
+    {
+      "id": "D1B538C",
+      "offset": 1790860,
+      "source_array": "102A9E",
+      "source_record": "102ACF",
+      "source_record_cpu": "A0:AACF",
+      "record_hex": "03808bd3a1c883",
+      "text_pointer": "B6:D38B",
+      "marker_offset": "1B538B",
+      "sprite_pointer": "83:C8A1",
+      "classification": "pointer_verified_candidate"
     }
   ]
 }

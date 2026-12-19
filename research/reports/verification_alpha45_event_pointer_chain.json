@@ -1,0 +1,221 @@
+{
+  "version": "alpha45-event-pointer-map",
+  "date": "2026-12-19",
+  "source_roms": {
+    "english_translation": {
+      "archive": "Treasure Hunter G (Japan) (T-En by Metalhawk and Obsolete Translations v1.0b2)(1).zip",
+      "archive_size": 2236781,
+      "rom_size": 4194304,
+      "rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "validation": "PASS — SHA-256 conforme à SOURCE_SHA256."
+    },
+    "japanese_original": {
+      "archive": "Treasure Hunter G (Japan)(1).zip",
+      "archive_size": 2202509,
+      "rom_size": 3145728,
+      "rom_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "validation": "PASS — SHA-256 conforme à JP_SHA256."
+    }
+  },
+  "findings": {
+    "map_object_descriptor_table": {
+      "file_range_start": "02E1C8",
+      "cpu_start": "85:E1C8",
+      "file_range_end_exclusive": "02E786",
+      "cpu_last_entry": "85:E778",
+      "signature": "AD 90",
+      "record_stride_bytes": 14,
+      "entries": 102,
+      "nonzero_24bit_pointers": 86,
+      "pointers_to_recognized_7byte_runs": 56,
+      "unique_pointer_targets": 53,
+      "targets_parsing_as_descriptor_arrays": 42,
+      "parsed_7byte_descriptors": 490,
+      "interpretation": "Probable table de placements/objets de carte : enregistrements AD 90 contenant un pointeur 24 bits vers des tableaux d'objets et des champs de coordonnées/attributs. Interprétation structurelle, pas encore confirmée par trace d'exécution."
+    },
+    "dialogue_descriptor": {
+      "stride_bytes": 7,
+      "fields": [
+        {
+          "offset": 0,
+          "size": 1,
+          "name": "mode_or_layout",
+          "observed_values": [
+            "01",
+            "02",
+            "03",
+            "04"
+          ]
+        },
+        {
+          "offset": 1,
+          "size": 1,
+          "name": "flags",
+          "observed_values": [
+            "00",
+            "80"
+          ]
+        },
+        {
+          "offset": 2,
+          "size": 2,
+          "name": "text_pointer",
+          "encoding": "little-endian 16-bit; no bank byte in this descriptor"
+        },
+        {
+          "offset": 4,
+          "size": 3,
+          "name": "sprite_or_portrait_pointer",
+          "encoding": "little-endian 24-bit",
+          "common_targets": [
+            "83:C841",
+            "83:C8A1",
+            "83:C86D"
+          ]
+        }
+      ],
+      "confidence": "high structural confidence from repeated aligned records and valid text/sprite targets; exact runtime semantics still need trace."
+    },
+    "bank_selection": {
+      "status": "unresolved",
+      "reason": "Le champ texte ne contient qu'un offset 16 bits. Le même offset peut donner des chaînes différentes selon la banque candidate ; la banque effective est donc fournie par le contexte de carte/script ou un état global non encore identifié.",
+      "required_evidence": "Trace Mesen pendant une interaction NPC : adresse 24 bits réellement lue par le moteur, DBR/PC et contexte WRAM."
+    }
+  },
+  "new_roots": [
+    {
+      "id": "D061AB6",
+      "offset_hex": "061AB6",
+      "offset": 400054,
+      "length": 9,
+      "terminator": "FE",
+      "english": "N)(heard a voice! And somehow, it never stopped\nticking. That's the power of love D",
+      "japanese": "せぶび<J:0F1>さ<J:0F6><J:0D0>え",
+      "raw_hex": "1f5a59f11cf6d015fe",
+      "jp_raw_hex": "1f5a59f11cf6d015fe",
+      "references": [
+        "F1:1C",
+        "F6:D0"
+      ],
+      "descriptor_pointer": {
+        "source_array": "01C307",
+        "source_record": "01C457",
+        "source_cpu": "83:C457",
+        "record_hex": "0480b59a41c883",
+        "text_pointer": "8C:9AB5",
+        "sprite_pointer": "83:C841"
+      },
+      "status": "added_to_catalog_as_todo_candidate"
+    },
+    {
+      "id": "D1A53BA",
+      "offset_hex": "1A53BA",
+      "offset": 1725370,
+      "length": 3,
+      "terminator": "FF",
+      "english": " want me to say?",
+      "japanese": "<J:0F7><J:00F>",
+      "raw_hex": "f70fff",
+      "jp_raw_hex": "f70fff",
+      "references": [
+        "F7:0F"
+      ],
+      "descriptor_pointer": {
+        "source_array": "10437F",
+        "source_record": "10438D",
+        "source_cpu": "A0:C38D",
+        "record_hex": "0480b9d341c883",
+        "text_pointer": "B4:D3B9",
+        "sprite_pointer": "83:C841"
+      },
+      "status": "added_to_catalog_as_todo_candidate"
+    },
+    {
+      "id": "D1B538C",
+      "offset_hex": "1B538C",
+      "offset": 1790860,
+      "length": 10,
+      "terminator": "FF",
+      "english": "1100Xface in the direction of an\nobject and push the action button. conducting",
+      "japanese": "1100ン<J:0F7><J:0E6><J:2F8>",
+      "raw_hex": "020201018ff7e6faf8ff",
+      "jp_raw_hex": "020201018ff7e6faf8ff",
+      "references": [
+        "F7:E6",
+        "FA:F8"
+      ],
+      "descriptor_pointer": {
+        "source_array": "102A9E",
+        "source_record": "102ACF",
+        "source_cpu": "A0:AACF",
+        "record_hex": "03808bd3a1c883",
+        "text_pointer": "B6:D38B",
+        "sprite_pointer": "83:C8A1"
+      },
+      "status": "added_to_catalog_as_todo_candidate"
+    }
+  ],
+  "unresolved_pointer_candidates": [
+    {
+      "id": "D0DB088",
+      "offset_hex": "0DB088",
+      "text_bank_candidate": "9B:B087",
+      "english_decode": "UI1KL",
+      "source_array": "101311",
+      "source_record": "101334",
+      "record_hex": "038087b0a1c883",
+      "status": "do_not_promote_yet",
+      "reason": "Très court et illisible sans contexte."
+    },
+    {
+      "id": "D2DB3C7",
+      "offset_hex": "2DB3C7",
+      "text_bank_candidate": "DB:B3C6",
+      "english_decode": "\\ntJsecret, OK? 5\\nsely 3\\nleft.",
+      "source_array": "10328E",
+      "source_records": [
+        "1032A3",
+        "1032AA",
+        "1032B1",
+        "1032B8"
+      ],
+      "status": "manual_review",
+      "reason": "Référencé quatre fois, mais décodage anglais incomplet/ambigu."
+    },
+    {
+      "id": "D207F04",
+      "offset_hex": "207F04",
+      "text_bank_candidate": "C1:7F03",
+      "english_decode": "0YK40Z",
+      "status": "ambiguous",
+      "reason": "Nombreuses références répétées, mais décodage non linguistique ; banque à confirmer."
+    },
+    {
+      "id": "D23B3B3",
+      "offset_hex": "23B3B3",
+      "text_bank_candidate": "C7:B3B2",
+      "english_decode": "mIFK5",
+      "status": "ambiguous",
+      "reason": "Décodage non linguistique ; ne pas ajouter au catalogue."
+    },
+    {
+      "id": "D255392",
+      "offset_hex": "255392",
+      "text_bank_candidate": "CA:D391",
+      "english_decode": "PXI(RtVn7M",
+      "status": "ambiguous",
+      "reason": "Décodage non linguistique ; ne pas ajouter au catalogue."
+    }
+  ],
+  "validation": {
+    "manifest_offsets_before": 2876,
+    "manifest_offsets_after": 2879,
+    "project_entries_before": 2908,
+    "project_entries_after": 2911,
+    "new_roots_pass_project_alpha_filter": true,
+    "new_roots_non_overlapping": true,
+    "rom_rebuild": "NOT RUN — aucune traduction française nouvelle ; les trois entrées restent todo.",
+    "emulator_trace": "NOT RUN — l'environnement de travail ne contient pas Mesen.exe ni une sauvegarde de jeu exploitable."
+  },
+  "next_step": "Charger une sauvegarde Mesen juste avant une interaction NPC et exécuter research/scripts/trace_event_dialogue_banks.lua. La trace donnera le pointeur 24 bits réel et permettra de lever l'ambiguïté de banque."
+}

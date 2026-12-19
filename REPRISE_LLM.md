@@ -429,3 +429,13 @@ rapport ne modifie pas le contenu de l'atelier testé. Constat historique
 précédent : alpha31 vérifiée dans
 `a931a31b67ad70a65135b8f8431ec584ea42812c` (66 empreintes, IPS/ROM alpha31
 `8b50ac64…`).
+
+## Alpha45 — chaîne de pointeurs dialogue/NPC (19 décembre 2026)
+
+Analyse statique des deux ROM sources exactes, empreintes toujours conformes. Une table de placements/objets marquée AD 90 a été identifiée en banque CPU 85:E1C8 (102 entrées, 86 pointeurs non nuls). Ses pointeurs 24 bits conduisent à des tableaux d'enregistrements de 7 octets : mode, flags, offset texte 16 bits, pointeur sprite/portrait 24 bits (souvent en banque 83). 42 tableaux ont été décodés, soit 490 descripteurs.
+
+Trois racines 0F auparavant absentes du catalogue sont maintenant référencées par ces descripteurs et ajoutées au projet en statut todo : D061AB6, D1A53BA et D1B538C. Elles ne sont pas traduites. D'autres cibles (D0DB088, D2DB3C7, D207F04, D23B3B3, D255392) restent ambiguës et ne sont pas importées.
+
+Limite importante : le descripteur ne stocke que l'offset texte sur 16 bits, pas la banque. Plusieurs banques peuvent donc donner une lecture plausible au même offset. Il faut une trace en jeu pour connaître la banque réellement sélectionnée. Le script Mesen research/scripts/trace_event_dialogue_banks.lua enregistre le pointeur 24 bits lu par le moteur, le PC/DBR et les variables de contexte. Charger une sauvegarde juste avant de parler à un PNJ, lancer ce script, effectuer l'interaction, puis transmettre les fichiers event_pointer_reader.tsv et event_pointer_setup.tsv.
+
+Aucune ROM n'est recompilée à cette étape : aucune traduction française nouvelle n'a encore été saisie.

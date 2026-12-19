@@ -3513,6 +3513,28 @@
       "family": "events"
     },
     {
+      "id": "D061AB6",
+      "offset": 400054,
+      "length": 9,
+      "raw_hex": "1f5a59f11cf6d015fe",
+      "english": "N)(heard a voice! And somehow, it never stopped\nticking. That's the power of love D",
+      "references": [
+        "F1:1C",
+        "F6:D0"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "せぶび<J:0F1>さ<J:0F6><J:0D0>え",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "1f5a59f11cf6d015fe",
+      "french": "",
+      "status": "todo",
+      "note": "Racine retrouvée par un descripteur dialogue à 83:C457 (04 80 B5 9A 41 C8 83) : texte 8C:9AB5, sprite 83:C841. Le 0F précède la chaîne et FE la termine. Préfixe « N) », suffixe « D » et kanji JP 0F1/0D0 à vérifier en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D094FD4",
       "offset": 610260,
       "length": 32,
@@ -63736,6 +63758,27 @@
       "family": "events"
     },
     {
+      "id": "D1A53BA",
+      "offset": 1725370,
+      "length": 3,
+      "raw_hex": "f70fff",
+      "english": " want me to say?",
+      "references": [
+        "F7:0F"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "<J:0F7><J:00F>",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f70fff",
+      "french": "",
+      "status": "todo",
+      "note": "Racine courte référencée par le descripteur A0:C38D (04 80 B9 D3 41 C8 83) : texte B4:D3B9, sprite 83:C841. Le fragment commence par une espace ; contexte de la réplique à retrouver avant traduction.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D1A700C",
       "offset": 1732620,
       "length": 9,
@@ -66387,6 +66430,28 @@
       "french": "D’où sortent-ils ?!",
       "status": "draft",
       "note": "Réplique de combat ; le japonais signifie plutôt « ils ne viennent toujours pas ? », différent de l’anglais. Traduction basée sur l’anglais, à vérifier en scène.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D1B538C",
+      "offset": 1790860,
+      "length": 10,
+      "raw_hex": "020201018ff7e6faf8ff",
+      "english": "1100Xface in the direction of an\nobject and push the action button. conducting",
+      "references": [
+        "F7:E6",
+        "FA:F8"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "1100ン<J:0F7><J:0E6><J:2F8>",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "020201018ff7e6faf8ff",
+      "french": "",
+      "status": "todo",
+      "note": "Racine référencée par le descripteur A0:AACF (03 80 8B D3 A1 C8 83) : texte B6:D38B, sprite 83:C8A1. Le début « 1100X » et la fin « conducting » semblent contenir des codes/éléments de contexte ; vérifier l'affichage en jeu avant traduction.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
