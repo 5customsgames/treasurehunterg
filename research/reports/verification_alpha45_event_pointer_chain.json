@@ -31,7 +31,12 @@
       "unique_pointer_targets": 53,
       "targets_parsing_as_descriptor_arrays": 42,
       "parsed_7byte_descriptors": 490,
-      "interpretation": "Probable table de placements/objets de carte : enregistrements AD 90 contenant un pointeur 24 bits vers des tableaux d'objets et des champs de coordonnées/attributs. Interprétation structurelle, pas encore confirmée par trace d'exécution."
+      "interpretation": "Probable table de placements/objets de carte : enregistrements AD 90 contenant un pointeur 24 bits vers des tableaux d'objets et des champs de coordonnées/attributs. Interprétation structurelle, pas encore confirmée par trace d'exécution.",
+      "additional_explicit_array": {
+        "file_offset": "01C307",
+        "descriptors": 97,
+        "reason": "Manually included descriptor array containing D061AB6; not one of the 42 arrays reached from the AD 90 map table."
+      }
     },
     "dialogue_descriptor": {
       "stride_bytes": 7,
@@ -233,7 +238,37 @@
     "new_roots_pass_project_alpha_filter": true,
     "new_roots_non_overlapping": true,
     "rom_rebuild": "NOT RUN — aucune traduction française nouvelle ; les trois entrées restent todo.",
-    "emulator_trace": "NOT RUN — l'environnement de travail ne contient pas Mesen.exe ni une sauvegarde de jeu exploitable."
+    "emulator_trace": "NOT RUN — l'environnement de travail ne contient pas Mesen.exe ni une sauvegarde de jeu exploitable.",
+    "independent_static_verification": "PASS — independently rerun against the two uploaded ROM ZIPs; SHA-256 and all four descriptor-to-text references match.",
+    "runtime_emulator_test": "NOT RUN — no emulator binary or savestate available."
   },
-  "next_step": "Charger une sauvegarde Mesen juste avant une interaction NPC et exécuter research/scripts/trace_event_dialogue_banks.lua. La trace donnera le pointeur 24 bits réel et permettra de lever l'ambiguïté de banque."
+  "next_step": "Charger une sauvegarde Mesen juste avant une interaction NPC et exécuter research/scripts/trace_event_dialogue_banks.lua. La trace donnera le pointeur 24 bits réel et permettra de lever l'ambiguïté de banque.",
+  "independent_static_verification": {
+    "status": "PASS",
+    "performed_in_local_runtime": true,
+    "source_roms_sha256_match": true,
+    "map_table": {
+      "entries": 102,
+      "nonzero_pointers": 86,
+      "unique_targets": 53,
+      "arrays_from_map_table": 42,
+      "descriptors_from_map_table": 490
+    },
+    "additional_explicit_array": {
+      "file_offset": "01C307",
+      "descriptor_count": 97
+    },
+    "totals_including_additional_array": {
+      "arrays": 43,
+      "descriptors": 587
+    },
+    "verified_roots": [
+      "D061AB6",
+      "D1A53BA",
+      "D1B538C",
+      "D2DB3C7"
+    ],
+    "root_checks": "All four 0F markers, raw text bytes, terminators, descriptor records, text CPU pointers, and sprite CPU pointers matched the supplied ROM bytes.",
+    "runtime_emulation": "NOT RUN — this environment has no Mesen/Mesen-agent executable or Mesen save-state file."
+  }
 }
