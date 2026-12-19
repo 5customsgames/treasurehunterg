@@ -1,0 +1,46 @@
+{
+  "version": "alpha41-unindexed-dialogue-review",
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "method": "Scan des racines 0F/FE avec décodage anglais et alignement japonais au même offset, complété par la revue des 86 candidats FE. Les résultats restent des pistes à vérifier dans le script événementiel et en jeu.",
+  "automatic_import": false,
+  "candidate_count": 154,
+  "catalogued_exclusions": [
+    "D0A30A0"
+  ],
+  "selected_from_full_readable_scan": [
+    "D029BA2",
+    "D05E425",
+    "D15C4C3",
+    "D194C31",
+    "D1AF951",
+    "D1AF9AC",
+    "D0F92D1",
+    "D1F7926"
+  ],
+  "additional_short_roots_from_fe_review": [
+    "D0A2D30",
+    "D0ABFC7",
+    "D0B5577",
+    "D0B9CD5",
+    "D0F259D",
+    "D0F38F9",
+    "D0F62B0"
+  ],
+  "new_entries_added": 15,
+  "remaining_full_scan_candidates": 146,
+  "fe_review": {
+    "total_candidates": 86,
+    "already_catalogued_or_overlapping_before_alpha41": 43,
+    "non_overlapping_candidates_before_alpha41": 43,
+    "added_in_alpha41": 8,
+    "remaining_non_overlapping_candidates_for_review": 35,
+    "note": "D0F92D1 figure à la fois dans le scan complet et dans la revue FE ; ne pas additionner les deux listes. Les candidats FE restants comprennent des fragments et des lectures corrompues."
+  },
+  "editorial_flags": [
+    "D029BA2 : l'anglais est un grognement, le japonais ressemble à un rire.",
+    "D05E425 : l'anglais parle de la jambe, le japonais de l'amour de Mail.",
+    "D1AF951 et D1AF9AC : divergence de sens entre anglais et japonais ; traductions basées sur l'anglais."
+  ],
+  "warning": "Aucune validation native en émulateur n'est revendiquée. Les 15 lignes restent au statut draft."
+}

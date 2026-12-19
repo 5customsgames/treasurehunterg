@@ -1,7 +1,7 @@
 {
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
-  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review.",
+  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu.",
   "offsets": [
     96553,
     96574,
@@ -36,6 +36,7 @@
     170673,
     170762,
     170783,
+    170914,
     171230,
     171259,
     171290,
@@ -67,6 +68,7 @@
     382679,
     382713,
     384198,
+    386085,
     386184,
     386356,
     387317,
@@ -362,6 +364,7 @@
     666743,
     666795,
     666818,
+    666928,
     667006,
     667041,
     667086,
@@ -877,6 +880,7 @@
     704123,
     704411,
     704428,
+    704455,
     704502,
     704548,
     704574,
@@ -1162,6 +1166,7 @@
     742615,
     742661,
     742698,
+    742775,
     742814,
     742872,
     742897,
@@ -1255,6 +1260,7 @@
     760916,
     760941,
     760987,
+    761045,
     761079,
     761194,
     761225,
@@ -1800,6 +1806,7 @@
     992576,
     992593,
     992633,
+    992669,
     992711,
     993113,
     993144,
@@ -1894,6 +1901,7 @@
     997383,
     997491,
     997576,
+    997625,
     997983,
     998045,
     998080,
@@ -1939,6 +1947,7 @@
     1006402,
     1006578,
     1006977,
+    1008304,
     1008475,
     1008510,
     1008729,
@@ -2028,6 +2037,7 @@
     1020493,
     1020542,
     1020593,
+    1020625,
     1020672,
     1020717,
     1020743,
@@ -2301,6 +2311,7 @@
     1420900,
     1420933,
     1421415,
+    1426627,
     1430743,
     1430762,
     1430794,
@@ -2580,6 +2591,7 @@
     1657825,
     1657849,
     1657894,
+    1657905,
     1657934,
     1657977,
     1658008,
@@ -2814,6 +2826,8 @@
     1767142,
     1767188,
     1767222,
+    1767761,
+    1767852,
     1799141,
     1863295,
     1863318,
@@ -2842,6 +2856,7 @@
     1866716,
     2062464,
     2062591,
+    2062630,
     2062661,
     2062765,
     2062802,
@@ -2888,10 +2903,20 @@
     "09ECDF": "Goat companion request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate."
   },
   "reviewed_short_offsets": [
+    666928,
+    761045,
+    992669,
+    997625,
+    1008304,
     1657550
   ],
   "short_evidence": {
-    "194ACE": "Three-byte FF stream after194A9B. Decodes again. and completes come again in preceding dialogue. Explicit manual source review, not emulator observation."
+    "194ACE": "Three-byte FF stream after194A9B. Decodes again. and completes come again in preceding dialogue. Explicit manual source review, not emulator observation.",
+    "0A2D30": "Racine courte FE, 0F présent dans les deux ROMs ; « Muki!! » / japonais « むきー！！！ », cri de frustration. Ajoutée au catalogue, traduction brouillon.",
+    "0B9CD5": "Racine courte FE, 0F présent dans les deux ROMs ; « Badam » / japonais « たらーり », onomatopée après échange de potion. Ajoutée au catalogue, adaptation française brouillon.",
+    "0F259D": "Seconde racine courte FE du même effet « Badam » / « たらーり » après échange de potion. Ajoutée au catalogue, adaptation française brouillon.",
+    "0F38F9": "Racine courte FE, 0F présent dans les deux ROMs ; « Next... » / japonais « つぎ…… », progression. Ajoutée au catalogue, traduction brouillon.",
+    "0F62B0": "Racine courte FE, 0F présent dans les deux ROMs ; « Yeouch! » / japonais « あちちち！ », interjection de chaleur. Ajoutée au catalogue, traduction brouillon."
   },
   "rejected_roots": [
     {
@@ -2937,6 +2962,11 @@
       "id": "D02938C",
       "offset": 168844,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D029BA2",
+      "offset": 170914,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Interjection ; le japonais ressemble plutôt à un rire, tandis que l’anglais exprime un grognement. Traduction basée sur l’anglais, à vérifier en scène."
     },
     {
       "id": "D029DBB",
@@ -2989,6 +3019,11 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D05E425",
+      "offset": 386085,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Divergence : le japonais parle de Mail et de l’amour qui brûle, l’anglais de la jambe. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
       "id": "D05E488",
       "offset": 386184,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
@@ -3034,6 +3069,11 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D0A2D30",
+      "offset": 666928,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Cri de frustration (« むきー！！！ ») ; adaptation française de l’interjection."
+    },
+    {
       "id": "D0A401B",
       "offset": 671771,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
@@ -3047,6 +3087,11 @@
       "id": "D0ABAC4",
       "offset": 703172,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0ABFC7",
+      "offset": 704455,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « なにをするんだ？ »."
     },
     {
       "id": "D0AE702",
@@ -3074,6 +3119,11 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D0B5577",
+      "offset": 742775,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « さっそく出発するかい？ »."
+    },
+    {
       "id": "D0B84E7",
       "offset": 754919,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
@@ -3082,6 +3132,56 @@
       "id": "D0B872F",
       "offset": 755503,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B9CD5",
+      "offset": 761045,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Onomatopée après l’échange de potion ; le japonais évoque une goutte, « Tadam ! » adapte l’effet anglais « Badam ». À vérifier en scène."
+    },
+    {
+      "id": "D0F259D",
+      "offset": 992669,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Même onomatopée de présentation que D0B9CD5, dans une seconde occurrence ; adaptation de l’effet anglais « Badam ». À vérifier en scène."
+    },
+    {
+      "id": "D0F38F9",
+      "offset": 997625,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Libellé court de progression ; japonais « つぎ…… »."
+    },
+    {
+      "id": "D0F62B0",
+      "offset": 1008304,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Interjection ; japonais « あちちち！ »."
+    },
+    {
+      "id": "D0F92D1",
+      "offset": 1020625,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique du cheval ; le japonais évoque un entraînement et contient le kanji non identifié <J:3BC>. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
+      "id": "D15C4C3",
+      "offset": 1426627,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; conserver la variable du nom du personnage."
+    },
+    {
+      "id": "D194C31",
+      "offset": 1657905,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « それでも行くのですかぁぁぁ？ »."
+    },
+    {
+      "id": "D1AF951",
+      "offset": 1767761,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique de combat ; le japonais dit plutôt « pas encore ? », contrairement à la question anglaise. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
+      "id": "D1AF9AC",
+      "offset": 1767852,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique de combat ; le japonais signifie plutôt « ils ne viennent toujours pas ? », différent de l’anglais. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
+      "id": "D1F7926",
+      "offset": 2062630,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « あんたたちも修行していくかね？ »."
     }
   ]
 }

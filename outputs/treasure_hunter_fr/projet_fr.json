@@ -806,6 +806,27 @@
       "family": "events"
     },
     {
+      "id": "D029BA2",
+      "offset": 170914,
+      "length": 14,
+      "raw_hex": "1111263d364811393a3f11ee02fe",
+      "english": "  Urk, not again... glaaaarg!",
+      "references": [
+        "EE:02"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "　うひゃひゃひゃひゃひゃ！",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "11142c452c452c452c452c450cfe",
+      "french": "Oh non, pas encore... Aaaaargh !",
+      "status": "draft",
+      "note": "Interjection ; le japonais ressemble plutôt à un rire, tandis que l’anglais exprime un grognement. Traduction basée sur l’anglais, à vérifier en scène.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D029CDE",
       "offset": 171230,
       "length": 16,
@@ -2195,6 +2216,27 @@
       "jp_alignment": "same_offset_candidate",
       "status": "draft",
       "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05E425",
+      "offset": 386085,
+      "length": 23,
+      "raw_hex": "fd7c0c001e441137303211343e112d403d393439320cfe",
+      "english": "Mail!\nMy leg is burning!",
+      "references": [
+        "FD:7C"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "メイルちゃん！\nぼくの愛が<J:167>えてるよー！",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "83638a22453f0c005c192af95c49f96715243a370e0cfe",
+      "french": "Mail ! Ma jambe brûle !",
+      "status": "draft",
+      "note": "Divergence : le japonais parle de Mail et de l’amour qui brûle, l’anglais de la jambe. Traduction basée sur l’anglais, à vérifier en scène.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -9061,6 +9103,25 @@
       "status": "draft",
       "note": "Lot Rouen/Iraat : brouillon confronté au japonais. Relecture en contexte et présentation en jeu à terminer.",
       "category": "tutorials",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A2D30",
+      "offset": 666928,
+      "length": 7,
+      "raw_hex": "1e4036340c0cfe",
+      "english": "Muki!!",
+      "references": [],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "むきー！！！",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "32180e0c0c0cfe",
+      "french": "Grrr !!!",
+      "status": "draft",
+      "note": "Cri de frustration (« むきー！！！ ») ; adaptation française de l’interjection.",
+      "category": "dialogues",
       "kind": "dialog",
       "family": "events"
     },
@@ -21262,6 +21323,28 @@
       "family": "events"
     },
     {
+      "id": "D0ABFC7",
+      "offset": 704455,
+      "length": 14,
+      "raw_hex": "fd08463d3011443a4011f5ee11fe",
+      "english": "What're you doing?  ",
+      "references": [
+        "FD:08",
+        "F5:EE"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "な、<F8:1A14>なにをするんだ？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "26c4f81a1426273e1e3a3f530bfe",
+      "french": "Hé, qu’est-ce que tu fais ?",
+      "status": "draft",
+      "note": "Réplique complète ; japonais aligné : « なにをするんだ？ ».",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0ABFF6",
       "offset": 704502,
       "length": 27,
@@ -27906,6 +27989,27 @@
       "family": "events"
     },
     {
+      "id": "D0B5577",
+      "offset": 742775,
+      "length": 13,
+      "raw_hex": "1d302c41343932113e3af30dfe",
+      "english": "Leaving so soon? ",
+      "references": [
+        "F3:0D"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "さっそく出発するかい？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "1c482019ccfa321e3a17130bfe",
+      "french": "Vous partez déjà ?",
+      "status": "draft",
+      "note": "Réplique complète ; japonais aligné : « さっそく出発するかい？ ».",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0B559E",
       "offset": 742814,
       "length": 27,
@@ -30158,6 +30262,25 @@
       "french": "Merci, merci ! Attends, je vais\nt'offrir une Potion extrême !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0B9CD5",
+      "offset": 761045,
+      "length": 8,
+      "raw_hex": "132c2f2c381111fe",
+      "english": "Badam  ",
+      "references": [],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "　　　たらーり",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "11111121380e39fe",
+      "french": "Tadam !",
+      "status": "draft",
+      "note": "Onomatopée après l’échange de potion ; le japonais évoque une goutte, « Tadam ! » adapte l’effet anglais « Badam ». À vérifier en scène.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -42731,6 +42854,25 @@
       "family": "events"
     },
     {
+      "id": "D0F259D",
+      "offset": 992669,
+      "length": 8,
+      "raw_hex": "11132c2f2c380cfe",
+      "english": " Badam!",
+      "references": [],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "　　　たらーり",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "11111121380e39fe",
+      "french": "Tadam !",
+      "status": "draft",
+      "note": "Même onomatopée de présentation que D0B9CD5, dans une seconde occurrence ; adaptation de l’effet anglais « Badam ». À vérifier en scène.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0F25C7",
       "offset": 992711,
       "length": 22,
@@ -44903,6 +45045,27 @@
       "family": "events"
     },
     {
+      "id": "D0F38F9",
+      "offset": 997625,
+      "length": 6,
+      "raw_hex": "fa22474747fe",
+      "english": "Next...",
+      "references": [
+        "FA:22"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "つぎ………。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "234afd02c5fe",
+      "french": "Suivant...",
+      "status": "draft",
+      "note": "Libellé court de progression ; japonais « つぎ…… ».",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0F3A5F",
       "offset": 997983,
       "length": 58,
@@ -45949,6 +46112,27 @@
       "french": "Je m'occupe de Mora. Vous, trouvez\nPapi !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0F62B0",
+      "offset": 1008304,
+      "length": 6,
+      "raw_hex": "2a303af1f4fe",
+      "english": "Yeouch! ",
+      "references": [
+        "F1:F4"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "あちちち！",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "122222220cfe",
+      "french": "Aïe ! Ça brûle !",
+      "status": "draft",
+      "note": "Interjection ; japonais « あちちち！ ».",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -47954,6 +48138,28 @@
       "french": "Revenez plus tard ! Hiii !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0F92D1",
+      "offset": 1020625,
+      "length": 33,
+      "raw_hex": "19304411fd090c111a4638112c113e2e333a372c3d11333a3d3e304700f04111fe",
+      "english": "Hey there! I'm a scholar horse.\nWould you mind if I came with you?  ",
+      "references": [
+        "FD:09",
+        "F0:41"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "ひひーん！　わし、修行<J:3BC>。\nおまえたち修行して行くひーん？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "2c2c0e3f0c113d1dc4fa1fc9fbbcc5001630152122fa1fc91d24c9192c0e3f0bfe",
+      "french": "Salut ! Je suis un cheval savant.\nJe peux vous accompagner ?",
+      "status": "draft",
+      "note": "Réplique du cheval ; le japonais évoque un entraînement et contient le kanji non identifié <J:3BC>. Traduction basée sur l’anglais, à vérifier en scène.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -54132,6 +54338,30 @@
       "french": "Je vais délivrer tous ceux qui\nsont enfermés dans les cristaux.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D15C4C3",
+      "offset": 1426627,
+      "length": 13,
+      "raw_hex": "f80c004811fd03112f3aee5efe",
+      "english": "<F8:0C00>, what do we do!? ",
+      "references": [
+        "FD:03",
+        "EE:5E"
+      ],
+      "controls": [
+        "<F8:0C00>"
+      ],
+      "confidence": "candidate",
+      "japanese": "あんちゃん　どうする！？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "123f22453f1157141e3a0c0bfe",
+      "french": "<F8:0C00>, qu’est-ce qu’on fait ?!",
+      "status": "draft",
+      "note": "Réplique complète ; conserver la variable du nom du personnage.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -60516,6 +60746,29 @@
       "family": "events"
     },
     {
+      "id": "D194C31",
+      "offset": 1657905,
+      "length": 15,
+      "raw_hex": "15303e3b34ef6411fd4411fd0f0bfe",
+      "english": "Despite that, you're still going?",
+      "references": [
+        "EF:64",
+        "FD:44",
+        "FD:0F"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "それでも行くのですかぁぁぁ？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "203b5634c9192a561e174040400bfe",
+      "french": "Vous partez malgré tout ?",
+      "status": "draft",
+      "note": "Réplique complète ; japonais aligné : « それでも行くのですかぁぁぁ？ ».",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D194C4E",
       "offset": 1657934,
       "length": 39,
@@ -65709,6 +65962,54 @@
       "family": "events"
     },
     {
+      "id": "D1AF951",
+      "offset": 1767761,
+      "length": 20,
+      "raw_hex": "f80c000c0c11fd18463e11fd1b0c11fdaced49fe",
+      "english": "<F8:0C00>!! There's more! Where are\nthey all coming from!? ",
+      "references": [
+        "FD:18",
+        "FD:1B",
+        "FD:AC",
+        "ED:49"
+      ],
+      "controls": [
+        "<F8:0C00>"
+      ],
+      "confidence": "candidate",
+      "japanese": "<F8:0C00>！！　まだか！\nまだ来ないか！？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f80c000c0c113053170c003053d92613170c0bfe",
+      "french": "<F8:0C00> !! Il y en a encore ?!\nD’où sortent-ils tous ?!",
+      "status": "draft",
+      "note": "Réplique de combat ; le japonais dit plutôt « pas encore ? », contrairement à la question anglaise. Traduction basée sur l’anglais, à vérifier en scène.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D1AF9AC",
+      "offset": 1767852,
+      "length": 10,
+      "raw_hex": "fdac463d3011ed4a11fe",
+      "english": "Where're they coming from!?  ",
+      "references": [
+        "FD:AC",
+        "ED:4A"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "まだ来ないのか！？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "3053d926132a170c0bfe",
+      "french": "D’où sortent-ils ?!",
+      "status": "draft",
+      "note": "Réplique de combat ; le japonais signifie plutôt « ils ne viennent toujours pas ? », différent de l’anglais. Traduction basée sur l’anglais, à vérifier en scène.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D1B73E5",
       "offset": 1799141,
       "length": 14,
@@ -66328,6 +66629,28 @@
       "french": "Une simple bonne femme ? Erreur !\nJe pratique les arts du combat !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier. JP pas une simple dame : pratiquante/ascète 修行者, pas étudiante ordinaire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D1F7926",
+      "offset": 2062630,
+      "length": 17,
+      "raw_hex": "153a11443a4011fd2b113f3a11ed6511fe",
+      "english": "Do you want to study, too?  ",
+      "references": [
+        "FD:2B",
+        "ED:65"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "あんたたちも修行していくかね？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "123f21212234fa1fc91d24131917290bfe",
+      "french": "Vous voulez aussi vous exercer ?",
+      "status": "draft",
+      "note": "Réplique complète ; japonais aligné : « あんたたちも修行していくかね？ ».",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
