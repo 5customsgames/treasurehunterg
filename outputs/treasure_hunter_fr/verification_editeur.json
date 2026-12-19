@@ -55,6 +55,12 @@
     "Locations expose the two-line label, its own limit and an unrestricted glossary name",
     "Location width violations are reported while editing",
     "French accented place names use the dedicated small font validator",
+    "In-game banner candidates form their own editable category",
+    "Banner candidate row is editable with its French draft, the pool limit, the flag requirement and its English decode",
+    "Banner overlong edit is rejected in editor",
+    "Banner edit rejects accents and digits missing from the event font",
+    "Banner edits mark the project dirty",
+    "Aged Cave banner exposes its English source, provenance meta and French draft",
     "Reflow changes only whitespace and marks project dirty",
     "Reflow keeps question punctuation with its preceding word",
     "Reflow is undone in a single undo operation",
@@ -83,8 +89,8 @@
     "Full IPS carries records over the intro tilemap, credits grid and relocated intro font zones"
   ],
   "files_sha256": {
-    "thg_editor.py": "8559f419cfc9032623532e65a99ab147e610eec6cc69db3a8229bb10e11a0f2d",
-    "thg_project.py": "b264361407aa633289d051b63166aaaff2099a56f0e863830c4ea03891a4fd84",
+    "thg_editor.py": "2bf25f1fdf0c1647d9ee56bdd72bb0e3ef889c9f8262de5c000d081da074a185",
+    "thg_project.py": "34eb9017ca6716c42b47b7f52a05b061bee0787312d4e0bb3fe7ecdbbc423031",
     "thg_cine.py": "742b84299d9df7543733762d872de11304a7a71a935f30a82471086a690aea24",
     "thg_codec.py": "73ea0f4c8065b32bc340463a94ff241c8f59b0978b7be98f7055879642996fe1",
     "thg_graphics.py": "998ec88bc8b9c39af011bb3d38666bd1cd52d551206054927c8fdb02158c56cc",
@@ -97,8 +103,9 @@
     "battle_banner_font.json": "ee5d24d26ef203eabc312fa177f2475c63567c06dc3a6adfbcc50bc58cfd3f21",
     "thg_credits.py": "8b9307b671c8fda494d52f52e1cb4e98e77688a1091b9b82a1b14e3de7807b59",
     "thg_places.py": "922e903a92c154af1d9433a19187ac7d6458ade1ed27b7fdf1160a2b048c37f7",
+    "thg_places_banners.py": "980a02d4241cf63846f85020462e6ca0ec9a3d5187296d13912365e6a02df7f1",
     "thg_lz.py": "b6f4a5e0fcc70fb8e82262a01f87edff397e0cd2d6f15964454f2b4cd0da3b0e",
-    "projet_fr.json": "b9f4fbf7a72438fcced96522d7a73d4596ed685da257911b6d7f9c82621f155c"
+    "projet_fr.json": "db625a805627080fb26f41a9e212ad65cd5adb4713a8dfad06554c5080743fea"
   },
   "limitations": "No certification of every visual layout or native file dialog."
 }

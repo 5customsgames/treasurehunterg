@@ -127,14 +127,14 @@ assert expand(fe_rom,fixture['offset'])==c.encode('Vous jouez ?')
 record('A four-byte FE question uses a relay, preserves FE and leaves following choice events intact')
 
 for row in project['assets']:
- if row.get('family') in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner','hud_status'):continue
+ if row.get('family') in ('menu_graphics','place_labels','place_banners','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner','hud_status'):continue
  bank={'battle_units':0x160000,'menu_messages':0x18000}.get(row['family'],0xe0000)
  if row['category']=='combat_messages':bank=0x28000
  actual_pc=row['offset'] if row['pointer_offset'] is None else bank+struct.unpack_from('<H',result,row['pointer_offset'])[0]-0x8000
  actual=expand(result,actual_pc)
  expected=c.encode(row['french']) if row['french'] else expand(base,row['offset'])
  assert actual==expected,(row['id'],actual,expected)
-record(f"All {sum(e.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner','hud_status') for e in project['assets'])} inventory/battle/ability/menu fields match their translation or preserve their own English source")
+record(f"All {sum(e.get('family') not in ('menu_graphics','place_labels','place_banners','title_graphics','interface_graphics','inventory_commands','battle_announcements','battle_banner','hud_status') for e in project['assets'])} inventory/battle/ability/menu fields match their translation or preserve their own English source")
 combat_project=copy.deepcopy(empty)
 combat=next(e for e in combat_project['assets'] if e['id']=='C000.message')
 combat['french']='<F8:0E> dort.'
@@ -203,6 +203,35 @@ rejection('Uncurated dialogs still reject inserted name commands',dialog_mutatio
 rejection('Restored companion names cannot be swapped',dialog_mutation('D190EA2','<F8:0C03><F8:0C02>'))
 rejection('Restored companion names reject an injected jump',dialog_mutation('D190EA2','<F8:0C02><F8:0C03><F8:06008080>'))
 rejection('Unsupported characters are rejected',asset_mutation('I081.name',french='Potion ☃'))
+import thg_places_banners as pb
+banner_row=next(e for e in project['assets'] if e.get('id')=='PB005')
+assert banner_row['offset']==0x2472C6
+assert banner_row['french']=="Grotte d'Irato" and banner_row['status']=='draft'
+assert result[pb.BLOCK:pb.GAP_END]==base[pb.BLOCK:pb.GAP_END]
+record('The banner pool 2472A7-247540 is never written while place_banners_active is false, even with 46 French drafts')
+assert not report.get('place_banners_pool')
+flag_on=copy.deepcopy(project);flag_on['place_banners_active']=True
+on_rom,on_report=p.build_project(base,flag_on)
+assert on_report['place_banners_pool']['translated']==46
+assert on_rom[pb.BLOCK:pb.GAP_END]!=base[pb.BLOCK:pb.GAP_END]
+outside=[i for i,(a,b) in enumerate(zip(result,on_rom)) if a!=b and not (pb.BLOCK<=i<pb.GAP_END) and not (0x7fdc<=i<0x7fe0)]
+assert not outside,outside[:10]
+record('With the flag on, only the banner pool and the checksum change; every other byte is identical')
+new_entries=list(pb.decode_block(on_rom,limit=pb.GAP_END).values())
+old_entries=list(pb.decode_block(base,limit=pb.GAP_END).values())
+assert len(new_entries)==len(old_entries)==47
+for index,(oraw,nraw) in enumerate(zip(old_entries,new_entries)):
+ draft=pb.FR_DRAFTS.get(f'PB{index:03d}','')
+ if draft:assert nraw==bytes(c.REVERSE[ch] for ch in draft)+b'\xff',(index,nraw)
+ else:assert nraw==oraw,(index,nraw)
+record('The rebuilt pool keeps order, encodes every draft and preserves the untranslated PB044 bytes exactly')
+flag_off_copy=copy.deepcopy(flag_on);flag_off_copy['place_banners_active']=False
+next(e for e in flag_off_copy['assets'] if e['id']=='PB000')['french']=''
+off_rom,_=p.build_project(base,flag_off_copy)
+assert off_rom[pb.BLOCK:pb.GAP_END]==base[pb.BLOCK:pb.GAP_END]
+record('An empty french field with the flag off still leaves the pool untouched')
+rejection('A banner row over sixteen characters is rejected',asset_mutation('PB005',french="Grotte d'Irato XX"))
+rejection('A banner row with accents or digits is rejected',asset_mutation('PB005',french='Forêt de Zaza 2'))
 
 diagnostic=Path('work/diagnostics');diagnostic.mkdir(exist_ok=True)
 font=c.french_font(base)

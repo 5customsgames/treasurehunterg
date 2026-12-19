@@ -9,6 +9,7 @@ import struct
 from collections import defaultdict,Counter
 import thg_graphics
 import thg_places
+import thg_places_banners
 import thg_title
 import thg_interface
 import thg_hud_status
@@ -80,7 +81,7 @@ def candidates(rom):
 CATEGORIES={'dialogues':'Dialogues','items':'Objets','equipment':'Équipements',
             'key_items':'Objets clés','bestiary':'Ennemis / bestiaire',
             'skills':'Compétences','places':'Lieux','menus':'Menus','tutorials':'Tutoriels','combat_messages':'Messages de combat','hud':'HUD / panneau de statut',
-            'credits':'Crédits de fin','intro':'Intro'}
+            'credits':'Crédits de fin','intro':'Intro','place_banners':'Lieux en jeu (bannières)'}
 
 
 def inventory_entries(rom,jp=None,kanji=None):
@@ -257,7 +258,7 @@ def extract_project(rom,jp=None,kanji=None,english_traces=(),japanese_traces=())
                 row.update(japanese=text,jp_raw_hex=jp[p:p+n].hex(),
                            jp_alignment='observed' if p in jp_observed else 'same_offset_identical_header' if p in thg_battle_tutorials.OFFSETS else 'same_offset_candidate')
             except (ValueError,IndexError,KeyError):pass
-    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom,jp)+thg_hud_status.entries(rom,jp)+thg_inventory_commands.entries(rom,jp)+thg_battle_announcements.entries(rom,jp,kanji)+thg_battle_banner.entries(rom,jp)
+    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_places_banners.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom,jp)+thg_hud_status.entries(rom,jp)+thg_inventory_commands.entries(rom,jp)+thg_battle_announcements.entries(rom,jp,kanji)+thg_battle_banner.entries(rom,jp)
     return dict(format='thg-fr-dialogs-1',source_sha256=SOURCE_SHA256,
                 japanese_sha256=JP_SHA256 if jp is not None else None,
                 scope='Event-0F candidates plus guarded event-0E00 battle tutorials; complete text coverage remains unproven.',
@@ -387,6 +388,7 @@ def encoded_widths(raw,rom,font):
 
 
 def validate_asset(row,rom,font):
+    if row.get('family')=='place_banners':return thg_places_banners.validate_text(row['id'],row['french'])
     if row.get('family')=='battle_banner':return thg_battle_banner.validate_text(row['id'],row['french'])
     if row.get('family')=='battle_announcements':return thg_battle_announcements.validate(row,rom,font,encoded_widths)
     if row.get("family")=="inventory_commands":return thg_inventory_commands.validate_text(row["id"],row["french"])
@@ -561,7 +563,7 @@ def build_project(rom,project):
         for field in ('offset','length','raw_hex','english','references','controls'):
             if row.get(field)!=ref[field]:raise ValueError(f"{row['id']} : métadonnée source modifiée ({field}).")
         if row.get('french'):selected.append(row)
-    asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_hud_status.entries(rom)+thg_inventory_commands.entries(rom)+thg_battle_announcements.entries(rom)+thg_battle_banner.entries(rom)
+    asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_places_banners.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_hud_status.entries(rom)+thg_inventory_commands.entries(rom)+thg_battle_announcements.entries(rom)+thg_battle_banner.entries(rom)
     asset_canonical={e['id']:e for e in asset_source};asset_rows=project.get('assets',[])
     if len(asset_rows)!=len(asset_canonical) or {e['id'] for e in asset_rows}!=set(asset_canonical):
         raise ValueError('Catalogue inventaire / bestiaire / compétences / menus / lieux incomplet ou dupliqué. Mettre à jour le projet avec conservation des retouches.')
@@ -604,7 +606,7 @@ def build_project(rom,project):
     selected_by_id={e['id']:e for e in selected_assets}
     original_stubs={};private_stubs={}
     for row in selected_assets:
-        if row.get('build_support') in ('choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','bitmap_hud','inventory_command_graphics','direct_announcement','compressed_battle_banner'):continue
+        if row.get('build_support') in ('choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','bitmap_hud','inventory_command_graphics','direct_announcement','compressed_battle_banner') or row.get('family')=='place_banners':continue
         raw,widths=compiled_assets[row['id']]
         if row['family']=='battle_units':
             body=near_battle.allocate(len(raw)+1)
@@ -767,7 +769,22 @@ def build_project(rom,project):
         for row in places:
             changes.append(dict(id=row['id'],family=row['family'],resource=body,compressed_bytes=len(packed),font_resource=font_body,font_compressed_bytes=len(font_packed),widths=compiled_assets[row['id']][1]))
             if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
-    used={v for row in selected+selected_assets if row.get('family') not in ('menu_graphics','place_labels','title_graphics','interface_graphics','hud_status','inventory_commands','battle_banner') for v in encode(row['french']) if v in font}
+    banners=[row for row in selected_assets if row.get('family')=='place_banners']
+    pool_details=None
+    if banners and project.get('place_banners_active'):
+        pool=thg_places_banners.build(rom,[row for row in asset_rows if row.get('family')=='place_banners'])
+        start=thg_places_banners.BLOCK;length=thg_places_banners.CAPACITY
+        if any(start<p+n and start+length>p for p,n in protected_writes):
+            raise ValueError('Chevauchement du pool de bannières de lieux.')
+        result[start:start+length]=pool
+        protected_writes.append((start,length))
+        pool_details=dict(resource=start,capacity=length,pool_bytes=len(pool),translated=len(banners))
+        for row in banners:
+            changes.append(dict(id=row['id'],family=row['family'],resource=start,widths=compiled_assets[row['id']][1]))
+            if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
+    elif banners:
+        warnings.append('place_banners_active faux : traductions de bannières ignorées, ROM de référence inchangée (consommateur jamais observé en émulation).')
+    used={v for row in selected+selected_assets if row.get('family') not in ('menu_graphics','place_labels','place_banners','title_graphics','interface_graphics','hud_status','inventory_commands','battle_banner') for v in encode(row['french']) if v in font}
     for code in used:
         start=FONT+(code-1)*22;result[start:start+22]=font[code]
         protected_writes.append((start,22))
@@ -792,6 +809,7 @@ def build_project(rom,project):
                              near_battle_allocations=near_battle.regions,near_menu_allocations=near_menu.regions,native_table_banks=sorted(native.used_banks),
                              allowed_write_spans=protected_writes,
                              battle_banner_details=banner_details,battle_announcement_details=announcement_details,near_announcement_allocations=near_announcements.regions,inventory_command_details=inventory_details,near_inventory_allocations=near_inventory.regions,inventory_font_allocations=near_inventory_font.regions,
+                             place_banners_translated=counts['place_banners'],place_banners_pool=pool_details,
                              changes=changes,font_codes=sorted(used),warnings=warnings,
                              bottom_bar_pv=bool(project.get('bottom_bar_pv')),
                              cinema=cinema,

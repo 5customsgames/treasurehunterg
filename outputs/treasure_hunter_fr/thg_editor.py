@@ -5,6 +5,7 @@ import re
 import thg_battle_tutorials
 import thg_inventory_commands
 import thg_hud_status
+import thg_places_banners
 from pathlib import Path
 import tkinter as tk
 from tkinter import ttk,filedialog,messagebox
@@ -151,7 +152,7 @@ class Editor:
     def category_changed(self,_=None):
         self.field_filter.set('Tous les champs');self.role_filter.set('Tous les rôles')
         category=next((key for key,label in CATEGORIES.items() if label==self.category.get()),None)
-        values=('Tous les champs','Répliques') if category in ('dialogues','tutorials') else ('Tous les champs','Noms') if category=='bestiary' else ('Tous les champs','Noms','Descriptions') if category=='skills' else ('Tous les champs','Noms','Descriptions','Effets en combat') if category in ('items','equipment','key_items') else ('Tous les champs','Noms') if category=='places' else ('Tous les champs','Noms','Descriptions','Effets en combat','Répliques')
+        values=('Tous les champs','Répliques') if category in ('dialogues','tutorials') else ('Tous les champs','Noms') if category=='bestiary' else ('Tous les champs','Noms','Descriptions') if category=='skills' else ('Tous les champs','Noms','Descriptions','Effets en combat') if category in ('items','equipment','key_items') else ('Tous les champs','Noms') if category in ('places','place_banners') else ('Tous les champs','Noms','Descriptions','Effets en combat','Répliques')
         if category in ('menus','combat_messages','hud','credits','intro'):values=('Tous les champs','Messages')
         elif category is None:values=(*values,'Messages')
         self.fields_widget.configure(values=values)
@@ -163,6 +164,14 @@ class Editor:
         row=dict(self.rows[self.current]);row['french']=self.fr.get('1.0','end-1c')
         if row.get('family') in ('credits','intro'):
             self.screen_line_status(row);return
+        if row.get('family')=='place_banners':
+            if not row['french']:self.validation.set('Vide : le texte anglais d’origine sera conservé.');return
+            if self.rom is None:self.validation.set('Choisissez la ROM anglaise pour vérifier les glyphes et la largeur.');return
+            try:raw,widths=validate_asset(row,self.rom,self.font)
+            except ValueError as exc:self.validation.set(str(exc));return
+            actif=bool(self.project.get('place_banners_active')) if self.project else False
+            etat='drapeau place_banners_active actif : écriture au build' if actif else 'drapeau place_banners_active inactif : aucune écriture au build, ROM de référence inchangée'
+            self.validation.set(f"Pool de bannières 2472A7 : {len(row['french'])}/{thg_places_banners.MAX_TEXT} caractères ({widths[0]} px) · police événement sans accents ni chiffres · {etat}.");return
         if not row.get('active',True):
             self.validation.set('Champ de remplissage ou inutilisé : conserver la valeur source.');return
         if not row['french']:self.validation.set('Vide : le texte anglais sera conservé.');return
@@ -292,7 +301,7 @@ class Editor:
             limit=CREDITS_LINE_MAX if row.get('family')=='credits' else INTRO_LINE_MAX
             self.meta.configure(text=f"{CATEGORIES[row['family']]} · {screen} · {limit} caractères maximum par ligne\n{row['id']} · police de tuiles d'origine, pas d'alignement japonais\nAnglais d'origine : {en_ref}",justify='left',anchor='w',wraplength=700)
         else:
-            alignment={'tilemap_index':'lié par table de tuiles','record_pointer':'lié par table','observed':'lu en jeu','same_offset_candidate':'à vérifier','none':'non aligné'}.get(row['jp_alignment'],row['jp_alignment'])
+            alignment={'tilemap_index':'lié par table de tuiles','record_pointer':'lié par table','observed':'lu en jeu','same_offset_candidate':'à vérifier','same_start_candidate':'même départ, à vérifier','none':'non aligné'}.get(row['jp_alignment'],row['jp_alignment'])
             self.meta.configure(text=f"{CATEGORIES.get(row.get('category','dialogues'))} · {subject+' · ' if subject else ''}{field} · {role}\n{row['id']} · ROM {row['offset']:06X} · Japonais : {alignment}",justify='left',anchor='w',wraplength=700)
         self.loading=False;self.check()
 

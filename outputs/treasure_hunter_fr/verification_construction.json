@@ -33,13 +33,19 @@
     "Uncurated dialogs still reject inserted name commands",
     "Restored companion names cannot be swapped",
     "Restored companion names reject an injected jump",
-    "Unsupported characters are rejected"
+    "Unsupported characters are rejected",
+    "The banner pool 2472A7-247540 is never written while place_banners_active is false, even with 46 French drafts",
+    "With the flag on, only the banner pool and the checksum change; every other byte is identical",
+    "The rebuilt pool keeps order, encodes every draft and preserves the untranslated PB044 bytes exactly",
+    "An empty french field with the flag off still leaves the pool untouched",
+    "A banner row over sixteen characters is rejected",
+    "A banner row with accents or digits is rejected"
   ],
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "built_sha256": "4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851",
   "patch_sha256": "32db3c7aca6015e64ccbe5597fbfeb56ba49b3badf1fe905cc118c233ce39bbc",
   "counts": {
-    "translated": 3608,
+    "translated": 3654,
     "dialog_translated": 2837,
     "inventory_translated": 403,
     "bestiary_translated": 102,
