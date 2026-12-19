@@ -1,7 +1,7 @@
 {
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
-  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion. Alpha43 ajoute quinze racines FE non indexées après revue du contexte local et signatures dans Alpha42 ; quatorze répliques parentes sont resegmentées pour éviter les répétitions. Les routes d'événement et l'alignement JP restent à confirmer en émulateur.",
+  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion. Alpha43 ajoute quinze racines FE non indexées après revue du contexte local et signatures dans Alpha42 ; quatorze répliques parentes sont resegmentées pour éviter les répétitions. Les routes d'événement et l'alignement JP restent à confirmer en émulateur. Alpha44 : les deux ROMs sources exactes ont été fournies et leurs SHA-256 correspondent aux signatures attendues. Re-scan 0F avec comparaison JP : 145 candidats non indexés restants, tous octet-pour-octet identiques entre les ROMs ; aucun n'a été promu automatiquement. Les 20 candidats FE en attente ont été examinés : 2 fragments imbriqués et 18 faux positifs/flux de contrôle. Treize racines supplémentaires où seul l'anglais porte 0F sont des fragments courts de quatre octets, sans boîte autonome.",
   "offsets": [
     96553,
     96574,
@@ -2956,6 +2956,121 @@
       "reason": "Dictionary index 0F inside FB:0F at 02F619, not event byte. Parent status stream starts 02F613, ends 02F625: <F8:0E> is dreaming of delusion."
     },
     {
+      "id": "D0A267F",
+      "offset": 665215,
+      "reason": "Fragment imbriqué dans la racine D0A2675 (même boîte « Well, the going price for frogs… ») ; le 0F intérieur est un faux début."
+    },
+    {
+      "id": "D0A5A77",
+      "offset": 678519,
+      "reason": "Référence F0:1C isolée, pas de réplique autonome ; octets identiques entre ROM anglaise et japonaise."
+    },
+    {
+      "id": "D0A74F4",
+      "offset": 685300,
+      "reason": "Fragment imbriqué dans la racine D0A74EE (« The going price is… ») ; le 0F intérieur est un faux début."
+    },
+    {
+      "id": "D0AF239",
+      "offset": 717369,
+      "reason": "Décodage anglais corrompu (« xylH… »), octets identiques entre ROM anglaise et japonaise."
+    },
+    {
+      "id": "D0B2788",
+      "offset": 731016,
+      "reason": "Fragment F0:01 et texte de contrôle « go, <F8:0C03>! » ; octets identiques, pas de phrase autonome."
+    },
+    {
+      "id": "D0B6884",
+      "offset": 747652,
+      "reason": "Fragment F0:01 tronqué ; octets identiques, pas de phrase autonome."
+    },
+    {
+      "id": "D0B7253",
+      "offset": 750163,
+      "reason": "Faux décodage de fragment dictionnaire F7:FC ; octets identiques."
+    },
+    {
+      "id": "D0B7495",
+      "offset": 750741,
+      "reason": "Mélange de fragments F4:BD/F0:01 et texte illisible ; octets identiques."
+    },
+    {
+      "id": "D0C44D5",
+      "offset": 804053,
+      "reason": "Flux de commandes/données FA:08, pas de phrase lisible ; octets identiques."
+    },
+    {
+      "id": "D0C7F5B",
+      "offset": 819035,
+      "reason": "Flux de commandes et caractères aléatoires ; octets identiques."
+    },
+    {
+      "id": "D0CCB77",
+      "offset": 838519,
+      "reason": "Données numériques/contrôle, pas de phrase ; octets identiques."
+    },
+    {
+      "id": "D0CE790",
+      "offset": 845712,
+      "reason": "Commande F8:02FF00 isolée ; pas de texte."
+    },
+    {
+      "id": "D0CF735",
+      "offset": 849717,
+      "reason": "Flux de commandes F3/F1 et données de mise en page ; fragments anglais accidentels, octets identiques."
+    },
+    {
+      "id": "D0D6136",
+      "offset": 876854,
+      "reason": "Suite de retours à la ligne uniquement ; pas de dialogue."
+    },
+    {
+      "id": "D0DA472",
+      "offset": 894066,
+      "reason": "Décodage aléatoire « NFtdk. », pas de phrase."
+    },
+    {
+      "id": "D0E0D65",
+      "offset": 920933,
+      "reason": "Données binaires et contrôles F4:2B, décodage anglais non linguistique ; octets identiques."
+    },
+    {
+      "id": "D0EB8A2",
+      "offset": 964770,
+      "reason": "Même faux décodage F7:FC que D0B7253 ; octets identiques."
+    },
+    {
+      "id": "D0F0121",
+      "offset": 983329,
+      "reason": "Séquence de valeurs numériques et caractères aléatoires ; octets identiques."
+    },
+    {
+      "id": "D0F6BC4",
+      "offset": 1010628,
+      "reason": "Même fragment F0:01 que D0B2788 ; octets identiques."
+    },
+    {
+      "id": "D0F6E09",
+      "offset": 1011209,
+      "reason": "Fragment F0:01 + référence EE:A9, décodage non linguistique ; octets identiques."
+    },
+    {
+      "id": "D16C196",
+      "offset": 1491350,
+      "reason": "Fragment FF mêlant octets de contrôle/binaire et fin de texte accidentelle ; pas de racine de dialogue indépendante."
+    },
+    {
+      "id": "D1CD111",
+      "offset": 1888529,
+      "reason": "Faux positif FE : séquence de données/arguments F8:00 ; décodage anglais et japonais incohérent, suffixe 82 FE après le terminateur apparent."
+    },
+    {
+      "id": "D1EDD8E",
+      "offset": 2022798,
+      "reason": "Fragment de référence dictionnaire F7:FC/FF, pas de réplique autonome."
+    },
+    {
       "offset": 3113614,
       "reason": "Candidate lies inside a native compressed graphics stream, not an event script.",
       "resource_start": 3112992,
@@ -2987,21 +3102,6 @@
       "decoded_sha256": "dad2a48a9aea9c9a820ffca0fe4f11ddfe1227a6d0c8a27beb8a3bcf1d6b13c4",
       "native_run": "alpha19_native_codec",
       "french_was_empty": true
-    },
-    {
-      "id": "D1CD111",
-      "offset": 1888529,
-      "reason": "Faux positif FE : séquence de données/arguments F8:00 ; décodage anglais et japonais incohérent, suffixe 82 FE après le terminateur apparent."
-    },
-    {
-      "id": "D16C196",
-      "offset": 1491350,
-      "reason": "Fragment FF mêlant octets de contrôle/binaire et fin de texte accidentelle ; pas de racine de dialogue indépendante."
-    },
-    {
-      "id": "D1EDD8E",
-      "offset": 2022798,
-      "reason": "Fragment de référence dictionnaire F7:FC/FF, pas de réplique autonome."
     }
   ],
   "reviewed_unindexed_roots": [
@@ -3343,6 +3443,163 @@
       "id": "D0AC054",
       "offset": 704596,
       "evidence": "Capture utilisateur ; préfixe 7F 22 8E 10 conservé ; texte UP!!! et terminateur FF vérifiés."
+    }
+  ],
+  "reviewed_candidate_batches": [
+    {
+      "version": "alpha44-source-rom-audit",
+      "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "candidate_count": 145,
+      "ids": [
+        "D029185",
+        "D031091",
+        "D0603F8",
+        "D0604BE",
+        "D061AB6",
+        "D061D56",
+        "D062225",
+        "D063711",
+        "D064BB5",
+        "D066E68",
+        "D069D39",
+        "D06BB0C",
+        "D06CB29",
+        "D06CB53",
+        "D06E333",
+        "D06EBA9",
+        "D06FC78",
+        "D074DAE",
+        "D0750D5",
+        "D077CAC",
+        "D077E20",
+        "D07D6B0",
+        "D08C222",
+        "D08E6DD",
+        "D08F120",
+        "D094F44",
+        "D0AF4A7",
+        "D0B7253",
+        "D0C0CD8",
+        "D0CB84C",
+        "D0CF735",
+        "D0D9CD8",
+        "D0EB8A2",
+        "D117430",
+        "D11B4DE",
+        "D11B8C0",
+        "D121D0F",
+        "D1221F0",
+        "D1225B0",
+        "D127AC9",
+        "D128B8C",
+        "D12BF30",
+        "D12CDEC",
+        "D12F3F0",
+        "D130274",
+        "D13313D",
+        "D133D69",
+        "D133D9A",
+        "D135451",
+        "D136F83",
+        "D139472",
+        "D1397E6",
+        "D13A48E",
+        "D13C2E7",
+        "D1422B0",
+        "D142429",
+        "D1430A0",
+        "D14587C",
+        "D14D559",
+        "D14DDD7",
+        "D16246F",
+        "D16BDC4",
+        "D16C196",
+        "D174576",
+        "D179B7A",
+        "D17AABC",
+        "D17ACE8",
+        "D17E733",
+        "D18D219",
+        "D1968CC",
+        "D198AB9",
+        "D1A5718",
+        "D1A5CF7",
+        "D1A6277",
+        "D1AA9C0",
+        "D1AEA11",
+        "D1BD2EB",
+        "D1C9331",
+        "D1CD111",
+        "D1D09A0",
+        "D1D4495",
+        "D1D6CA1",
+        "D1E0293",
+        "D1E0369",
+        "D1E1316",
+        "D1E16B8",
+        "D1E1B08",
+        "D1E3356",
+        "D1E4D45",
+        "D1EC915",
+        "D1ED4FD",
+        "D1EDD8E",
+        "D1F3A1C",
+        "D200C85",
+        "D200EAC",
+        "D20202A",
+        "D20B631",
+        "D20C9BB",
+        "D20CE18",
+        "D20F3E2",
+        "D20FAB8",
+        "D210B98",
+        "D211E56",
+        "D212017",
+        "D21266B",
+        "D213D57",
+        "D2146DF",
+        "D21CEF3",
+        "D21F253",
+        "D22A4E3",
+        "D22A52B",
+        "D22B32D",
+        "D2377AA",
+        "D23AA61",
+        "D23B9B5",
+        "D23C153",
+        "D24882A",
+        "D248A19",
+        "D24974D",
+        "D24A08E",
+        "D24ED8B",
+        "D250BDB",
+        "D254238",
+        "D254BA9",
+        "D2567BA",
+        "D257801",
+        "D2612D2",
+        "D26B817",
+        "D281F55",
+        "D284128",
+        "D28F84A",
+        "D2904B9",
+        "D292A10",
+        "D2959E8",
+        "D2A23A4",
+        "D2AB48D",
+        "D2BCCCF",
+        "D2C26A9",
+        "D2D26B4",
+        "D2D51C6",
+        "D2DA58E",
+        "D2E151F",
+        "D2E4F9D",
+        "D2F448C",
+        "D2FC1C0"
+      ],
+      "classification": "not_promoted_same_raw_bytes",
+      "reason": "Les 145 candidats restants du scan 0F/alignement JP ont tous les mêmes octets bruts aux mêmes offsets dans les deux ROMs ; les décodages anglais sont des fragments, des données ou des faux positifs sans racine indépendante démontrée. Conservés dans le rapport pour réexamen, aucune traduction ajoutée."
     }
   ]
 }

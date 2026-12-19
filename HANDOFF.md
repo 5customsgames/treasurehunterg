@@ -1,6 +1,15 @@
 # Reprise du projet Treasure Hunter G FR
 
 
+## Mise à jour Alpha44 — audit des ROM sources, 19 décembre 2026
+
+Les deux archives fournies par l'utilisateur ont été extraites et vérifiées. ROM anglaise traduite : 4 194 304 octets, SHA-256 `aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b`. ROM japonaise originale : 3 145 728 octets, SHA-256 `683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005`. Les deux empreintes correspondent exactement aux constantes du codec.
+
+Le scan 0F/alignement japonais a été reproduit. Les 145 candidats non indexés restant après Alpha43 ont tous les mêmes octets bruts aux mêmes offsets dans les deux ROMs ; les lectures anglaises sont des fragments/données ou des faux positifs. Aucun n'est promu. Les 20 candidats FE en attente sont classés : deux fragments imbriqués dans des racines parentes, les autres des séquences de contrôle, données ou décodages illisibles. Un scan complémentaire des marqueurs 0F présents uniquement dans la ROM anglaise a trouvé 13 fragments de quatre octets, sans dialogue autonome.
+
+Aucune ROM Alpha44 n'est créée : Alpha43 reste la dernière version compilée. La prochaine passe doit s'appuyer sur l'analyse des pointeurs et des scripts événementiels, avec traces Mesen, plutôt que sur l'import automatique des candidats 0F.
+
+
 ## Mise à jour Alpha43 — 19 décembre 2026
 
 La branche de travail actuelle est `alpha43-fe-followups`. L'utilisateur a confirmé en jeu les trois textes Alpha42 (D18FCB2, D0A1D20 et D0AC054).
