@@ -118,6 +118,28 @@
       "family": "events"
     },
     {
+      "id": "D02938C",
+      "offset": 168844,
+      "length": 6,
+      "raw_hex": "fd8a48efe9fe",
+      "english": "Alright, let's get going.",
+      "references": [
+        "FD:8A",
+        "EF:E9"
+      ],
+      "controls": [],
+      "japanese": "行くよん。",
+      "french": "Bon, allons-y !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D02939F",
       "offset": 168863,
       "length": 21,
@@ -914,6 +936,27 @@
       "french": "Q-quelque chose cloche !?",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D029DBB",
+      "offset": 171451,
+      "length": 13,
+      "raw_hex": "25333011422c41300c11ee09fe",
+      "english": "The wave! It's here already!",
+      "references": [
+        "EE:09"
+      ],
+      "controls": [],
+      "japanese": "すごい波のようだよん！",
+      "french": "La vague ! Elle est déjà là !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -1954,6 +1997,411 @@
       "french": "Alors, Jormungand ! Réduis au\nmoins ce vieux monde en poussière...",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; cadre anglais conservé. Scène originale à vérifier. JP 塵埃 poussière, glyphes37D塵37E埃 vus directement police ; pas condition arbitraire si ne peux avoir monde.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D513",
+      "offset": 382227,
+      "length": 19,
+      "raw_hex": "1e3d47112530394540112c392f11f7011111fe",
+      "english": "Mr. Tenzu and the\nguys from the dojo   ",
+      "references": [
+        "F7:01"
+      ],
+      "controls": [],
+      "japanese": "ミスターエクボと<J:111><J:112>野<J:2BE>たち",
+      "french": "M. Fossette et les membres\ndu dojo",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D535",
+      "offset": 382261,
+      "length": 15,
+      "raw_hex": "25333011382c39112c392f11f702fe",
+      "english": "The man and the boy\nfrom the mill ",
+      "references": [
+        "F7:02"
+      ],
+      "controls": [],
+      "japanese": "工<J:112>のおじさんと少<J:226>",
+      "french": "L'homme et le garçon\ndu moulin",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D553",
+      "offset": 382291,
+      "length": 7,
+      "raw_hex": "25333011f703fe",
+      "english": "The monks ",
+      "references": [
+        "F7:03"
+      ],
+      "controls": [],
+      "japanese": "修行者たち",
+      "french": "Les moines",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D569",
+      "offset": 382313,
+      "length": 11,
+      "raw_hex": "2533301120372f11f704fe",
+      "english": "The Old Cat woman\nand her friends ",
+      "references": [
+        "F7:04"
+      ],
+      "controls": [],
+      "japanese": "猫ばばとその仲<J:0EF>",
+      "french": "Nekobaba et ses amis",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D5B7",
+      "offset": 382391,
+      "length": 12,
+      "raw_hex": "fa7111fd1611fa7c111111fe",
+      "english": "People from Atlantis   ",
+      "references": [
+        "FA:71",
+        "FD:16",
+        "FA:7C"
+      ],
+      "controls": [],
+      "japanese": "アトランティスの人たち",
+      "french": "Les habitants d'Atlantis",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D60E",
+      "offset": 382478,
+      "length": 23,
+      "raw_hex": "123d3a3e3340463e11faf1112c392f11f70711fb6e11fe",
+      "english": "Aroshu's King and Queen\n<F8:1A0A>And their soldiers ",
+      "references": [
+        "FA:F1",
+        "F7:07",
+        "FB:6E"
+      ],
+      "controls": [
+        "<F8:1A0A>"
+      ],
+      "japanese": "アロシュ<J:0D6>と<J:0D6><J:3BA>\n<F8:1A0A>そして兵士たち",
+      "french": "Le roi et la reine d'Aroshu\n<F8:1A0A>et leurs soldats",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D6D7",
+      "offset": 382679,
+      "length": 19,
+      "raw_hex": "1e2c3e3f303d11172c37402c112c392ff70bfe",
+      "english": "Master Falua and\nthe choir kids ",
+      "references": [
+        "F7:0B"
+      ],
+      "controls": [],
+      "japanese": "ファルア先生と少<J:226><J:18E><J:3C0><J:3C1>",
+      "french": "Maître Falua et\nles enfants de la chorale",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05D6F9",
+      "offset": 382713,
+      "length": 7,
+      "raw_hex": "25333011f9befe",
+      "english": "The fairies",
+      "references": [
+        "F9:BE"
+      ],
+      "controls": [],
+      "japanese": "妖精たち",
+      "french": "Les fées",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05DCC6",
+      "offset": 384198,
+      "length": 29,
+      "raw_hex": "26383848113a38384811403838f96100fd0111343e11fd5a11f9bf47fe",
+      "english": "Umm, omm, umm...\nthis is training oneself.",
+      "references": [
+        "F9:61",
+        "FD:01",
+        "FD:5A",
+        "F9:BF"
+      ],
+      "controls": [],
+      "japanese": "ふんがふんがふんがふんがふんが、\nこれ修行なり。うむ。",
+      "french": "Hum, hum, hum...\nVoilà comment on s’entraîne.",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05E488",
+      "offset": 386184,
+      "length": 12,
+      "raw_hex": "1a463811fd0f11f70c1111fe",
+      "english": "I'm going for a trip. Ciao!   ",
+      "references": [
+        "FD:0F",
+        "F7:0C"
+      ],
+      "controls": [],
+      "japanese": "良き<J:191>を。チャオ！",
+      "french": "Je pars en voyage. Ciao !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05E534",
+      "offset": 386356,
+      "length": 36,
+      "raw_hex": "1a112c38113f333011fd26463e11fb2411382c2f00f94e4811153d4711fd590c111111fe",
+      "english": "I am the world's last mad\nscientist, Dr. Hello!   ",
+      "references": [
+        "FD:26",
+        "FB:24",
+        "F9:4E",
+        "FD:59"
+      ],
+      "controls": [],
+      "japanese": "わたしは、世界で<J:202><J:1CE>の\nマッドサイエンティスト、Drハローっ！",
+      "french": "Je suis le dernier savant fou\ndu monde : le Dr Hello !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05E8F5",
+      "offset": 387317,
+      "length": 37,
+      "raw_hex": "fd1e11fd2a481137303f463e1132303f113f3330113f423a11382c343900f70df9611111fe",
+      "english": "Well then, let's get the two main\nactors on the stage...  ",
+      "references": [
+        "FD:1E",
+        "FD:2A",
+        "F7:0D",
+        "F9:61"
+      ],
+      "controls": [],
+      "japanese": "それでは、<J:154><J:2FD>の2人に\n<J:108><J:112>してもらいましょう、って言ってます。",
+      "french": "Bien, faisons monter sur scène\nles deux vedettes...",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05E9CF",
+      "offset": 387535,
+      "length": 25,
+      "raw_hex": "fd0d463e11393a3f11fb7b0c00fd08112f3a11443a40f70ffe",
+      "english": "That's not true!\nWhat do you want me to say?",
+      "references": [
+        "FD:0D",
+        "FB:7B",
+        "FD:08",
+        "F7:0F"
+      ],
+      "controls": [],
+      "japanese": "そんなことないぞ！\nだけど、何を言えばいいんだ？",
+      "french": "Ce n'est pas vrai !\nQu'est-ce que tu veux que je dise ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05E9F6",
+      "offset": 387574,
+      "length": 23,
+      "raw_hex": "12373711fd280c001d303f463e112c3737112f3af710fe",
+      "english": "All right!\nLet's all do the guts pose!",
+      "references": [
+        "FD:28",
+        "F7:10"
+      ],
+      "controls": [],
+      "japanese": "おう！\nとりあえず　みんなでガッツポーズだ！",
+      "french": "D’accord !\nFaisons tous la pose de courage !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05EA6D",
+      "offset": 387693,
+      "length": 16,
+      "raw_hex": "2a3a112d3d3a4811393a4211fd030bfe",
+      "english": "Yo bro, now what?",
+      "references": [
+        "FD:03"
+      ],
+      "controls": [],
+      "japanese": "あんちゃーん　なんかいってよー",
+      "french": "Hé, frérot, qu’est-ce qu’on fait ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05EA8D",
+      "offset": 387725,
+      "length": 19,
+      "raw_hex": "2a3a40463d3011393a3f11fba4343932f70efe",
+      "english": "You're not listening to me!",
+      "references": [
+        "FB:A4",
+        "F7:0E"
+      ],
+      "controls": [],
+      "japanese": "きんちょーしてるでしょー　あんちゃん",
+      "french": "Tu ne m’écoutes pas !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05EAAB",
+      "offset": 387755,
+      "length": 32,
+      "raw_hex": "1a112f3a39463f11fd2211fbb30c00193a4211fd07114230112f3af7101111fe",
+      "english": "I don't know either!\nHow about we do the guts pose!  ",
+      "references": [
+        "FD:22",
+        "FB:B3",
+        "FD:07",
+        "F7:10"
+      ],
+      "controls": [],
+      "japanese": "ぼくも　わかんなーい！\nとりあえず　ガッツポーズでもしちゃう？",
+      "french": "Moi non plus !\nFaisons notre pose de courage !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D05EB0E",
+      "offset": 387854,
+      "length": 13,
+      "raw_hex": "fd76113a3911f80c0348f711fe",
+      "english": "Come on <F8:0C03>, you too!",
+      "references": [
+        "FD:76",
+        "F7:11"
+      ],
+      "controls": [
+        "<F8:0C03>"
+      ],
+      "japanese": "<F8:0C03>もやるんだよぉー！",
+      "french": "Allez, <F8:0C03>, toi aussi !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -7226,6 +7674,28 @@
       "family": "events"
     },
     {
+      "id": "D0A1F40",
+      "offset": 663360,
+      "length": 13,
+      "raw_hex": "153a11443a4011fd1c11f7acfe",
+      "english": "Do you think we should go? ",
+      "references": [
+        "FD:1C",
+        "F7:AC"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "たしかめに行ってみるか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "211d173327c94824313a170bfe",
+      "french": "On devrait aller voir ?",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Dialogue visible sur la capture fournie par l’utilisateur. Le japonais au même offset signifie « たしかめに行ってみるか？ » (aller vérifier / voir). Relecture et affichage en jeu à confirmer.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A1F59",
       "offset": 663385,
       "length": 14,
@@ -7684,6 +8154,25 @@
       "family": "events"
     },
     {
+      "id": "D0A253A",
+      "offset": 664890,
+      "length": 15,
+      "raw_hex": "2a3030303a402e330c1111111111fe",
+      "english": "Yeeeouch!     ",
+      "references": [],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "<F8:1A00>あちちちちちちちぃっ！",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "f81a00122222222222222241480cfe",
+      "french": "Aïe, ça brûle !",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Interjection candidate alignée sur le japonais « あちちちちちちちぃっ！ ». La commande F8:1A00 n’est présente que dans la version japonaise ; contexte de scène à revoir. Relecture et affichage en jeu à confirmer.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A258B",
       "offset": 664971,
       "length": 32,
@@ -7868,6 +8357,28 @@
       "french": "Nous ne sommes pas\nencore ouverts.",
       "status": "draft",
       "note": "Lot Rouen/Iraat : brouillon confronté au japonais. Relecture en contexte et présentation en jeu à terminer.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A273E",
+      "offset": 665406,
+      "length": 16,
+      "raw_hex": "1930440c112a3a4011fd9011f7c911fe",
+      "english": "Hey! You kids ready to go?  ",
+      "references": [
+        "FD:90",
+        "F7:C9"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "おう！　もう<J:11B>ってきたのか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "16140c113414f91b482418212a170bfe",
+      "french": "Oh ! Vous êtes déjà de retour ?",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « おう！もう帰ってきたのか？ » ; traduction basée sur le japonais, qui diffère de la localisation anglaise. Relecture et affichage en jeu à confirmer.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -8420,6 +8931,31 @@
       "family": "events"
     },
     {
+      "id": "D0A2BF0",
+      "offset": 666608,
+      "length": 19,
+      "raw_hex": "fd8a0c11193a4211fd0711fd0e00fd5af7e4fe",
+      "english": "Alright! How about some\ntraining on how to use your action\nbutton?",
+      "references": [
+        "FD:8A",
+        "FD:07",
+        "FD:0E",
+        "FD:5A",
+        "F7:E4"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "よし！\nバシバシについて<J:159>えよう！",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "371d0c00a86da86d27231324f9591537140cfe",
+      "french": "Bien ! Apprenons à utiliser le\nbouton d'action !",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « よし！バシバシについて教えよう！ ». La formulation française conserve l’idée du tutoriel sur le bouton d’action. Relecture et affichage en jeu à confirmer.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A2C2A",
       "offset": 666666,
       "length": 36,
@@ -8810,6 +9346,29 @@
       "family": "events"
     },
     {
+      "id": "D0A2FF2",
+      "offset": 667634,
+      "length": 20,
+      "raw_hex": "1930444811fd2b113f3a11fd22112c11fd6e0bfe",
+      "english": "Hey, want to know a secret?",
+      "references": [
+        "FD:2B",
+        "FD:22",
+        "FD:6E"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "わたしのひみつを説明してほしいか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "3d211d2a2c31233ef949f94a1d242f1d13170bfe",
+      "french": "Tu veux connaître mon secret ?",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « わたしのひみつを説明してほしいか？ » ; formulation française courte pour tenir sur une ligne. Relecture et affichage en jeu à confirmer.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A3014",
       "offset": 667668,
       "length": 40,
@@ -8852,6 +9411,31 @@
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "tutorials",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A30A0",
+      "offset": 667808,
+      "length": 18,
+      "raw_hex": "f7fcfd7211343911fd7511fbfd11faea0bfe",
+      "english": "Shall I teach you how to hit\nenemies in their weak points?",
+      "references": [
+        "F7:FC",
+        "FD:72",
+        "FD:75",
+        "FB:FD",
+        "FA:EA"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "弱点の説明をしてほしいか？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "fae0fae22af949f94a3e1d242f1d13170bfe",
+      "french": "Tu veux que je t'explique\nleurs points faibles ?",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « 弱点の説明をしてほしいか？ » ; la question porte sur l’explication des points faibles. Relecture et affichage en jeu à confirmer.",
+      "category": "dialogues",
       "kind": "dialog",
       "family": "events"
     },
@@ -9635,6 +10219,27 @@
       "french": "Quelqu'un a dû l'oublier, mais\npersonne n'est venu le réclamer.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A3691",
+      "offset": 669329,
+      "length": 13,
+      "raw_hex": "1a3111f6202c413011343f47fe",
+      "english": "If you want it, you can have it.",
+      "references": [
+        "F6:20"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "ほしいのなら、あげるよ。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "2f1d132a2638c4124c3a37c5fe",
+      "french": "Si tu le veux, je te le donne.",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « ほしいのなら、あげるよ。 ». Relecture et affichage en jeu à confirmer.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -10673,6 +11278,31 @@
       "family": "events"
     },
     {
+      "id": "D0A3F20",
+      "offset": 671520,
+      "length": 24,
+      "raw_hex": "2a3a4011fda6112c3d3011fd4411fd1011fd2100f64c11fe",
+      "english": "You guys are still gonna come\naround from now on, right?  ",
+      "references": [
+        "FD:A6",
+        "FD:44",
+        "FD:10",
+        "FD:21",
+        "F6:4C"
+      ],
+      "controls": [],
+      "confidence": "candidate",
+      "japanese": "これからも、\nたくさん<J:27D>びに来てくれるよね。",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "1b3b173834c40021191c3ffa7d5927d924193b3a3729c5fe",
+      "french": "Vous viendrez nous voir souvent,\nhein ?",
+      "status": "draft",
+      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « これからも、たくさん遊びに来てくれるよね。 ». Relecture et affichage en jeu à confirmer.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0A3F60",
       "offset": 671584,
       "length": 21,
@@ -10785,6 +11415,29 @@
       "french": "C'est mon argent de poche...",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A401B",
+      "offset": 671771,
+      "length": 24,
+      "raw_hex": "fd76113a3947474711fd35113f333011383a393044f652fe",
+      "english": "Come on... give the money back. ",
+      "references": [
+        "FD:76",
+        "FD:35",
+        "F6:52"
+      ],
+      "controls": [],
+      "japanese": "あ、わたしの　おこづかい………。\nかえして………。",
+      "french": "Allez... rends-moi mon argent !",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -12122,6 +12775,30 @@
       "french": "Revenez avec des armes et des\narmures. Ces rats monstrueux nous\ncausent bien du souci !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0A6476",
+      "offset": 681078,
+      "length": 24,
+      "raw_hex": "fa4211443a4011fa4411fa4d113f2c3634394600f68911fe",
+      "english": "Would you fellas mind takin'\nout those nasty rats?  ",
+      "references": [
+        "FA:42",
+        "FA:44",
+        "FA:4D",
+        "F6:89"
+      ],
+      "controls": [],
+      "japanese": "地下の<J:135>けネズミを\nたいじしてくれないか。",
+      "french": "Vous pourriez vous débarrasser\nde ces sales gros rats ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -20034,6 +20711,34 @@
       "family": "events"
     },
     {
+      "id": "D0ABAC4",
+      "offset": 703172,
+      "length": 53,
+      "raw_hex": "1d303f463e11323a11fd86113f3a11fd0e11fd1b11fd4f47474700403937303e3e11443a4011fd1c11fd0011423011fd2d11f5dafe",
+      "english": "Let's go talk to some more people...\nunless you think that we should just\npack in for the night.",
+      "references": [
+        "FD:86",
+        "FD:0E",
+        "FD:1B",
+        "FD:4F",
+        "FD:1C",
+        "FD:00",
+        "FD:2D",
+        "F5:DA"
+      ],
+      "controls": [],
+      "japanese": "あんちゃーん　もっと　まちのひとと\nおはなししようよー　それとも\nもう　おうちにもどっちゃっていいのー？",
+      "french": "Allons parler aux habitants...\nà moins que tu préfères rentrer\npour ce soir.",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0ABB2D",
       "offset": 703277,
       "length": 19,
@@ -22513,6 +23218,27 @@
       "family": "events"
     },
     {
+      "id": "D0AE702",
+      "offset": 714498,
+      "length": 13,
+      "raw_hex": "283a39463f11443a4011f43efe",
+      "english": "Won't you stop for training? ",
+      "references": [
+        "F4:3E"
+      ],
+      "controls": [],
+      "japanese": "おまえたちも修行していくか？",
+      "french": "Vous voulez vous entraîner ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0AE71D",
       "offset": 714525,
       "length": 34,
@@ -22580,6 +23306,27 @@
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "tutorials",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0AE7A7",
+      "offset": 714663,
+      "length": 11,
+      "raw_hex": "253d4411fd270b111111fe",
+      "english": "Try again?   ",
+      "references": [
+        "FD:27"
+      ],
+      "controls": [],
+      "japanese": "もう一<J:134>やるか？",
+      "french": "On réessaie ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
       "kind": "dialog",
       "family": "events"
     },
@@ -23324,6 +24071,27 @@
       "family": "events"
     },
     {
+      "id": "D0B138D",
+      "offset": 725901,
+      "length": 11,
+      "raw_hex": "15342f11443a4011f463fe",
+      "english": "Did you come here to train? ",
+      "references": [
+        "F4:63"
+      ],
+      "controls": [],
+      "japanese": "修行しにきたのか？",
+      "french": "Vous êtes venus vous entraîner ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0B13A6",
       "offset": 725926,
       "length": 33,
@@ -23460,6 +24228,27 @@
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
       "category": "tutorials",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0B1479",
+      "offset": 726137,
+      "length": 11,
+      "raw_hex": "123d3011443a4011f469fe",
+      "english": "Are you gonna try again? ",
+      "references": [
+        "F4:69"
+      ],
+      "controls": [],
+      "japanese": "もう一<J:134>やるか？",
+      "french": "Vous voulez réessayer ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
       "kind": "dialog",
       "family": "events"
     },
@@ -23636,6 +24425,27 @@
       "french": "Cette fresque représenterait le\nmonde avant la grande guerre.",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire. JP : fresque de l’époque antérieure à la grande guerre, pas tableau de la bataille elle-même.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0B16BF",
+      "offset": 726719,
+      "length": 11,
+      "raw_hex": "15342f11443a4011f471fe",
+      "english": "Did you guys come to train? ",
+      "references": [
+        "F4:71"
+      ],
+      "controls": [],
+      "japanese": "修行しにきたのか？",
+      "french": "Vous êtes venus vous entraîner ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -28378,6 +29188,31 @@
       "family": "events"
     },
     {
+      "id": "D0B84E7",
+      "offset": 754919,
+      "length": 44,
+      "raw_hex": "1a113e2c4211343f113439113f333011fd6b11fdb4113f3330002ef33f11393a3f113f3a11fd4511fdd647fe",
+      "english": "I saw it in the forest behind the\ncastle. It's really cool, but you\ngotta promise not to tell anyone.",
+      "references": [
+        "FD:6B",
+        "FD:B4",
+        "F3:3F",
+        "FD:45",
+        "FD:D6"
+      ],
+      "controls": [],
+      "japanese": "見たんだよ、わし。\n<J:2AB>のうらの森でな、いやぁ　ありゃすごい。\nだれにも言わないか？",
+      "french": "Je l'ai vu dans la forêt derrière\nle château. C'est incroyable !\nPromets-moi de garder le secret.",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
       "id": "D0B8521",
       "offset": 754977,
       "length": 38,
@@ -28640,6 +29475,29 @@
       "french": "Ah ! Cette passion brûlante !\nAccepte mon amour !",
       "status": "draft",
       "note": " Brouillon confronté au japonais ; mise en lignes adaptée au cadre anglais existant. Contexte visuel à relire.",
+      "category": "dialogues",
+      "kind": "dialog",
+      "family": "events"
+    },
+    {
+      "id": "D0B872F",
+      "offset": 755503,
+      "length": 10,
+      "raw_hex": "f34b11fd0711fd630bfe",
+      "english": "Have you heard about Stonehenge?",
+      "references": [
+        "F3:4B",
+        "FD:07",
+        "FD:63"
+      ],
+      "controls": [],
+      "japanese": "ストーンヘンジの話、聞いた？",
+      "french": "Tu connais Stonehenge ?",
+      "jp_raw_hex": "",
+      "confidence": "candidate",
+      "jp_alignment": "same_offset_candidate",
+      "status": "draft",
+      "note": "Alpha 40 : racine 0F/FE alignée EN/JP au même offset ; traduction ajoutée. Pas encore observée en jeu.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -65608,188 +66466,6 @@
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
-    },
-    {
-      "id": "D0A1F40",
-      "offset": 663360,
-      "length": 13,
-      "raw_hex": "153a11443a4011fd1c11f7acfe",
-      "english": "Do you think we should go? ",
-      "references": [
-        "FD:1C",
-        "F7:AC"
-      ],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "たしかめに行ってみるか？",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "211d173327c94824313a170bfe",
-      "french": "On devrait aller voir ?",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Dialogue visible sur la capture fournie par l’utilisateur. Le japonais au même offset signifie « たしかめに行ってみるか？ » (aller vérifier / voir). Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
-    },
-    {
-      "id": "D0A253A",
-      "offset": 664890,
-      "length": 15,
-      "raw_hex": "2a3030303a402e330c1111111111fe",
-      "english": "Yeeeouch!     ",
-      "references": [],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "<F8:1A00>あちちちちちちちぃっ！",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "f81a00122222222222222241480cfe",
-      "french": "Aïe, ça brûle !",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Interjection candidate alignée sur le japonais « あちちちちちちちぃっ！ ». La commande F8:1A00 n’est présente que dans la version japonaise ; contexte de scène à revoir. Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
-    },
-    {
-      "id": "D0A273E",
-      "offset": 665406,
-      "length": 16,
-      "raw_hex": "1930440c112a3a4011fd9011f7c911fe",
-      "english": "Hey! You kids ready to go?  ",
-      "references": [
-        "FD:90",
-        "F7:C9"
-      ],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "おう！　もう<J:11B>ってきたのか？",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "16140c113414f91b482418212a170bfe",
-      "french": "Oh ! Vous êtes déjà de retour ?",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « おう！もう帰ってきたのか？ » ; traduction basée sur le japonais, qui diffère de la localisation anglaise. Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
-    },
-    {
-      "id": "D0A2BF0",
-      "offset": 666608,
-      "length": 19,
-      "raw_hex": "fd8a0c11193a4211fd0711fd0e00fd5af7e4fe",
-      "english": "Alright! How about some\ntraining on how to use your action\nbutton?",
-      "references": [
-        "FD:8A",
-        "FD:07",
-        "FD:0E",
-        "FD:5A",
-        "F7:E4"
-      ],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "よし！\nバシバシについて<J:159>えよう！",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "371d0c00a86da86d27231324f9591537140cfe",
-      "french": "Bien ! Apprenons à utiliser le\nbouton d'action !",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « よし！バシバシについて教えよう！ ». La formulation française conserve l’idée du tutoriel sur le bouton d’action. Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
-    },
-    {
-      "id": "D0A2FF2",
-      "offset": 667634,
-      "length": 20,
-      "raw_hex": "1930444811fd2b113f3a11fd22112c11fd6e0bfe",
-      "english": "Hey, want to know a secret?",
-      "references": [
-        "FD:2B",
-        "FD:22",
-        "FD:6E"
-      ],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "わたしのひみつを説明してほしいか？",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "3d211d2a2c31233ef949f94a1d242f1d13170bfe",
-      "french": "Tu veux connaître mon secret ?",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « わたしのひみつを説明してほしいか？ » ; formulation française courte pour tenir sur une ligne. Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
-    },
-    {
-      "id": "D0A30A0",
-      "offset": 667808,
-      "length": 18,
-      "raw_hex": "f7fcfd7211343911fd7511fbfd11faea0bfe",
-      "english": "Shall I teach you how to hit\nenemies in their weak points?",
-      "references": [
-        "F7:FC",
-        "FD:72",
-        "FD:75",
-        "FB:FD",
-        "FA:EA"
-      ],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "弱点の説明をしてほしいか？",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "fae0fae22af949f94a3e1d242f1d13170bfe",
-      "french": "Tu veux que je t'explique\nleurs points faibles ?",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « 弱点の説明をしてほしいか？ » ; la question porte sur l’explication des points faibles. Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
-    },
-    {
-      "id": "D0A3691",
-      "offset": 669329,
-      "length": 13,
-      "raw_hex": "1a3111f6202c413011343f47fe",
-      "english": "If you want it, you can have it.",
-      "references": [
-        "F6:20"
-      ],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "ほしいのなら、あげるよ。",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "2f1d132a2638c4124c3a37c5fe",
-      "french": "Si tu le veux, je te le donne.",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « ほしいのなら、あげるよ。 ». Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
-    },
-    {
-      "id": "D0A3F20",
-      "offset": 671520,
-      "length": 24,
-      "raw_hex": "2a3a4011fda6112c3d3011fd4411fd1011fd2100f64c11fe",
-      "english": "You guys are still gonna come\naround from now on, right?  ",
-      "references": [
-        "FD:A6",
-        "FD:44",
-        "FD:10",
-        "FD:21",
-        "F6:4C"
-      ],
-      "controls": [],
-      "confidence": "candidate",
-      "japanese": "これからも、\nたくさん<J:27D>びに来てくれるよね。",
-      "jp_alignment": "same_offset_candidate",
-      "jp_raw_hex": "1b3b173834c40021191c3ffa7d5927d924193b3a3729c5fe",
-      "french": "Vous viendrez nous voir souvent,\nhein ?",
-      "status": "draft",
-      "note": "Racine 0F/FE découverte lors de la passe Alpha 39. Racine candidate alignée sur le japonais « これからも、たくさん遊びに来てくれるよね。 ». Relecture et affichage en jeu à confirmer.",
-      "category": "dialogues",
-      "kind": "dialog",
-      "family": "events"
     }
   ],
   "assets": [
@@ -85684,7 +86360,7 @@
       "confidence": "observed",
       "french": "Grotte\nd'Irato",
       "status": "reviewed",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Grotte d’Iraato"
     },
     {
@@ -85708,9 +86384,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Sebia",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Village\nde Sebia",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Sebia"
     },
     {
@@ -85736,7 +86412,7 @@
       "confidence": "resource_structure",
       "french": "Forêt\nd'Irato",
       "status": "reviewed",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Forêt d’Iraato"
     },
     {
@@ -85760,9 +86436,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Tania",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Ville de\nTania",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Tania"
     },
     {
@@ -85787,8 +86463,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Gorgo-\nbina",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Gorgobina"
     },
     {
@@ -85812,9 +86488,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Abnoba\nPied O.",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Pied O.\nd'Abnoba",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Piémont ouest d’Abnoba"
     },
     {
@@ -85838,9 +86514,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Tour du\nMage",
+      "french": "Tour du\nDémon",
       "status": "reviewed",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues. Nom 魔人の塔 également attesté par le libellé japonais du script à2472D7 ; lecture du petit glyphe graphique seule ambiguë.",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Tour du Démon"
     },
     {
@@ -85865,8 +86541,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Flanc\nd'Abnoba",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Flanc d’Abnoba"
     },
     {
@@ -85891,8 +86567,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Grotte\nd'Herman",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Grotte d’Herman"
     },
     {
@@ -85917,8 +86593,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Château\nNekobaba",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Château de Nekobaba"
     },
     {
@@ -85943,8 +86619,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Île des\nKoropok.",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Île des Koropokkuru"
     },
     {
@@ -85969,8 +86645,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Port\nd'Akrass",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Port d’Akrass"
     },
     {
@@ -85995,8 +86671,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Tour de\nBabel",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Tour de Babel"
     },
     {
@@ -86020,9 +86696,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Souter.\nde Hello",
+      "french": "Passage\nde Hello",
       "status": "reviewed",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Souterrain de Haro"
     },
     {
@@ -86047,8 +86723,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Village\nPyramide",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Village de la Pyramide"
     },
     {
@@ -86072,9 +86748,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Petite\npyramide",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Petite\nPyramide",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Petite Pyramide"
     },
     {
@@ -86098,9 +86774,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Grande\npyramide",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Grande\nPyramide",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Grande Pyramide"
     },
     {
@@ -86124,9 +86800,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Ravi",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Ville de\nRavi",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Ravi"
     },
     {
@@ -86150,9 +86826,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Unoi",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Village\nd'Unoi",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Unoi"
     },
     {
@@ -86176,9 +86852,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Rekur",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Ville de\nRekur",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Rekur"
     },
     {
@@ -86202,9 +86878,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Ville\nsouter.",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Cité\nsouter.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Ville souterraine"
     },
     {
@@ -86228,9 +86904,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Atlantis",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Île\nAtlantis",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Atlantis"
     },
     {
@@ -86254,9 +86930,9 @@
       "active": true,
       "build_support": "compressed_places",
       "confidence": "resource_structure",
-      "french": "Machine\nmémoire",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "french": "Machine\nd'enreg.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Machine d’enregistrement"
     },
     {
@@ -86281,8 +86957,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Pays de\nl'Arbre",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Pays de l’Arbre-Monde"
     },
     {
@@ -86307,8 +86983,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Château\nArbre-M.",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Château de l’Arbre-Monde"
     },
     {
@@ -86333,8 +87009,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "École de\nFalua",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "École de Falua"
     },
     {
@@ -86359,8 +87035,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Forêt de\nDahara",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Forêt de Dahara"
     },
     {
@@ -86385,8 +87061,8 @@
       "build_support": "compressed_places",
       "confidence": "resource_structure",
       "french": "Château\nd'Aroshu",
-      "status": "draft",
-      "note": "Libellé graphique de sauvegarde : deux lignes de huit caractères, accents français et ponctuation ajoutés à la petite police. Nom complet français dans le glossaire. Référence japonaise lue dans les tuiles de la même table ; ce champ ne renomme pas les dialogues.",
+      "status": "reviewed",
+      "note": "Libellé court de sauvegarde relu selon les noms japonais et le glossaire français. Deux lignes de huit caractères maximum ; seule P000 est observée naturellement en jeu.",
       "canonical_french": "Château d’Aroshu"
     },
     {
@@ -86412,7 +87088,7 @@
       "confidence": "resource_structure",
       "french": "Rouen",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB001",
@@ -86437,7 +87113,7 @@
       "confidence": "resource_structure",
       "french": "Sebia",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB002",
@@ -86462,7 +87138,7 @@
       "confidence": "resource_structure",
       "french": "Foret d'Irato",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB003",
@@ -86487,7 +87163,7 @@
       "confidence": "resource_structure",
       "french": "Tania",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB004",
@@ -86512,7 +87188,7 @@
       "confidence": "resource_structure",
       "french": "Foret des Chats",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB005",
@@ -86537,7 +87213,7 @@
       "confidence": "resource_structure",
       "french": "Grotte d'Irato",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB006",
@@ -86562,7 +87238,7 @@
       "confidence": "resource_structure",
       "french": "Mont Abnoba",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB007",
@@ -86585,9 +87261,9 @@
       "active": true,
       "build_support": "place_banner_pool",
       "confidence": "resource_structure",
-      "french": "Tour du Mage",
+      "french": "Tour du Demon",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB008",
@@ -86612,7 +87288,7 @@
       "confidence": "resource_structure",
       "french": "Gorgo-bina",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB009",
@@ -86637,7 +87313,7 @@
       "confidence": "resource_structure",
       "french": "Port d'Akrass",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB010",
@@ -86662,7 +87338,7 @@
       "confidence": "resource_structure",
       "french": "Ravi",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB011",
@@ -86687,7 +87363,7 @@
       "confidence": "resource_structure",
       "french": "Ecole de Falua",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB012",
@@ -86710,9 +87386,9 @@
       "active": true,
       "build_support": "place_banner_pool",
       "confidence": "resource_structure",
-      "french": "Foret du chateau",
+      "french": "Bois du chateau",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB013",
@@ -86737,7 +87413,7 @@
       "confidence": "resource_structure",
       "french": "Haama",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB014",
@@ -86762,7 +87438,7 @@
       "confidence": "resource_structure",
       "french": "Rekur",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB015",
@@ -86787,7 +87463,7 @@
       "confidence": "resource_structure",
       "french": "Unoi",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB016",
@@ -86812,7 +87488,7 @@
       "confidence": "resource_structure",
       "french": "Pyramide",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB017",
@@ -86837,7 +87513,7 @@
       "confidence": "resource_structure",
       "french": "Grande pyramide",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB018",
@@ -86862,7 +87538,7 @@
       "confidence": "resource_structure",
       "french": "Grotte d'Herman",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB019",
@@ -86887,7 +87563,7 @@
       "confidence": "resource_structure",
       "french": "Rouen en flammes",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB020",
@@ -86912,7 +87588,7 @@
       "confidence": "resource_structure",
       "french": "Chateau d'Aroshu",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB021",
@@ -86937,7 +87613,7 @@
       "confidence": "resource_structure",
       "french": "Tour de Babel",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB022",
@@ -86962,7 +87638,7 @@
       "confidence": "resource_structure",
       "french": "Grotte souterr.",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB023",
@@ -86987,7 +87663,7 @@
       "confidence": "resource_structure",
       "french": "Foret d'Ara",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB024",
@@ -87012,7 +87688,7 @@
       "confidence": "resource_structure",
       "french": "Foret d'Ui",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB025",
@@ -87037,7 +87713,7 @@
       "confidence": "resource_structure",
       "french": "Racine Arbre-M.",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB026",
@@ -87062,7 +87738,7 @@
       "confidence": "resource_structure",
       "french": "Pays de l'Arbre",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB027",
@@ -87087,7 +87763,7 @@
       "confidence": "resource_structure",
       "french": "Colline Piesura",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB028",
@@ -87110,9 +87786,9 @@
       "active": true,
       "build_support": "place_banner_pool",
       "confidence": "resource_structure",
-      "french": "Ile des Koropok",
+      "french": "Ile des Koropok.",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB029",
@@ -87137,7 +87813,7 @@
       "confidence": "resource_structure",
       "french": "Grotte Koropok.",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB030",
@@ -87162,7 +87838,7 @@
       "confidence": "resource_structure",
       "french": "Cite souterraine",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB031",
@@ -87187,7 +87863,7 @@
       "confidence": "resource_structure",
       "french": "Foret de Zaza",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB032",
@@ -87212,7 +87888,7 @@
       "confidence": "resource_structure",
       "french": "Foret de Muban",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB033",
@@ -87237,7 +87913,7 @@
       "confidence": "resource_structure",
       "french": "Foret de Suko",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB034",
@@ -87262,7 +87938,7 @@
       "confidence": "resource_structure",
       "french": "Foret d'Herman",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB035",
@@ -87287,7 +87963,7 @@
       "confidence": "resource_structure",
       "french": "Foret de Noie",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB036",
@@ -87312,7 +87988,7 @@
       "confidence": "resource_structure",
       "french": "Foret de Dahara",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB037",
@@ -87337,7 +88013,7 @@
       "confidence": "resource_structure",
       "french": "Chateau Atlantis",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB038",
@@ -87362,7 +88038,7 @@
       "confidence": "resource_structure",
       "french": "Canal souterrain",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB039",
@@ -87385,9 +88061,9 @@
       "active": true,
       "build_support": "place_banner_pool",
       "confidence": "resource_structure",
-      "french": "Souter. de Hello",
+      "french": "Passage de Hello",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB040",
@@ -87410,9 +88086,9 @@
       "active": true,
       "build_support": "place_banner_pool",
       "confidence": "resource_structure",
-      "french": "Machine memoire",
+      "french": "Machine enreg.",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB041",
@@ -87437,7 +88113,7 @@
       "confidence": "resource_structure",
       "french": "Cristal ouvert",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB042",
@@ -87462,7 +88138,7 @@
       "confidence": "resource_structure",
       "french": "Ouverture",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB043",
@@ -87487,7 +88163,7 @@
       "confidence": "resource_structure",
       "french": "Carte du monde",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB044",
@@ -87510,9 +88186,9 @@
       "active": true,
       "build_support": "place_banner_pool",
       "confidence": "resource_structure",
-      "french": "",
+      "french": "Roi",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB045",
@@ -87537,7 +88213,7 @@
       "confidence": "resource_structure",
       "french": "Baleine",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "PB046",
@@ -87562,7 +88238,7 @@
       "confidence": "resource_structure",
       "french": "Mini-jeu",
       "status": "draft",
-      "note": "Ressource décodée, consommateur non observé — édition sans effet prouvé en jeu (A/B : 0 différence sur 1175 frames, hooks de lecture jamais déclenchés). Écriture au build uniquement si le drapeau projet place_banners_active est actif. Pool contigu 2472A7-247540 (665 octets), police événement sans accents ni chiffres. Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json."
+      "note": "Bannière candidate ; le consommateur du bloc 0x2472A7 n’est pas observé. Traduction préparée mais non intégrée à la ROM."
     },
     {
       "id": "T000.message",
