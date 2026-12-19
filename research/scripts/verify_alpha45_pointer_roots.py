@@ -43,7 +43,7 @@ def main():
  assert len(en)==0x400000 and len(jp)==0x300000
  entries=[]; targets=set()
  for p in range(0x2e1c8,0x2e786-13):
-  if en[p:p+2]==b"\\xAD\\x90":
+  if en[p:p+2]==b"\xAD\x90":
    ptr=int.from_bytes(en[p+2:p+5],"little")
    entries.append(ptr)
    if ptr: targets.add(cpu_to_pc(ptr))
@@ -79,7 +79,7 @@ def main():
   "totals_including_additional_array":{"arrays":len(arrays)+1,"descriptors":sum(n for _,n in arrays)+extra},
   "verified_roots":roots,
   "runtime_emulation":"NOT RUN: no Mesen/Mesen-agent executable or Mesen savestate available."}
- out=json.dumps(result,ensure_ascii=False,indent=2)+"\\n"
+ out=json.dumps(result,ensure_ascii=False,indent=2)+"\n"
  if a.output: Path(a.output).write_text(out,encoding="utf-8")
  print(out,end="")
 if __name__=="__main__": main()
