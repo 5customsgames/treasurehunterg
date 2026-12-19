@@ -9,6 +9,7 @@ This is a static pointer audit. It records all plausible bank interpretations;
 it does not guess the runtime text bank or patch a ROM.
 """
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -84,6 +85,12 @@ def main():
     _, jp = load_rom(args.japanese, True)
     if len(en) != 0x400000 or len(jp) != 0x300000:
         raise ValueError("Unexpected source ROM size.")
+    actual_en_sha = hashlib.sha256(en).hexdigest()
+    actual_jp_sha = hashlib.sha256(jp).hexdigest()
+    if actual_en_sha != SOURCE_SHA256:
+        raise ValueError(f"English ROM SHA-256 mismatch: {actual_en_sha}")
+    if actual_jp_sha != JP_SHA256:
+        raise ValueError(f"Japanese ROM SHA-256 mismatch: {actual_jp_sha}")
     decoder = Decoder(en)
     kanji_path = PROJECT_DIR / "jp_characters.json"
     kanji = json.loads(kanji_path.read_text(encoding="utf-8")).get("characters", {}) if kanji_path.exists() else {}
