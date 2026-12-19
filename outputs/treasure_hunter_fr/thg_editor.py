@@ -475,6 +475,9 @@ class Editor:
             messagebox.showerror('Export',str(exc))
 
     def export(self):
+        return self.export_as('us_ips')
+
+    def export_legacy_disabled(self):
         if self.rom is None:messagebox.showinfo('ROM anglaise','Choisissez la ROM anglaise EN v1.0b2 (base US).');return
         # Re-contrôle au moment de la compilation : l'identité de la ROM courante est
         # recalculée ; toute base autre que la base US est refusée avant tout patch.
