@@ -536,15 +536,92 @@ def validate_screen_line(row):
 
 
 def make_ips(before,after):
-    if len(before)!=len(after):raise ValueError('Taille de ROM différente.')
-    result=bytearray(b'PATCH');i=0
-    while i<len(before):
-        if before[i]==after[i]:i+=1;continue
+    """Build an IPS patch, including ROM expansion or truncation.
+
+    IPS records address the headerless ROM image. When the target is larger,
+    every byte in the added tail is emitted (including zero bytes), so applying
+    the patch expands the image to the exact target length.
+    """
+    before=bytes(before);after=bytes(after)
+    if len(after)>0x1000000:
+        raise ValueError('IPS ne peut pas adresser une ROM de plus de 16 Mio.')
+    result=bytearray(b'PATCH')
+
+    def record(start,payload):
+        if start==0x454f46:
+            raise ValueError('Offset réservé par IPS.')
+        if start<0 or start>0xffffff or not payload or len(payload)>0xffff:
+            raise ValueError('Enregistrement IPS hors limites.')
+        result.extend(start.to_bytes(3,'big'))
+        result.extend(len(payload).to_bytes(2,'big'))
+        result.extend(payload)
+
+    common=min(len(before),len(after));i=0
+    while i<common:
+        if before[i]==after[i]:
+            i+=1;continue
         start=i
-        while i<len(before) and before[i]!=after[i] and i-start<65535:i+=1
-        if start==0x454f46:raise ValueError('Offset réservé par IPS.')
-        result.extend(start.to_bytes(3,'big'));result.extend((i-start).to_bytes(2,'big'));result.extend(after[start:i])
-    result.extend(b'EOF');return bytes(result)
+        while i<common and before[i]!=after[i] and i-start<0xffff:
+            i+=1
+        record(start,after[start:i])
+
+    # IPS has no explicit "expand" field: writing the complete new tail makes
+    # standard patchers extend the output, even when some bytes are 0x00.
+    if len(after)>len(before):
+        start=len(before)
+        while start<len(after):
+            end=min(start+0xffff,len(after))
+            record(start,after[start:end])
+            start=end
+
+    result.extend(b'EOF')
+    if len(after)<len(before):
+        result.extend(len(after).to_bytes(3,'big'))
+    return bytes(result)
+
+
+def apply_ips(before,patch):
+    """Apply the IPS subset used by this project, including size changes."""
+    before=bytes(before);patch=bytes(patch)
+    if not patch.startswith(b'PATCH'):
+        raise ValueError('En-tête IPS invalide.')
+    result=bytearray(before);i=5
+    while True:
+        if i+3>len(patch):
+            raise ValueError('Patch IPS tronqué avant EOF.')
+        if patch[i:i+3]==b'EOF':
+            i+=3
+            break
+        if i+5>len(patch):
+            raise ValueError('En-tête d’enregistrement IPS tronqué.')
+        offset=int.from_bytes(patch[i:i+3],'big')
+        length=int.from_bytes(patch[i+3:i+5],'big');i+=5
+        if length:
+            if i+length>len(patch):
+                raise ValueError('Données d’enregistrement IPS tronquées.')
+            payload=patch[i:i+length];i+=length
+        else:
+            if i+3>len(patch):
+                raise ValueError('Enregistrement RLE IPS tronqué.')
+            count=int.from_bytes(patch[i:i+2],'big');value=patch[i+2];i+=3
+            if count==0:
+                raise ValueError('Enregistrement RLE IPS vide.')
+            payload=bytes((value,))*count
+        end=offset+len(payload)
+        if end>0x1000000:
+            raise ValueError('Enregistrement IPS au-delà de 16 Mio.')
+        if end>len(result):
+            result.extend(b'\x00'*(end-len(result)))
+        result[offset:end]=payload
+    remaining=patch[i:]
+    if remaining:
+        if len(remaining)!=3:
+            raise ValueError('Taille de troncature IPS invalide.')
+        size=int.from_bytes(remaining,'big')
+        if size>0x1000000:
+            raise ValueError('Taille finale IPS au-delà de 16 Mio.')
+        del result[size:]
+    return bytes(result)
 
 
 def build_project(rom,project):
@@ -828,7 +905,7 @@ def main():
     sub=parser.add_subparsers(dest='command',required=True)
     ex=sub.add_parser('extract');ex.add_argument('english');ex.add_argument('project');ex.add_argument('--japanese');ex.add_argument('--trace',action='append',default=[]);ex.add_argument('--jp-trace',action='append',default=[]);ex.add_argument('--refresh',action='store_true')
     bu=sub.add_parser('build',description="Compile le projet en IPS. La ROM source doit être la base US exacte (SHA256 aa330a62…, CRC32 41FF68C7, checksum en-tête 5B07, 4 Mio) : la traduction FR repose sur ses tables de texte. Toute autre base — japonaise, inconnue ou corrompue — est refusée avant tout patch, sans option de contournement.")
-    bu.add_argument('english');bu.add_argument('project');bu.add_argument('ips');bu.add_argument('--rom-output')
+    bu.add_argument('english');bu.add_argument('project');bu.add_argument('ips');bu.add_argument('--rom-output');bu.add_argument('--japanese-base',help='ROM japonaise originale validée, utilisée pour produire un IPS japonais → français');bu.add_argument('--japanese-ips-output',help='Fichier IPS à appliquer à la ROM japonaise');bu.add_argument('--japanese-rom-output',help='ROM française complète générée depuis la base japonaise')
     args=parser.parse_args()
     try:
         # Refus anticipé et éducatif : la CLI n'accepte que la base US.
@@ -852,15 +929,48 @@ def main():
         else:
             project=json.loads(Path(args.project).read_text(encoding='utf-8'))
             result,report=build_project(rom,project)
+            jp_header=jp_rom=None
+            jp_base=None
+            jp_ips_output=getattr(args,'japanese_ips_output',None)
+            jp_rom_output=getattr(args,'japanese_rom_output',None)
+            jp_base_path=getattr(args,'japanese_base',None)
+            if (jp_ips_output or jp_rom_output) and not jp_base_path:
+                raise ValueError('Indiquez --japanese-base pour produire une sortie destinée à la ROM japonaise.')
+            if jp_base_path:
+                if not (jp_ips_output or jp_rom_output):
+                    raise ValueError('--japanese-base exige --japanese-ips-output et/ou --japanese-rom-output.')
+                jp_base=thg_bases.identify_path(jp_base_path)
+                if jp_base is None or jp_base['key']!='jp':
+                    raise ValueError('La source japonaise doit être la ROM JP exacte et intacte.')
+                jp_header,jp_rom=load_rom(jp_base_path,True)
             destinations=[Path(args.ips),Path(args.ips).with_suffix('.build.json')]
             if args.rom_output:destinations.append(Path(args.rom_output))
+            if jp_ips_output:destinations.append(Path(jp_ips_output))
+            if jp_rom_output:destinations.append(Path(jp_rom_output))
             protected={Path(args.english).resolve(),Path(args.project).resolve()}
+            if jp_base_path:protected.add(Path(jp_base_path).resolve())
             if any(p.resolve() in protected for p in destinations) or len({p.resolve() for p in destinations})!=len(destinations):
                 raise ValueError('Les sorties doivent être distinctes des sources et entre elles.')
-            Path(args.ips).write_bytes(make_ips(rom,result))
+            us_patch=make_ips(rom,result)
+            if apply_ips(rom,us_patch)!=result:
+                raise ValueError('Vérification interne du patch US échouée.')
+            Path(args.ips).write_bytes(us_patch)
             if args.rom_output:Path(args.rom_output).write_bytes(header+result)
+            if jp_ips_output:
+                jp_patch=make_ips(jp_rom,result)
+                if apply_ips(jp_rom,jp_patch)!=result:
+                    raise ValueError('Vérification interne du patch JP échouée.')
+                Path(jp_ips_output).write_bytes(jp_patch)
+                report['japanese_export']=dict(base_sha256=jp_base['sha256'],
+                    source_size=len(jp_rom),target_size=len(result),
+                    ips_sha256=hashlib.sha256(jp_patch).hexdigest(),
+                    verification='application IPS égale à la ROM française finale, octet pour octet')
+            if jp_rom_output:
+                Path(jp_rom_output).write_bytes(jp_header+result)
             Path(args.ips).with_suffix('.build.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-            print(f"{report['translated']} champs insérés, {len(report['warnings'])} avertissements. Patch sans en-tête copieur.")
+            print(f"{report['translated']} champs insérés, {len(report['warnings'])} avertissements. Patch US sans en-tête copieur.")
+            if jp_ips_output:print('IPS japonais créé et vérifié par réapplication : la ROM obtenue est identique à la ROM française US.')
+            if jp_rom_output:print('ROM française complète générée pour la base japonaise (image finale identique à la version française US).')
             if report.get('cinema'):
                 zones=', '.join(f"{name} ({len(section['writes'])} zones)" for name,section in sorted(report['cinema'].items()) if isinstance(section,dict) and 'writes' in section)
                 print(f"Cinéma inclus dans le même IPS : {zones}.")
