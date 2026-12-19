@@ -2901,7 +2901,8 @@
     "191B2D": "Dr Hello doll sale 1220 Giv after event 0F, FE terminator. JP same offset; item reference <F8:1677> preserved. Standard event-root jump relocation. No native capture; scene still to validate.",
     "1933E7": "Gate guard Hi-potion demand after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
     "09D5A6": "Escaped-prisoner request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
-    "09ECDF": "Goat companion request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate."
+    "09ECDF": "Goat companion request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
+    "D18FCB2": "Racine 0F/FE ; texte Your name is <F8:0C00>-G, isn't it? ; référence du nom du joueur conservée ; japonais lisible au même offset ; traduction Alpha42 « Tu t'appelles <F8:0C00>-G ? » ; validation visuelle à effectuer."
   },
   "reviewed_short_offsets": [
     666928,
