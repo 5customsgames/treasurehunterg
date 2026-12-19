@@ -6,6 +6,7 @@
     96553,
     96574,
     96640,
+    168844,
     168863,
     168904,
     168926,
@@ -41,6 +42,7 @@
     171341,
     171382,
     171415,
+    171451,
     171513,
     171536,
     171801,
@@ -56,6 +58,24 @@
     251291,
     251334,
     251386,
+    382227,
+    382261,
+    382291,
+    382313,
+    382391,
+    382478,
+    382679,
+    382713,
+    384198,
+    386184,
+    386356,
+    387317,
+    387535,
+    387574,
+    387693,
+    387725,
+    387755,
+    387854,
     390553,
     390605,
     390681,
@@ -443,6 +463,7 @@
     671662,
     671685,
     671727,
+    671771,
     671843,
     671883,
     671985,
@@ -501,6 +522,7 @@
     680854,
     680926,
     680957,
+    681078,
     681116,
     681155,
     681172,
@@ -831,6 +853,7 @@
     702844,
     702889,
     703070,
+    703172,
     703277,
     703313,
     703556,
@@ -935,9 +958,11 @@
     713125,
     713180,
     714456,
+    714498,
     714525,
     714587,
     714633,
+    714663,
     714746,
     714783,
     714822,
@@ -970,12 +995,14 @@
     725724,
     725793,
     725834,
+    725901,
     725926,
     725962,
     725993,
     726011,
     726039,
     726090,
+    726137,
     726188,
     726281,
     726341,
@@ -983,6 +1010,7 @@
     726574,
     726620,
     726647,
+    726719,
     726744,
     726781,
     726799,
@@ -1186,6 +1214,7 @@
     752220,
     752242,
     752350,
+    754919,
     754977,
     755018,
     755065,
@@ -1197,6 +1226,7 @@
     755324,
     755393,
     755434,
+    755503,
     755527,
     755563,
     755590,
@@ -2900,6 +2930,158 @@
       "decoded_sha256": "dad2a48a9aea9c9a820ffca0fe4f11ddfe1227a6d0c8a27beb8a3bcf1d6b13c4",
       "native_run": "alpha19_native_codec",
       "french_was_empty": true
+    }
+  ],
+  "reviewed_unindexed_roots": [
+    {
+      "id": "D02938C",
+      "offset": 168844,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D029DBB",
+      "offset": 171451,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D513",
+      "offset": 382227,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D535",
+      "offset": 382261,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D553",
+      "offset": 382291,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D569",
+      "offset": 382313,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D5B7",
+      "offset": 382391,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D60E",
+      "offset": 382478,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D6D7",
+      "offset": 382679,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05D6F9",
+      "offset": 382713,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05DCC6",
+      "offset": 384198,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05E488",
+      "offset": 386184,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05E534",
+      "offset": 386356,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05E8F5",
+      "offset": 387317,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05E9CF",
+      "offset": 387535,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05E9F6",
+      "offset": 387574,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05EA6D",
+      "offset": 387693,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05EA8D",
+      "offset": 387725,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05EAAB",
+      "offset": 387755,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D05EB0E",
+      "offset": 387854,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0A401B",
+      "offset": 671771,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0A6476",
+      "offset": 681078,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0ABAC4",
+      "offset": 703172,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0AE702",
+      "offset": 714498,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0AE7A7",
+      "offset": 714663,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B138D",
+      "offset": 725901,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B1479",
+      "offset": 726137,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B16BF",
+      "offset": 726719,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B84E7",
+      "offset": 754919,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B872F",
+      "offset": 755503,
+      "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     }
   ]
 }
