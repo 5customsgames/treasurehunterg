@@ -1,5 +1,5 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.37
-État du 14 décembre 2026. Le jeu n'est pas encore entièrement traduit.
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.38
+État du 19 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
 1. Décompresser l'archive dans un dossier de travail.
@@ -7,13 +7,27 @@ DÉMARRAGE
    Python 3.10+ avec tkinter est nécessaire ; aucune bibliothèque tierce.
 3. Le projet_fr.json fourni s'ouvre automatiquement.
 4. Choisir la ROM anglaise v1.0b2 ou son ZIP si elle n'est pas déjà détectée.
-5. Retoucher le français, enregistrer le projet, puis exporter un patch IPS.
+5. Facultatif : choisir la ROM japonaise originale ou son ZIP pour activer les exports JP.
+6. Retoucher le français, enregistrer le projet, puis exporter le patch ou la ROM souhaités.
 
 Le ZIP anglais fourni au départ est accepté directement. Aucune ROM n'est
 incluse. Le patch vise la ROM ANGLAISE sans en-tête copieur, 4 194 304 octets :
   CRC32 : 41FF68C7
   SHA-256 : aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b
-Le japonais sert de référence éditoriale ; ce patch ne s'applique pas à la ROM JP.
+
+EXPORTS DANS L'ÉDITEUR
+- Choisir la ROM US : obligatoire pour compiler la traduction française.
+- Choisir la ROM JP : facultatif, source distincte pour le patch JP → FR.
+- IPS US → FR : patch à appliquer à la ROM US originale.
+- ROM française US : image complète de 4 Mio construite depuis la base US.
+- IPS JP → FR : patch à appliquer à la ROM JP originale de 3 Mio ; il produit
+  la ROM française finale de 4 Mio.
+- ROM française JP : image complète identique octet pour octet à la ROM
+  française US. La JP sert ici de point de départ au patch, pas de moteur de
+  traduction : les tables de texte françaises sont compilées sur la base US.
+Les quatre exports vérifient leur base exacte (SHA-256, CRC32, checksum et taille).
+Les fichiers .sfc/.smc et les ZIP contenant une seule ROM sont acceptés.
+Le japonais reste la référence éditoriale. Pour obtenir un patch JP → FR, l'atelier compile d'abord la version française depuis la base US, puis calcule un IPS entre la ROM japonaise originale et cette ROM française finale. Le patch JP agrandit l'image de 3 à 4 Mio ; son application recrée exactement la même ROM française que le patch US.
 
 CATÉGORIES ET BROUILLONS
 3 575 champs ont un brouillon français, séparés dans l'éditeur :
@@ -71,7 +85,7 @@ pas la preuve d'une visite naturelle de chacun des28 lieux.
 
 CONSTRUIRE UN PATCH EN LIGNE DE COMMANDE
 Depuis le dossier de l'atelier :
-  python thg_project.py build "chemin/anglais.zip" projet_fr.json mon_patch.ips --rom-output "chemin/jeu_fr.sfc"
+  python thg_project.py build "chemin/anglais.zip" projet_fr.json us.ips --rom-output "jeu_fr_us.sfc" --japanese-base "chemin/japonais.zip" --japanese-ips-output jp.ips --japanese-rom-output "jeu_fr_jp.sfc"
 La source est vérifiée par son empreinte et reste intacte. Le checksum SNES de
 la sortie est recalculé. Un rapport .build.json accompagne le patch.
 
@@ -107,7 +121,9 @@ thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : re
 thg_hud_status.py : libellés du panneau de statut (H000..H009).
 thg_bottom_bar.py : repassage de la barre d'action du bas (« PV »).
 GLOSSAIRE.md : termes validés et preuves (SP, FAIBLE, GARDE AV/AR).
-treasure_hunter_fr_alpha37.ips : patch COMPLET (texte + intro + crédits) de cette version de travail.
+treasure_hunter_fr_alpha38_us.ips : patch complet US → FR.
+treasure_hunter_fr_alpha38_jp.ips : patch complet JP → FR (3 Mio → 4 Mio).
+treasure_hunter_fr_alpha38.build.json : empreintes et vérification des deux exports.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
@@ -319,13 +335,19 @@ rendu suit désormais le natif (curseur démarré en colonne 1, ombre droite él
 Ce paquet remplace alpha35 ; l'IPS reste complet (texte + intro + crédits) et
 compilable depuis l'atelier.
 
-ATELIER — VÉRIFICATION DE LA BASE AVANT PATCH (US SEULEMENT)
-L'atelier accepte en entrée la ROM US ou la ROM JP et vérifie son identité avant
-tout patch : SHA256, CRC32 et checksum en-tête SNES 0x7FDC-0x7FDD (module
-thg_bases.py). Seule la base US (SHA256 aa330a62…, CRC32 41FF68C7, 4 Mio) est
-compilable, car la traduction FR repose sur ses tables de texte. La base JP
-(3 Mio, SHA256 683f5755…, CRC32 3CCEED49) est reconnue puis refusée avec un
-message explicite ; toute autre base (inconnue ou corrompue d'un seul octet) est
-refusée comme « base non reconnue ». Le contrôle est refait au chargement comme
-au moment de la compilation, dans l'éditeur comme dans la CLI, et aucune option
-ne contourne ce refus.
+ALPHA 0.38 — EXPORTS IPS US ET JP DANS L'ÉDITEUR
+La compilation française reste fondée sur la ROM US exacte (4 Mio), dont les
+empreintes sont contrôlées avant chaque export. La ROM JP originale (3 Mio) est
+reconnue séparément et peut être choisie comme source du patch JP → FR. Le
+builder produit la ROM française sur la base US, puis crée un IPS JP en
+comparant cette cible française à la ROM JP intacte ; le patch étend donc la
+source japonaise à 4 Mio. L'application des deux IPS a été vérifiée : elles
+reconstruisent exactement le même binaire français (SHA256
+ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97).
+L'éditeur active les boutons selon les bases effectivement chargées, revalide
+les sources au moment de l'export, et accepte les fichiers SFC/SMC ainsi que
+les ZIP avec une seule ROM. Les exports de ROM complète préservent un éventuel
+en-tête copieur de 512 octets ; les IPS restent sans en-tête.
+Contrôles : 95 tests éditeur PASS ; 7 tests IPS synthétiques PASS ; tests dédiés
+aux quatre exports PASS, dont ZIP et en-têtes copieurs. Aucun parcours complet
+ni validation sur console physique n'est revendiqué.
