@@ -1,4 +1,4 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.38
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.39
 État du 19 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
@@ -30,8 +30,8 @@ Les fichiers .sfc/.smc et les ZIP contenant une seule ROM sont acceptés.
 Le japonais reste la référence éditoriale. Pour obtenir un patch JP → FR, l'atelier compile d'abord la version française depuis la base US, puis calcule un IPS entre la ROM japonaise originale et cette ROM française finale. Le patch JP agrandit l'image de 3 à 4 Mio ; son application recrée exactement la même ROM française que le patch US.
 
 CATÉGORIES ET BROUILLONS
-3 575 champs ont un brouillon français, séparés dans l'éditeur :
-- Dialogues : 2 804 répliques retenues, dont 166 dans Tutoriels.
+3 662 champs comportent une proposition française dans le catalogue :
+- Dialogues : 2 845 répliques retenues, dont 166 dans Tutoriels.
   Ce catalogue n'est pas un script exhaustif certifié.
 - Objets : 45 fiches ; équipements : 81 ; objets clés : 12.
   Nom, description et effet en combat séparés : 403 champs actifs.
@@ -113,6 +113,21 @@ VALIDATIONS ET LIMITES DE CETTE VERSION
   textes graphiques, les menus restants, la cohérence éditoriale en contexte,
   les échanges, tous les combats et un parcours intégral restent à terminer.
 
+
+ALPHA 0.39 — PASSE SUR LES TEXTES ENCORE EN ANGLAIS
+La capture fournie montrait « Do you think we should go? ». La racine
+0A1F40 était absente du catalogue ; sa traduction est « On devrait aller voir ? ».
+La même passe ciblée a repéré sept autres racines complètes alignées sur le
+japonais : une interjection, une réplique de retour, un tutoriel, deux questions,
+une offre et une question de visite. Huit entrées sont ajoutées dans Dialogues
+(D0A1F40, D0A253A, D0A273E, D0A2BF0, D0A2FF2, D0A30A0, D0A3691, D0A3F20).
+Elles restent toutes en état « draft » jusqu'à leur relecture dans le jeu.
+
+L'outil audit_unlisted_event_text.py repère aussi des candidats non indexés
+(184 dans le rapport Alpha 39). Ce sont des pistes à examiner, pas 184 dialogues
+confirmés : le marqueur 0F peut aussi apparaître dans des fragments ou données
+binaires. La couverture complète du jeu reste non démontrée.
+
 FICHIERS PRINCIPAUX
 Lancer_editeur.cmd / thg_editor.py : interface de retouche.
 projet_fr.json : travail éditorial à sauvegarder régulièrement.
@@ -121,9 +136,13 @@ thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : re
 thg_hud_status.py : libellés du panneau de statut (H000..H009).
 thg_bottom_bar.py : repassage de la barre d'action du bas (« PV »).
 GLOSSAIRE.md : termes validés et preuves (SP, FAIBLE, GARDE AV/AR).
-treasure_hunter_fr_alpha38_us.ips : patch complet US → FR.
-treasure_hunter_fr_alpha38_jp.ips : patch complet JP → FR (3 Mio → 4 Mio).
-treasure_hunter_fr_alpha38.build.json : empreintes et vérification des deux exports.
+treasure_hunter_fr_alpha39_us.ips : patch complet US → FR, avec huit dialogues ajoutés.
+treasure_hunter_fr_alpha39_jp.ips : patch complet JP → FR (3 Mio → 4 Mio).
+treasure_hunter_fr_alpha39.build.json : empreintes et vérification des deux exports.
+verification_missing_dialogue_alpha39.json : preuve des huit dialogues ajoutés et des contrôles de largeur / reconstruction.
+audit_unlisted_event_text.py : outil de repérage de candidats anglais hors catalogue ; ses résultats exigent une revue manuelle et ne sont jamais importés automatiquement.
+check_alpha39_missing_dialogues.py : contrôle des huit nouvelles répliques et des reconstructions IPS US/JP.
+verification_portee_alpha39.json : périmètre et limites de l’audit de couverture.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
