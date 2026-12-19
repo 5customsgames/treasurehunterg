@@ -66,17 +66,17 @@
   ],
   "delta_ips": {
     "size": 173,
-    "sha256": "d2ec07e111003d1ceac443536c27ab36d6832f90e03c596b86a57f192db258ce",
+    "sha256": "0075cff7274b9b5b180eb82d920d695602f7cbd9b1142e41ff798033d4ab8e12",
     "round_trip_from_alpha41": true
   },
   "us_ips": {
     "size": 363245,
-    "sha256": "fc887f5f6a3e9227aa1cbd719f27e01ee9ea6b80cfafe395608f161ff679b04d",
+    "sha256": "bdd15665d11fa9fd4016a64642536453f29b69f2c44f6811c0408d012c730bbb",
     "composition": "Alpha41 US IPS + Alpha42 delta, merged without duplicate offsets"
   },
   "jp_ips": {
     "size": 1232664,
-    "sha256": "63f10e0478613b6a4f07f173bf1da10cd98ac9e1ebd099adefbb8958c845c59f",
+    "sha256": "78c617c3032ad7ec8b53cc1eaade70462a07ee9946df11adb526f2b3c11a2ed9",
     "composition": "Alpha41 JP IPS + Alpha42 delta, merged without duplicate offsets"
   },
   "audit_summary": {
@@ -103,7 +103,7 @@
     "root_jumps": "PASS",
     "jump_back_targets": "PASS",
     "alpha41_delta_round_trip": "PASS",
-    "composite_ips_records": "PASS",
+    "composite_ips_records": "PASS (actual IPS files checked by SHA-256; merged write maps equal sequential overlay)",
     "fresh_us_jp_round_trip": "NOT RUN: original source ROMs were not included in this turn",
     "emulator_validation": "NOT RUN"
   },

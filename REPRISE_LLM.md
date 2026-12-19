@@ -1,4 +1,17 @@
-# Procédure de reprise LLM — alpha32 livrée + candidats alpha33/shop33/prompts33, 15 décembre 2026
+# Procédure de reprise LLM — candidat Alpha43, atelier éditeur historique alpha32, 19 décembre 2026
+
+
+## Mise à jour Alpha43 — 19 décembre 2026
+
+La branche de travail actuelle est `alpha43-fe-followups`. L'utilisateur a confirmé en jeu les trois textes Alpha42 (D18FCB2, D0A1D20 et D0AC054).
+
+Le candidat ROM Alpha43 ajoute 15 racines de dialogue 0F/FE non indexées et resegmente 14 répliques parentes pour éviter les phrases françaises complètes suivies d'un fragment redondant. Le projet retouchable passe à 2 908 entrées ; le manifeste des racines passe à 2 876 offsets. Les nouvelles traductions restent en brouillon jusqu'à vérification en contexte.
+
+ROM candidate Alpha43 : SHA-256 `4b5554e5d5959c3a1de03811c3b7ee2ce6a8abcceca8f1ad0f92009fa94f5015`, somme SNES `BF33`. Delta Alpha42 → Alpha43 : 1 644 octets, SHA-256 `031c660861676414e691f4c9180c0d76e9b293a5e07124382b1a154247cbf468`. IPS complets composés : US `7554c45ee706f8fb9e071f7d011d2e6f8c0a95a8a4bc3b2fbceaef7f55dc5554`, JP `a3e42bb25a4d0b415710685ca434efdf355ed0948a4e0f8b8515a9781516b080`.
+
+Limites : les ROM sources originales US/JP ne sont pas présentes dans cette session ; les IPS complets ont été composés à partir des patches Alpha42 et du delta, sans nouvelle application depuis les ROM sources. Aucun test Mesen ni trace d'événement n'a été exécuté pour Alpha43. Quinze racines lisibles ont des signatures et terminateurs vérifiés dans Alpha42, mais leur déclenchement réel et leur alignement japonais restent à confirmer. Vingt autres candidats FE restent en attente.
+
+Ne pas présenter Alpha43 comme une traduction complète ou validée en jeu. La prochaine vérification utile est l'essai des nouvelles boîtes de dialogue dans Mesen, puis une passe sur les vingt candidats restants.
 
 ## 1. Contrat et ordre de lecture
 

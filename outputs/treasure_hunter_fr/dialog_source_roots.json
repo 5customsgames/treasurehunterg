@@ -1,7 +1,7 @@
 {
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
-  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion.",
+  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion. Alpha43 ajoute quinze racines FE non indexées après revue du contexte local et signatures dans Alpha42 ; quatorze répliques parentes sont resegmentées pour éviter les répétitions. Les routes d'événement et l'alignement JP restent à confirmer en émulateur.",
   "offsets": [
     96553,
     96574,
@@ -339,6 +339,7 @@
     665530,
     665574,
     665606,
+    665623,
     665638,
     665670,
     665726,
@@ -348,9 +349,11 @@
     665869,
     665910,
     665976,
+    666008,
     666040,
     666102,
     666130,
+    666158,
     666189,
     666235,
     666331,
@@ -370,6 +373,7 @@
     667086,
     667129,
     667241,
+    667258,
     667275,
     667328,
     667335,
@@ -530,6 +534,7 @@
     681155,
     681172,
     681200,
+    681224,
     681241,
     681279,
     681322,
@@ -560,6 +565,7 @@
     682748,
     682789,
     682859,
+    682894,
     682939,
     682963,
     682974,
@@ -573,8 +579,10 @@
     683442,
     683474,
     683554,
+    683599,
     683633,
     683691,
+    683744,
     683762,
     683781,
     683813,
@@ -583,6 +591,7 @@
     684013,
     684084,
     684160,
+    684184,
     684199,
     684257,
     684270,
@@ -743,6 +752,7 @@
     695824,
     695883,
     695948,
+    695963,
     696035,
     696080,
     696106,
@@ -831,6 +841,7 @@
     700921,
     700943,
     700962,
+    701005,
     701150,
     701190,
     701210,
@@ -923,9 +934,11 @@
     710286,
     710340,
     710410,
+    710422,
     710439,
     710462,
     710518,
+    710530,
     710547,
     710562,
     710617,
@@ -1026,6 +1039,7 @@
     727101,
     727135,
     727358,
+    727367,
     727384,
     727427,
     727445,
@@ -1158,6 +1172,7 @@
     741398,
     741431,
     741492,
+    741522,
     741544,
     741558,
     741572,
@@ -2902,7 +2917,22 @@
     "1933E7": "Gate guard Hi-potion demand after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
     "09D5A6": "Escaped-prisoner request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
     "09ECDF": "Goat companion request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
-    "D18FCB2": "Racine 0F/FE ; texte Your name is <F8:0C00>-G, isn't it? ; référence du nom du joueur conservée ; japonais lisible au même offset ; traduction Alpha42 « Tu t'appelles <F8:0C00>-G ? » ; validation visuelle à effectuer."
+    "D18FCB2": "Racine 0F/FE ; texte Your name is <F8:0C00>-G, isn't it? ; référence du nom du joueur conservée ; japonais lisible au même offset ; traduction Alpha42 « Tu t'appelles <F8:0C00>-G ? » ; validation visuelle à effectuer.",
+    "0A2817": "Marqueur 0F/FE présent, texte anglais lisible via F7:CF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2817. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A2998": "Marqueur 0F/FE présent, texte anglais lisible via F7:D8 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2998. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A2A2E": "Marqueur 0F/FE présent, texte anglais lisible via F7:DC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2A2E. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A2E7A": "Marqueur 0F/FE présent, texte anglais lisible via F7:F1 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2E7A. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6508": "Marqueur 0F/FE présent, texte anglais lisible via F6:8E ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6508. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6B8E": "Marqueur 0F/FE présent, texte anglais lisible via F6:AD ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6B8E. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6E4F": "Marqueur 0F/FE présent, texte anglais lisible via F6:BC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6E4F. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6EE0": "Marqueur 0F/FE présent, texte anglais lisible via F6:BF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6EE0. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A7098": "Marqueur 0F/FE présent, texte anglais lisible via F6:C9 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A7098. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A9E9B": "Marqueur 0F/FE présent, texte anglais lisible via F5:65 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A9E9B. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0AB24D": "Marqueur 0F/FE présent, texte anglais lisible via F5:C0 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AB24D. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0AD716": "Marqueur 0F/FE présent, texte anglais lisible via F4:19 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD716. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0AD782": "Marqueur 0F/FE présent, texte anglais lisible via F4:1D ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD782. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0B1947": "Marqueur 0F/FE présent, texte anglais lisible via F4:7C ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B1947. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0B5092": "Marqueur 0F/FE présent, texte anglais lisible via F3:03 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B5092. Alignement japonais et route d'événement active non revérifiés dans cette session."
   },
   "reviewed_short_offsets": [
     666928,
@@ -3086,9 +3116,29 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D0A2817",
+      "offset": 665623,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:CF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2817. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A2998",
+      "offset": 666008,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:D8 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2998. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A2A2E",
+      "offset": 666158,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:DC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2A2E. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
       "id": "D0A2D30",
       "offset": 666928,
       "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Cri de frustration (« むきー！！！ ») ; adaptation française de l’interjection."
+    },
+    {
+      "id": "D0A2E7A",
+      "offset": 667258,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:F1 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2E7A. Alignement japonais et route d'événement active non revérifiés dans cette session."
     },
     {
       "id": "D0A401B",
@@ -3101,6 +3151,41 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D0A6508",
+      "offset": 681224,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:8E ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6508. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A6B8E",
+      "offset": 682894,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:AD ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6B8E. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A6E4F",
+      "offset": 683599,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:BC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6E4F. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A6EE0",
+      "offset": 683744,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:BF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6EE0. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A7098",
+      "offset": 684184,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:C9 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A7098. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A9E9B",
+      "offset": 695963,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F5:65 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A9E9B. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0AB24D",
+      "offset": 701005,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F5:C0 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AB24D. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
       "id": "D0ABAC4",
       "offset": 703172,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
@@ -3109,6 +3194,16 @@
       "id": "D0ABFC7",
       "offset": 704455,
       "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « なにをするんだ？ »."
+    },
+    {
+      "id": "D0AD716",
+      "offset": 710422,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F4:19 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD716. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0AD782",
+      "offset": 710530,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F4:1D ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD782. Alignement japonais et route d'événement active non revérifiés dans cette session."
     },
     {
       "id": "D0AE702",
@@ -3134,6 +3229,16 @@
       "id": "D0B16BF",
       "offset": 726719,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B1947",
+      "offset": 727367,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F4:7C ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B1947. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0B5092",
+      "offset": 741522,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F3:03 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B5092. Alignement japonais et route d'événement active non revérifiés dans cette session."
     },
     {
       "id": "D0B5577",

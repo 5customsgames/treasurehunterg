@@ -1,0 +1,256 @@
+{
+  "version": "alpha43-fe-followups",
+  "base_alpha42_sha256": "b4ea16418ee3d7978ba11759e5af49f8aef8449acf8eebc381b015b344e3846d",
+  "target_sha256": "4b5554e5d5959c3a1de03811c3b7ee2ce6a8abcceca8f1ad0f92009fa94f5015",
+  "target_size": 4194304,
+  "checksum": "BF33",
+  "new_fe_roots_added": 15,
+  "parent_translations_reflowed": 14,
+  "translated_rows_updated": 29,
+  "new_roots": [
+    {
+      "id": "D0A2817",
+      "offset": 665623,
+      "english": "secrets of breaking stuff? ",
+      "french": "les secrets pour tout casser ?",
+      "raw_hex": "f7cffe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A2998",
+      "offset": 666008,
+      "english": "as a reward?  ",
+      "french": "en récompense ?",
+      "raw_hex": "f7d811fe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A2A2E",
+      "offset": 666158,
+      "english": "that much? ",
+      "french": "autant ?",
+      "raw_hex": "f7dcfe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A2E7A",
+      "offset": 667258,
+      "english": "you how parameters work? ",
+      "french": "comment fonctionnent les stats ?",
+      "raw_hex": "f7f1fe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A6508",
+      "offset": 681224,
+      "english": "discount on top! ",
+      "french": "réduction en plus !",
+      "raw_hex": "f68efe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A6B8E",
+      "offset": 682894,
+      "english": "That's why I'm eating my Wheaties! ",
+      "french": "Je mange mes céréales, moi !",
+      "raw_hex": "f6adfe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A6E4F",
+      "offset": 683599,
+      "english": "deal, wouldn't ya say? ",
+      "french": "bonne affaire, non ?",
+      "raw_hex": "f6bcfe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A6EE0",
+      "offset": 683744,
+      "english": "single Giv! Just take it, you\nthief!  ",
+      "french": "Giv ! Prenez ça,\nvoleur !",
+      "raw_hex": "f6bf11fe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A7098",
+      "offset": 684184,
+      "english": "stomach? ",
+      "french": "ventre ?",
+      "raw_hex": "f6c9fe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0A9E9B",
+      "offset": 695963,
+      "english": "try at it?  ",
+      "french": "essayer ?",
+      "raw_hex": "f56511fe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0AB24D",
+      "offset": 701005,
+      "english": "understand what your Dad means.  ",
+      "french": "ce que ton père veut dire.",
+      "raw_hex": "f5c011fe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0AD716",
+      "offset": 710422,
+      "english": "you die? ",
+      "french": "on meurt ?",
+      "raw_hex": "f419fe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0AD782",
+      "offset": 710530,
+      "english": "you die? ",
+      "french": "on meurt ?",
+      "raw_hex": "f41dfe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0B1947",
+      "offset": 727367,
+      "english": "training? ",
+      "french": "entraînement ?",
+      "raw_hex": "f47cfe",
+      "terminator": "FE"
+    },
+    {
+      "id": "D0B5092",
+      "offset": 741522,
+      "english": "stay, you may. ",
+      "french": "rester, vous le pouvez.",
+      "raw_hex": "f303fe",
+      "terminator": "FE"
+    }
+  ],
+  "parent_reflows": [
+    {
+      "id": "D0A2806",
+      "french": "Vous voulez apprendre"
+    },
+    {
+      "id": "D0A2978",
+      "french": "Les rats sont vaincus ? Merci !\nCombien voulez-vous"
+    },
+    {
+      "id": "D0A2A12",
+      "french": "Allons, arrêtez de plaisanter !\nComment voulez-vous que je paie"
+    },
+    {
+      "id": "D0A2E69",
+      "french": "Tu veux que je t'explique"
+    },
+    {
+      "id": "D0A64F0",
+      "french": "Vous voulez acheter quelque\nchose ? Je vous ferai une"
+    },
+    {
+      "id": "D0A6E22",
+      "french": "5 000 Giv pièce ! Mais pour vous,\nce sera 50 Giv ! Quelle"
+    },
+    {
+      "id": "D0A6EAB",
+      "french": "Encore trop cher ? Bon, 40 Giv,\nc'est mon dernier prix. En dessous,\nje ne gagnerai pas un seul"
+    },
+    {
+      "id": "D0A7080",
+      "french": "Hé, les garçons, savez-vous\npourquoi Papi a une montre dans le"
+    },
+    {
+      "id": "D0A9E8C",
+      "french": "Hiyâââ ! Tu veux encore"
+    },
+    {
+      "id": "D0AB222",
+      "french": "Le <F8:1680> parle\ndes ruines antiques. Allons-y !\nOn comprendra peut-être"
+    },
+    {
+      "id": "D0AD70A",
+      "french": "Tu sais ce qui se passe quand"
+    },
+    {
+      "id": "D0AD776",
+      "french": "Tu sais ce qui se passe quand"
+    },
+    {
+      "id": "D0B193E",
+      "french": "Vous êtes venus pour un"
+    },
+    {
+      "id": "D0B5074",
+      "french": "Il est tard, le soleil se couche.\nSi vous souhaitez"
+    }
+  ],
+  "ips": {
+    "delta": {
+      "size": 1644,
+      "sha256": "031c660861676414e691f4c9180c0d76e9b293a5e07124382b1a154247cbf468",
+      "round_trip_from_alpha42": true
+    },
+    "us": {
+      "size": 364758,
+      "sha256": "7554c45ee706f8fb9e071f7d011d2e6f8c0a95a8a4bc3b2fbceaef7f55dc5554",
+      "composition": "Alpha42 US IPS + Alpha43 delta"
+    },
+    "jp": {
+      "size": 1232664,
+      "sha256": "a3e42bb25a4d0b415710685ca434efdf355ed0948a4e0f8b8515a9781516b080",
+      "composition": "Alpha42 JP IPS + Alpha43 delta"
+    }
+  },
+  "audit": {
+    "fe_candidates_review_total": 86,
+    "already_catalogued_or_overlapping": 51,
+    "nonoverlapping_unindexed": 35,
+    "promoted": 15,
+    "pending": 20,
+    "pending_ids": [
+      "D0A267F",
+      "D0A5A77",
+      "D0A74F4",
+      "D0AF239",
+      "D0B2788",
+      "D0B6884",
+      "D0B7253",
+      "D0B7495",
+      "D0C44D5",
+      "D0C7F5B",
+      "D0CCB77",
+      "D0CE790",
+      "D0CF735",
+      "D0D6136",
+      "D0DA472",
+      "D0E0D65",
+      "D0EB8A2",
+      "D0F0121",
+      "D0F6BC4",
+      "D0F6E09"
+    ]
+  },
+  "validation": {
+    "root_signatures": "PASS",
+    "marker_0F": "PASS",
+    "terminators_FE": "PASS",
+    "french_encoding": "PASS",
+    "line_widths": "PASS",
+    "line_counts": "PASS",
+    "short_dictionary_stubs": "PASS",
+    "jump_targets": "PASS",
+    "jump_back_targets": "PASS",
+    "alpha42_delta_round_trip": "PASS",
+    "composite_ips_maps": "PASS",
+    "fresh_source_round_trip": "NOT RUN — original US/JP ROMs unavailable in this session",
+    "emulator": "NOT RUN"
+  },
+  "caveats": [
+    "Les nouvelles entrées sont des racines 0F/FE lisibles et leur signature est vérifiée dans Alpha42 ; cela ne prouve pas que chaque chemin d'événement est actif.",
+    "La comparaison JP n'a pas été refaite dans cette session ; traductions fondées sur l'anglais et le contexte adjacent.",
+    "Tester les nouvelles boîtes de dialogue dans Mesen avant de marquer les entrées comme reviewed."
+  ]
+}
