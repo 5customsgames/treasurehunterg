@@ -13,6 +13,9 @@ import argparse
 import json
 import re
 from pathlib import Path
+import sys
+PROJECT_DIR = Path(__file__).resolve().parents[2] / 'outputs' / 'treasure_hunter_fr'
+sys.path.insert(0, str(PROJECT_DIR))
 from thg_codec import Decoder, load_rom, japanese_view, SOURCE_SHA256, JP_SHA256
 
 COMMON_WORDS = set('a about after again all am an and are as at away back be because been before better but by can come could dad day do does dont down for from get go going good got had has have he her here him his how i if in into is it its just know like little look make me more my no not now of off on one only or other our out over people please really right said see she so some something take than that the their them then there these they think this time to too up us very want was way we well were what when where which who will with would yes you your youre'.split())
@@ -28,7 +31,7 @@ def main():
     _, jp = load_rom(args.japanese, True)
     if len(us) != 0x400000 or len(jp) != 0x300000:
         raise ValueError('Tailles de ROM inattendues.')
-    here = Path(__file__).resolve().parents[2] / 'outputs' / 'treasure_hunter_fr'
+    here = PROJECT_DIR
     manifest = json.loads((here / 'dialog_source_roots.json').read_text(encoding='utf-8'))
     if manifest.get('source_sha256') != SOURCE_SHA256:
         raise ValueError('Manifeste incompatible avec la ROM anglaise.')
