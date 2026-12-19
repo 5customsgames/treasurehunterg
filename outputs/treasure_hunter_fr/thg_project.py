@@ -16,6 +16,7 @@ import thg_inventory_commands
 import thg_battle_tutorials
 import thg_battle_announcements
 import thg_battle_banner
+import thg_cine
 from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
                        encode, special_tokens, french_font, FONT, FR_CODES,
                        pc_to_cpu, cpu_to_pc, glyph_width)
@@ -775,6 +776,15 @@ def build_project(rom,project):
     checksum=sum(result)&0xffff
     struct.pack_into('<HH',result,0x7fdc,checksum^0xffff,checksum)
     protected_writes.extend(allocator.regions+native.regions+[(0x7fdc,4)])
+    # Patches cinéma (intro idx3 + police idx0, crédits idx4) après la somme de contrôle,
+    # comme la fusion manuelle validée (merge_patch_alpha33.py) : les zones cinéma ne
+    # participent pas à la somme de contrôle de la ROM texte, fidèlement reproduite ici.
+    cinema=thg_cine.apply_cinema(rom,result,project)
+    if cinema:
+        for start,length in cinema['writes']:
+            if any(start<p+n and start+length>p for p,n in protected_writes):
+                raise ValueError(f'Chevauchement du patch cinéma : {start:06X}+{length} avec une écriture texte.')
+            protected_writes.append((start,length))
     counts=Counter(e['family'] for e in selected_assets);category_counts=Counter(e['category'] for e in selected_assets)
     return bytes(result),dict(translated=len(selected)+len(selected_assets),dialog_translated=len(selected),
                              inventory_translated=counts['inventory'],bestiary_translated=counts['battle_units'],ability_translated=counts['abilities'],menu_translated=category_counts['menus'],combat_message_translated=category_counts['combat_messages'],graphics_translated=counts['menu_graphics']+counts['title_graphics']+counts['interface_graphics']+counts['inventory_commands']+counts['battle_banner'],inventory_commands_translated=counts['inventory_commands'],interface_translated=counts['interface_graphics'],title_translated=counts['title_graphics'],places_translated=counts['place_labels'],hud_translated=counts['hud_status'],
@@ -784,6 +794,7 @@ def build_project(rom,project):
                              battle_banner_details=banner_details,battle_announcement_details=announcement_details,near_announcement_allocations=near_announcements.regions,inventory_command_details=inventory_details,near_inventory_allocations=near_inventory.regions,inventory_font_allocations=near_inventory_font.regions,
                              changes=changes,font_codes=sorted(used),warnings=warnings,
                              bottom_bar_pv=bool(project.get('bottom_bar_pv')),
+                             cinema=cinema,
                              checksum=f'{checksum:04X}',sha256=hashlib.sha256(result).hexdigest(),
                              emulator_validation='not automatically certified by builder')
 
@@ -820,6 +831,9 @@ def main():
             if args.rom_output:Path(args.rom_output).write_bytes(header+result)
             Path(args.ips).with_suffix('.build.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
             print(f"{report['translated']} champs insérés, {len(report['warnings'])} avertissements. Patch sans en-tête copieur.")
+            if report.get('cinema'):
+                zones=', '.join(f"{name} ({len(section['writes'])} zones)" for name,section in sorted(report['cinema'].items()) if isinstance(section,dict) and 'writes' in section)
+                print(f"Cinéma inclus dans le même IPS : {zones}.")
     except (ValueError,KeyError,IndexError,OSError) as exc:parser.exit(1,f'Erreur : {exc}\n')
 
 

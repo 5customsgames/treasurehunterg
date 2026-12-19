@@ -3,7 +3,8 @@
     "A project with no translations reproduces all 4 MiB byte-for-byte",
     "Independent IPS application reproduces the built ROM exactly",
     "Every changed byte is inside a declared text, pointer, glyph or checksum span",
-    "SNES checksum and complement agree with all ROM bytes",
+    "SNES checksum matches the text build; cinema patches are applied after it, as in the validated merge",
+    "Every cinema byte differs from the text build only inside the declared cinema spans",
     "Every translated dialog expands to exactly the requested French glyph/control stream",
     "Every translated inline slot preserves FE/FF and the original next-event boundary",
     "A five-byte original slot uses a two-byte relay and keeps its terminator",
@@ -35,8 +36,8 @@
     "Unsupported characters are rejected"
   ],
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_sha256": "592389623b6efbf46c5c067e0a8af14dedd535e5aa3690d86cd8922e77ea9de1",
-  "patch_sha256": "c8620e47698da6482c93074e0ce0eabb5c6d38fb35484155ae2db8ad59bf3836",
+  "built_sha256": "4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851",
+  "patch_sha256": "32db3c7aca6015e64ccbe5597fbfeb56ba49b3badf1fe905cc118c233ce39bbc",
   "counts": {
     "translated": 3608,
     "dialog_translated": 2837,

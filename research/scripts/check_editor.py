@@ -151,7 +151,37 @@ app.set_text(app.fr,"fille et d'un étrange singe,");app.fr.insert('end',' ');ro
 check(app.dirty,'Typing in an intro line marks the project dirty')
 app.set_text(app.fr,"fille et d'un étrange singe,");app.stash()
 check(app.project['intro']['lines']['52']=="fille et d'un étrange singe," and app.dirty,'Intro edits are written back to the project section')
+# Référence anglais d'origine des catégories écran (sections projet « credits » et « intro »).
+app.category.set(e.CATEGORIES['credits']);app.category_changed()
+app.tree.selection_set('credits.5');app.select()
+check('These were the words of the' in app.en.get('1.0','end-1c') and 'These were the words of the' in app.meta.cget('text'),'End credits expose the original English reference in the source tab and the meta panel')
+check(app.en.cget('state')=='disabled','The English reference of an end credit is read-only')
+app.category.set(e.CATEGORIES['intro']);app.category_changed()
+app.tree.selection_set('intro.12');app.select()
+check('Gamrius VI.' in app.en.get('1.0','end-1c') and "Anglais d'origine" in app.meta.cget('text'),'Intro exposes the original English reference in the source tab and the meta panel')
+saved_en=app.project['intro']['en'].pop('58');app.refresh()
+app.tree.selection_set('intro.58');app.select()
+check('(rang vide)' in app.en.get('1.0','end-1c') and '(rang vide)' in app.meta.cget('text'),'A cell without an English reference is reported as an empty row')
+app.project['intro']['en']['58']=saved_en;app.refresh()
+# Build complet depuis le kit (thg_project.build_project + thg_cine) : texte + intro + crédits
+# dans un seul IPS, identique à la ROM fusionnée validée manuellement (alpha33).
+full=json.loads(Path('outputs/treasure_hunter_fr/projet_fr.json').read_text(encoding='utf-8'))
+full_rom,full_report=e.build_project(app.rom,full)
+check(e.hashlib.sha256(full_rom).hexdigest()=='4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851','Single-IPS kit build reproduces the verified merged ROM 4da69526 byte-for-byte')
+def _ips_records(data):
+ recs=[];i=5
+ while data[i:i+3]!=b'EOF':
+  o=int.from_bytes(data[i:i+3],'big');n=int.from_bytes(data[i+3:i+5],'big');i+=5;recs.append((o,n,data[i:i+n]));i+=n
+ return recs
+full_ips=e.make_ips(app.rom,full_rom)
+merged=bytearray(app.rom)
+for f in ('treasure_hunter_fr_alpha33.ips','intro_cine_fr_v4.ips','credits_cine_fr_v1.ips'):
+ for o,n,dat in _ips_records((Path('outputs/treasure_hunter_fr')/f).read_bytes()):merged[o:o+n]=dat
+check(bytes(merged)==bytes(full_rom),'Single-IPS build equals the manual merge of the three historical IPS files')
+def _covers(recs,start,length):return any(a<start+length and a+ln>start for a,ln,_ in recs)
+cinema_recs=[r for r in _ips_records(full_ips) if 0x160000<=r[0]<0x168000]
+check(_covers(cinema_recs,0x160FAA,1602) and _covers(cinema_recs,0x1619CD,2330) and _covers(cinema_recs,0x1673F8,1968),'Full IPS carries records over the intro tilemap, credits grid and relocated intro font zones')
 root.destroy()
-folder=Path('outputs/treasure_hunter_fr');report=dict(method='Headless tkinter integration; no Windows input automation.',checks=checks,files_sha256={f:hashlib.sha256((folder/f).read_bytes()).hexdigest() for f in ['thg_editor.py','thg_project.py','thg_codec.py','thg_graphics.py','thg_title.py','thg_interface.py','thg_inventory_commands.py','thg_battle_tutorials.py','thg_battle_announcements.py','thg_battle_banner.py','battle_banner_font.json','thg_credits.py','thg_places.py','thg_lz.py','projet_fr.json']},limitations='No certification of every visual layout or native file dialog.')
+folder=Path('outputs/treasure_hunter_fr');report=dict(method='Headless tkinter integration; no Windows input automation.',checks=checks,files_sha256={f:hashlib.sha256((folder/f).read_bytes()).hexdigest() for f in ['thg_editor.py','thg_project.py','thg_cine.py','thg_codec.py','thg_graphics.py','thg_title.py','thg_interface.py','thg_inventory_commands.py','thg_battle_tutorials.py','thg_battle_announcements.py','thg_battle_banner.py','battle_banner_font.json','thg_credits.py','thg_places.py','thg_lz.py','projet_fr.json']},limitations='No certification of every visual layout or native file dialog.')
 (folder/'verification_editeur.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 print('PASS',len(checks),'editor checks')

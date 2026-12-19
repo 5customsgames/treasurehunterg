@@ -34,11 +34,21 @@ assert not outside,outside[:10]
 record('Every changed byte is inside a declared text, pointer, glyph or checksum span')
 
 complement,checksum=struct.unpack_from('<HH',result,0x7fdc)
-# Mirror thg_project.py: the checksum is the sum of all bytes with the four
-# checksum/complement bytes themselves set to the FF FF 00 00 placeholder.
-probe=bytearray(result);probe[0x7fdc:0x7fe0]=b'\xff\xff\x00\x00'
-assert complement^checksum==65535 and sum(probe)&0xffff==checksum
-record('SNES checksum and complement agree with all ROM bytes')
+# Mirror thg_project.py: the checksum covers the text build (placeholder FF FF 00 00
+# while summing). The cinema patches (intro/credits) are applied AFTER it, exactly as
+# in the validated manual merge (merge_patch_alpha33.py / thg_alpha33.sfc 4da69526).
+text_only=copy.deepcopy(project);text_only.pop('intro',None);text_only.pop('credits',None)
+text_result,_=p.build_project(base,text_only)
+assert complement^checksum==65535
+assert struct.unpack_from('<HH',text_result,0x7fdc)==(complement,checksum)
+probe=bytearray(text_result);probe[0x7fdc:0x7fe0]=b'\xff\xff\x00\x00'
+assert sum(probe)&0xffff==checksum
+record('SNES checksum matches the text build; cinema patches are applied after it, as in the validated merge')
+if report.get('cinema'):
+    cinema_spans=report['cinema']['writes']
+    cinema_outside=[i for i in range(len(result)) if result[i]!=text_result[i] and not any(a<=i<a+n for a,n in cinema_spans)]
+    assert not cinema_outside,[(hex(i),) for i in cinema_outside[:10]]
+    record('Every cinema byte differs from the text build only inside the declared cinema spans')
 
 def expand(rom,pc,depth=0):
  # Model the native fixed WRAM expansion buffer and absolute jumps, rather

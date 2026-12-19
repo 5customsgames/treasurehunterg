@@ -35,7 +35,7 @@ class Editor:
                               ('Choisir la ROM EN',self.choose_rom),('Exporter un patch IPS',self.export)]:
             ttk.Button(toolbar,text=label,command=command).pack(side='left',padx=(0,8))
         ttk.Label(root,textvariable=self.rom_path,padding=(12,0,12,4),foreground='#555555').pack(fill='x')
-        ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus, lieux, HUD, crédits de fin et intro séparés. Validation en jeu encore partielle.',
+        ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus, lieux, HUD, crédits de fin et intro inclus dans un même IPS. Validation en jeu encore partielle.',
                   padding=(12,2,12,8),foreground='#73540b').pack(fill='x')
         body=ttk.Panedwindow(root,orient='horizontal');body.pack(fill='both',expand=True,padx=10)
         left=ttk.Frame(body);right=ttk.Frame(body);body.add(left,weight=2);body.add(right,weight=3)
@@ -208,11 +208,14 @@ class Editor:
         self.validation.set(f"Rang {key} : {count} caractères / {maximum} · ligne centrée, police de tuiles d'origine{detail}")
 
     def screen_rows(self,category):
-        """Lignes synthétiques des sections projet « credits » et « intro » : une ligne par cellule."""
+        """Lignes synthétiques des sections projet « credits » et « intro » : une ligne par cellule.
+        Le texte anglais d'origine (dictionnaire projet « en », même clé que « lines ») sert de référence."""
+        section=self.project.get(category) or {}
+        english=section.get('en') or {}
         rows=[]
-        for key,text in (self.project.get(category) or {}).get('lines',{}).items():
+        for key,text in section.get('lines',{}).items():
             rows.append(dict(id=f"{category}.{key}",kind='message',family=category,category=category,
-                             english='',japanese='',french=text,status='draft',note='',subject='',
+                             english=english.get(key,''),japanese='',french=text,status='draft',note='',subject='',
                              active=True,confidence='none',jp_alignment='none',offset=0))
         return rows
 
@@ -265,7 +268,9 @@ class Editor:
         selected=self.tree.selection()
         if not selected or selected[0]==self.current:return
         self.stash();self.current=selected[0];row=self.rows[self.current];self.loading=True
-        self.set_text(self.en,row['english'],True);self.set_text(self.jp,row['japanese'] or 'Pas encore aligné avec le japonais.',True)
+        en_ref=row['english']
+        if row.get('family') in ('credits','intro') and not en_ref:en_ref='(rang vide)'
+        self.set_text(self.en,en_ref,True);self.set_text(self.jp,row['japanese'] or 'Pas encore aligné avec le japonais.',True)
         self.set_text(self.fr,row['french']);self.set_text(self.note,row['note']);self.status.set(row['status'])
         self.fr.configure(state='normal' if row.get('active',True) else 'disabled')
         self.reflow_button.configure(state='normal' if row.get('family') in ('events','battle_tutorials') and row.get('active',True) else 'disabled')
@@ -285,7 +290,7 @@ class Editor:
         if row.get('family') in ('credits','intro'):
             screen='crédits de fin, tuiles idx4' if row.get('family')=='credits' else 'intro, tuiles idx3'
             limit=CREDITS_LINE_MAX if row.get('family')=='credits' else INTRO_LINE_MAX
-            self.meta.configure(text=f"{CATEGORIES[row['family']]} · {screen} · {limit} caractères maximum par ligne\n{row['id']} · police de tuiles d'origine, pas d'alignement japonais",justify='left',anchor='w',wraplength=700)
+            self.meta.configure(text=f"{CATEGORIES[row['family']]} · {screen} · {limit} caractères maximum par ligne\n{row['id']} · police de tuiles d'origine, pas d'alignement japonais\nAnglais d'origine : {en_ref}",justify='left',anchor='w',wraplength=700)
         else:
             alignment={'tilemap_index':'lié par table de tuiles','record_pointer':'lié par table','observed':'lu en jeu','same_offset_candidate':'à vérifier','none':'non aligné'}.get(row['jp_alignment'],row['jp_alignment'])
             self.meta.configure(text=f"{CATEGORIES.get(row.get('category','dialogues'))} · {subject+' · ' if subject else ''}{field} · {role}\n{row['id']} · ROM {row['offset']:06X} · Japonais : {alignment}",justify='left',anchor='w',wraplength=700)
@@ -364,7 +369,10 @@ class Editor:
             result,report=build_project(self.rom,self.project)
             Path(path).write_bytes(make_ips(self.rom,result))
             Path(path).with_suffix('.build.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-            messagebox.showinfo('Patch créé',f"{report['translated']} champs insérés.\n{len(report['warnings'])} indications de relecture consignées dans le rapport.\n\nAppliquer sur la ROM anglaise sans en-tête copieur. Tester dans un émulateur.")
+            cinema=''
+            if report.get('cinema'):
+                cinema='\n'.join(f"{'Intro' if name=='intro' else 'Crédits de fin'} : {len(section['lines'])} lignes, {len(section['writes'])} zone(s) patchée(s)." for name,section in sorted(report['cinema'].items()) if isinstance(section,dict))
+            messagebox.showinfo('Patch créé',f"{report['translated']} champs insérés.\n{len(report['warnings'])} indications de relecture consignées dans le rapport.\n"+(cinema+'\n' if cinema else '')+'\nAppliquer sur la ROM anglaise sans en-tête copieur. Tester dans un émulateur.')
         except (ValueError,KeyError,IndexError,OSError) as exc:messagebox.showerror('Construction',str(exc))
 
     def close(self):
