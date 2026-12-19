@@ -81,7 +81,7 @@ FR_DRAFTS = {
     'PB041': "Cristal ouvert",   # クリスタル開放 — alpha19 abrégé
     'PB042': "Ouverture",        # オープニング
     'PB043': "Carte du monde",   # ワールドマップ
-    'PB044': "Roi",                 # <J:1AE> non résolu — conserver l'original
+    'PB044': "Roi",                 # 王 — roi
     'PB045': "Baleine",          # クジラ
     'PB046': "Mini-jeu",         # サブゲーム
 }
