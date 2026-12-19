@@ -10,6 +10,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import ttk,filedialog,messagebox
 from thg_codec import load_rom,french_font
+import thg_bases
 from thg_project import build_project,make_ips,validate_translation,validate_asset,wrap_dialogue,CATEGORIES,validate_screen_line,CREDITS_LINE_MAX,INTRO_LINE_MAX
 
 HERE=Path(__file__).resolve().parent
@@ -18,7 +19,7 @@ HERE=Path(__file__).resolve().parent
 class Editor:
     def __init__(self,root):
         self.root=root;self.project=None;self.path=None;self.current=None;self.rows={}
-        self.loading=False;self.dirty=False;self.rom=None;self.font=None
+        self.loading=False;self.dirty=False;self.rom=None;self.font=None;self.base=None
         self.loaded_hash=None
         root.title('Treasure Hunter G — Atelier français (prototype)')
         root.geometry('1250x820');root.minsize(1000,680)
@@ -32,10 +33,15 @@ class Editor:
         self.canonical_name=tk.StringVar()
         self.summary=tk.StringVar();self.validation=tk.StringVar()
         toolbar=ttk.Frame(root,padding=10);toolbar.pack(fill='x')
+        buttons=[]
         for label,command in [('Ouvrir un projet',self.open_dialog),('Enregistrer',self.save),('Enregistrer sous',self.save_as),
                               ('Choisir la ROM EN',self.choose_rom),('Exporter un patch IPS',self.export)]:
-            ttk.Button(toolbar,text=label,command=command).pack(side='left',padx=(0,8))
+            button=ttk.Button(toolbar,text=label,command=command);buttons.append(button);button.pack(side='left',padx=(0,8))
+        # La compilation n'est autorisée que pour une ROM identifiée comme base US.
+        self.export_button=buttons[-1];self.export_button.configure(state='disabled')
         ttk.Label(root,textvariable=self.rom_path,padding=(12,0,12,4),foreground='#555555').pack(fill='x')
+        self.base_info=tk.StringVar(value='Aucune ROM chargée : la compilation exige la base US exacte (SHA256 + CRC32 + checksum en-tête vérifiés avant tout patch).')
+        ttk.Label(root,textvariable=self.base_info,justify='left',padding=(12,0,12,4),foreground='#555555',wraplength=1210).pack(fill='x')
         ttk.Label(root,text='Dialogues, objets, bestiaire, compétences, menus, lieux, HUD, crédits de fin et intro inclus dans un même IPS. Validation en jeu encore partielle.',
                   padding=(12,2,12,8),foreground='#73540b').pack(fill='x')
         body=ttk.Panedwindow(root,orient='horizontal');body.pack(fill='both',expand=True,padx=10)
@@ -96,6 +102,7 @@ class Editor:
             if en and Path(en).exists():self.set_rom(en,quiet=True)
         default=HERE/'projet_fr.json'
         if default.exists():self.open_project(default)
+        self.export_button.configure(state='normal' if self.rom is not None else 'disabled')
 
     def source_tab(self,tabs,title):
         frame=ttk.Frame(tabs,padding=6);tabs.add(frame,text=title)
@@ -357,18 +364,50 @@ class Editor:
         self.path,self.loaded_hash=previous_path,previous_hash;return False
 
     def set_rom(self,path,quiet=False):
+        """Identifie la base de la ROM choisie avant tout usage : seule la base US est
+        chargeable et compilable ; la base JP et toute base inconnue sont refusées."""
+        base=None;error=None
         try:
-            _,self.rom=load_rom(path);self.font=french_font(self.rom);self.rom_path.set(str(path));self.check()
+            base=thg_bases.identify_path(path)
         except (ValueError,OSError) as exc:
+            error=str(exc)
+        if error is None and base is not None and base['key']=='us':
+            try:
+                _,self.rom=load_rom(path);self.font=french_font(self.rom)
+            except (ValueError,OSError) as exc:
+                error=str(exc);base=None
+        else:
             self.rom=None;self.font=None
-            if not quiet:messagebox.showerror('ROM anglaise',str(exc))
+        accepted=error is None and self.rom is not None
+        if not accepted:self.rom=None;self.font=None
+        self.base=base if error is None else None
+        self.rom_path.set(str(path))
+        text=thg_bases.describe(self.base)
+        if error is not None:text+='\nFichier illisible : '+error
+        text+='\nCompilation autorisée.' if accepted else '\n'+thg_bases.refusal(self.base)
+        self.base_info.set(text)
+        self.export_button.configure(state='normal' if accepted else 'disabled')
+        self.check()
+        if not accepted and not quiet:
+            messagebox.showerror('Base de ROM incompatible','ROM illisible : '+error if error is not None else thg_bases.refusal(self.base))
 
     def choose_rom(self):
         path=filedialog.askopenfilename(filetypes=[('ROM ou ZIP','*.sfc *.smc *.zip'),('Tous','*.*')])
         if path:self.set_rom(path)
 
     def export(self):
-        if self.rom is None:messagebox.showinfo('ROM anglaise','Choisissez la ROM anglaise EN v1.0b2.');return
+        if self.rom is None:messagebox.showinfo('ROM anglaise','Choisissez la ROM anglaise EN v1.0b2 (base US).');return
+        # Re-contrôle au moment de la compilation : l'identité de la ROM courante est
+        # recalculée ; toute base autre que la base US est refusée avant tout patch.
+        try:
+            base=thg_bases.identify_path(self.rom_path.get())
+        except (ValueError,OSError):
+            base=None
+        if base is None or base['key']!='us':
+            self.base=base;self.rom=None;self.font=None
+            self.base_info.set(thg_bases.describe(base)+'\n'+thg_bases.refusal(base))
+            self.export_button.configure(state='disabled')
+            messagebox.showerror('Base de ROM incompatible',thg_bases.refusal(base));return
         if not self.save():return
         path=filedialog.asksaveasfilename(defaultextension='.ips',filetypes=[('Patch IPS','*.ips')],initialfile='treasure_hunter_fr.ips')
         if not path:return

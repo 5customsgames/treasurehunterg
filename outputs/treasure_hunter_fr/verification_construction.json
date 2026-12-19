@@ -39,7 +39,11 @@
     "The rebuilt pool keeps order, encodes every draft and preserves the untranslated PB044 bytes exactly",
     "An empty french field with the flag off still leaves the pool untouched",
     "A banner row over sixteen characters is rejected",
-    "A banner row with accents or digits is rejected"
+    "A banner row with accents or digits is rejected",
+    "The US and JP dumps are each identified by SHA256 + CRC32 + header checksum 0x7FDC",
+    "Building on the Japanese base is refused with an explicit educational message",
+    "A US dump with one modified byte is refused as an unknown base",
+    "The intact US base still compiles: the full build at the top of this script succeeded"
   ],
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "built_sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",

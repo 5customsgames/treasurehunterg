@@ -318,3 +318,14 @@ BASE…) regagnent la colonne d'ombre gauche que le tracé précédent omettait 
 rendu suit désormais le natif (curseur démarré en colonne 1, ombre droite élaguée).
 Ce paquet remplace alpha35 ; l'IPS reste complet (texte + intro + crédits) et
 compilable depuis l'atelier.
+
+ATELIER — VÉRIFICATION DE LA BASE AVANT PATCH (US SEULEMENT)
+L'atelier accepte en entrée la ROM US ou la ROM JP et vérifie son identité avant
+tout patch : SHA256, CRC32 et checksum en-tête SNES 0x7FDC-0x7FDD (module
+thg_bases.py). Seule la base US (SHA256 aa330a62…, CRC32 41FF68C7, 4 Mio) est
+compilable, car la traduction FR repose sur ses tables de texte. La base JP
+(3 Mio, SHA256 683f5755…, CRC32 3CCEED49) est reconnue puis refusée avec un
+message explicite ; toute autre base (inconnue ou corrompue d'un seul octet) est
+refusée comme « base non reconnue ». Le contrôle est refait au chargement comme
+au moment de la compilation, dans l'éditeur comme dans la CLI, et aucune option
+ne contourne ce refus.

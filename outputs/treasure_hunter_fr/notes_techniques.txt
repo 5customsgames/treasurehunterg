@@ -504,3 +504,15 @@ l'écran réglages, ombre droite élaguée comme le natif. Banque 0x3F8000 (comm
 d'inventaire, même ui.layout) hérite du contour, largeurs validées au build. Preuves
 natives : captures réglages zoom x4 + HUD lues par l'architecte sur ED79BF40.
 check_editor 87 PASS, check_project PASS.
+
+Vérification de la base avant patch (thg_bases.py) : table des bases connues US/JP
+avec SHA256 + CRC32 + checksum en-tête 0x7FDC-0x7FDD + taille, empreintes réelles
+calculées sur work/roms/en.sfc et jp.sfc (US 4194304 o, SHA aa330a62…, CRC 41FF68C7,
+checksum 5B07 ; JP 3145728 o, SHA 683f5755…, CRC 3CCEED49, checksum 23A8). identify()
+ne reconnaît que ces empreintes ; build_project et la CLI refusent toute base autre
+que l'US avant tout patch (message « japonaise » pour jp.sfc, « non reconnue » pour
+une ROM US corrompue d'un octet), refus documenté dans --help, sans drapeau de
+contournement. Éditeur : identification affichée au chargement (label avec les
+3 empreintes), bouton export désactivé pour JP/inconnu, identité recalculée à la
+compilation. Tests : check_project 4 contrôles base (44 au total), check_editor
+8 contrôles base (95 au total), tout PASS. projet_fr.json non touché.

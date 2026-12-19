@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "The exact user-requested title wording is retained",
+    "The full87-pixel label fits the extended96-pixel area",
+    "Only the four declared text rows change; other logos, cursor and trailing data are identical",
+    "CONTINUE is redrawn to match the NOUVEAU JEU typeface",
+    "The title pointer addresses six native sprite records and their terminator",
+    "The extended sprite list occupies verified unused bank85 space",
+    "The four original sprite records and original descriptor are preserved",
+    "Only pointer operands change; title setup opcodes and bank remain intact",
+    "The recompressed sprite bitmap stays inside its original allocation",
+    "Labels beyond96 pixels are rejected",
+    "Multiline input is rejected for the single-row title choice",
+    "The sprite extension is required only by labels wider than64 pixels",
+    "Native VRAM shows the full bitmap, six OAM sprites and both cursor positions",
+    "A title-only edit harmonizes both choices without replacing the original credits"
+  ],
+  "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+  "title_width": 87,
+  "capacity": 96,
+  "descriptor_pc": 195118,
+  "native_runs": [
+    "alpha28_release_title",
+    "alpha28_release_title_up"
+  ],
+  "limitations": "Title bitmap and both selections verified; full gameplay remains incomplete."
+}

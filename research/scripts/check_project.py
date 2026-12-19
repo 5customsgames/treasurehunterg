@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path('outputs/treasure_hunter_fr').resolve()))
 import thg_codec as c
 import thg_project as p
+import thg_bases
 
 base=c.load_rom('work/roms/en.sfc')[1]
 project=json.loads(Path('outputs/treasure_hunter_fr/projet_fr.json').read_text(encoding='utf-8'))
@@ -232,6 +233,27 @@ assert off_rom[pb.BLOCK:pb.GAP_END]==base[pb.BLOCK:pb.GAP_END]
 record('An empty french field with the flag off still leaves the pool untouched')
 rejection('A banner row over sixteen characters is rejected',asset_mutation('PB005',french="Grotte d'Irato XX"))
 rejection('A banner row with accents or digits is rejected',asset_mutation('PB005',french='Forêt de Zaza 2'))
+
+# Identité des bases (thg_bases) : reconnaissance US/JP avant tout patch, refus JP et refus
+# d'une ROM US corrompue d'un octet ; la ROM US intacte compile (build complet en tête ici).
+jp_image=Path('work/roms/jp.sfc').read_bytes()
+assert thg_bases.identify(base)['key']=='us','en.sfc doit être identifié comme base US'
+assert thg_bases.identify(jp_image)['key']=='jp','jp.sfc doit être identifié comme base JP'
+assert thg_bases.identify(base)['sha256']==hashlib.sha256(base).hexdigest()
+assert thg_bases.identify(jp_image)['size']==len(jp_image)
+record('The US and JP dumps are each identified by SHA256 + CRC32 + header checksum 0x7FDC')
+try:p.build_project(jp_image,project)
+except ValueError as exc:
+ assert 'japonaise' in str(exc),str(exc)
+ record('Building on the Japanese base is refused with an explicit educational message')
+else:raise AssertionError('La base japonaise doit être refusée')
+corrupt=bytearray(base);corrupt[0x1234]^=0x01
+try:p.build_project(bytes(corrupt),project)
+except ValueError as exc:
+ assert 'non reconnue' in str(exc),str(exc)
+ record('A US dump with one modified byte is refused as an unknown base')
+else:raise AssertionError('La ROM US corrompue doit être refusée')
+record('The intact US base still compiles: the full build at the top of this script succeeded')
 
 diagnostic=Path('work/diagnostics');diagnostic.mkdir(exist_ok=True)
 font=c.french_font(base)

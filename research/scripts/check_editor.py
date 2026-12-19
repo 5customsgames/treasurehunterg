@@ -3,6 +3,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path('outputs/treasure_hunter_fr').resolve()))
 import tkinter as tk
 import thg_editor as e
+import thg_bases
 root=tk.Tk();root.withdraw();app=e.Editor(root);checks=[]
 def check(value,label):
  assert value,label
@@ -138,6 +139,28 @@ check(row['french']=='Purif. groupe' and row['canonical_french']=='Purification 
 messages=[];e.messagebox.showerror=lambda *args:messages.append(args)
 test.write_text(test.read_text(encoding='utf-8')+'\n',encoding='utf-8');app.mark_dirty()
 check(not app.save() and bool(messages),'External project change prevents overwrite')
+# Identité des bases ROM (thg_bases) : la base US est acceptée, la base JP et une ROM US
+# corrompue d'un octet sont refusées avec un message français, au chargement comme à la compilation.
+original_rom_path=app.rom_path.get()
+check(app.base is not None and app.base['key']=='us' and all(f in app.base_info.get() for f in ('SHA256','CRC32','0x7FDC')),'Startup identifies the auto-loaded US base with its three fingerprints')
+check(not app.export_button.instate(['disabled']),'Export is enabled with the verified US base')
+app.set_rom('work/roms/jp.sfc',quiet=True)
+check(app.rom is None and app.base is not None and app.base['key']=='jp' and 'japonaise' in app.base_info.get() and app.export_button.instate(['disabled']),'The Japanese base is identified, displayed and disables compilation')
+app.set_rom('work/roms/jp.sfc')
+check(bool(messages) and 'japonaise' in messages[-1][1],'Loading the Japanese base shows the educational refusal message')
+corrupt=Path('work/editor_rom_corrompu_test.sfc');raw=bytearray(Path('work/roms/en.sfc').read_bytes());raw[0x1234]^=0x01;corrupt.write_bytes(bytes(raw))
+app.set_rom(corrupt,quiet=True)
+check(app.rom is None and app.base is None and 'non reconnue' in app.base_info.get() and app.export_button.instate(['disabled']),'A US dump with one flipped byte is refused as an unknown base')
+corrupt.unlink()
+temp_rom=Path('work/editor_rom_export_test.sfc');temp_rom.write_bytes(Path('work/roms/en.sfc').read_bytes())
+app.set_rom(temp_rom,quiet=True)
+check(app.rom is not None and app.base['key']=='us' and not app.export_button.instate(['disabled']),'A copied intact US dump loads and enables export')
+raw=bytearray(temp_rom.read_bytes());raw[0x1234]^=0x01;temp_rom.write_bytes(bytes(raw))
+app.export()
+check(app.rom is None and 'non reconnue' in messages[-1][1],'Export re-identifies the ROM and refuses the corrupted file before any output')
+temp_rom.unlink()
+app.set_rom(original_rom_path,quiet=True)
+check(app.rom is not None and app.base is not None and app.base['key']=='us' and not app.export_button.instate(['disabled']),'Restoring the original US ROM re-enables compilation')
 # Nouvelles catégories editables : credits de fin et intro (sections projet "credits" et "intro").
 app.category.set(e.CATEGORIES['credits']);app.category_changed()
 check(len(app.tree.get_children())==31,'End credits expose one editable line per credit cell of the project')
@@ -213,6 +236,6 @@ def _covers(recs,start,length):return any(a<start+length and a+ln>start for a,ln
 cinema_recs=[r for r in _ips_records(full_ips) if 0x160000<=r[0]<0x168000]
 check(_covers(cinema_recs,0x160FAA,1602) and _covers(cinema_recs,0x1619CD,2330) and _covers(cinema_recs,0x1673F8,1968),'Full IPS carries records over the intro tilemap, credits grid and relocated intro font zones')
 root.destroy()
-folder=Path('outputs/treasure_hunter_fr');report=dict(method='Headless tkinter integration; no Windows input automation.',checks=checks,files_sha256={f:hashlib.sha256((folder/f).read_bytes()).hexdigest() for f in ['thg_editor.py','thg_project.py','thg_cine.py','thg_codec.py','thg_graphics.py','thg_title.py','thg_interface.py','thg_inventory_commands.py','thg_battle_tutorials.py','thg_battle_announcements.py','thg_battle_banner.py','battle_banner_font.json','thg_credits.py','thg_places.py','thg_places_banners.py','thg_lz.py','projet_fr.json']},limitations='No certification of every visual layout or native file dialog.')
+folder=Path('outputs/treasure_hunter_fr');report=dict(method='Headless tkinter integration; no Windows input automation.',checks=checks,files_sha256={f:hashlib.sha256((folder/f).read_bytes()).hexdigest() for f in ['thg_editor.py','thg_project.py','thg_bases.py','thg_cine.py','thg_codec.py','thg_graphics.py','thg_title.py','thg_interface.py','thg_inventory_commands.py','thg_battle_tutorials.py','thg_battle_announcements.py','thg_battle_banner.py','battle_banner_font.json','thg_credits.py','thg_places.py','thg_places_banners.py','thg_lz.py','projet_fr.json']},limitations='No certification of every visual layout or native file dialog.')
 (folder/'verification_editeur.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 print('PASS',len(checks),'editor checks')

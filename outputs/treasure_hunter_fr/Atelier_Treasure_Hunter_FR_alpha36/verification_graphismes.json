@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "Seven French graphic fields fit the original 1490-byte compressed resource",
+    "All decompressed bytes outside the seven graphic fields are unchanged",
+    "Editing save selection preserves the independent load title and saving label",
+    "Shorter edits clear both halves of all remaining glyphs",
+    "Accents absent from the graphic font are rejected",
+    "Tilemap overflow is rejected",
+    "Multiline graphic input is rejected",
+    "Compressed overflow is rejected before touching the adjacent resource",
+    "The two confirmation rows retain independent7/5 character limits",
+    "Confirmation second-row overflow is rejected",
+    "A third confirmation row is rejected",
+    "Three-character Non uses the verified empty tile before the border",
+    "All newly exposed large-font symbols have existing native bitmap pixels",
+    "Truncated or invalid-distance LZ input  rejected",
+    "Truncated or invalid-distance LZ input 01 rejected",
+    "Truncated or invalid-distance LZ input 80 rejected",
+    "Truncated or invalid-distance LZ input 800000 rejected",
+    "Native overlapping LZ copies are decoded correctly",
+    "Empty, literal, repetitive and full-byte-range LZ streams round-trip"
+  ],
+  "built_sha256": "d75369bb2d9ce095977f794b8087ee3c3c3c6892a05569ea9494b558207c2552",
+  "compressed_bytes": 1469,
+  "original_capacity": 1490,
+  "limitations": "Native save and load labels plus both confirmation selections viewed. SRAM tests are recorded separately. Other menu graphic paths remain uncovered."
+}

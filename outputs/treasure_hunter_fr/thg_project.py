@@ -17,6 +17,7 @@ import thg_inventory_commands
 import thg_battle_tutorials
 import thg_battle_announcements
 import thg_battle_banner
+import thg_bases
 import thg_cine
 from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
                        encode, special_tokens, french_font, FONT, FR_CODES,
@@ -547,8 +548,13 @@ def make_ips(before,after):
 
 
 def build_project(rom,project):
-    if hashlib.sha256(rom).hexdigest()!=SOURCE_SHA256:
-        raise ValueError('La ROM source est modifiée ou ne correspond pas à EN v1.0b2.')
+    # Identité de la base vérifiée avant tout patch (SHA256 + CRC32 + checksum en-tête) :
+    # seule la base US est compatible avec les tables de texte traduites.
+    base=thg_bases.identify(rom)
+    if base is None:
+        raise ValueError(thg_bases.refusal(None))
+    if base['key']!='us':
+        raise ValueError(thg_bases.refusal(base))
     if project.get('format')!='thg-fr-dialogs-1' or project.get('source_sha256')!=SOURCE_SHA256:
         raise ValueError('Projet ou ROM source incompatible.')
     if any(e.get('french') for e in project.get('orphaned_entries',[])):
@@ -818,11 +824,17 @@ def build_project(rom,project):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest='command',required=True)
+    parser=argparse.ArgumentParser(description=__doc__,epilog="Identité de la base vérifiée avant tout patch (SHA256 + CRC32 + checksum en-tête 0x7FDC) : seule la base US est acceptée ; la base JP et toute base inconnue ou corrompue sont refusées, sans option de contournement.")
+    sub=parser.add_subparsers(dest='command',required=True)
     ex=sub.add_parser('extract');ex.add_argument('english');ex.add_argument('project');ex.add_argument('--japanese');ex.add_argument('--trace',action='append',default=[]);ex.add_argument('--jp-trace',action='append',default=[]);ex.add_argument('--refresh',action='store_true')
-    bu=sub.add_parser('build');bu.add_argument('english');bu.add_argument('project');bu.add_argument('ips');bu.add_argument('--rom-output')
+    bu=sub.add_parser('build',description="Compile le projet en IPS. La ROM source doit être la base US exacte (SHA256 aa330a62…, CRC32 41FF68C7, checksum en-tête 5B07, 4 Mio) : la traduction FR repose sur ses tables de texte. Toute autre base — japonaise, inconnue ou corrompue — est refusée avant tout patch, sans option de contournement.")
+    bu.add_argument('english');bu.add_argument('project');bu.add_argument('ips');bu.add_argument('--rom-output')
     args=parser.parse_args()
     try:
+        # Refus anticipé et éducatif : la CLI n'accepte que la base US.
+        base=thg_bases.identify_path(args.english)
+        if base is None or base['key']!='us':
+            raise ValueError(thg_bases.refusal(base))
         header,rom=load_rom(args.english)
         if args.command=='extract':
             jp=load_rom(args.japanese,True)[1] if args.japanese else None

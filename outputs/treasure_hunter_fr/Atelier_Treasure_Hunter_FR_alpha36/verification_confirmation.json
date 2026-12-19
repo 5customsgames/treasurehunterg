@@ -1,0 +1,46 @@
+{
+  "no": {
+    "before": "9949335944df8564410ff78b81f8af0c351827199249976ba79e56da5e92e794",
+    "after": "afb57d12e632c699da880828b91fe23a8c43e4eef878f0dc30375514361b50e4",
+    "changed_bytes": 8,
+    "first_changes": [
+      74,
+      345,
+      347,
+      374,
+      986,
+      1937,
+      1938,
+      1939
+    ],
+    "last_change": 1939,
+    "saved_region_unchanged": true,
+    "other_slots_unchanged": true
+  },
+  "yes": {
+    "before": "9949335944df8564410ff78b81f8af0c351827199249976ba79e56da5e92e794",
+    "after": "326b3fefc3d523b884532c6ff7fb3d92b3130140ca4f31e7e2bf611d731a7d6f",
+    "changed_bytes": 1619,
+    "first_changes": [
+      74,
+      345,
+      347,
+      374,
+      986,
+      1937,
+      1938,
+      1939,
+      1941,
+      2048,
+      2049,
+      2050
+    ],
+    "last_change": 3669,
+    "saved_region_unchanged": false,
+    "other_slots_unchanged": true
+  },
+  "built_sha256": "84a7a9a4e73110dd18940826ae70104741ddb559599696dd6bf1f7c12c2ea6b6",
+  "save_region_start": 2048,
+  "working_prefix_end": 2048,
+  "limitations": "SRAM comparison from the same natural save-statue anchor; not full save/load compatibility validation."
+}
