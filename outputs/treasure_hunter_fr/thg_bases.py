@@ -1,10 +1,9 @@
 """Table des bases SNES connues pour Treasure Hunter G.
 
 L'identité d'une ROM est vérifiée avant tout patch : SHA256 + CRC32 + checksum
-en-tête SNES (octets 0x7FDC-0x7FDD) + taille. La traduction FR est posée sur
-les tables de texte du moteur US : patcher la base JP produirait une corruption.
-Seule la base US est donc acceptée pour la compilation ; aucune option ne
-contourne ce refus.
+en-tête SNES (octets 0x7FDC-0x7FDD) + taille. La traduction FR est compilée sur
+les tables du moteur US. La JP ne peut pas servir de base au moteur de traduction,
+mais elle peut être la source d'un IPS calculé vers la ROM française finale US.
 """
 import hashlib
 import zipfile
@@ -22,16 +21,17 @@ BASES = {
                checksum='5B07',  # octets 0x7FDC-0x7FDD du dump sans en-tête.
                size=4194304),
     'jp': dict(key='jp',
-               label='Base JP — Treasure Hunter G (Japon), non prise en charge par la traduction FR',
+               label='Base JP — Treasure Hunter G (Japon), source reconnue pour la génération IPS JP → FR',
                sha256='683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005',
                crc32='3CCEED49',
                checksum='23A8',
                size=3145728),
 }
 
-JP_REFUSAL = ('ROM japonaise reconnue : la traduction FR cible la base US (tables de texte '
-              'différentes) ; aucun patch possible sur cette base. Fournissez la ROM américaine '
-              '(base US, SHA256 aa330a62…, CRC32 41FF68C7).')
+JP_REFUSAL = ('ROM japonaise reconnue : elle ne peut pas servir de base à la compilation de la '
+              'traduction, car ses tables diffèrent de la base anglaise. Chargez la ROM US pour '
+              'compiler le français ; sélectionnez ensuite cette ROM JP séparément pour générer '
+              'un IPS JP → FR.')
 UNKNOWN_REFUSAL = ('Base non reconnue : compilation refusée. Cette ROM ne correspond à aucune '
                    'base connue (aucune correspondance SHA256 / CRC32 / checksum en-tête 0x7FDC) : '
                    'fichier modifié, autre jeu ou image invalide. Seule la base US est acceptée.')

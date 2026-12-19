@@ -518,3 +518,5 @@ compilation. Tests : check_project 4 contrôles base (44 au total), check_editor
 8 contrôles base (95 au total), tout PASS. projet_fr.json non touché.
 
 Alpha37 : vérification d'identité des bases ROM avant patch (thg_bases.py : SHA256+CRC32+checksum en-tête 0x7FDC-0x7FDD+taille ; US 41FF68C7/5B07, JP 3CCEED49/23A8) ; refus explicite de la base JP et de toute base non reconnue à la compilation et au CLI, sans contournement. check_editor 95 PASS, check_project 44 PASS.
+
+Alpha38 : exports IPS US → FR et JP → FR dans l'éditeur. La base de compilation reste l'US exacte ; la JP exacte est chargée séparément comme source IPS. Le patch JP est make_ips(jp_originale, rom_fr_finale_us), réappliqué et comparé octet pour octet à la cible de 4 Mio. Les quatre actions de l'éditeur revalident les sources au moment de l'export. Les exports ROM complètes préservent l'éventuel en-tête copieur de 512 octets, y compris depuis un ZIP. Tests : check_editor 95 PASS ; check_ips_sizes 7 PASS ; check_editor_rom_exports PASS (quatre exports, ZIP/en-têtes, activation des boutons).

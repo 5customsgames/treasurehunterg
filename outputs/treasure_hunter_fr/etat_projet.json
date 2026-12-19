@@ -1,5 +1,5 @@
 {
-  "version": "alpha 0.37",
+  "version": "alpha 0.38",
   "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
@@ -293,5 +293,25 @@
     "refus": "La compilation et la CLI refusent la base JP et toute base non reconnue, sans contournement ; éditeur : identité affichée au chargement, export désactivé pour JP/inconnu",
     "verifie": "check_editor 95 PASS ; check_project 44 PASS ; reconstruction fraîche depuis la source identique à ED79BF40/44F0237E ; kit extrait recompile à l'octet près",
     "non_verifie": "écran inventaire non re-capturé (banque 0x3F8000 hérite du contour) ; crédits de fin en jeu ; tranche 3 des dialogues ; annonces N000/N001 ; bannières de lieux (consommateur non observé)"
+  },
+  "alpha38": {
+    "editor_exports": [
+      "IPS US → FR",
+      "ROM française US",
+      "IPS JP → FR",
+      "ROM française JP"
+    ],
+    "build_base": "La compilation de la traduction reste effectuée sur la base US exacte (4 Mio), car les tables de texte françaises ciblent cette version.",
+    "japanese_source": "La ROM JP originale exacte (3 Mio) est chargée séparément comme source du patch JP → FR ; le patch compare la JP originale à la ROM française finale compilée depuis US et l’étend à 4 Mio.",
+    "outputs": {
+      "us_ips_sha256": "44f0237ef05062ee6f0e53fd362c62241b6c0ec859397748dcde1ddbe768e96a",
+      "jp_ips_sha256": "a56217d9753b449c59bb60e4735c709ca0a867d83207dd7b448225cf321e7806",
+      "french_rom_sha256": "ed79bf402af26869338fdd5bfead6fc854bc4a935c293adca7e12a428c48fa97",
+      "us_source_size": 4194304,
+      "jp_source_size": 3145728,
+      "french_target_size": 4194304
+    },
+    "validation": "95 tests éditeur PASS ; 7 tests IPS synthétiques PASS ; quatre exports réels vérifiés avec les deux ROM fournies, ZIP et en-têtes copieurs ; les deux patchs IPS reconstruisent la ROM française identique octet pour octet.",
+    "limits": "Aucune validation sur console physique ni parcours complet du jeu ; les 6352 avertissements du build ne valent pas certification de traduction."
   }
 }
