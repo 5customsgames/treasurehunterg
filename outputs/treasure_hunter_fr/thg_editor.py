@@ -477,34 +477,6 @@ class Editor:
     def export(self):
         return self.export_as('us_ips')
 
-    def export_legacy_disabled(self):
-        if self.rom is None:messagebox.showinfo('ROM anglaise','Choisissez la ROM anglaise EN v1.0b2 (base US).');return
-        # Re-contrôle au moment de la compilation : l'identité de la ROM courante est
-        # recalculée ; toute base autre que la base US est refusée avant tout patch.
-        try:
-            base=thg_bases.identify_path(self.rom_path.get())
-        except (ValueError,OSError):
-            base=None
-        if base is None or base['key']!='us':
-            self.base=base;self.rom=None;self.font=None
-            self.base_info.set(thg_bases.describe(base)+'\n'+thg_bases.refusal(base))
-            self.export_button.configure(state='disabled')
-            messagebox.showerror('Base de ROM incompatible',thg_bases.refusal(base));return
-        if not self.save():return
-        path=filedialog.asksaveasfilename(defaultextension='.ips',filetypes=[('Patch IPS','*.ips')],initialfile='treasure_hunter_fr.ips')
-        if not path:return
-        try:
-            protected=(self.path.resolve(),Path(self.rom_path.get()).resolve())
-            if any(p.resolve() in protected for p in (Path(path),Path(path).with_suffix('.build.json'))):raise ValueError('La sortie et son rapport doivent être distincts des sources.')
-            result,report=build_project(self.rom,self.project)
-            Path(path).write_bytes(make_ips(self.rom,result))
-            Path(path).with_suffix('.build.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-            cinema=''
-            if report.get('cinema'):
-                cinema='\n'.join(f"{'Intro' if name=='intro' else 'Crédits de fin'} : {len(section['lines'])} lignes, {len(section['writes'])} zone(s) patchée(s)." for name,section in sorted(report['cinema'].items()) if isinstance(section,dict))
-            messagebox.showinfo('Patch créé',f"{report['translated']} champs insérés.\n{len(report['warnings'])} indications de relecture consignées dans le rapport.\n"+(cinema+'\n' if cinema else '')+'\nAppliquer sur la ROM anglaise sans en-tête copieur. Tester dans un émulateur.')
-        except (ValueError,KeyError,IndexError,OSError) as exc:messagebox.showerror('Construction',str(exc))
-
     def close(self):
         if self.allow_discard():self.root.destroy()
 
