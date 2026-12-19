@@ -34,56 +34,56 @@ NOTE = ('Ressource décodée, consommateur non observé — édition sans effet 
         'Voir work/review/place_banners/RAPPORT.md et place_banners_decode.json.')
 
 # Brouillons français : glossaire P000..P027 d'abord, puis sens japonais décodé
-# (alpha19) ; sans accents (police événement). PB044 : glyphe japonais isolé
+# (alpha19) ; sans accents (police événement). PB044 : glyphe japonais 王 (roi)
 # <J:1AE> non résolu — laissé vide pour conserver l'original.
 FR_DRAFTS = {
-    'PB000': 'Rouen',            # ルーリの — nom propre, alpha19
-    'PB001': 'Sebia',            # セビアの — glossaire P001
+    'PB000': "Rouen",            # ルーリの — nom propre, alpha19
+    'PB001': "Sebia",            # セビアの — glossaire P001
     'PB002': "Foret d'Irato",    # イラートの森 — glossaire P002 (sans accent)
-    'PB003': 'Tania',            # タニアの — glossaire P003
-    'PB004': 'Foret des Chats',  # 猫森 — alpha19
+    'PB003': "Tania",            # タニアの — glossaire P003
+    'PB004': "Foret des Chats",  # 猫森 — alpha19
     'PB005': "Grotte d'Irato",   # イラートのドウクツ — glossaire P000 exact
-    'PB006': 'Mont Abnoba',      # アブノバ山 — alpha19
-    'PB007': 'Tour du Mage',     # 魔人の塔 — glossaire P006 exact
-    'PB008': 'Gorgo-bina',       # ゴルゴビナの — glossaire P004
+    'PB006': "Mont Abnoba",      # アブノバ山 — alpha19
+    'PB007': "Tour du Demon",     # 魔人の塔 — glossaire P006 exact
+    'PB008': "Gorgo-bina",       # ゴルゴビナの — glossaire P004
     'PB009': "Port d'Akrass",    # アクラスの港 — glossaire P011 exact
-    'PB010': 'Ravi',             # ラヴィの — glossaire P017
-    'PB011': 'Ecole de Falua',   # ファルアの学校 — glossaire P025 (sans accent)
-    'PB012': 'Foret du chateau', # 城のウラの森 — sens JP, alpha19 abrégé
-    'PB013': 'Haama',            # ハームの — nom propre, alpha19
-    'PB014': 'Rekur',            # レクルの — glossaire P019
-    'PB015': 'Unoi',             # ウノイの — glossaire P018
-    'PB016': 'Pyramide',         # ピラミッド — alpha19
-    'PB017': 'Grande pyramide',  # 大ピラミッド — glossaire P016
+    'PB010': "Ravi",             # ラヴィの — glossaire P017
+    'PB011': "Ecole de Falua",   # ファルアの学校 — glossaire P025 (sans accent)
+    'PB012': "Bois du chateau", # 城のウラの森 — sens JP, alpha19 abrégé
+    'PB013': "Haama",            # ハームの — nom propre, alpha19
+    'PB014': "Rekur",            # レクルの — glossaire P019
+    'PB015': "Unoi",             # ウノイの — glossaire P018
+    'PB016': "Pyramide",         # ピラミッド — alpha19
+    'PB017': "Grande pyramide",  # 大ピラミッド — glossaire P016
     'PB018': "Grotte d'Herman",  # ヘルマンの洞窟 — glossaire P008 exact
-    'PB019': 'Rouen en flammes', # ルーリの火事 — alpha19
+    'PB019': "Rouen en flammes", # ルーリの火事 — alpha19
     'PB020': "Chateau d'Aroshu", # アロシュ城 — glossaire P027 (sans accent)
-    'PB021': 'Tour de Babel',    # バベルの塔 — glossaire P012 exact
-    'PB022': 'Grotte souterr.',  # 地下の洞窟 — alpha19 abrégé à 15
+    'PB021': "Tour de Babel",    # バベルの塔 — glossaire P012 exact
+    'PB022': "Grotte souterr.",  # 地下の洞窟 — alpha19 abrégé à 15
     'PB023': "Foret d'Ara",      # アラの森 — alpha19 (sans accent)
     'PB024': "Foret d'Ui",       # ウイの森 — alpha19 (sans accent)
-    'PB025': 'Racine Arbre-M.',  # 世界樹の根 — style glossaire « Arbre-M. »
+    'PB025': "Racine Arbre-M.",  # 世界樹の根 — style glossaire « Arbre-M. »
     'PB026': "Pays de l'Arbre",  # 世界樹の国 — glossaire P023 exact
-    'PB027': 'Colline Piesura',  # ピエスラ丘 — alpha19 abrégé
-    'PB028': 'Ile des Koropok',  # コロボックル島 — glossaire P010 (sans accent)
-    'PB029': 'Grotte Koropok.',  # コロボックルの洞窟 — alpha19 abrégé
-    'PB030': 'Cite souterraine', # 地下都市 — alpha19 (sans accent)
-    'PB031': 'Foret de Zaza',    # ザザの森 — alpha19 (sans accent)
-    'PB032': 'Foret de Muban',   # ムバンの森 — alpha19 (sans accent)
-    'PB033': 'Foret de Suko',    # スコの森 — alpha19 (sans accent)
+    'PB027': "Colline Piesura",  # ピエスラ丘 — alpha19 abrégé
+    'PB028': "Ile des Koropok.",  # コロボックル島 — glossaire P010 (sans accent)
+    'PB029': "Grotte Koropok.",  # コロボックルの洞窟 — alpha19 abrégé
+    'PB030': "Cite souterraine", # 地下都市 — alpha19 (sans accent)
+    'PB031': "Foret de Zaza",    # ザザの森 — alpha19 (sans accent)
+    'PB032': "Foret de Muban",   # ムバンの森 — alpha19 (sans accent)
+    'PB033': "Foret de Suko",    # スコの森 — alpha19 (sans accent)
     'PB034': "Foret d'Herman",   # ヘルマンの森 — alpha19 (sans accent)
-    'PB035': 'Foret de Noie',    # ノイエの森 — alpha19 (sans accent)
-    'PB036': 'Foret de Dahara',  # ダハラの森 — glossaire P026 (sans accent)
-    'PB037': 'Chateau Atlantis', # アトランティスの城 — alpha19 abrégé
-    'PB038': 'Canal souterrain', # 地下水路 — alpha19 exact
-    'PB039': 'Souter. de Hello', # ハローの地下通路 — glossaire P013 exact
-    'PB040': 'Machine memoire',  # 鉄の鳥 — glossaire P022 (sans accent)
-    'PB041': 'Cristal ouvert',   # クリスタル開放 — alpha19 abrégé
-    'PB042': 'Ouverture',        # オープニング
-    'PB043': 'Carte du monde',   # ワールドマップ
-    'PB044': '',                 # <J:1AE> non résolu — conserver l'original
-    'PB045': 'Baleine',          # クジラ
-    'PB046': 'Mini-jeu',         # サブゲーム
+    'PB035': "Foret de Noie",    # ノイエの森 — alpha19 (sans accent)
+    'PB036': "Foret de Dahara",  # ダハラの森 — glossaire P026 (sans accent)
+    'PB037': "Chateau Atlantis", # アトランティスの城 — alpha19 abrégé
+    'PB038': "Canal souterrain", # 地下水路 — alpha19 exact
+    'PB039': "Passage de Hello", # ハローの地下通路 — glossaire P013 exact
+    'PB040': "Machine enreg.",  # 鉄の鳥 — glossaire P022 (sans accent)
+    'PB041': "Cristal ouvert",   # クリスタル開放 — alpha19 abrégé
+    'PB042': "Ouverture",        # オープニング
+    'PB043': "Carte du monde",   # ワールドマップ
+    'PB044': "Roi",                 # 王 — roi
+    'PB045': "Baleine",          # クジラ
+    'PB046': "Mini-jeu",         # サブゲーム
 }
 
 

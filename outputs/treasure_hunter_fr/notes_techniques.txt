@@ -1,4 +1,4 @@
-TREASURE HUNTER G FR — NOTES TECHNIQUES ALPHA 0.39
+TREASURE HUNTER G FR — NOTES TECHNIQUES ALPHA 0.40
 Tous les offsets sont des offsets fichier sans en-tête copieur.
 
 SOURCES
@@ -532,3 +532,20 @@ Le script audit_unlisted_event_text.py produit une liste de candidats hors
 catalogue alignés avec le japonais. 184 candidats subsistent dans le rapport ;
 aucun n'est ajouté automatiquement car les marqueurs 0F peuvent être des
 fragments ou des données binaires. Une revue scène par scène reste nécessaire.
+
+
+ALPHA 0.40 — DIALOGUES ET NOMS DE LIEUX
+Trente racines supplémentaires ont été retenues après examen manuel du scan :
+marqueur 0F dans les deux bases exactes, décodage anglais terminé par FE,
+référence japonaise lisible au même offset et aucun chevauchement avec le
+catalogue existant. Les traductions et largeurs sont intégrées ; les scènes
+restent à observer naturellement en jeu. 154 candidats du scan restent à revoir.
+Les 28 libellés de sauvegarde/chargement ont été harmonisés et relus, chacun
+sur deux lignes de huit caractères maximum. Ils sont décodés à l'identique
+depuis la ROM Alpha 40. Le bloc de 47 bannières candidates à 0x2472A7 reste
+strictement inchangé : son lecteur n'a pas été observé, donc il ne faut pas
+activer place_banners_active sans preuve de son indexation. Le glyphe japonais
+1AE a été identifié comme 王 et PB044 traduit par « Roi » dans le catalogue.
+ROM finale SHA-256 : 943a0605c7e9946c9a9ad5a9dc2abd95e354e365454902f0af73664f83aa3bd4.
+IPS US SHA-256 : 3c3489e98c6a136bf4925f0b522e9fe7081d261632810bcc00714ebf7a39ac5e.
+IPS JP SHA-256 : 1536be1865d7a6795c561ec45b14d819662e9f6331fc2cccf9d30e211c19cc39.

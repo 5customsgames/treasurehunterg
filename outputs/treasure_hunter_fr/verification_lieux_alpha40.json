@@ -1,0 +1,21 @@
+{
+  "version": "alpha40",
+  "save_load_labels": 28,
+  "reviewed_labels": 28,
+  "decoded_from_final_rom": 28,
+  "line_limit": 2,
+  "character_limit_per_line": 8,
+  "native_observed": [
+    "P000.name"
+  ],
+  "all_original_zones_verified": false,
+  "map_banner_candidates": 47,
+  "map_banners_active": false,
+  "pb044": {
+    "japanese": "王",
+    "french": "Roi",
+    "glyph": "1AE",
+    "decode": "PASS"
+  },
+  "note": "Les 28 libellés de sauvegarde/chargement sont présents en français dans la ROM finale. Cela ne garantit pas la traduction des noms affichés par d'autres écrans. Le bloc candidat des bannières n'est pas modifié, car son consommateur n'a pas été observé."
+}

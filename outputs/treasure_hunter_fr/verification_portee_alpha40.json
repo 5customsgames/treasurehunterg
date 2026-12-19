@@ -1,0 +1,10 @@
+{
+  "version": "alpha40",
+  "curated_dialogue_roots": 2845,
+  "new_roots_added": 30,
+  "project_assets": 833,
+  "unindexed_review_candidates": 154,
+  "unindexed_candidates_automatically_imported": 0,
+  "complete_game_text_coverage_proven": false,
+  "note": "Trente racines issues du scan prudent ont été examinées manuellement : marqueur 0F présent dans les deux ROMs exactes, flux anglais lisible terminé par FE, japonais lisible au même offset et absence de chevauchement avec les racines curées. Elles sont intégrées comme brouillons ; les 154 autres candidats restent à examiner. Les 28 libellés de sauvegarde sont en français. Les 47 bannières candidates restent désactivées faute de lecteur identifié."
+}

@@ -1,11 +1,11 @@
 {
-  "version": "alpha 0.39.1",
+  "version": "alpha 0.40",
   "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "094778f9ee7d679a8a3eb0a17d1b78005ca520fefe995bc0f58386a536ccaaa7",
-  "dialog_candidates": 2845,
+  "built_rom_sha256": "943a0605c7e9946c9a9ad5a9dc2abd95e354e365454902f0af73664f83aa3bd4",
+  "dialog_candidates": 2875,
   "inventory": {
     "records": 138,
     "fields": 414,
@@ -23,7 +23,7 @@
     "natural_dynamic_encounter_verified": false
   },
   "dialogs": {
-    "french_drafts": 2845,
+    "french_drafts": 2875,
     "whole_script_certified": false,
     "tutorials_classified": 166,
     "curated_fe_entries": 18,
@@ -35,7 +35,7 @@
     "Other bitmap/HUD labels and text engines beyond the status panel and bottom bar; exhaustive coverage unproven"
   ],
   "remaining_work": [
-    "Revoir manuellement les 184 candidats non indexés signalés par audit_unlisted_event_text.py",
+    "Revoir manuellement les 154 candidats non indexés signalés par audit_unlisted_event_text.py",
     "Prouver l’extraction complète de tous les moteurs de texte",
     "Relire les traductions françaises en contexte et vérifier les scènes, échanges, menus et combats",
     "Effectuer un parcours complet du jeu"
@@ -48,7 +48,7 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3662,
+  "total_french_drafts": 3693,
   "menus": {
     "extracted_entries": 80,
     "french_drafts": 79,
@@ -74,11 +74,14 @@
   "places": {
     "records": 28,
     "french_drafts": 28,
-    "scope": "Save/load location labels only; not all location-text paths.",
+    "scope": "28 libellés courts de sauvegarde/chargement, deux lignes de huit caractères maximum ; ne couvre pas tous les écrans de lieux.",
     "native_observed": [
       0
     ],
-    "all_original_zones_verified": false
+    "all_original_zones_verified": false,
+    "translation_review": "PASS — 28 libellés relus et décodés à l’identique depuis la ROM finale.",
+    "map_banner_candidates": 47,
+    "map_banners_active": false
   },
   "small_save_font": {
     "new_accented_letters": 32,
@@ -359,5 +362,59 @@
     "jp_ips_sha256": "2aface2a1eddf1ea49d6524a4e6dc3890942d8c77c8ff1b4756e4f8fcba5768d",
     "french_rom_sha256": "094778f9ee7d679a8a3eb0a17d1b78005ca520fefe995bc0f58386a536ccaaa7",
     "limits": "Aucun parcours intégral ni test sur console physique."
+  },
+  "alpha40": {
+    "new_dialogues": 30,
+    "new_dialogue_ids": [
+      "D02938C",
+      "D029DBB",
+      "D05D513",
+      "D05D535",
+      "D05D553",
+      "D05D569",
+      "D05D5B7",
+      "D05D60E",
+      "D05D6D7",
+      "D05D6F9",
+      "D05DCC6",
+      "D05E488",
+      "D05E534",
+      "D05E8F5",
+      "D05E9CF",
+      "D05E9F6",
+      "D05EA6D",
+      "D05EA8D",
+      "D05EAAB",
+      "D05EB0E",
+      "D0A401B",
+      "D0A6476",
+      "D0ABAC4",
+      "D0AE702",
+      "D0AE7A7",
+      "D0B138D",
+      "D0B1479",
+      "D0B16BF",
+      "D0B84E7",
+      "D0B872F"
+    ],
+    "curated_dialogue_roots": 2845,
+    "unindexed_review_candidates_remaining": 154,
+    "rom_sha256": "943a0605c7e9946c9a9ad5a9dc2abd95e354e365454902f0af73664f83aa3bd4",
+    "us_ips_sha256": "3c3489e98c6a136bf4925f0b522e9fe7081d261632810bcc00714ebf7a39ac5e",
+    "jp_ips_sha256": "1536be1865d7a6795c561ec45b14d819662e9f6331fc2cccf9d30e211c19cc39",
+    "place_labels": 28,
+    "place_labels_native_observed": [
+      "P000.name"
+    ],
+    "map_banner_candidates": 47,
+    "map_banners_active": false,
+    "pb044_japanese": "王",
+    "pb044_french": "Roi",
+    "checks_passed": 106,
+    "limits": [
+      "Aucun parcours intégral ni test sur console physique.",
+      "Les 30 nouveaux dialogues restent des brouillons à relire en contexte.",
+      "Les bannières de lieux restent désactivées car leur consommateur n’est pas observé."
+    ]
   }
 }

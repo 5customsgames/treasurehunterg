@@ -1,0 +1,79 @@
+{
+  "version": "alpha40",
+  "translated": 3693,
+  "dialog_translated": 2875,
+  "warnings": 6404,
+  "target_size": 4194304,
+  "target_sha256": "943a0605c7e9946c9a9ad5a9dc2abd95e354e365454902f0af73664f83aa3bd4",
+  "cinema": {
+    "intro_lines": 20,
+    "credits_lines": 31,
+    "intro_tilemap_idx": 3,
+    "credits_tilemap_idx": 4,
+    "validation": "PASS — les deux tilemaps restent décodables et les lignes françaises sont conservées."
+  },
+  "places": {
+    "save_load_labels": 28,
+    "labels_decoded_from_final_rom": "PASS",
+    "max_lines": 2,
+    "max_characters_per_line": 8,
+    "map_banners_candidate": 47,
+    "map_banners_active": false,
+    "map_banners_pool": "UNCHANGED — consumer not proven"
+  },
+  "new_dialogues": {
+    "count": 30,
+    "ids": [
+      "D02938C",
+      "D029DBB",
+      "D05D513",
+      "D05D535",
+      "D05D553",
+      "D05D569",
+      "D05D5B7",
+      "D05D60E",
+      "D05D6D7",
+      "D05D6F9",
+      "D05DCC6",
+      "D05E488",
+      "D05E534",
+      "D05E8F5",
+      "D05E9CF",
+      "D05E9F6",
+      "D05EA6D",
+      "D05EA8D",
+      "D05EAAB",
+      "D05EB0E",
+      "D0A401B",
+      "D0A6476",
+      "D0ABAC4",
+      "D0AE702",
+      "D0AE7A7",
+      "D0B138D",
+      "D0B1479",
+      "D0B16BF",
+      "D0B84E7",
+      "D0B872F"
+    ],
+    "translation_width_checks": "PASS",
+    "native_scene_validation": "À effectuer en contexte de jeu."
+  },
+  "us_ips": {
+    "file": "Treasure_Hunter_G_FR_alpha40_US.ips",
+    "size": 362230,
+    "sha256": "3c3489e98c6a136bf4925f0b522e9fe7081d261632810bcc00714ebf7a39ac5e",
+    "round_trip": "PASS"
+  },
+  "jp_ips": {
+    "file": "Treasure_Hunter_G_FR_alpha40_JP.ips",
+    "size": 1232660,
+    "sha256": "1536be1865d7a6795c561ec45b14d819662e9f6331fc2cccf9d30e211c19cc39",
+    "round_trip": "PASS"
+  },
+  "regression_fix": "L’intro et les crédits Alpha 39.1 restent présents. Alpha 40 ajoute 30 racines de dialogue et révise les 28 libellés de sauvegarde.",
+  "limits": [
+    "Aucun parcours intégral ni test sur console physique.",
+    "Les 30 nouveaux dialogues sont ajoutés comme brouillons, en attente d'observation naturelle.",
+    "Les 47 bannières de lieux restent désactivées tant que leur consommateur n'est pas identifié."
+  ]
+}
