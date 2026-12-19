@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.34",
+  "version": "alpha 0.35",
   "date_client": "2026-12-19",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "4da695268f0882b394d755edf091d0d09f3d3bbae752051b4a64507915b55851",
+  "built_rom_sha256": "88c94aec7ae418ba2a7ece0646b7bdf3eecf6793bd474801af99b27be5d58a44",
   "dialog_candidates": 2804,
   "inventory": {
     "records": 138,
@@ -275,5 +275,11 @@
     "en_reference": "Références anglaises des lignes intro/crédits dans projet_fr.json (sections credits.en / intro.en) et affichées dans l'éditeur (onglet « Anglais »)",
     "verifie": "ROM reconstruite == 4da69526 à l'octet près ; IPS = union des trois IPS historiques ; check_editor 80 PASS ; check_project 34 PASS ; reconstruction octet près depuis le kit extrait",
     "non_verifie": "crédits de fin en jeu (fin de partie non atteinte) ; dialogues/menu en jeu ; tranche 3 des dialogues (1780-2670) pas encore relue ; annonces N000/N001 non recâblées"
+  },
+  "alpha35": {
+    "hud": "Carré noir après NIV éliminé (fond des tuiles recâblées en index 1) ; VITESSE:/CRITIQUE:/ESQUIVE: deux-points peints, colonnes droites alignées (valeurs en colonne 14)",
+    "menu": "E fantômes de l'écran réglages éliminés (FAIBLE repeint en 0x19D, tuile vierge 0x1B0 remise à zéro) ; contour « manquant » du menu : non reproduit, style gris natif identique en anglais",
+    "verifie": "Captures Mesen lues par l'architecte sur build frais 88C94AEC (panneau de statut + écran réglages) ; check_editor 87 PASS ; check_project PASS ; reconstruction octet près depuis le kit extrait",
+    "non_verifie": "crédits de fin en jeu ; tranche 3 des dialogues (1780-2670) ; annonces N000/N001 ; bannières de lieux (consommateur non observé)"
   }
 }

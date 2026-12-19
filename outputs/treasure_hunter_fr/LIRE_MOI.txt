@@ -1,4 +1,4 @@
-TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.34
+TREASURE HUNTER G — ATELIER FRANÇAIS — ALPHA 0.35
 État du 14 décembre 2026. Le jeu n'est pas encore entièrement traduit.
 
 DÉMARRAGE
@@ -107,7 +107,7 @@ thg_graphics.py / thg_title.py / thg_credits.py / thg_places.py / thg_lz.py : re
 thg_hud_status.py : libellés du panneau de statut (H000..H009).
 thg_bottom_bar.py : repassage de la barre d'action du bas (« PV »).
 GLOSSAIRE.md : termes validés et preuves (SP, FAIBLE, GARDE AV/AR).
-treasure_hunter_fr_alpha34.ips : patch COMPLET (texte + intro + crédits) de cette version de travail.
+treasure_hunter_fr_alpha35.ips : patch COMPLET (texte + intro + crédits) de cette version de travail.
 verification_*.json : résultats et limites des contrôles ciblés.
 
 ÉCRAN TITRE — ALPHA 0.20
@@ -293,3 +293,12 @@ affiche en plus le texte anglais d'origine des lignes d'intro et de crédits (on
 « Anglais » en lecture seule), pour traduire avec la source sous les yeux. Ce paquet
 remplace alpha33 (dont l'IPS ne couvrait que le texte). Non testé : crédits de fin en
 jeu, dialogues/menu en jeu sur cette version, tranche 3 des dialogues.
+
+ALPHA 0.35 — CORRECTIFS VISUELS HUD ET MENU
+Le panneau de statut ne présente plus de carré noir après « NIV » ; les libellés
+VITESSE:, CRITIQUE: et ESQUIVE: portent leur deux-points et s'alignent avec la
+colonne ATTAQUE:. Les « E » fantômes de l'écran réglages ont disparu (la tuile de
+remissage vierge 0x1B0 n'est plus peinte par FAIBLE). Le contour « manquant » sur
+certaines lettres du menu n'est pas un bug : le texte anglais original affiche le
+même style gris sans contour. Ce paquet remplace alpha34 ; l'IPS reste complet
+(texte + intro + crédits) et compilable depuis l'atelier.
