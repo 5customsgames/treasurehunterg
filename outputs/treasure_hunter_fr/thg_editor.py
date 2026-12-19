@@ -402,8 +402,8 @@ class Editor:
         self.base=base if error is None else None
         self.rom_path.set(str(path))
         text=thg_bases.describe(self.base)
-        if error is not None:text+='\\nFichier illisible : '+error
-        text+='\\nCompilation autorisée.' if accepted else '\\n'+thg_bases.refusal(self.base)
+        if error is not None:text+='\nFichier illisible : '+error
+        text+='\nCompilation autorisée.' if accepted else '\n'+thg_bases.refusal(self.base)
         self.base_info.set(text)
         self.update_export_states()
         self.check()
