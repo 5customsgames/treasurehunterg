@@ -1,47 +1,61 @@
 {
   "format": "thg-runtime-dialogue-trace-1",
-  "version": "alpha46-research",
+  "version": "alpha46-corrected-first-npc-analysis",
   "source_rom": {
     "file": "Treasure Hunter G (Japan) (T-En by Metalhawk and Obsolete Translations v1.0b2)",
     "sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-    "size_bytes": 4194304,
-    "mapper": "LoROM"
+    "size_bytes": 4194304
   },
   "savestate": "treasure(1).mss",
-  "method": "Load the supplied Mesen savestate and press A to speak to the first NPC. Capture the two speech boxes and trace the text-reader routine.",
-  "runtime_staging_copy": {
-    "frame": 22,
+  "action": "Load the supplied Mesen savestate and press A to speak to the first NPC.",
+  "runtime_observation": {
     "reader_pc": "84:E869",
     "pointer_table_read_pc": "84:E852",
     "pointer_table_address": "E1:8160",
     "pointer_bytes": "12 93",
     "resolved_text_address": "E1:9312",
     "resolved_rom_offset": "0x309312",
-    "raw_bytes": "48 11 1A 46 38 11 32 3A 39 39 2C 00 30 43 3F 3D 2C 2E 3F 11 3A 40 3D 11 30 43 3B 30 39 3E 30 3E 11 3A 40 3F 11 3A 31 11 44 3A 40 47 11 FF",
-    "decoded": "I'm gonna\nextract our expenses out of you.",
-    "note": "This is the runtime text buffer/copy read by the renderer, not the canonical event root."
+    "note": "This is the runtime text buffer/copy read by the renderer; it is not the canonical source root."
   },
-  "canonical_event_roots": [
+  "source_roots": [
     {
-      "id": "D0A20BC",
-      "offset": "0x0A20BC",
-      "raw_hex": "0F 1A 31 11 44 3A 40 46 3D 30 11 37 44 34 39 32 F7 B0 FF",
-      "decoded": "If you're lying, I'm gonna\nextract our expenses out of you.",
-      "expansion": "F7:B0 expands to I'm gonna\\nextract our expenses out of you.",
-      "status": "confirmed_by_runtime_capture_and_matching_speech_box"
+      "id": "D0A20BD",
+      "marker_offset": "0x0A20BC",
+      "text_offset": "0x0A20BD",
+      "raw_hex": "1a3111443a40463d30113744343932f7b0ff",
+      "english": "If you're lying, I'm gonna\nextract our expenses out of you. ",
+      "japanese": "ウソだったら　おこづかいくれるー？",
+      "jp_raw_hex": "64705348213811161b551713193b3a0e0bff",
+      "french_existing_draft": "Si tu mens, tu nous donnes\nde l'argent de poche ?",
+      "interpretation": "The Japanese means approximately « Si c'est un mensonge, tu nous donnes de l'argent de poche ? ». The English patch text is semantically inconsistent with Japanese; do not translate it literally.",
+      "status": "already_present_in_project_fr_json; runtime_visible"
     },
     {
-      "id": "D0A20D1",
-      "offset": "0x0A20D1",
-      "raw_hex": "0F 20 31 11 FA 04 0C 11 11 FF",
-      "decoded": "Of course!",
-      "status": "confirmed_by_adjacent_event_root_and_second_speech_box"
+      "id": "D0A20D2",
+      "marker_offset": "0x0A20D1",
+      "text_offset": "0x0A20D2",
+      "raw_hex": "203111fa040c1111ff",
+      "english": "Of course!  ",
+      "japanese": "ああ、いいとも！",
+      "jp_raw_hex": "1212c4131325340cff",
+      "french_existing_draft": "Bien sûr !",
+      "status": "already_present_in_project_fr_json; runtime_visible"
     }
   ],
-  "proposed_french": {
-    "D0A20BC": "Si tu mens, je te ferai\ncracher toutes nos dépenses !",
-    "D0A20D1": "Bien sûr !"
+  "correction": {
+    "previous_wrong_ids": [
+      "D0A20BC",
+      "D0A20D1"
+    ],
+    "reason": "Those offsets point to the 0F event marker bytes. The text begins one byte later.",
+    "previous_wrong_claim": "These dialogues were not missing from the French project catalogue; they already existed at D0A20BD and D0A20D2.",
+    "previous_translation_error": "The English translation of the first line is inconsistent with the Japanese source. The French draft already follows the Japanese meaning.",
+    "rom_modified": false,
+    "patch_compiled": false
   },
-  "confidence": "high_for_source_mapping; french_is_a_draft_pending_japanese_alignment_and_in-game_layout_test",
-  "note": "No ROM bytes were changed. These two active first-NPC event roots were not present in the existing dialog_source_roots catalogue."
+  "next_steps": [
+    "Validate the existing French draft visually in the French ROM build.",
+    "Review nearby first-NPC conversation entries in project_fr.json for semantic alignment against Japanese.",
+    "Continue runtime tracing from the next dialogue event rather than adding duplicate catalogue roots."
+  ]
 }
