@@ -1,0 +1,26 @@
+{
+  "format": "thg-dialogue-batch-1",
+  "version": "alpha46-research",
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "entries": [
+    {
+      "id": "D09312",
+      "offset": 3183378,
+      "cpu_address": "E1:9312",
+      "pointer_table": "E1:8160",
+      "pointer_bytes": "12 93",
+      "english": "I'm gonna\nextract our expenses out of you.",
+      "french_draft": "Si tu mens, tu vas payer\npour toutes nos dépenses !",
+      "status": "runtime_confirmed_translation_draft",
+      "evidence": "First NPC conversation triggered from supplied Mesen savestate by pressing A. Reader routine 84:E869 read the bytes through FF at E1:933F."
+    }
+  ],
+  "pending": [
+    {
+      "english": "Of course!",
+      "status": "visible_in_game_screenshot_not_yet_mapped",
+      "note": "Do not insert into ROM until its source text or dictionary expansion is traced."
+    }
+  ],
+  "note": "This is a research translation batch, not a compiled ROM patch. Original ROM bytes remain unchanged."
+}
