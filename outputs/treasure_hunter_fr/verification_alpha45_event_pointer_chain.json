@@ -237,7 +237,7 @@
     "project_entries_after": 2912,
     "new_roots_pass_project_alpha_filter": true,
     "new_roots_non_overlapping": true,
-    "rom_rebuild": "NOT RUN — aucune traduction française nouvelle ; les trois entrées restent todo.",
+    "rom_rebuild": "NOT RUN — aucune nouvelle traduction ni modification de ROM ; les quatre nouvelles racines restent todo.",
     "emulator_trace": "PARTIAL — MesenCE 2.2.1 headless trace: D2DB3C7 read 13 bytes at frame 390 by generic ROM-data reader PC 80AE66; the other three candidates were not read in the 1800-frame opening test. Old hooks 84E3B8/84E30D had zero hits.",
     "independent_static_verification": "PASS — independently rerun against the two uploaded ROM ZIPs; SHA-256 and all four descriptor-to-text references match.",
     "runtime_emulator_test": "PASS — MesenCE 2.2.1 Linux x64 headless TestRunner loaded the exact English source ROM and ran 1800 frames (exit 0); Japanese original and Alpha43 FR also rendered at frame 1800."
@@ -276,7 +276,7 @@
     "platform": "Linux x64 AOT",
     "install_source": {
       "repository": "nesdev-org/MesenCE",
-      "workflow_run_id": 49987792830,
+      "workflow_run_id": 49987792766,
       "build_artifact_id": 17085514585,
       "build_commit": "8c7f540a20797682c9937d44a05301fb6357166e",
       "executable_sha256": "c71458de1cfc3bb30954979a7838349ecfaf6271bb7311c667e87282e07c915a",
