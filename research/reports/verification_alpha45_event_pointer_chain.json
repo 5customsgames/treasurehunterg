@@ -238,11 +238,11 @@
     "new_roots_pass_project_alpha_filter": true,
     "new_roots_non_overlapping": true,
     "rom_rebuild": "NOT RUN — aucune traduction française nouvelle ; les trois entrées restent todo.",
-    "emulator_trace": "NOT RUN — l'environnement de travail ne contient pas Mesen.exe ni une sauvegarde de jeu exploitable.",
+    "emulator_trace": "PARTIAL — MesenCE 2.2.1 headless trace: D2DB3C7 read 13 bytes at frame 390 by generic ROM-data reader PC 80AE66; the other three candidates were not read in the 1800-frame opening test. Old hooks 84E3B8/84E30D had zero hits.",
     "independent_static_verification": "PASS — independently rerun against the two uploaded ROM ZIPs; SHA-256 and all four descriptor-to-text references match.",
-    "runtime_emulator_test": "NOT RUN — no emulator binary or savestate available."
+    "runtime_emulator_test": "PASS — MesenCE 2.2.1 Linux x64 headless TestRunner loaded the exact English source ROM and ran 1800 frames (exit 0); Japanese original and Alpha43 FR also rendered at frame 1800."
   },
-  "next_step": "Charger une sauvegarde Mesen juste avant une interaction NPC et exécuter research/scripts/trace_event_dialogue_banks.lua. La trace donnera le pointeur 24 bits réel et permettra de lever l'ambiguïté de banque.",
+  "next_step": "Continue with a Mesen savestate immediately before the target NPC/event. Trace the generic source pointer DP $3E at PC 80:AE66, then verify actual dialogue rendering before promoting any candidate. Keep all four new roots todo until their text is decoded and contextualized.",
   "independent_static_verification": {
     "status": "PASS",
     "performed_in_local_runtime": true,
@@ -270,5 +270,97 @@
     ],
     "root_checks": "All four 0F markers, raw text bytes, terminators, descriptor records, text CPU pointers, and sprite CPU pointers matched the supplied ROM bytes.",
     "runtime_emulation": "NOT RUN — this environment has no Mesen/Mesen-agent executable or Mesen save-state file."
+  },
+  "mesen_runtime": {
+    "emulator": "MesenCE 2.2.1",
+    "platform": "Linux x64 AOT",
+    "install_source": {
+      "repository": "nesdev-org/MesenCE",
+      "workflow_run_id": 49987792830,
+      "build_artifact_id": 17085514585,
+      "build_commit": "8c7f540a20797682c9937d44a05301fb6357166e",
+      "executable_sha256": "c71458de1cfc3bb30954979a7838349ecfaf6271bb7311c667e87282e07c915a",
+      "executable_size_bytes": 69915064
+    },
+    "headless_test": {
+      "result": "PASS",
+      "exit_code": 0,
+      "frames": 1800,
+      "input_device": "SNES controller, port 1",
+      "source_rom": "Treasure Hunter G (Japan) (T-En by Metalhawk and Obsolete Translations v1.0b2)",
+      "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "source_rom_sha1": "BF23C193159C89DFEE1CABC6C1B81CC3289E6805",
+      "detected_game": "TREASURE HUNTER G",
+      "console": "Snes",
+      "region": "Ntsc",
+      "mapper": "LoROM",
+      "fastrom": true,
+      "rom_size_kib": 4096,
+      "sram_size_kib": 8
+    },
+    "visual_smoke_tests": [
+      {
+        "rom": "English T-En source",
+        "sha1": "BF23C193159C89DFEE1CABC6C1B81CC3289E6805",
+        "frames": 1800,
+        "result": "English opening narration rendered."
+      },
+      {
+        "rom": "Japanese original",
+        "sha1": "2FD4ACDF34424A85B9371AB9BF0438DE1D8F72C5",
+        "frames": 1800,
+        "result": "Japanese opening narration rendered."
+      },
+      {
+        "rom": "Alpha43 French candidate",
+        "sha1": "AA126A7DAEEB27B366CF914F7C44E86178B3B2DE",
+        "sha256": "4b5554e5d5959c3a1de03811c3b7ee2ce6a8abcceca8f1ad0f92009fa94f5015",
+        "frames": 1800,
+        "result": "French opening narration rendered; visual smoke test only."
+      }
+    ],
+    "pointer_trace": {
+      "generic_reader_pc": "80AE66",
+      "generic_reader_exec_count": 14450,
+      "old_hook_hits": {
+        "84E3B8": 0,
+        "84E30D": 0
+      },
+      "source_pointer_dp": "003E",
+      "candidate_reads": {
+        "D061AB6": {
+          "count": 0,
+          "interpretation": "not read during the 1800-frame opening test"
+        },
+        "D1A53BA": {
+          "count": 0,
+          "interpretation": "not read during the 1800-frame opening test"
+        },
+        "D1B538C": {
+          "count": 0,
+          "interpretation": "not read during the 1800-frame opening test"
+        },
+        "D2DB3C7": {
+          "count": 13,
+          "frame": 390,
+          "marker_cpu_address": "DBB3C6",
+          "data_cpu_address": "DBB3C7",
+          "last_cpu_address": "DBB3D2",
+          "reader_pc": "80AE66",
+          "source_pointer_dp3e": "DBB3C4",
+          "initial_y": 2,
+          "raw_including_0f_marker": "0F003F81F71B06003E30EEE0FE",
+          "interpretation": "The generic ROM-data reader consumes these bytes. This does not independently prove visible dialogue."
+        }
+      },
+      "cautions": [
+        "80AE66 is a generic ROM-data reader, not a dialogue-only routine.",
+        "D2DB3C7 raw bytes are identical in the EN and JP source ROMs and the current decode is partial; keep status todo.",
+        "D061AB6, D1A53BA and D1B538C were not accessed in the tested opening sequence; this does not prove they are unused.",
+        "No user savestate was available, so NPC/event sequences outside the opening boot were not tested."
+      ]
+    },
+    "static_verification": "PASS — both uploaded source ROM hashes and all four descriptor-to-text references independently verified.",
+    "rom_rebuild": "NOT RUN — no candidate text was translated or patched."
   }
 }
