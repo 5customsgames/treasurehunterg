@@ -725,7 +725,7 @@ def build_project(rom,project):
     selected_by_id={e['id']:e for e in selected_assets}
     original_stubs={};private_stubs={}
     for row in selected_assets:
-        if row.get('build_support') in ('battle_table','choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','bitmap_hud','inventory_command_graphics','direct_announcement','compressed_battle_banner') or row.get('family')=='place_banners':continue
+        if row.get('build_support') in ('event_inline','battle_table','choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','bitmap_hud','inventory_command_graphics','direct_announcement','compressed_battle_banner') or row.get('family')=='place_banners':continue
         raw,widths=compiled_assets[row['id']]
         if row['family']=='battle_units':
             body=near_battle.allocate(len(raw)+1)
@@ -793,6 +793,18 @@ def build_project(rom,project):
         if row.get('confidence')!='observed':warnings.append(f"{row['id']} : racine non observée en émulateur.")
         if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
         changes.append(dict(id=row['id'],root=root,segments=positions,length=len(raw),widths=widths))
+    for row in selected_assets:
+        if row['build_support']!='event_inline':
+            continue
+        start=row['offset']
+        capacity=row['length']-1
+        if any(start<p+n and start+capacity>p for p,n in protected_writes):
+            raise ValueError('Chevauchement de fenêtre événementielle '+row['id'])
+        raw,widths=compiled_assets[row['id']]
+        result[start:start+capacity]=raw.ljust(capacity,b'\x11')
+        protected_writes.append((start,capacity))
+        changes.append(dict(id=row['id'],root=start,inline=True,widths=widths))
+        warnings.append(row['id']+' : vérifier le rendu de la retouche dans Mesen.')
     graphics=[row for row in selected_assets if row.get('family')=='menu_graphics']
     if graphics:
         packed,used_size=thg_graphics.build(rom,graphics)

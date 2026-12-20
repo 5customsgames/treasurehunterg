@@ -5,7 +5,7 @@ from pathlib import Path
 from thg_codec import encode, special_tokens, SOURCE_SHA256
 
 LABELS={'battle_objectives':'Consignes de combat','event_choices':'Choix événementiels',
-        'audit_events':'Événements à vérifier'}
+        'audit_events':'Événements à vérifier','event_windows':'Fenêtres événementielles'}
 DIGEST='b9f565f99bc3a091af018810ab7cf2c81447e4163bcd154fd28ec614e711acc3'
 
 def sources(rom=None):
@@ -17,10 +17,21 @@ def sources(rom=None):
     if hashlib.sha256(extra).hexdigest()!='5877836ba264104680f80cb235960a8e7e80db835b6b3b5c5b245f0af654c7e3':
         raise ValueError('Sources Alpha50 modifiées ou incompatibles.')
     rows.extend(json.loads(extra))
-    for row in rows:row.update(record_id=None,game_id=None,pointer_offset=None)
+    windows = Path(__file__).with_name('audit_windows51.json').read_bytes()
+    if hashlib.sha256(windows).hexdigest() != '6916d822b0e76c27118d7a021754d22b405d473127a584c2670b13ada6ee37cb':
+        raise ValueError('Sources Alpha51 modifiées ou incompatibles.')
+    headers = json.loads(windows)
+    for row in rows:
+        row.update(record_id=None,game_id=None,pointer_offset=None)
+        if row['id'] in headers:
+            row.update(category='event_windows', build_support='event_inline', active=True,
+                       note='Écriture dans la place d’origine. Affichage à vérifier dans Mesen.')
     if rom is not None:
         for row in rows:
             p=row['offset']
+            header = headers.get(row['id'])
+            if header and rom[p-5:p].hex() != header:
+                raise ValueError('En-tête événementiel incompatible '+row['id'])
             if row['category']=='event_choices':
                 q=p+row['length']-1
                 if (rom[p-2:p]!=b'\x0e\x81' or rom[q:q+3]!=b'\xfe\x3b\x01'
@@ -35,12 +46,20 @@ def attach(project):
     assets=project.setdefault('assets',[])
     by_id={x['id']:x for x in project['entries']+assets}
     missing=[]
+    upgrades=[]
     for row in sources():
         old=by_id.get(row['id'])
         if old is None:
             missing.append(row)
+        elif row['build_support']=='event_inline' and old.get('build_support')=='inspection':
+            previous = dict(row, category='audit_events', build_support='inspection', active=False)
+            if any(old.get(k)!=previous[k] for k in previous if k not in ('status','note','french')):
+                raise ValueError('Conflit de source '+row['id'])
+            upgrades.append(old)
         elif any(old.get(k)!=row[k] for k in row if k not in ('status','note','french')):
             raise ValueError('Conflit de source '+row['id'])
+    for old in upgrades:
+        old.update(category='event_windows', build_support='event_inline', active=True)
     assets.extend(missing)
     for k,label in LABELS.items():
         project.setdefault('categories',{}).setdefault(k,dict(label=label,extraction='partial'))
@@ -59,6 +78,14 @@ def validate(row,rom,font,widths):
             raise ValueError('Conserver chaque réponse sur une ligne non vide.')
         measured=[widths(encode(p),rom,font)[0] for p in parts]
         if max(measured)>96:raise ValueError('Réponse trop longue pour la limite provisoire de 96 px.')
+    elif row['build_support']=='event_inline':
+        capacity = row['length']-1
+        if not text.strip() or len(raw)>capacity:
+            raise ValueError(f'La fenêtre dispose de {capacity} octets avant le terminateur.')
+        measured=widths(raw,rom,font)
+        padded=widths(raw.ljust(capacity,b'\x11'),rom,font)
+        if len(measured)>row['english'].count('\n')+1 or any(w>216 for w in padded):
+            raise ValueError('Conserver le nombre de lignes d’origine au maximum, 216 px par ligne.')
     else:
         if not text.startswith('<F8:1E>') or any(not p.strip() for p in text[7:].split('\n')):
             raise ValueError('Conserver <F8:1E> au début et remplir chaque ligne.')

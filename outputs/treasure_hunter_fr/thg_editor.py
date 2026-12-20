@@ -204,6 +204,8 @@ class Editor:
                 self.validation.set('Consultation et notes uniquement. Réinsertion à vérifier.');return
             choice=row['category']=='event_choices'
             hint=(str(row['english'].count('<F8:00>')+1)+' réponses séparées par <F8:00> · 96 px par réponse (provisoire)' if choice else 'Conserver <F8:1E> · deux lignes de 224 px maximum')
+            if row['build_support']=='event_inline':
+                hint=f"{row['length']-1} octets disponibles · {row['english'].count(chr(10))+1} ligne(s) maximum · 216 px par ligne"
             if not row['french'] or self.rom is None:
                 self.validation.set(hint+' · '+('Source anglaise conservée.' if not row['french'] else 'Choisir la ROM US pour vérifier.'));return
             try:
