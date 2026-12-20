@@ -7867,7 +7867,7 @@
       "jp_raw_hex": "64705348213811161b551713193b3a0e0bff",
       "french": "Si tu mens, tu nous donnes\nde l'argent de poche ?",
       "status": "draft",
-      "note": "Lot Rouen/Iraat : brouillon confronté au japonais. Relecture en contexte et présentation en jeu à terminer. Correction EN : Blue demande de l'argent de poche si le récit est faux ; il ne menace pas de facturer une expédition.",
+      "note": "Premier PNJ : boîte de dialogue observée dans la sauvegarde Mesen. Attention : l'anglais patché (« extract our expenses ») contredit le japonais (« si c'est un mensonge, tu nous donnes de l'argent de poche ? »). La traduction française suit le japonais, pas l'anglais littéral.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
@@ -7888,7 +7888,7 @@
       "jp_raw_hex": "1212c4131325340cff",
       "french": "Bien sûr !",
       "status": "draft",
-      "note": "Lot Rouen/Iraat : brouillon confronté au japonais. Relecture en contexte et présentation en jeu à terminer.",
+      "note": "Premier PNJ : réponse « Of course! » observée dans la seconde boîte de dialogue de la sauvegarde Mesen ; alignement japonais ああ、いいとも！.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
