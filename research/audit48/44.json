@@ -1,0 +1,20 @@
+{
+  "case": "44",
+  "expected": "84FA00",
+  "english": "<F8:1E>Fight Hel!",
+  "japanese": "<F8:1E>ヘルをたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 44 FA00",
+    "A48 52248 render 0A 84FA00",
+    "A48 52248 read 84FA00 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "fcb133c8437a5443563775ef4f5ca40f7a01c4ddf96838f0dd71de4882dd9260",
+  "png": "543b31270fbd218fec73cb56c60da4644a42654327c1a000b70d8aac8a551364"
+}

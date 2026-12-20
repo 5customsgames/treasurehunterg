@@ -1,0 +1,61 @@
+{
+  "format": "thg-runtime-dialogue-trace-1",
+  "version": "alpha46-corrected-first-npc-analysis",
+  "source_rom": {
+    "file": "Treasure Hunter G (Japan) (T-En by Metalhawk and Obsolete Translations v1.0b2)",
+    "sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+    "size_bytes": 4194304
+  },
+  "savestate": "treasure(1).mss",
+  "action": "Load the supplied Mesen savestate and press A to speak to the first NPC.",
+  "runtime_observation": {
+    "reader_pc": "84:E869",
+    "pointer_table_read_pc": "84:E852",
+    "pointer_table_address": "E1:8160",
+    "pointer_bytes": "12 93",
+    "resolved_text_address": "E1:9312",
+    "resolved_rom_offset": "0x309312",
+    "note": "This is the runtime text buffer/copy read by the renderer; it is not the canonical source root."
+  },
+  "source_roots": [
+    {
+      "id": "D0A20BD",
+      "marker_offset": "0x0A20BC",
+      "text_offset": "0x0A20BD",
+      "raw_hex": "1a3111443a40463d30113744343932f7b0ff",
+      "english": "If you're lying, I'm gonna\nextract our expenses out of you. ",
+      "japanese": "ウソだったら　おこづかいくれるー？",
+      "jp_raw_hex": "64705348213811161b551713193b3a0e0bff",
+      "french_existing_draft": "Si tu mens, tu nous donnes\nde l'argent de poche ?",
+      "interpretation": "The Japanese means approximately « Si c'est un mensonge, tu nous donnes de l'argent de poche ? ». The English patch text is semantically inconsistent with Japanese; do not translate it literally.",
+      "status": "already_present_in_project_fr_json; runtime_visible"
+    },
+    {
+      "id": "D0A20D2",
+      "marker_offset": "0x0A20D1",
+      "text_offset": "0x0A20D2",
+      "raw_hex": "203111fa040c1111ff",
+      "english": "Of course!  ",
+      "japanese": "ああ、いいとも！",
+      "jp_raw_hex": "1212c4131325340cff",
+      "french_existing_draft": "Bien sûr !",
+      "status": "already_present_in_project_fr_json; runtime_visible"
+    }
+  ],
+  "correction": {
+    "previous_wrong_ids": [
+      "D0A20BC",
+      "D0A20D1"
+    ],
+    "reason": "Those offsets point to the 0F event marker bytes. The text begins one byte later.",
+    "previous_wrong_claim": "These dialogues were not missing from the French project catalogue; they already existed at D0A20BD and D0A20D2.",
+    "previous_translation_error": "The English translation of the first line is inconsistent with the Japanese source. The French draft already follows the Japanese meaning.",
+    "rom_modified": false,
+    "patch_compiled": false
+  },
+  "next_steps": [
+    "Validate the existing French draft visually in the French ROM build.",
+    "Review nearby first-NPC conversation entries in project_fr.json for semantic alignment against Japanese.",
+    "Continue runtime tracing from the next dialogue event rather than adding duplicate catalogue roots."
+  ]
+}

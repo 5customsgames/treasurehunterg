@@ -1,0 +1,20 @@
+{
+  "case": "72",
+  "expected": "84FC20",
+  "english": "<F8:1E>Some soldiers!",
+  "japanese": "　兵士たちをたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 72 FC20",
+    "A48 52248 render 0A 84FC20",
+    "A48 52248 read 84FC20 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "049802990105e87a860ca05e095c5e2dff2dfa6cabb0856e2957142dc3e93eeb",
+  "png": "c5688520cb7edbaf702c50b40551f102626974e4311e0838193d1895073875c7"
+}

@@ -1,0 +1,20 @@
+{
+  "case": "f5",
+  "expected": "84FC00",
+  "english": "<F8:1E>The Dark Lord's\ntrue form!",
+  "japanese": "<F8:1E><J:0D5>王の最<J:314>形をたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected F5 FC00",
+    "A48 52248 render 0A 84FC00",
+    "A48 52248 read 84FC00 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "87d61d69bbf410de5c50ee30c1a5841cce25431375d2af1ba55aaa72f34fc6bf",
+  "png": "00a9fb93293373507bdd3e56f0abd24ffdfd86eba69d9f17fbe9ddecdd117224"
+}

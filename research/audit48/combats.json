@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "D0279B0",
+    "pc": "0279B0",
+    "cpu": "84F9B0",
+    "banque": "84",
+    "offset": 162224,
+    "length": 28,
+    "raw_hex": "f81e153a11393a3f001111111136343737113f3330113d2c3f3e0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Do not\n    kill the rats!",
+    "japanese": "<F8:1E>ネズミをたおさずに\n修行者の幻をたおせ！",
+    "jp_pc": "0278A3",
+    "jp_raw_hex": "f81e79a0813e21161c502700fa1fc9e32afa20fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "0277F1",
+      "02781E"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "divergence": true,
+    "occurrences24": {
+      "0279B0": [],
+      "0279AF": [],
+      "0279AE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "2d",
+      "63"
+    ],
+    "captures": [
+      "2d.png",
+      "63.png"
+    ]
+  },
+  {
+    "id": "D0279D0",
+    "pc": "0279D0",
+    "cpu": "84F9D0",
+    "banque": "84",
+    "offset": 162256,
+    "length": 15,
+    "raw_hex": "f81e173432333f111e3a39363e0cff",
+    "avant": "3f3e0cffffffffff",
+    "english": "<F8:1E>Fight Monks!",
+    "japanese": "<F8:1E>修行者の幻をたおせ！",
+    "jp_pc": "0278B9",
+    "jp_raw_hex": "f81efa1fc9e32afa20fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "0277F6"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "0279D0": [],
+      "0279CF": [],
+      "0279CE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "2e"
+    ],
+    "captures": [
+      "2e.png"
+    ]
+  },
+  {
+    "id": "D0279E0",
+    "pc": "0279E0",
+    "cpu": "84F9E0",
+    "banque": "84",
+    "offset": 162272,
+    "length": 21,
+    "raw_hex": "f81e173432333f113f33301120372f11142c3f0cff",
+    "avant": "1e3a39363e0cffff",
+    "english": "<F8:1E>Fight the Old Cat!",
+    "japanese": "<F8:1E>猫ばばをたおせ！",
+    "jp_pc": "0278C5",
+    "jp_raw_hex": "f81efb475858fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "0277E7"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "0279E0": [],
+      "0279DF": [],
+      "0279DE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "47"
+    ],
+    "captures": [
+      "47.png"
+    ]
+  },
+  {
+    "id": "D027A00",
+    "pc": "027A00",
+    "cpu": "84FA00",
+    "banque": "84",
+    "offset": 162304,
+    "length": 13,
+    "raw_hex": "f81e173432333f111930370cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight Hel!",
+    "japanese": "<F8:1E>ヘルをたおせ！",
+    "jp_pc": "0278CE",
+    "jp_raw_hex": "f81e7e8afd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "0277EC",
+      "0277FB"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027A00": [
+        "122DB1"
+      ],
+      "0279FF": [
+        "0E7D11",
+        "17A711",
+        "209EB0",
+        "20C805",
+        "24070A",
+        "285E55"
+      ],
+      "0279FE": [
+        "1F3EF6"
+      ]
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "44",
+      "35"
+    ],
+    "captures": [
+      "35.png",
+      "44.png"
+    ]
+  },
+  {
+    "id": "D027A10",
+    "pc": "027A10",
+    "cpu": "84FA10",
+    "banque": "84",
+    "offset": 162320,
+    "length": 16,
+    "raw_hex": "f81e173432333f11233a3240303e0cff",
+    "avant": "1930370cffffffff",
+    "english": "<F8:1E>Fight Rogues!",
+    "japanese": "<F8:1E>ごろつきをたおせ！",
+    "jp_pc": "0278D5",
+    "jp_raw_hex": "f81e4d3c2318fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "02780F"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027A10": [],
+      "027A0F": [],
+      "027A0E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "70"
+    ],
+    "captures": [
+      "70.png"
+    ]
+  },
+  {
+    "id": "D027A20",
+    "pc": "027A20",
+    "cpu": "84FA20",
+    "banque": "84",
+    "offset": 162336,
+    "length": 29,
+    "raw_hex": "f81e24403d3b3d343e302f0c001516174b020148111214254b02010cff",
+    "avant": "233a3240303e0cff",
+    "english": "<F8:1E>Surprised!\nDEF-10, ACT-10!",
+    "japanese": "<F8:1E><F8:0C00>のACT10ダウン！\n　　　　ガード10ダウン！",
+    "jp_pc": "0278DE",
+    "jp_raw_hex": "f81ef80c002af9bcf9bdf9be0201a3648f0c0011111111990ea70201a3648f0cff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027800"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027A20": [],
+      "027A1F": [],
+      "027A1E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "82"
+    ],
+    "captures": [
+      "82.png"
+    ]
+  },
+  {
+    "id": "D027A60",
+    "pc": "027A60",
+    "cpu": "84FA60",
+    "banque": "84",
+    "offset": 162400,
+    "length": 34,
+    "raw_hex": "f81ef80c0111343e113e302c3e342e360c001214254b020648111516174b02060cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E><F8:0C01> is seasick!\nACT-15, DEF-15!",
+    "japanese": "<F8:1E><F8:0C01>はクジラ<J:26E>いで\nACT15ダウン！",
+    "jp_pc": "0278FF",
+    "jp_raw_hex": "f81ef80c012b699f88fa6e135600f9bcf9bdf9be0206a3648f0cff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:0C01>"
+    ],
+    "pointeurs": [
+      "027869"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027A60": [],
+      "027A5F": [],
+      "027A5E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "3b"
+    ],
+    "captures": [
+      "3b.png"
+    ]
+  },
+  {
+    "id": "D027A90",
+    "pc": "027A90",
+    "cpu": "84FA90",
+    "banque": "84",
+    "offset": 162448,
+    "length": 23,
+    "raw_hex": "f81ef80c0311343e1133403d3f0c001516174b02060cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E><F8:0C03> is hurt!\nDEF-15!",
+    "japanese": "<F8:1E><F8:0C03>はケガで\nガード15ダウン！",
+    "jp_pc": "02791A",
+    "jp_raw_hex": "f81ef80c032b6a995600990ea70206a3648f0cff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:0C03>"
+    ],
+    "pointeurs": [
+      "027855"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027A90": [],
+      "027A8F": [],
+      "027A8E": [
+        "255693"
+      ]
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "19"
+    ],
+    "captures": [
+      "19.png"
+    ]
+  },
+  {
+    "id": "D027AC0",
+    "pc": "027AC0",
+    "cpu": "84FAC0",
+    "banque": "84",
+    "offset": 162496,
+    "length": 23,
+    "raw_hex": "f81e18303f113f333011313d3a32113f3a114234390cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Get the frog to win!",
+    "japanese": "<F8:1E>すごいカエルをいただきだっ！",
+    "jp_pc": "02792E",
+    "jp_raw_hex": "f81e1e4d1367658a3e1321531853480cff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027805",
+      "02780A"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027AC0": [],
+      "027ABF": [],
+      "027ABE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "50",
+      "50"
+    ],
+    "captures": [
+      "50.png"
+    ]
+  },
+  {
+    "id": "D027AE0",
+    "pc": "027AE0",
+    "cpu": "84FAE0",
+    "banque": "84",
+    "offset": 162528,
+    "length": 15,
+    "raw_hex": "f81e173432333f111b4b1637310cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight J-Elf!",
+    "japanese": "<F8:1E><J:010><F8:0C00>をたおせ！",
+    "jp_pc": "02794D",
+    "jp_raw_hex": "f81e10f80c00fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027819"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027AE0": [],
+      "027ADF": [],
+      "027ADE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "73"
+    ],
+    "captures": [
+      "73.png"
+    ]
+  },
+  {
+    "id": "D027AF0",
+    "pc": "027AF0",
+    "cpu": "84FAF0",
+    "banque": "84",
+    "offset": 162544,
+    "length": 17,
+    "raw_hex": "f81e173432333f11123d3f3038343e0cff",
+    "avant": "1b4b1637310cffff",
+    "english": "<F8:1E>Fight Artemis!",
+    "japanese": "<F8:1E>巨像を<J:34B>る者をたおせ！",
+    "jp_pc": "027956",
+    "jp_raw_hex": "f81efa07faa43efb4b3ae3fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027864"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027AF0": [],
+      "027AEF": [],
+      "027AEE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "9d"
+    ],
+    "captures": [
+      "9d.png"
+    ]
+  },
+  {
+    "id": "D027B01",
+    "pc": "027B01",
+    "cpu": "84FB01",
+    "banque": "84",
+    "offset": 162561,
+    "length": 22,
+    "raw_hex": "f81e1e30303f113f333011152c3d36111d3a3d2f0cff",
+    "avant": "3d3f3038343e0cff",
+    "english": "<F8:1E>Meet the Dark Lord!",
+    "japanese": "<F8:1E><J:0D5>王をたおせ！",
+    "jp_pc": "0279BD",
+    "jp_raw_hex": "f81ed5d6fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027887"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027B01": [
+        "132228",
+        "212D53",
+        "2772AC",
+        "291CB2"
+      ],
+      "027B00": [
+        "0A68D5",
+        "0A97D7",
+        "1E033A",
+        "23A6B9",
+        "2741AA",
+        "2AEB49"
+      ],
+      "027AFF": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "cb"
+    ],
+    "captures": [
+      "cb.png"
+    ]
+  },
+  {
+    "id": "D027B20",
+    "pc": "027B20",
+    "cpu": "84FB20",
+    "banque": "84",
+    "offset": 162592,
+    "length": 13,
+    "raw_hex": "f81e173432333f11f810260cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight <F8:1026>!",
+    "japanese": "<F8:1E><F8:1026>をたおせ！",
+    "jp_pc": "027964",
+    "jp_raw_hex": "f81ef81026fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:1026>"
+    ],
+    "pointeurs": [
+      "027846",
+      "02784B",
+      "027850"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027B20": [],
+      "027B1F": [],
+      "027B1E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "7a",
+      "7a",
+      "7a"
+    ],
+    "captures": [
+      "7a.png"
+    ]
+  },
+  {
+    "id": "D027B40",
+    "pc": "027B40",
+    "cpu": "84FB40",
+    "banque": "84",
+    "offset": 162624,
+    "length": 13,
+    "raw_hex": "f81e173432333f11f8103b0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight <F8:103B>!",
+    "japanese": "<F8:1E><F8:103B>をたおせ！",
+    "jp_pc": "027981",
+    "jp_raw_hex": "f81ef8103bfd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:103B>"
+    ],
+    "pointeurs": [
+      "02785A",
+      "02785F"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027B40": [],
+      "027B3F": [],
+      "027B3E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "bb",
+      "bb"
+    ],
+    "captures": [
+      "bb.png"
+    ]
+  },
+  {
+    "id": "D027B60",
+    "pc": "027B60",
+    "cpu": "84FB60",
+    "banque": "84",
+    "offset": 162656,
+    "length": 13,
+    "raw_hex": "f81e173432333f11f810700cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight <F8:1070>!",
+    "japanese": "<F8:1E><F8:1070>をたおせ！",
+    "jp_pc": "027991",
+    "jp_raw_hex": "f81ef81070fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:1070>"
+    ],
+    "pointeurs": [
+      "02786E"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027B60": [],
+      "027B5F": [],
+      "027B5E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "f0"
+    ],
+    "captures": [
+      "f0.png"
+    ]
+  },
+  {
+    "id": "D027B80",
+    "pc": "027B80",
+    "cpu": "84FB80",
+    "banque": "84",
+    "offset": 162688,
+    "length": 13,
+    "raw_hex": "f81e173432333f11f8106f0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight <F8:106F>!",
+    "japanese": "<F8:1E><F8:106F>をたおせ！",
+    "jp_pc": "027999",
+    "jp_raw_hex": "f81ef8106ffd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:106F>"
+    ],
+    "pointeurs": [
+      "027873"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027B80": [
+        "27EFFF",
+        "2CD7F2",
+        "2CDA8D",
+        "2F6D40",
+        "2FD62F"
+      ],
+      "027B7F": [
+        "1B1983",
+        "1B1D03"
+      ],
+      "027B7E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "f1"
+    ],
+    "captures": [
+      "f1.png"
+    ]
+  },
+  {
+    "id": "D027BA0",
+    "pc": "027BA0",
+    "cpu": "84FBA0",
+    "banque": "84",
+    "offset": 162720,
+    "length": 13,
+    "raw_hex": "f81e173432333f11f8106e0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight <F8:106E>!",
+    "japanese": "<F8:1E><F8:106E>をたおせ！",
+    "jp_pc": "0279A1",
+    "jp_raw_hex": "f81ef8106efd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:106E>"
+    ],
+    "pointeurs": [
+      "027878"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027BA0": [
+        "26EF9C"
+      ],
+      "027B9F": [],
+      "027B9E": [
+        "208DEB"
+      ]
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "f2"
+    ],
+    "captures": [
+      "f2.png"
+    ]
+  },
+  {
+    "id": "D027BC0",
+    "pc": "027BC0",
+    "cpu": "84FBC0",
+    "banque": "84",
+    "offset": 162752,
+    "length": 13,
+    "raw_hex": "f81e173432333f11f810680cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight <F8:1068>!",
+    "japanese": "<F8:1E><F8:1068>をたおせ！",
+    "jp_pc": "0279A9",
+    "jp_raw_hex": "f81ef81068fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>",
+      "<F8:1068>"
+    ],
+    "pointeurs": [
+      "02787D"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027BC0": [],
+      "027BBF": [],
+      "027BBE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "f3"
+    ],
+    "captures": [
+      "f3.png"
+    ]
+  },
+  {
+    "id": "D027BE0",
+    "pc": "027BE0",
+    "cpu": "84FBE0",
+    "banque": "84",
+    "offset": 162784,
+    "length": 13,
+    "raw_hex": "f81e193037771118333a3e3fff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Hel's Ghost",
+    "japanese": "<F8:1E>ヘルの滅霊をたおせ！",
+    "jp_pc": "0279B1",
+    "jp_raw_hex": "f81e7e8a2afac4f9adfd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027882"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027BE0": [],
+      "027BDF": [],
+      "027BDE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "f4"
+    ],
+    "captures": [
+      "f4.png"
+    ]
+  },
+  {
+    "id": "D027C00",
+    "pc": "027C00",
+    "cpu": "84FC00",
+    "banque": "84",
+    "offset": 162816,
+    "length": 28,
+    "raw_hex": "f81e25333011152c3d36111d3a3d2f77003f3d403011313a3d380cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>The Dark Lord's\ntrue form!",
+    "japanese": "<F8:1E><J:0D5>王の最<J:314>形をたおせ！",
+    "jp_pc": "0279C4",
+    "jp_raw_hex": "f81ed5d62afa02fb14f9f1fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "02788C"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027C00": [
+        "14E3A8",
+        "14EA3D",
+        "16A9BC",
+        "1CB656",
+        "1D588B",
+        "2008F9",
+        "21138D",
+        "238DE0",
+        "280CD3",
+        "29E049",
+        "2AE3EE",
+        "2C28E8",
+        "2C4C62",
+        "2E0619",
+        "2E69DC",
+        "2E737D"
+      ],
+      "027BFF": [
+        "16DD40",
+        "17941E",
+        "2104C8"
+      ],
+      "027BFE": [
+        "23B445"
+      ]
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "f5"
+    ],
+    "captures": [
+      "f5.png"
+    ]
+  },
+  {
+    "id": "D027C20",
+    "pc": "027C20",
+    "cpu": "84FC20",
+    "banque": "84",
+    "offset": 162848,
+    "length": 17,
+    "raw_hex": "f81e243a3830113e3a372f34303d3e0cff",
+    "avant": "3d380cffffffffff",
+    "english": "<F8:1E>Some soldiers!",
+    "japanese": "　兵士たちをたおせ！",
+    "jp_pc": "0279E7",
+    "jp_raw_hex": "11faadf95d2122fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027814"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027C20": [
+        "2E3211"
+      ],
+      "027C1F": [
+        "12E844"
+      ],
+      "027C1E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "72"
+    ],
+    "captures": [
+      "72.png"
+    ]
+  },
+  {
+    "id": "D027C40",
+    "pc": "027C40",
+    "cpu": "84FC40",
+    "banque": "84",
+    "offset": 162880,
+    "length": 16,
+    "raw_hex": "f81e253d2c343911192c3d2f0c0c0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Train Hard!!!",
+    "japanese": "おりゃ！　トレーニングだ！！",
+    "jp_pc": "0279DB",
+    "jp_raw_hex": "163945fd17ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "0277D3",
+      "0277D8",
+      "0277DD"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027C40": [],
+      "027C3F": [],
+      "027C3E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "02",
+      "03",
+      "1d"
+    ],
+    "captures": [
+      "02.png",
+      "03.png",
+      "1d.png"
+    ]
+  },
+  {
+    "id": "D027C50",
+    "pc": "027C50",
+    "cpu": "84FC50",
+    "banque": "84",
+    "offset": 162896,
+    "length": 18,
+    "raw_hex": "f81e173432333f111d303a392c3d2f3a0cff",
+    "avant": "192c3d2f0c0c0cff",
+    "english": "<F8:1E>Fight Leonardo!",
+    "japanese": "わけわからぬヤツをたおせ！",
+    "jp_pc": "0279F7",
+    "jp_raw_hex": "3d1a3d1738288573fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "0277E2"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027C50": [
+        "0C32EF"
+      ],
+      "027C4F": [],
+      "027C4E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "1e"
+    ],
+    "captures": [
+      "1e.png"
+    ]
+  },
+  {
+    "id": "D027C70",
+    "pc": "027C70",
+    "cpu": "84FC70",
+    "banque": "84",
+    "offset": 162928,
+    "length": 24,
+    "raw_hex": "f81e173432333f113e3f3d2c39323000233a2d3a3f3e0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight strange\nRobots!",
+    "japanese": "すべてのフランケンをたおせ！",
+    "jp_pc": "027A02",
+    "jp_raw_hex": "1e5b242a7d888f6a8ffd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "02783C",
+      "027841"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027C70": [],
+      "027C6F": [],
+      "027C6E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "60",
+      "61"
+    ],
+    "captures": [
+      "60.png",
+      "61.png"
+    ]
+  },
+  {
+    "id": "D027C90",
+    "pc": "027C90",
+    "cpu": "84FC90",
+    "banque": "84",
+    "offset": 162960,
+    "length": 21,
+    "raw_hex": "f81e173432333f113e3a383011233a2d3a3f3e0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight some Robots!",
+    "japanese": "すべてのメカをたおせ！",
+    "jp_pc": "027A0E",
+    "jp_raw_hex": "1e5b242a8367fd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027823",
+      "027828",
+      "02782D",
+      "027832",
+      "027837"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "occurrences24": {
+      "027C90": [
+        "234012"
+      ],
+      "027C8F": [],
+      "027C8E": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "5b",
+      "5c",
+      "5d",
+      "5e",
+      "5f"
+    ],
+    "captures": [
+      "5b.png",
+      "5c.png",
+      "5d.png",
+      "5e.png",
+      "5f.png"
+    ]
+  },
+  {
+    "id": "D027CB0",
+    "pc": "027CB0",
+    "cpu": "84FCB0",
+    "banque": "84",
+    "offset": 162992,
+    "length": 19,
+    "raw_hex": "f81e173432333f11133a3930111534393a0cff",
+    "avant": "ffffffffffffffff",
+    "english": "<F8:1E>Fight Bone Dino!",
+    "japanese": "<F8:1E>世界蛇をたおせ！",
+    "jp_pc": "0279D2",
+    "jp_raw_hex": "f81ec6c7faebfd16ff",
+    "french": null,
+    "contexte": "combat",
+    "type": "combat",
+    "references": [],
+    "commandes": [
+      "<F8:1E>"
+    ],
+    "pointeurs": [
+      "027891"
+    ],
+    "classe": "confirmé",
+    "preuve": "AA:875D et 84:F78C, enregistrement +3 banque 84, index commun JP",
+    "validation": "affichage EN Mesen sous sélection contrôlée, rencontre naturelle à vérifier",
+    "catalogue": false,
+    "alignement": "index commun",
+    "homonymes": [],
+    "variantes": [],
+    "divergence": true,
+    "occurrences24": {
+      "027CB0": [],
+      "027CAF": [],
+      "027CAE": []
+    },
+    "confiance": "nature textuelle forte, déclencheur non vérifié",
+    "ids_combat": [
+      "f6"
+    ],
+    "captures": [
+      "f6.png"
+    ]
+  }
+]

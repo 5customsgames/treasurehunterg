@@ -1,0 +1,1192 @@
+﻿id	cpu	type	english	japanese	catalogue	validation
+D0002F4	8082F4	0f	Ptze3x / I1x	たヅベま3ビ / マ1ビ	False	statique, affichage à vérifier
+D00173B	80973B	f802	<F8:020A06>An	<F8:020A06>あり	False	statique, affichage à vérifier
+D001742	809742	f802	<F8:020A06>UL	<F8:020A06>なし	False	statique, affichage à vérifier
+D002366	80A366	0f	?C? / +−+	？う？ / ＋ー＋	False	statique, affichage à vérifier
+D002628	80A628	f802	<F8:021209><F8:0402019DD3>G<F8:021809><F8:040101AE1B> / <F8:020A09><F8:0891D37E><F8:02120B><F8:0402019ED3>G<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>G<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:021209><F8:0402019DD3>ヘ<F8:021809><F8:040101AE1B> / <F8:020A09><F8:0891D37E><F8:02120B><F8:0402019ED3>ヘ<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>ヘ<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002633	80A633	f802	<F8:021809><F8:040101AE1B> / <F8:020A09><F8:0891D37E><F8:02120B><F8:0402019ED3>G<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>G<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:021809><F8:040101AE1B> / <F8:020A09><F8:0891D37E><F8:02120B><F8:0402019ED3>ヘ<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>ヘ<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D00263E	80A63E	f802	<F8:020A09><F8:0891D37E><F8:02120B><F8:0402019ED3>G<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>G<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:020A09><F8:0891D37E><F8:02120B><F8:0402019ED3>ヘ<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>ヘ<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002647	80A647	f802	<F8:02120B><F8:0402019ED3>G<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>G<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:02120B><F8:0402019ED3>ヘ<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>ヘ<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002652	80A652	f802	<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>G<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:02180B><F8:040101AF1B> / <F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>ヘ<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D00265D	80A65D	f802	<F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>G<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:020A0B><F8:0894D37E><F8:02120D><F8:0402019FD3>ヘ<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002666	80A666	f802	<F8:02120D><F8:0402019FD3>G<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:02120D><F8:0402019FD3>ヘ<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002671	80A671	f802	<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:02180D><F8:040101B01B> / <F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D00267C	80A67C	f802	<F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:020A0D><F8:0897D37E><F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002685	80A685	f802	<F8:02120F><F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:02120F><F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002689	80A689	0f	<F8:040201A0D3>G<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:040201A0D3>ヘ<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002690	80A690	f802	<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:02180F><F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002694	80A694	0f	<F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:040101B11B> / <F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D00269B	80A69B	f802	<F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:020A0F><F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D00269F	80A69F	0f	<F8:089AD37E><F8:020A15><F8:08A1D37E>Bo 	<F8:089AD37E><F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D0026A4	80A6A4	f802	<F8:020A15><F8:08A1D37E>Bo 	<F8:020A15><F8:08A1D37E>いる　	False	statique, affichage à vérifier
+D002C6E	80AC6E	f802	<F8:020101>\Tn− 3&R 12VQ w−nfX1 / <F8:020103>C−IS	<F8:020101>トレジー　3がつ　12にち　バージョン1 / <F8:020103>ノーマル	False	statique, affichage à vérifier
+D002C87	80AC87	f802	<F8:020103>C−IS	<F8:020103>ノーマル	False	statique, affichage à vérifier
+D007324	80F324	0f	NXxuK4Gx	ヤねビぁさ4きビ	False	statique, affichage à vérifier
+D0073C4	80F3C4	0f	NXQ	ヤねち	False	statique, affichage à vérifier
+D0073F2	80F3F2	0f	lchildx	ゴ<J:306>ビ	False	statique, affichage à vérifier
+D008F53	818F53	0f	m%x	らコビ	False	statique, affichage à vérifier
+D012C08	82AC08	0f	e&	まが	False	statique, affichage à vérifier
+D019A37	839A37	0f	e2:	ま2げ	False	statique, affichage à vérifier
+D01A6E9	83A6E9	0e00	 / 4 / 8Q / 13 / 3− /  / 3 / 	 / 4 / 8ち / 13 / 3ー /  / 3 / 	False	statique, affichage à vérifier
+D01B9E3	83B9E3	0e00	 / 3 / !Z / 	 / 3 / ！は / 	False	statique, affichage à vérifier
+D01D00B	83D00B	0f	?KNGFGFGFG /  / 	？させきかきかきかき /  / 	False	statique, affichage à vérifier
+D01D25D	83D25D	0f	E00Uf00 /  / 00	ヒ00ロみ00 /  / 00	False	statique, affichage à vérifier
+D01DEBA	83DEBA	0f	H / 0900015 / 38 / 0	く / 0900015 / 38 / 0	False	statique, affichage à vérifier
+D024071	84C071	f00000	s0C / ... 1s	を0う / 物 / 1を	False	statique, affichage à vérifier
+D025F0B	84DF0B	0f	G%x / l#−x	きコビ / ゴクービ	False	statique, affichage à vérifier
+D02727F	84F27F	0f	xIKpGxWVkGxHuh!? lG%xSI1xRV.Jx / V,Jx / X|0=xuKqGx	ビマされきビヲワゆきビ日ワよきコビてマ1ビつワょこビ / ワっこビ / ンナ0ソビぁさろきビ	False	statique, affichage à vérifier
+D0288AC	8588AC	0f	RxIlH!x	リビマゴく！ビ	False	statique, affichage à vérifier
+D029185	859185	Alpha39/46	xI!pGxclIt's here already!xZlB9%x is good-bye. EN{x	ビマ！れきビォゴ死8ビィゴい9コビ物ヤヒヤツビ	False	statique, affichage à vérifier
+D031091	869091	Alpha39/46	gRI. / It's too late for me... &	ッリマ物2が	False	statique, affichage à vérifier
+D031F4A	869F4A	0f	0X	0ね	False	statique, affichage à vérifier
+D0321D6	86A1D6	0f	0X	0ね	False	statique, affichage à vérifier
+D032393	86A393	0f	0X	0ね	False	statique, affichage à vérifier
+D03278F	86A78F	0f	xclIt's here already!xylB9xOlm9xwlH8xvls8Olwt.&	ビォゴ死8ビブゴい9ビユゴら9ビバゴホ8ビドゴヂ8そゴバヅょが	False	statique, affichage à vérifier
+D033EB6	86BEB6	f81a	<F8:1ABD>E?Vexhaustedx'QGIQx7V	<F8:1ABD>お？ワ実ビゅちきマラビ7ワ	False	statique, affichage à vérifier
+D033FED	86BFED	0f	go, <F8:0C03>! %x	物0コビ	False	statique, affichage à vérifier
+D034604	86C604	0f	go, <F8:0C03>! %	物0コ	False	statique, affichage à vérifier
+D034CAA	86CCAA	0f	go, <F8:0C03>! %xCNpx	物0コビうヤれビ	False	statique, affichage à vérifier
+D0357F7	86D7F7	0f	go, <F8:0C03>! %x	物0コビ	False	statique, affichage à vérifier
+D03AD76	87AD76	0f	xIlH!x	ビマゴく！ビ	False	statique, affichage à vérifier
+D03DFC3	87DFC3	0f	?u /  /  / 	？ぁ /  /  / 	False	statique, affichage à vérifier
+D03DFF5	87DFF5	0f	 u /  /  / 	　ぁ /  /  / 	False	statique, affichage à vérifier
+D03F0CF	87F0CF	f00000	91 /  /  /  / 70 /  /  /  / 91u /  /  / 70 /  /  /  /  / 93 / 	91 /  /  /  / 70 /  /  /  / 91ぁ /  /  / 70 /  /  /  /  / 93 / 	False	statique, affichage à vérifier
+D051763	8A9763	0f	MU	すロ	False	statique, affichage à vérifier
+D059AE6	8B9AE6	0f	MUmYW	すロらのヲ	False	statique, affichage à vérifier
+D05D028	8BD028	0f	9999Nqx	9999ヤろビ	False	statique, affichage à vérifier
+D05D71A	8BD71A	événement f81a	<F8:1A0A>Brown-G  	G・ブラウン	False	statique, affichage à vérifier
+D0603F8	8C83F8	Alpha39/46	i−other / time and we'll play some more. i	ギー石逃も	False	statique, affichage à vérifier
+D06044D	8C844D	0f	w 	ぅ　	False	statique, affichage à vérifier
+D0604BE	8C84BE	Alpha39/46	S9MxsUh... what are you tryinge4Sv	ル9すぇを逃ーま4ルぃ	False	statique, affichage à vérifier
+D0609B2	8C89B2	0f	Ay	あブ	False	statique, affichage à vérifier
+D060AB3	8C8AB3	0f	 / u	 / ぁ	False	statique, affichage à vérifier
+D060D3E	8C8D3E	0f	20uP	20デた	False	statique, affichage à vérifier
+D060F83	8C8F83	0f	M3p / OPv	す3れ逃ヴ / ユたぃ	False	statique, affichage à vérifier
+D060F88	8C8F88	0f	 / OPv	 / ユたぃ	False	statique, affichage à vérifier
+D061AB6	8C9AB6	Alpha45	N)(heard a voice! And somehow, it never stopped / ticking. That's the power of love D	せぶび逃さ国海え	True	statique, affichage à vérifier
+D061D56	8C9D56	Alpha39/46	ll it all for  <F8:04035E0170> Giv?A C0N	死<J:0EF>あ　ノ0せ	False	statique, affichage à vérifier
+D061E4D	8C9E4D	0f	i12wfd / tPOPh0 / 	ギ12ぅみほ / んたユため0 / 	False	statique, affichage à vérifier
+D061F62	8C9F62	0f	kkii! i− / 	<J:0F5>見ギー / 	False	statique, affichage à vérifier
+D062225	8CA225	Alpha39/46	gyou know now. sv	む物はをド	False	statique, affichage à vérifier
+D06256E	8CA56E	0f	Ferric Falcon. SO0BfyxvfSfQARg 	石むルそ0いみぉぇぃみルみちあつむ　	False	statique, affichage à vérifier
+D062722	8CA722	0f	 / 0N	 / 0せ	False	statique, affichage à vérifier
+D062BA2	8CABA2	0f	r, maybe?  / 	死ー / 	False	tester décompression 062984
+D062C2F	8CAC2F	0f	next / continent. Could you take	逃ノ	False	tester décompression 062984
+D062C42	8CAC42	0f	C−	ノー	False	tester décompression 062984
+D062FB8	8CAFB8	0e01	QhxxR$0	ちめぇぇつケ0	False	statique, affichage à vérifier
+D063104	8CB104	0f	 / heard a voice... juiie! 	 / 物逃やぁ声ケ	False	statique, affichage à vérifier
+D0634EF	8CB4EF	0f	Ufi	なみギ	False	statique, affichage à vérifier
+D063711	8CB711	Alpha39/46	Ne of the / earth's energy changed, and we	せ物そ	False	statique, affichage à vérifier
+D064773	8CC773	0f	 / c	 / へ	False	statique, affichage à vérifier
+D064BB5	8CCBB5	Alpha39/46	0−get back to / what it used to be. y	0ー国ぺブ	False	statique, affichage à vérifier
+D065663	8CD663	0f	    Eh?     Uki?y	<J:0EF>物ぉ	False	statique, affichage à vérifier
+D065EF9	8CDEF9	0f	0 originally / intended for something to be inlaid / here. 	0日む	False	statique, affichage à vérifier
+D0669BB	8CE9BB	0f	 e	　ま	False	statique, affichage à vérifier
+D0669C7	8CE9C7	0f	good, let's give up. 0	<J:0EF>ノ0	False	statique, affichage à vérifier
+D066D9A	8CED9A	0f	 fof this. N1PNCRkSC+	　み日ノせ1たせうつゆてノ＋	False	statique, affichage à vérifier
+D066E68	8CEE68	Alpha39/46	sound like he's crying, doesn't / it.  BSARQ0	逃す　いルあつち0	False	statique, affichage à vérifier
+D0673AF	8CF3AF	0f	1xOCR	1ぇそノつ	False	statique, affichage à vérifier
+D067419	8CF419	0f	 the first floor.O1dC	声思そ1ほノ	False	statique, affichage à vérifier
+D0686A6	8D86A6	0f	 h	　め	False	statique, affichage à vérifier
+D0688AA	8D88AA	0f	day, on / Piesura Hill! 	物<J:0E1>	False	statique, affichage à vérifier
+D069671	8D9671	0f	1A	1あ	False	statique, affichage à vérifier
+D069D39	8D9D39	Alpha39/46	catastrophe, however, by creating thesthe sky like this at night? 	物てを逃 / 	False	statique, affichage à vérifier
+D06A432	8DA432	0f	−LNY	ーしせァ	False	statique, affichage à vérifier
+D06AA25	8DAA25	0f	all the flies before your time / runs out.  / 	逃Ｇ / 	False	statique, affichage à vérifier
+D06BB0C	8DBB0C	Alpha39/46	all of the Ferric / Falcon except for the power supply.AsB	<J:0EF>たあヂい	False	statique, affichage à vérifier
+D06CB29	8DCB29	Alpha39/46	uisn't moving / at all.v	デ死2ぃ	False	statique, affichage à vérifier
+D06CB53	8DCB53	Alpha39/46	 /  order to participate. 0 It's about time!2w	 / 　逃ブ0声海2ぅ	False	statique, affichage à vérifier
+D06CB78	8DCB78	0f	... y	物 / ブ	False	statique, affichage à vérifier
+D06CC40	8DCC40	0f	y / NNN	ブ / せせせ	False	statique, affichage à vérifier
+D06CE06	8DCE06	0f	coming from the lighthouse. 1 / 	逃う1 / 	False	statique, affichage à vérifier
+D06CE17	8DCE17	0f	Hi-potion. P	逃てた	False	statique, affichage à vérifier
+D06E1B1	8DE1B1	0f	the walls are thin / around here, ya know... I heard / the whole thing.   / the sky like this at night? −	逃ケ　 / 逃 / ー	False	statique, affichage à vérifier
+D06E2F9	8DE2F9	0f	MN	すせ	False	statique, affichage à vérifier
+D06E333	8DE333	Alpha39/46	't help / against the power of stinky boots. yf    Eh?     Uki? / 	<J:0EF>4ブみ<J:0EF>物 / 	False	statique, affichage à vérifier
+D06EBA9	8DEBA9	Alpha39/46	f−!Afor you to help / yourselves to the Giv. Get the / falling coins as quickly as ydark! 3	みー！あ逃<J:0C2>日物3	False	statique, affichage à vérifier
+D06F1EF	8DF1EF	0f	ble! Terrible!ws last / mad scientist, Dr. Hello"! A	<J:0EF>ギぅ<J:0EF>まあ	False	statique, affichage à vérifier
+D06F3B4	8DF3B4	0f	    Eh?     Uki?0	<J:0EF>物0	False	statique, affichage à vérifier
+D06F9AF	8DF9AF	0f	 <F8:0C02> isn't here... 	物物	False	statique, affichage à vérifier
+D06F9FF	8DF9FF	0f	M / 	す / 	False	statique, affichage à vérifier
+D06FA35	8DFA35	0f	N <F8:0C02> isn't here... 	せ物物	False	statique, affichage à vérifier
+D06FA69	8DFA69	0f	i /  seem to / have resurrected the Lord of / Darkness! 	ギ / 逃<J:0E1>	False	statique, affichage à vérifier
+D06FB7A	8DFB7A	0f	i... 	物ヴ	False	statique, affichage à vérifier
+D06FC78	8DFC78	Alpha39/46	 here you go.  after me and chase me $xwO	死物逃0ケぇぅそ	False	statique, affichage à vérifier
+D06FD03	8DFD03	0e00	$PAP0	ケたあた0	False	statique, affichage à vérifier
+D06FDA5	8DFDA5	0f	$O1 NM	ケそ1　せす	False	statique, affichage à vérifier
+D06FE6B	8DFE6B	0f	qY;2	ゾのシ2	False	statique, affichage à vérifier
+D0700C8	8E80C8	0f	1 /  /  /  /  /  /  /  / yN	1 /  /  /  /  /  /  /  / ブせ	False	statique, affichage à vérifier
+D0703DD	8E83DD	0f	0ease the seal on Bone Dino! c	0逃使ォ	False	statique, affichage à vérifier
+D070ACB	8E8ACB	0f	 / dolls. Please... Qah... 	 / 死ヂち物ー	False	statique, affichage à vérifier
+D072161	8EA161	0f	was this damn house. 	死す	False	statique, affichage à vérifier
+D072834	8EA834	0f	0y, wait. N	0日見せ	False	statique, affichage à vérifier
+D072F41	8EAF41	0f	iic	もギへ	False	statique, affichage à vérifier
+D072FB2	8EAFB2	0f	them, / knowing the odds were against me.  g	物海　む	False	statique, affichage à vérifier
+D0730B2	8EB0B2	0f	0She / d	0ルめま / ほ	False	statique, affichage à vérifier
+D073309	8EB309	0f	ing Sword. 	物ん	False	statique, affichage à vérifier
+D073DDD	8EBDDD	0f	0C	0う	False	statique, affichage à vérifier
+D0740DC	8EC0DC	0f	Tvhunting	とぃ口	False	statique, affichage à vérifier
+D074DAE	8ECDAE	Alpha39/46	a little lonely... ord!	物<J:0EF>声ぜ	False	statique, affichage à vérifier
+D0750D5	8ED0D5	Alpha39/46	yRrer... ... I can't control it!q1Cy	ブつ死せ物助ろ1うブ	False	statique, affichage à vérifier
+D0750E1	8ED0E1	0f	Q+	ち＋	False	statique, affichage à vérifier
+D075782	8ED782	0f	 are so / fun to tease. 	日ブ	False	statique, affichage à vérifier
+D07586D	8ED86D	0f	yQM	ブちす	False	statique, affichage à vérifier
+D075FB1	8EDFB1	0f	Qt	ちん	False	statique, affichage à vérifier
+D075FD1	8EDFD1	0f	DzfP-ri-rii-riiii. 	えベみた日ヴ	False	statique, affichage à vérifier
+D0765BC	8EE5BC	0f	N / 	せ / 	False	statique, affichage à vérifier
+D076835	8EE835	0f	 Who's there? 	物ぶ	False	statique, affichage à vérifier
+D076883	8EE883	0f	PAhTShf	たあめとルめみ	False	statique, affichage à vérifier
+D076A19	8EEA19	0f	 <F8:0C02> isn't here... 	物物	False	statique, affichage à vérifier
+D076A99	8EEA99	0f	 of the Dark Lord!	死ぶ	False	statique, affichage à vérifier
+D076D29	8EED29	0f	Language. )	死言ぶ	False	statique, affichage à vérifier
+D077B1F	8EFB1F	0f	every living thing along with it. / Q0	声<J:0B4> / ち0	False	statique, affichage à vérifier
+D077CAC	8EFCAC	Alpha39/46	clittle back, then. it>gs	ォゴルゴビナの港<J:0F7>　<J:0F7>ごギんセッを	False	statique, affichage à vérifier
+D077E20	8EFE20	Alpha39/46	clook at this. S	へ声　て	False	statique, affichage à vérifier
+D077E4E	8EFE4E	0f	you wish. 	石あ	False	statique, affichage à vérifier
+D0781DC	8F81DC	0f	the sky like this at night? 	逃 / 	False	statique, affichage à vérifier
+D0783F2	8F83F2	0f	LC	しノ	False	statique, affichage à vérifier
+D079B42	8F9B42	0f	i... that	ギ物 / じっちゃん	False	statique, affichage à vérifier
+D079F03	8F9F03	0f	    Eh?     Uki?S	<J:0EF>死ル	False	statique, affichage à vérifier
+D07A222	8FA222	0f	 all be alive right now.5	声人5	False	statique, affichage à vérifier
+D07A67E	8FA67E	0f	N0N	せ0せ	False	statique, affichage à vérifier
+D07AAB8	8FAAB8	0f	1Ry	1つブ	False	statique, affichage à vérifier
+D07AC34	8FAC34	0f	y / 	ブ / 	False	statique, affichage à vérifier
+D07B782	8FB782	0f	?pf	？ゼみ	False	statique, affichage à vérifier
+D07BEC6	8FBEC6	0f	P+ 	た＋　	False	statique, affichage à vérifier
+D07C016	8FC016	0f	B / about Carbuckle Cave? 	い日さ	False	statique, affichage à vérifier
+D07C0D7	8FC0D7	0f	y0	ブ0	False	statique, affichage à vérifier
+D07CA2B	8FCA2B	0f	R}	つテ	False	statique, affichage à vérifier
+D07D13F	8FD13F	0f	C>	うセ	False	statique, affichage à vérifier
+D07D307	8FD307	0f	10O!	10そ！	False	statique, affichage à vérifier
+D07D6B0	8FD6B0	Alpha39/46	kP / man-eating plants as fast as you / went in! 	ゲた<J:0F5>ス	False	statique, affichage à vérifier
+D080F57	908F57	0f	 / EB	 / ヒい	False	statique, affichage à vérifier
+D082A32	90AA32	événement 0f	 on?)	ない！）	False	statique, affichage à vérifier
+D083A33	90BA33	0f	,x	っビ	False	statique, affichage à vérifier
+D086C00	90EC00	0f	!73 / 7777777777777777777777777777776543210 /  /  / Qway around to behind an / enemy, you can score mega-damage! Yx	！73 / 7777777777777777777777777777776543210 /  /  / ち<J:0F7>家ァビ	False	statique, affichage à vérifier
+D08738A	90F38A	événement 10	O /  /  / O / +ey− / I HATE pain! I won't take it! / See you all in hell, failures!!	そ /  /  / そ / ＋まぉー / 痛いのキライじゃ！ / 自<J:2F9>スイッチオーン！！	False	statique, affichage à vérifier
+D08738D	90F38D	événement 0000	 / O / +ey− / I HATE pain! I won't take it! / See you all in hell, failures!!	 / そ / ＋まぉー / 痛いのキライじゃ！ / 自<J:2F9>スイッチオーン！！	False	statique, affichage à vérifier
+D08789C	90F89C	événement 0100	+ey− / My home of Atlantis made the / same mistake as this land...	＋まぉー / ワガ<J:23A>国アトランティスト同ジ / アヤマチハ　クリ返スナ………。	False	statique, affichage à vérifier
+D087906	90F906	événement 10	!everywherenIprepared it!  /  / me your  / +ey− / By trying to harness the power / of the earth, we disturbed it...	！返りけ古<J:0EF>く / <J:0EF>0 / ＋まぉー / アトランティスノ民ハ地ノ技術ヲ / 使イスギテ大地ノ<J:22C>レヲ乱シテシマッタ。	False	statique, affichage à vérifier
+D087913	90F913	événement 0100	+ey− / By trying to harness the power / of the earth, we disturbed it...	＋まぉー / アトランティスノ民ハ地ノ技術ヲ / 使イスギテ大地ノ<J:22C>レヲ乱シテシマッタ。	False	statique, affichage à vérifier
+D0879FD	90F9FD	événement 0000	+ey− / Atlantis... mistake...?	＋まぉー / アトランティスと同じあやまち………。	False	statique, affichage à vérifier
+D087A24	90FA24	0e00	AjeQ?	あやまち？	False	statique, affichage à vérifier
+D08C222	91C222	Alpha39/46	 / <F8:08060A08>75ttles become / much more difficult... what's this / <F8:06F608F8>55-dee-dum. 2? / 	 / <F8:08060A08>75命3<F8:06F608F8>55国う2？ / 	False	statique, affichage à vérifier
+D08DB73	91DB73	événement 0000	+ey− / Wow <F8:0C02>! This magic sure / will come in handy!	＋まぉー / すごいよ<F8:0C02>！ / 魔法が使えるなんて！	False	statique, affichage à vérifier
+D08DBD1	91DBD1	événement 0000	+ew− / How can he?	＋まぅー / 魔法を使うおさる！？	False	statique, affichage à vérifier
+D08E6DD	91E6DD	Alpha39/46	2 /  / 4 /  / Are you / ready? Are you / ready? Are you / ready? Are you / ready? Are you / ready? Are you / ready? Are you / ready? Are you / ready? 36 / 	2 /  / 4 /  / 石話石話石話石話石話石話石話石話36 / 	False	statique, affichage à vérifier
+D08F120	91F120	Alpha39/46	 /  / 5 /  / jand build / another ship! and build / another ship! and build / another ship! and build / another ship! and build / another ship! and build / another ship! and build / another ship! until I fell off. 9 / 	 /  / 5 /  / や逃や逃や逃や逃や逃や逃や逃や逃19 / 	False	statique, affichage à vérifier
+D08F50D	91F50D	0e00	 / 5 / 0A /  / 6 / 	 / 5 / 0あ /  / 6 / 	False	statique, affichage à vérifier
+D08FC56	91FC56	0f	 / 0A / 77 / 	 / 0あ / 77 / 	False	statique, affichage à vérifier
+D094F44	92CF44	Alpha39/46	GSKe! rprpi  / B,L.V If / not, the nighttime cries of the / monsters will keep us awake. euuuuuuM!	ヘルさま！　われわれも　 / いっしょに　逃げまぁぁぁぁぁぁす！	False	statique, affichage à vérifier
+D0995DA	9395DA	0f	ENENqUfPG	ヒせヒせろロみたき	False	statique, affichage à vérifier
+D09E0FC	93E0FC	don	i<BYTE:0F>Please donate 50 Giv.  	ギヴ50G<J:0B4>、神にささげなさい。	False	statique, affichage à vérifier
+D09E0FE	93E0FE	événement 0f	Please donate 50 Giv.  	50G<J:0B4>、神にささげなさい。	False	statique, affichage à vérifier
+D0A0B66	948B66	0f	0%UA / r	0コなあ / わ	False	statique, affichage à vérifier
+D0A24E9	94A4E9	événement 10	0) / 0 / o ...  / <F8:1A00>It's grandpa's old diary.	0ぶ / 0 / ズ　物 /  / <F8:1A00>じっちゃんが<J:20E>いころの<F8:1680>だ。	False	statique, affichage à vérifier
+D0A24EE	94A4EE	événement 0100	o ...  / <F8:1A00>It's grandpa's old diary.	ズ　物 /  / <F8:1A00>じっちゃんが<J:20E>いころの<F8:1680>だ。	False	statique, affichage à vérifier
+D0A2AAD	94AAAD	événement 10	42−J10Giv<F8:00>100Giv<F8:00>1000Giv	42ーミ　　10G<J:0B4><F8:00>　100G<J:0B4><F8:00>1000G<J:0B4>	False	statique, affichage à vérifier
+D0A5A77	94DA77	rejet historique	beyond our power to count. 	物さ	False	statique, affichage à vérifier
+D0AF239	95F239	rejet historique	xylH8xsaying. s8%QT	ビぉゴホ8ビ日ゴヂ8コちレ	False	statique, affichage à vérifier
+D0AF4A7	95F4A7	Alpha39/46	0x is good-bye. {x	0ビ物ヤツビ	False	statique, affichage à vérifier
+D0AF7F0	95F7F0	0f	rw	わぅ	False	statique, affichage à vérifier
+D0B2788	96A788	rejet historique	go, <F8:0C03>! %QB	物0コちネ	False	statique, affichage à vérifier
+D0B350D	96B50D	événement 0100	5 q /  / Ahhh!	5　ろ /  / きゃぁっ！	False	statique, affichage à vérifier
+D0B3512	96B512	événement 0000	Ahhh!	きゃぁっ！	False	statique, affichage à vérifier
+D0B3534	96B534	événement 0000	Ahhh!	きゃぁっ！	False	statique, affichage à vérifier
+D0B355F	96B55F	événement 0100	5 q /  / Fire!!	5　ろ /  / ………炎っ！	False	statique, affichage à vérifier
+D0B3564	96B564	événement 0000	Fire!!	………炎っ！	False	statique, affichage à vérifier
+D0B6884	96E884	rejet historique	go, <F8:0C03>! %	物0コ	False	statique, affichage à vérifier
+D0B6BCB	96EBCB	0e01	 /  /  /  / Y−	 /  /  /  / のー	False	statique, affichage à vérifier
+D0B6BE8	96EBE8	0e01	 /  /  /  / c−	 /  /  /  / へー	False	statique, affichage à vérifier
+D0B7008	96F008	0f	aaah! o	物7ズ	False	statique, affichage à vérifier
+D0B7253	96F253	Alpha39/46	QShall I teach you how to hit / IQB	ち<J:0F7><J:480>ちネ	False	statique, affichage à vérifier
+D0B7495	96F495	rejet historique	lK9:j's changing. E?go, <F8:0C03>! %QT	ゴム9げグ命力お？物0コちレ	False	statique, affichage à vérifier
+D0B8F69	978F69	0f	0%I	0コけ	False	statique, affichage à vérifier
+D0BBBCE	97BBCE	événement 0000	Ahhhhhhhh!	あぁ？　わぁぁぁあ！	False	statique, affichage à vérifier
+D0C00D6	9880D6	0f	5622 /  /  /  /  /  / 1qofull	5622 /  /  /  /  /  / 1ろズ<J:3C4>	False	statique, affichage à vérifier
+D0C048E	98848E	0f	jtG	やんヘ	False	statique, affichage à vérifier
+D0C067A	98867A	0f	+AMPNP / 	＋あすたせた / 	False	statique, affichage à vérifier
+D0C0A8E	988A8E	0f	AN0	あせ0	False	statique, affichage à vérifier
+D0C0CD8	988CD8	Alpha39/46	 /  /  /  /  /  /  /  / w / we'll still be together... whatFalconthat6 /  /  /  /  /  / dou. Please accept my appologies.	 /  /  /  /  /  /  /  / ぅ声0ぁぁぁぁぁ底じっちゃん6 /  /  /  /  /  / ほ声ヘ	False	statique, affichage à vérifier
+D0C1592	989592	0f	was this damn house. 	死す	False	statique, affichage à vérifier
+D0C1973	989973	0f	7BCG J JKFG2!P	7いうき　こ　こさかき2！た	False	statique, affichage à vérifier
+D0C1CDC	989CDC	0f	22 /  / u / In / 	22 /  / ぁ / マジ / 	False	statique, affichage à vérifier
+D0C2B8B	98AB8B	f802	<F8:0214C0>DI	<F8:0214C0>えマ	False	statique, affichage à vérifier
+D0C2D72	98AD72	0f	Fz&\Xn0 / 0 / 0 / 21U	フゃがトねり0 / 0 / 0 / 21ロ	False	statique, affichage à vérifier
+D0C317E	98B17E	0f	66g	66ッ	False	statique, affichage à vérifier
+D0C3A8C	98BA8C	0f	 what	　ぁぁぁぁぁ	False	statique, affichage à vérifier
+D0C44D5	98C4D5	rejet historique	0L7headed	0し7<J:208>	False	statique, affichage à vérifier
+D0C46D1	98C6D1	0f	!PO	！ヨユ	False	statique, affichage à vérifier
+D0C4B8C	98CB8C	0f	 what	　ぁぁぁぁぁ	False	statique, affichage à vérifier
+D0C4E75	98CE75	0f	7!7−75553CGW	7！7ー75553うきぬ	False	statique, affichage à vérifier
+D0C5023	98D023	0f	m / D7% / 	ら / ハ7コ / 	False	statique, affichage à vérifier
+D0C54A4	98D4A4	0f	JXG	ミンき	False	statique, affichage à vérifier
+D0C5C56	98DC56	0f	22 /  /  /  /  /  /  /  / . vendors D / that	22 /  /  /  /  /  /  /  / ょ<J:0F7> / ハ / じっちゃん	False	statique, affichage à vérifier
+D0C5E44	98DE44	0f	 / 0 /  /  /  /  /  /  /  /  /  / ?!?!66 /  /  /  /  /  /  /  /  /  / r	 / 0 /  /  /  /  /  /  /  /  /  / ？！？！66 /  /  /  /  /  /  /  /  /  / ダ	False	statique, affichage à vérifier
+D0C5FFC	98DFFC	0f	0021 / Lu	0021 / メぁ	False	statique, affichage à vérifier
+D0C61D8	98E1D8	0f	22 /  /  /  /  /  / i$kj=do for you? 	22 /  /  /  /  /  / ギケゆやソ<J:0F7>ぢ	False	statique, affichage à vérifier
+D0C708D	98F08D	0f	NI	せマ	False	statique, affichage à vérifier
+D0C76D2	98F6D2	0f	6622 /  /  /  /  /  /  /  /  /  / qcourseH4	6622 /  /  /  /  /  /  /  /  /  / ゾ貫ホ4	False	statique, affichage à vérifier
+D0C7F5B	98FF5B	rejet historique	 / 2!2!==Mare. pEE	 / 2！2！ソソモ命地れヒヒ	False	statique, affichage à vérifier
+D0C80DC	9980DC	0e00	−753w	ー753バ	False	statique, affichage à vérifier
+D0CABB4	99ABB4	0f	6622 /  /  /  /  /  /  /  /  / WQ' / 5 / 531 / 1 /  /  /  / 	6622 /  /  /  /  /  /  /  /  / ヲラゅ / 5 / 531 / 1 /  /  /  / 	False	statique, affichage à vérifier
+D0CACCC	99ACCC	0f	72263 / 37! / ! / ! / 7 / 373 / 8 the guts pose!	72263 / 37！ / ！ / ！ / 7 / 373 / 8<J:0F7><J:010>	False	statique, affichage à vérifier
+D0CB531	99B531	0f	 / − / ! / 0 / 2 /  /  /  /  /  /  /  / N / 2 / 0 / 	 / ー / ！ / 0 / 2 /  /  /  /  /  /  /  / せ / 2 / 0 / 	False	statique, affichage à vérifier
+D0CB534	99B534	0e00	! / 0 / 2 /  /  /  /  /  /  /  / N / 2 / 0 / 	！ / 0 / 2 /  /  /  /  /  /  /  / せ / 2 / 0 / 	False	statique, affichage à vérifier
+D0CB6C4	99B6C4	0f	 / sweet	 / <J:100>	False	statique, affichage à vérifier
+D0CB6CA	99B6CA	0f	32 / 0 /  / actors on the stage	32 / 0 /  / <J:0F7>＋	False	statique, affichage à vérifier
+D0CB84C	99B84C	Alpha39/46	 / 6 / 0600 / the sky like this at night? that	 / 6 / 0600 / 逃 / じっちゃん	False	statique, affichage à vérifier
+D0CCB77	99CB77	rejet historique	 / 606251l0p	 / 606251よ0れ	False	statique, affichage à vérifier
+D0CD2C0	99D2C0	0e00	 /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  / 4105 / 6 / 6 / 2 / 614146 / 6 / 6 / 6 / 2 / 6 / 6 / 6 / P7	 /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  / 4105 / 6 / 6 / 2 / 614146 / 6 / 6 / 6 / 2 / 6 / 6 / 6 / ヨ7	False	statique, affichage à vérifier
+D0CD47B	99D47B	0f	 / 60l0	 / 60よ0	False	statique, affichage à vérifier
+D0CD618	99D618	0f	true	都	False	statique, affichage à vérifier
+D0CE5A5	99E5A5	0f	!c 	！へ　	False	statique, affichage à vérifier
+D0CE790	99E790	rejet historique	<F8:02FF00>	<F8:02FF00>	False	statique, affichage à vérifier
+D0CF735	99F735	Alpha39/46	1602 /  /  /  /  /  /  / + a while since I've seen a N−the sky like this at night? I /  /  /  /  /  /  /  / 	1602 /  /  /  /  /  /  / ＋石 / せー逃 / マ /  /  /  /  /  /  /  / 	False	statique, affichage à vérifier
+D0D0383	9A8383	0f	her! That / lady from my dream! / me your 	物い<J:0EF>0	False	statique, affichage à vérifier
+D0D09D7	9A89D7	0f	 / B!p9lNM−DMVc	 / い！れ9よせすーえモワへ	False	statique, affichage à vérifier
+D0D2033	9AA033	0f	 / 0 / 0 /  /  /  /  /  /  /  /  / tu / 	 / 0 / 0 /  /  /  /  /  /  /  /  / んぁ / 	False	statique, affichage à vérifier
+D0D2D14	9AAD14	f802	<F8:02F82F>riiiii	<F8:02F82F><J:33F>	False	statique, affichage à vérifier
+D0D33E0	9AB3E0	0f	o−"	るーキ	False	statique, affichage à vérifier
+D0D60F8	9AE0F8	0e00	!1O0	！1ユ0	False	statique, affichage à vérifier
+D0D6136	9AE136	rejet historique	 /  /  /  /  /  /  /  /  /  / 	 /  /  /  /  /  /  /  /  /  / 	False	statique, affichage à vérifier
+D0D9CD8	9B9CD8	Alpha39/46	 /  /  /  /  /  /  /  /  /  a while since I've seen a that	 /  /  /  /  /  /  /  /  / 石 / じっちゃん	False	statique, affichage à vérifier
+D0DA0D8	9BA0D8	0f	66 /  /  /  /  /  / L	66 /  /  /  /  /  / メ	False	statique, affichage à vérifier
+D0DA472	9BA472	rejet historique	NFtdk.	せかんほゆょ	False	statique, affichage à vérifier
+D0DB088	9BB088	Alpha45	UI1KL	ロマ1ムし	False	statique, affichage à vérifier
+D0DC2CC	9BC2CC	0f	 / 0 /  / xt	 / 0 /  / ぇん	False	statique, affichage à vérifier
+D0DD93B	9BD93B	0f	 /  /  /  /  / uxvs / G / 	 /  /  /  /  / ぁぇぃを / ヘ / 	False	statique, affichage à vérifier
+D0DE292	9BE292	f00000	 /  /  /  / uI... e7K / 73 /  /  /  /  /  /  /  /  /  / 0 /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  / 0 /  /  /  / 9 / 1!3 / B7	 /  /  /  / ぁマ物 / ま7さ / 73 /  /  /  /  /  /  /  /  /  / 0 /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  / 0 /  /  /  / 9 / 1！3 / い7	False	statique, affichage à vérifier
+D0DFC42	9BFC42	0f	N7a / 6I>!	せ7ひ / 6けセ！	False	statique, affichage à vérifier
+D0E0D65	9C8D65	rejet historique	−bOMG269−62m6IUKQr1K267−023u're welcome to try. Meh / meh meh. 	ーふそすき269ー62ら6けなさちわ1さ267ー023命は	False	statique, affichage à vérifier
+D0E0D7E	9C8D7E	0e01	23u're welcome to try. Meh / meh meh. 	23命は	False	statique, affichage à vérifier
+D0E36A9	9CB6A9	0f	9oKMH+C	9るさすく＋う	False	statique, affichage à vérifier
+D0E393C	9CB93C	0f	/b	サェ	False	statique, affichage à vérifier
+D0E42C3	9CC2C3	0f	fVm90+ / 93− / 1 / I	みにら90＋ / 93ー / 1 / マ	False	statique, affichage à vérifier
+D0E42CE	9CC2CE	0e00	1 / I	1 / マ	False	statique, affichage à vérifier
+D0E52E3	9CD2E3	0f	61 / 0 / 1 /  / 0304 / ?K67 / 6 / 0 / 2060605!UxIo'LK / 	61 / 0 / 1 /  / 0304 / ？さ67 / 6 / 0 / 2060605！ロぇマるゅしさ / 	False	statique, affichage à vérifier
+D0EAD5D	9DAD5D	0f	(0U6%0 / eO0I2	び0な6コ0 / まユ0マ2	False	statique, affichage à vérifier
+D0EB8A2	9DB8A2	Alpha39/46	QShall I teach you how to hit / IQB	ち<J:0F7><J:480>ちネ	False	statique, affichage à vérifier
+D0EC85F	9DC85F	0f	QB	ちい	False	statique, affichage à vérifier
+D0EFDC4	9DFDC4	0e01	4's	4ニ	False	statique, affichage à vérifier
+D0F0121	9E8121	rejet historique	3+xm7035Rqm7055	3＋ビザ7035リゾザ7055	False	statique, affichage à vérifier
+D0F287A	9EA87A	0f	Q*	ちぎ	False	statique, affichage à vérifier
+D0F55E7	9ED5E7	0f	0x4V	0ビ4ワ	False	statique, affichage à vérifier
+D0F6BC4	9EEBC4	rejet historique	go, <F8:0C03>! %QB	物0コちネ	False	statique, affichage à vérifier
+D0F6E09	9EEE09	rejet historique	go, <F8:0C03>! %:jyour game? 7Qn	物0コげグ死ビ7ちジ	False	statique, affichage à vérifier
+D0F6E98	9EEE98	0f	go, <F8:0C03>! %mQ!x	物0コザラ！ビ	False	statique, affichage à vérifier
+D0F7F3E	9EFF3E	0f	x&lH8x	ビがゴホ8ビ	False	statique, affichage à vérifier
+D0F7F79	9EFF79	0f	xMlH8x	ビすゴホ8ビ	False	statique, affichage à vérifier
+D0FA49E	9FA49E	0f	I5	マ5	False	statique, affichage à vérifier
+D101493	A09493	0f	E /  /  /  / 3E /  /  /  / 9F /  /  /  / 	お /  /  /  / 3お /  /  /  / 9か /  /  /  / 	False	statique, affichage à vérifier
+D1014A6	A094A6	0f	G /  /  /  / 3G /  /  /  / 9H / ! /  / 	き /  /  /  / 3き /  /  /  / 9く / ！ /  / 	False	statique, affichage à vérifier
+D1014B9	A094B9	0f	I /  /  /  / 3I /  /  /  / 9J /  /  /  / 	け /  /  /  / 3け /  /  /  / 9こ /  /  /  / 	False	statique, affichage à vérifier
+D101527	A09527	0f	5 /  / 3 / 76 /  / 3 / 77 /  / 3 /  / &d&d&d&d&d&d&d&d98 /  / 3 / 	5 /  / 3 / 76 /  / 3 / 77 /  / 3 /  / がャがャがャがャがャがャがャがャ98 /  / 3 / 	False	statique, affichage à vérifier
+D101B0E	A09B0E	0f	j93 /  / 7 / 	グ93 /  / 7 / 	False	statique, affichage à vérifier
+D101C74	A09C74	0f	6 /  / 3 / 77 /  / 3 /  / YkYkYkYkYkYkYkYk98 /  /  /  / 	6 /  / 3 / 77 /  / 3 /  / ァゲァゲァゲァゲァゲァゲァゲァゲ98 /  /  /  / 	False	statique, affichage à vérifier
+D101FF6	A09FF6	0f	?u12 / 7!u12 / !+u12 / 2+u03 / 3+u / 4 / C+u	？ぁ12 / 7！ぁ12 / ！＋ぁ12 / 2＋ぁ03 / 3＋ぁ / 4 / う＋ぁ	False	statique, affichage à vérifier
+D102077	A0A077	0f	B / 02 / 7C / 	い / 02 / 7う / 	False	statique, affichage à vérifier
+D102967	A0A967	0f	B / 	い / 	False	statique, affichage à vérifier
+D1029C9	A0A9C9	0f	H / 	く / 	False	statique, affichage à vérifier
+D102A0A	A0AA0A	0f	B / 	い / 	False	statique, affichage à vérifier
+D102A11	A0AA11	0f	E /  /  /  / 	お /  /  /  / 	False	statique, affichage à vérifier
+D102A18	A0AA18	0f	H / 	く / 	False	statique, affichage à vérifier
+D102A66	A0AA66	0f	B / 	い / 	False	statique, affichage à vérifier
+D102A8C	A0AA8C	0f	H / 	く / 	False	statique, affichage à vérifier
+D103C58	A0BC58	0f	6u07 / C7u07 / 	6ぁ07 / う7ぁ07 / 	False	statique, affichage à vérifier
+D103C65	A0BC65	0f	8 /  / 7 / C9 /  / 7 / 	8 /  / 7 / う9 /  / 7 / 	False	statique, affichage à vérifier
+D103C72	A0BC72	0f	? /  / 7 / C! / 	？ /  / 7 / う！ / 	False	statique, affichage à vérifier
+D1042D4	A0C2D4	0f	6u /  /  / 16u	6ぁ /  /  / 16ぁ	False	statique, affichage à vérifier
+D106F85	A0EF85	0f	 / 7H / 26 / 7+ / 	 / 7く / 26 / 7＋ / 	False	statique, affichage à vérifier
+D107D23	A0FD23	0e00	0 /  / 7 / O / 	0 /  / 7 / そ / 	False	statique, affichage à vérifier
+D10843D	A1843D	f00000	 /  /  /  / 0 / 0 /  / 2 /  /  / ( / A82 / 	 /  /  /  / 0 / 0 /  / 2 /  /  / び / あ82 / 	False	statique, affichage à vérifier
+D108897	A18897	0f	7ti620 /  /  / == /  /  /  /  /  /  /  /  /  /  /  /  /  / XW	7んも620 /  /  / ソソ /  /  /  /  /  /  /  /  /  /  /  /  /  / ンヲ	False	statique, affichage à vérifier
+D1092CD	A192CD	0f	>XXt	センンん	False	statique, affichage à vérifier
+D109716	A19716	0f	middle of the tower, don'tcha think? A kid	石！<J:0F7>7	False	statique, affichage à vérifier
+D1099B9	A199B9	0e81	G0	ヘ0	False	statique, affichage à vérifier
+D1099F9	A199F9	0e81	G0	ヘ0	False	statique, affichage à vérifier
+D1108EB	A288EB	0e00	GX	ヘン	False	tester décompression 110376
+D11093B	A2893B	0f	5N−h	5せーめ	False	tester décompression 110376
+D11124D	A2924D	0e00	K4INIHIy2	ム4マせマホマブ2	False	tester décompression 110376
+D11174E	A2974E	f802	<F8:02FD05>C2q1+ / 6	<F8:02FD05>ノ2ろ1＋ / 6	False	tester décompression 110376
+D11183A	A2983A	0f	btl	ふんよ	False	tester décompression 111772
+D111A32	A29A32	0f	 / E / 	 / ヒ / 	False	tester décompression 111772
+D111F1F	A29F1F	0f	q−sN	ろーをせ	False	tester décompression 111772
+D114141	A2C141	0f	 /  N)	 / 　せぶ	False	tester décompression 11356E
+D11474B	A2C74B	0f	eG	まき	False	tester décompression 11356E
+D114E1F	A2CE1F	0f	276,IlNln	276っマゴせゴジ	False	tester décompression 11499B
+D1155C3	A2D5C3	0f	HW	ホヲ	False	tester décompression 11499B
+D115AA3	A2DAA3	0e00	0GMHN	0ヘすホせ	False	tester décompression 11499B
+D116AD5	A2EAD5	0f	pt	れん	False	tester décompression 115F2A
+D1172FC	A2F2FC	0f	Q6i2AP	ラ6も2ヌヨ	False	tester décompression 116F51
+D11764A	A2F64A	0f	e of the / earth's energy changed, and we	物そ	False	tester décompression 116F51
+D117773	A2F773	0f	A++2−2	あ＋＋2ー2	False	tester décompression 116F51
+D1178FE	A2F8FE	f81a	<F8:1AFC>P	<F8:1AFC>た	False	tester décompression 116F51
+D117A4F	A2FA4F	0f	i... note	物ヴ<J:205>	False	tester décompression 116F51
+D117A51	A2FA51	0f	note	<J:205>	False	tester décompression 116F51
+D117ACE	A2FACE	0f	Lion just kidding! 	<J:20F>命ヴ	False	tester décompression 116F51
+D117AD0	A2FAD0	0f	 just kidding! 	命ヴ	False	tester décompression 116F51
+D117D0F	A2FD0F	0f	3C	3ノ	False	tester décompression 117B5F
+D118D31	A38D31	0f	away, the / seal will be undone. 	物ま	False	tester décompression 118018
+D1194CF	A394CF	0f	c+=XAXiikii iikii 53tW	ォ＋ソンヌン石？石？53ヅぬ	False	tester décompression 118E14
+D1197B0	A397B0	0f	−mm	ーらら	False	tester décompression 118E14
+D11980A	A3980A	0f	H / t / N / 	ホ / ん / せ / 	False	tester décompression 118E14
+D11A070	A3A070	0f	 voice / of a whale. 	逃し	False	tester décompression 118E14
+D11A926	A3A926	0f	 / N / l	 / せ / ゴ	False	tester décompression 11A46A
+D11ACAB	A3ACAB	f00000	6 / 2 / 0I206K84 / 6220Q−A / 	6 / 2 / 0マ206ム84 / 6220ラーあ / 	False	tester décompression 11A46A
+D11B8C0	A3B8C0	Alpha39/46	B6 off? JGlike he only / has carcasses for friends. 	い6逃2ミヘ石ヒ	False	tester décompression 11ACF2
+D11C43B	A3C43B	0f	A / <F8:00>	ヌ / <F8:00>	False	tester décompression 11BF72
+D11C81B	A3C81B	0f	GwHG	ヘぅホき	False	tester décompression 11BF72
+D11CDAB	A3CDAB	0f	 / w	 / ぅ	False	tester décompression 11CAF7
+D11CF12	A3CF12	0f	 / B−hG	 / いーガヘ	False	tester décompression 11CAF7
+D11D0EA	A3D0EA	0f	 / Z win for sure!	 / は命ぇ	False	tester décompression 11CF36
+D11D143	A3D143	0f	E8's8	お8ニ8	False	tester décompression 11CF36
+D11D6A5	A3D6A5	0e00	!I025 / 0K / :	！マ025 / 0ム / げ	False	tester décompression 11D62B
+D11DF4A	A3DF4A	0e01	2J00−I8J0 / , whinny. 7N / 	2ミ00ーマ8こ0 / 物ぇ7せ / 	False	tester décompression 11DBB4
+D11E08B	A3E08B	0f	 /  / )SGJ	 /  / ぶてヘミ	False	tester décompression 11DBB4
+D11E40B	A3E40B	0f	E6E / E3E4c!2!1−6H5H−H−L−jMS	お6お / お3お4へ！2！1ー6く5くーくーしーやすて	False	tester décompression 11DBB4
+D11F467	A3F467	0f	2N0NxtLH / 	2せ0せぇんメホ / 	False	tester décompression 11EBD4
+D120264	A48264	0f	tt	んん	False	tester décompression 120026
+D120FE2	A48FE2	0f	E2dI−2GGj,	ヒ2ャマー2ききやっ	False	tester décompression 120026
+D121162	A49162	0f	them, / knowing the odds were against me. 	物海	False	tester décompression 120026
+D1216F8	A496F8	0f	i... 	物ヴ	False	tester décompression 120026
+D1218C6	A498C6	0f	5ntly alter some of your / stats, so you should eat them / early on for maximum benefits.  to me!	5国6<J:0F7>ー	False	tester décompression 120026
+D1221EA	A4A1EA	0f	 / RR / 	 / つつ / 	False	tester décompression 1219D3
+D122848	A4A848	0f	go, <F8:0C03>! 	物0	False	tester décompression 1219D3
+D12350B	A4B50B	0f	OH	ユホ	False	tester décompression 12323F
+D12354B	A4B54B	0f	8use all sorts of attacks to / take advantage of your enemy. For / instance, fire will do especially 	8国 / 	False	tester décompression 12323F
+D1235D6	A4B5D6	0e01	K0m0C0large damage to ice monsters. 	さ0ら0ノ0国0	False	tester décompression 12323F
+D123AF0	A4BAF0	0f	wasting my time! 	国<J:0C1>	False	tester décompression 12323F
+D123B38	A4BB38	0f	]V / 	チワ / 	False	tester décompression 12323F
+D123ED5	A4BED5	0f	SNE	てせヒ	False	tester décompression 12323F
+D124C5F	A4CC5F	0f	i... 	物ヴ	False	tester décompression 12323F
+D12576A	A4D76A	0f	 / G / sweet	 / ヘ / <J:100>	False	tester décompression 124CEF
+D126381	A4E381	0f	X /  / 0 / M / 0	ン /  / 0 / モ / 0	False	statique, affichage à vérifier
+D127986	A4F986	0f	 / 0 / M / 0	 / 0 / モ / 0	False	statique, affichage à vérifier
+D127A60	A4FA60	0f	 / 0 / M / 0	 / 0 / モ / 0	False	statique, affichage à vérifier
+D127AC9	A4FAC9	Alpha39/46	X! The / Ferric Falcon is too heavy! t / 0 / M / 0	ン<J:0EF>ダん / 0 / モ / 0	False	statique, affichage à vérifier
+D127BDD	A4FBDD	0f	l /  / 0 / 	ゴ /  / 0 / 	False	statique, affichage à vérifier
+D128B8C	A58B8C	Alpha39/46	MH(s / place was...? his / pathetic world to rest!	モホび<J:0EF>け声助	False	tester décompression 12801C
+D12A49B	A5A49B	0f	9+u	9＋ぁ	False	tester décompression 12A364
+D12B13B	A5B13B	0f	6going860	6メイルちゃん860	False	tester décompression 12A364
+D12B784	A5B784	0f	rer... rer... 	死せ死せ	False	tester décompression 12A364
+D12B907	A5B907	0f	1N?t3HC	1せ？ん3ホう	False	tester décompression 12B80C
+D12BC3D	A5BC3D	0e00	9O09$ / 	9ユ09ケ / 	False	tester décompression 12B80C
+D12BE0C	A5BE0C	0e81	h2H / −O004Ih5	め2ホ / ーユ004マめ5	False	tester décompression 12B80C
+D12BF37	A5BF37	0e01	5I / 9 and bother my customers?diary, riddles... But the / handwriting is terrible. 	5マ / 9声<J:0DF><J:0EF><J:0DF><J:0F5><J:0F7>	False	tester décompression 12B80C
+D12BFA1	A5BFA1	0f	3VS63 / 	3にて63 / 	False	tester décompression 12B80C
+D12F17F	A5F17F	0f	XH	ンホ	False	tester décompression 12EEBF
+D12F3F0	A5F3F0	Alpha39/46	 the town of / Rekur, it seems. jHL	<J:0EF>せグホし	False	tester décompression 12EEBF
+D12F683	A5F683	0f	n / 	ジ / 	False	tester décompression 12EEBF
+D12FD7C	A5FD7C	0e01	nom God!0:drugs0"gHtrees	り声ホ0げ<J:2FD>0キッホ<J:399>	False	tester décompression 12FCF8
+D1317A1	A697A1	0f	HN	ホせ	False	tester décompression 131466
+D1320D5	A6A0D5	0e01	N41 / 	ヤ41 / 	False	tester décompression 131466
+D132B8D	A6AB8D	0f	0536 / 212N	0536 / 212せ	False	tester décompression 1320DB
+D133D69	A6BD69	Alpha39/46	lonely!  too... / just west of Tania. 4gotta2	国ョ<J:0F5>冒<J:3FC>2	False	tester décompression 1336AC
+D134359	A6C359	0e00	T0DPH	レ0えヨホ	False	tester décompression 1336AC
+D134F96	A6CF96	0f	X /  / 3 /  / 	ン /  / 3 /  / 	False	statique, affichage à vérifier
+D135016	A6D016	0f	 / 60 / I /  /  / uI2L / 117	 / 60 / マ /  /  / ぁマ2メ / 117	False	statique, affichage à vérifier
+D136950	A6E950	0f	 so I / can't buy them! <F8:00>	<J:0EF> / <F8:00>	False	tester décompression 13690F
+D136CAA	A6ECAA	0f	 so I / can't buy them! <F8:00>	<J:0EF> / <F8:00>	False	tester décompression 13690F
+D136F83	A6EF83	Alpha39/46	another adventure! Come on! Don't / leave... J0&PW4	物マミ0がヨヲ4	False	tester décompression 13690F
+D136FA3	A6EFA3	0f	Ip5	マゼ5	False	tester décompression 13690F
+D137169	A6F169	0f	6 vendors 	6<J:0F7> / 	False	tester décompression 13690F
+D1374FE	A6F4FE	0f	I wouldn't do anything bad. 	<J:0F5><J:0DF>	False	tester décompression 13690F
+D137767	A6F767	0f	 / G / 	 / ヘ / 	False	tester décompression 13690F
+D1383A0	A783A0	0e01	 / P0!	 / ヨ0！	False	tester décompression 13801A
+D13843D	A7843D	0f	5childRead	5<J:306><J:300>	False	tester décompression 13801A
+D138EED	A78EED	0e01	M0G0	す0ヘ0	False	tester décompression 13801A
+D1397E6	A797E6	Alpha39/46	"yget back to our / house. rG<WHe	キぉ命ドわきスぬホま	False	tester décompression 139533
+D139BEB	A79BEB	0f	#n8	クジ8	False	tester décompression 139533
+D13A9A0	A7A9A0	0f	 / LI2 / 0I0 / 0 / M / 0	 / メマ2 / 0マ0 / 0 / モ / 0	False	statique, affichage à vérifier
+D13AA78	A7AA78	0f	 / 60 / I /  /  / uI2L / 1SWU00"I0L4L0VNU001k01S7	 / 60 / マ /  /  / ぁマ2メ / 1てぬロ00キマ0メ4メ0ワせロ001ゲ01て7	False	statique, affichage à vérifier
+D13BFFF	A7BFFF	0f	V 1  fb1DDzH<F8:00> / 0 / 	ワ　1　　ョふ1ええベホ<F8:00> / 0 / 	False	statique, affichage à vérifier
+D13C2E7	A7C2E7	Alpha39/46	? You don't have to go! It move a muscle.q	物ホマ石<J:4A2>	False	tester décompression 13C053
+D13CE03	A7CE03	0f	HNHF	ホせホか	False	tester décompression 13C053
+D13CF11	A7CF11	0f	OH	ユホ	False	tester décompression 13C053
+D13CFD7	A7CFD7	0f	 / 6v	 / 6ド	False	tester décompression 13C053
+D13DC7B	A7DC7B	0f	MDMDIH	モハモハマホ	False	tester décompression 13D84E
+D13E00E	A7E00E	0f	7u	7ぁ	False	tester décompression 13D84E
+D13E529	A7E529	0f	 / 0 / M / 0	 / 0 / モ / 0	False	statique, affichage à vérifier
+D13E598	A7E598	0f	 / 60 / I /  /  / uI2L / 1SWK00"a0LJi001k01S7	 / 60 / マ /  /  / ぁマ2メ / 1てぬム00キゥ0メこギ001ゲ01て7	False	statique, affichage à vérifier
+D13EA80	A7EA80	0e81	22:&SO	22げがルユ	False	tester décompression 13E599
+D140415	A88415	0f	is there nothing I / can do? 	<J:0EF>6	False	tester décompression 14001A
+D1404E7	A884E7	0f	did it! 	国ヴ	False	tester décompression 14001A
+D1409D2	A889D2	0f	it / for 40 Giv. 	<J:0EF>ヴ	False	tester décompression 14001A
+D1409EE	A889EE	0f	go, <F8:0C03>! 	物0	False	tester décompression 14001A
+D140D64	A88D64	0f	yH / HJ	ぉホ / ホミ	False	tester décompression 14001A
+D1419CF	A899CF	0f	XH	ンホ	False	tester décompression 14001A
+D1422B0	A8A2B0	Alpha39/46	 your safety. <F8:0C01>. Nice to meet / ya! 	石ヴ<J:0F7>ン	False	tester décompression 141BB6
+D1422B2	A8A2B2	0f	<F8:0C01>. Nice to meet / ya! 	<J:0F7>ン	False	tester décompression 141BB6
+D1423AC	A8A3AC	0f	HNHt	ホせホん	False	tester décompression 141BB6
+D1423DE	A8A3DE	0f	En−	ヒジー	False	tester décompression 141BB6
+D1430A0	A8B0A0	Alpha39/46	e baby / brought back from Hell. G	物屋き	False	tester décompression 141BB6
+D1432A3	A8B2A3	0f	is there nothing I / can do? 	<J:0EF>6	False	tester décompression 141BB6
+D1437C3	A8B7C3	0f	Yk	ァゲ	False	tester décompression 141BB6
+D143B0C	A8BB0C	0f	!K!qKHG	！さ！ろさホき	False	tester décompression 14395C
+D144428	A8C428	0f	IH	マホ	False	tester décompression 14395C
+D14485F	A8C85F	0f	niiiight! 	<J:0EF>言	False	tester décompression 14395C
+D144F53	A8CF53	0f	RtZ	つんィ	False	tester décompression 14395C
+D145276	A8D276	0f	RtZ	つんィ	False	tester décompression 14395C
+D145640	A8D640	0f	!I've prepared / this room for you, sweet	！石5<J:100>	False	tester décompression 1455D5
+D14587C	A8D87C	Alpha39/46	 want me to say? your safety. 	<J:0F7>ヴ石ヴ	False	tester décompression 1455D5
+D14587E	A8D87E	0f	 your safety. 	石ヴ	False	tester décompression 1455D5
+D14C6B1	A9C6B1	0f	 / 3 / 1 / H	 / 3 / 1 / ホ	False	tester décompression 14C1BB
+D14E626	A9E626	0f	HH	ホホ	False	tester décompression 14D9F7
+D14EA23	A9EA23	0f	go, <F8:0C03>! 	物0	False	tester décompression 14D9F7
+D14EBB5	A9EBB5	0f	HKHL	ホムホし	False	tester décompression 14D9F7
+D14FEF7	A9FEF7	0f	transporting ability means / that when you use it well, you'll  / 0 / 	命ヌ / 0 / 	False	statique, affichage à vérifier
+D154904	AAC904	0f	go, <F8:0C03>! %	物0コ	False	statique, affichage à vérifier
+D1561C3	AAE1C3	0f	go, <F8:0C03>! %	物0コ	False	statique, affichage à vérifier
+D1582DC	AB82DC	0f	m0H / *	ら0く / ぎ	False	statique, affichage à vérifier
+D15B27C	ABB27C	0f	QB	ちい	False	statique, affichage à vérifier
+D15BF3B	ABBF3B	0f	QB	ちい	False	statique, affichage à vérifier
+D15CC0B	ABCC0B	0f	QB	ちい	False	statique, affichage à vérifier
+D162AAF	ACAAAF	0e00	'xsI / UIL4O / G / 3KV?	ゅぇヂけ / なマし4そ / き / 3ムに？	False	tester décompression 162868
+D168624	AD8624	0f	W& seem to / have resurrected the Lord of / Darkness! 	ヲが逃<J:0E1>	False	tester décompression 168139
+D1686B0	AD86B0	0f	yp	ぉれ	False	tester décompression 168139
+D169ADF	AD9ADF	0f	mmhfrogs, so how's / <F8:04035E0170> Giv? 6eyes / 	ザザガ物ありがとう転 / 	False	tester décompression 169392
+D169E8E	AD9E8E	0f	i... IH / 	物ヴマホ / 	False	tester décompression 169392
+D169E90	AD9E90	0f	IH / 	マホ / 	False	tester décompression 169392
+D16A09A	ADA09A	0f	Queen / <F8:1A0A>And their	<J:0F7>6	False	tester décompression 169392
+D16A610	ADA610	0f	about	ありがとう	False	tester décompression 169392
+D16A6A1	ADA6A1	0f	i... IH0	物ヴマホ0	False	tester décompression 169392
+D16A6A3	ADA6A3	0f	IH0	マホ0	False	tester décompression 169392
+D16AEB2	ADAEB2	0f	0N2N1	0せ2せ1	False	tester décompression 169392
+D16B769	ADB769	0f	close]	<J:14F>チ	False	tester décompression 16AF63
+D16BC77	ADBC77	0f	ttN	んんせ	False	tester décompression 16AF63
+D16C4C0	ADC4C0	f802	<F8:028049>1JHI9Mp1	<F8:028049>1ミホマ9モれ1	False	tester décompression 16AF63
+D16D492	ADD492	0f	 / about? Does your tummy hurt? 	<J:0EF><J:0DC>	False	tester décompression 16C698
+D16D751	ADD751	0f	tator problem. 	石助	False	tester décompression 16C698
+D16E2F7	ADE2F7	0f	T / iK / 	レ / ギさ / 	False	tester décompression 16DEB5
+D16E51D	ADE51D	0f	e is a failure! hold	<J:0EF>メ<J:2C2>	False	tester décompression 16DEB5
+D16E53F	ADE53F	0f	T / iK / 	レ / ギさ / 	False	tester décompression 16DEB5
+D16EBF1	ADEBF1	0f	 / 0 / m / 2	 / 0 / ザ / 2	False	statique, affichage à vérifier
+D1700A3	AE80A3	0f	eh4<F8:02F808>ri-riiiii. 	まめ4<F8:02F808>日 / 	False	tester décompression 17001E
+D1700A6	AE80A6	f802	<F8:02F808>ri-riiiii. 	<F8:02F808>日 / 	False	tester décompression 17001E
+D170975	AE8975	0f	&DCCH	がハノノホ	False	tester décompression 17001E
+D170DC9	AE8DC9	0f	 / 0 / m / 2	 / 0 / ザ / 2	False	statique, affichage à vérifier
+D172B3E	AEAB3E	0f	 / nH    Eh?     Uki?	 / ジホ<J:0EF>物	False	tester décompression 172AA0
+D173908	AEB908	0f	eh4<F8:02F808>ri-riiiii. 	まめ4<F8:02F808>日 / 	False	tester décompression 173883
+D17390B	AEB90B	f802	<F8:02F808>ri-riiiii. 	<F8:02F808>日 / 	False	tester décompression 173883
+D17425F	AEC25F	0f	[ / A / D / V0t6tN	タ / ヌ / ハ / に0ん6んせ	False	tester décompression 173883
+D174534	AEC534	0f	!1 / aWmore. UUWill%+	！1 / ひぬ石石ロロ勇コ＋	False	tester décompression 173883
+D1754D9	AED4D9	0f	 your safety. Evenwhat3Read	石ヴ<J:307>ぁぁぁぁぁ3<J:300>	False	tester décompression 1748A1
+D1754DB	AED4DB	0f	Evenwhat3Read	<J:307>ぁぁぁぁぁ3<J:300>	False	tester décompression 1748A1
+D179C61	AF9C61	0f	 the town of / Rekur, it seems. N	<J:0EF>せせ	False	tester décompression 179AA9
+D17AABC	AFAABC	Alpha39/46	pray / that your travels are uneventful. ing Sword.  / 	石ー物ん / 	False	tester décompression 179AA9
+D17ACE8	AFACE8	Alpha39/46	0X / x|Uh... what are you trying	0ン / ビナ逃ー	False	tester décompression 179AA9
+D17AFE2	AFAFE2	0f	 / J / 	 / こ / 	False	tester décompression 179AA9
+D17B2F5	AFB2F5	0f	3X3	3ン3	False	tester décompression 179AA9
+D17B690	AFB690	0f	eh4<F8:02F808>ri-riiiii. 	まめ4<F8:02F808>日 / 	False	tester décompression 17B60B
+D17B693	AFB693	f802	<F8:02F808>ri-riiiii. 	<F8:02F808>日 / 	False	tester décompression 17B60B
+D17BCC0	AFBCC0	0e00	J09MAK / qUC)	ミ09すあさ / ろなノぶ	False	tester décompression 17B60B
+D17C14F	AFC14F	0f	's this book? 	命6	False	tester décompression 17B60B
+D17D3C5	AFD3C5	0f	RtZ	つんィ	False	tester décompression 17D31C
+D17DD7E	AFDD7E	0f	RtZ	つんィ	False	tester décompression 17D31C
+D17E086	AFE086	0f	RtZ	つんィ	False	tester décompression 17D31C
+D17E3DE	AFE3DE	0f	−N / 	ーせ / 	False	tester décompression 17D31C
+D180034	B08034	0f	0M0s0seHG	0す0を0をまホき	False	statique, affichage à vérifier
+D180236	B08236	0f	0M0s0seHG	0す0を0をまホき	False	statique, affichage à vérifier
+D180436	B08436	0f	0M0s0seHG	0す0を0をまホき	False	statique, affichage à vérifier
+D180AB4	B08AB4	0f	0M0s / teHG	0す0を / んまホき	False	statique, affichage à vérifier
+D180B18	B08B18	0f	as you do / not interfere, you may do as you / wish. 	石い	False	statique, affichage à vérifier
+D180CB6	B08CB6	0f	0M0s / teHG	0す0を / んまホき	False	statique, affichage à vérifier
+D180D1A	B08D1A	0f	as you do / not interfere, you may do as you / wish. 	石い	False	statique, affichage à vérifier
+D180EB6	B08EB6	0f	0M0s / te	0す0を / んま	False	statique, affichage à vérifier
+D180F16	B08F16	0f	as you do / not interfere, you may do as you / wish. 	石い	False	statique, affichage à vérifier
+D1812B4	B092B4	0f	0M0s0seHG	0す0を0をまホき	False	statique, affichage à vérifier
+D181440	B09440	0f	]J / 	チミ / 	False	statique, affichage à vérifier
+D1814B4	B094B4	0f	0M0s0se	0す0を0をま	False	statique, affichage à vérifier
+D1819CA	B099CA	0f	<F8:0498042820>t	<F8:0498042820>ん	False	statique, affichage à vérifier
+D18224C	B0A24C	0f	Q's;L7F your safety. 	ラニシメ7か石ヴ	False	statique, affichage à vérifier
+D182F90	B0AF90	0f	mtmtAHAHEH	らんらんヌホヌホヒホ	False	statique, affichage à vérifier
+D183CC6	B0BCC6	0f	584H1! /  /  /  / 	584く1！ /  /  /  / 	False	statique, affichage à vérifier
+D185451	B0D451	0f	 / N0t1H−	 / せ0ん1ホー	False	statique, affichage à vérifier
+D185EDA	B0DEDA	0f	JNjrqquHh	こせやわろろぁホめ	False	statique, affichage à vérifier
+D186062	B0E062	0f	uHh	ぁホめ	False	statique, affichage à vérifier
+D1861E2	B0E1E2	0f	uHh	ぁホめ	False	statique, affichage à vérifier
+D186902	B0E902	f00000	 /  /  /  /  /  /  /  /  / 00224 /  /  /  /  /  /  /  /  /  /  / 00105 /  /  /  /  /  /  /  / Ea	 /  /  /  /  /  /  /  /  / 00224 /  /  /  /  /  /  /  /  /  /  / 00105 /  /  /  /  /  /  /  / ヒゥ	False	statique, affichage à vérifier
+D186A18	B0EA18	0f	ns8−TUCF	りを8ーとなうか	False	statique, affichage à vérifier
+D186C16	B0EC16	0f	mtns45SVGN	らんりを45てにきせ	False	statique, affichage à vérifier
+D186DE4	B0EDE4	0f	IXY	マンァ	False	statique, affichage à vérifier
+D186E14	B0EE14	0f	8−XcPUTUCFGN	8ーねへたなとなうかきせ	False	statique, affichage à vérifier
+D187035	B0F035	0f	Thattempleiii! 	言って勝<J:0F7>メ	False	statique, affichage à vérifier
+D18717B	B0F17B	0f	tnn00	んりり00	False	statique, affichage à vérifier
+D1881C4	B181C4	0f	kH	ゆく	False	statique, affichage à vérifier
+D18936E	B1936E	f00000	 /  / s	 /  / を	False	statique, affichage à vérifier
+D1898B6	B198B6	0f	dtn	ほんジ	False	statique, affichage à vérifier
+D189F51	B19F51	0f	−NNtt.Hn	ーせせんんょホジ	False	statique, affichage à vérifier
+D189FAF	B19FAF	0e00	 / trNKh0R0x0.2s− /  /  / J / J / 	 / んわせさめ0つ0ぇ0ょ2をー /  /  / ミ / ミ / 	False	statique, affichage à vérifier
+D189FBF	B19FBF	0e00	 /  / J / J / 	 /  / ミ / ミ / 	False	statique, affichage à vérifier
+D18AFA6	B1AFA6	0f	P!!M	た！！す	False	statique, affichage à vérifier
+D18B5D8	B1B5D8	0f	nNm	ジせザ	False	statique, affichage à vérifier
+D18BF1C	B1BF1C	0f	GNGN /  /  /  / mm	きせきせ /  /  /  / らら	False	statique, affichage à vérifier
+D18BFC9	B1BFC9	0f	Z5gQlPfototGHGH	ィ5ッちゴたョるんるんヘホヘホ	False	statique, affichage à vérifier
+D18D219	B1D219	Alpha39/46	ladyC<m / taking over and running it as a / weapon shop. 	光ノス<J:0F7>へ	False	statique, affichage à vérifier
+D18D499	B1D499	0f	afraidC<	<J:3AF>ノス石な	False	statique, affichage à vérifier
+D18E591	B1E591	0f	or not. you loser! 	逃ン<J:0F5>王	False	statique, affichage à vérifier
+D18E847	B1E847	0f	, we'd plant / the Sword Sprout. Turnthiss / 0ahdhet	物5<J:302>ハバルトさんを / 0ひめほめまん	False	statique, affichage à vérifier
+D18ED44	B1ED44	0f	O / HUNsaying? ... 	そ / くなせ声9物 / 	False	statique, affichage à vérifier
+D19069F	B2869F	0f	QB	ちい	False	statique, affichage à vérifier
+D19450B	B2C50B	événement 0100	 / −0Ahhhh!	 / ー0うぺぽぉー！	False	statique, affichage à vérifier
+D19450C	B2C50C	événement 0000	−0Ahhhh!	ー0うぺぽぉー！	False	statique, affichage à vérifier
+D1968CC	B2E8CC	Alpha39/46	xmlK9xulsee why I would... he x0lE?xIlAEx0llEx	ビらゴム9ビぁゴ逃9ビ0ゴお？ビマゴあおビ0ゴよおビ	False	statique, affichage à vérifier
+D1985D9	B385D9	0f	weapon. 	命 / 	False	statique, affichage à vérifier
+D198816	B38816	0f	HN66226622 / 	くせ66226622 / 	False	statique, affichage à vérifier
+D198AB9	B38AB9	Alpha39/46	HN the town of / Rekur, it seems. it / for 40 Giv. 	ホせ<J:0EF>せ<J:0EF>ヴ	False	statique, affichage à vérifier
+D198BB2	B38BB2	0f	NNHH	せせホホ	False	statique, affichage à vérifier
+D198D36	B38D36	0f	tt	んん	False	statique, affichage à vérifier
+D198DFA	B38DFA	0f	NNNNBNyour Daddy? 	せせせせいせ<J:0F5>ー	False	statique, affichage à vérifier
+D19919C	B3919C	0f	ttHH0	んんホホ0	False	statique, affichage à vérifier
+D199447	B39447	0f	thanks	我	False	statique, affichage à vérifier
+D19960A	B3960A	0e00	 / 2 / 1c?	 / 2 / 1へ？	False	statique, affichage à vérifier
+D1998AC	B398AC	0f	 / 0 /  / HHHH	 / 0 /  / ホホホホ	False	statique, affichage à vérifier
+D199916	B39916	0f	ttGNGH	んんきせヘホ	False	statique, affichage à vérifier
+D19A446	B3A446	0f	 / t / 	 / ん / 	False	statique, affichage à vérifier
+D19A456	B3A456	0f	tt	んん	False	statique, affichage à vérifier
+D19AB99	B3AB99	0f	7nV2266	7りに2266	False	statique, affichage à vérifier
+D19C02C	B3C02C	0f	 / N / 6	 / せ / 6	False	statique, affichage à vérifier
+D19CA71	B3CA71	0f	 enough to have a little fun. Fire attack in a line 3 spaces far	国ユ<J:1C1>	False	statique, affichage à vérifier
+D19CC3E	B3CC3E	0f	8E	8お	False	statique, affichage à vérifier
+D19D0D2	B3D0D2	0f	464645FG	464645フヘ	False	statique, affichage à vérifier
+D19D694	B3D694	0f	GNHMGNLMNMtt /  /  /  /  / Thank you. 	きせくすきせしすせすんん /  /  /  /  / 物<J:0B8>	False	statique, affichage à vérifier
+D19D7A3	B3D7A3	0f	e / N / 0 /  /  /  /  /  /  /  / MDttNN00 /  /  /  /  /  /  /  / NB0	ま / せ / 0 /  /  /  /  /  /  /  / すえんんせせ00 /  /  /  /  /  /  /  / ヤネ0	False	statique, affichage à vérifier
+D19DD94	B3DD94	0f	 /  /  /  /  /  /  /  /  /  /  /  / 2that	 /  /  /  /  /  /  /  /  /  /  /  / 2じっちゃん	False	statique, affichage à vérifier
+D19DFEA	B3DFEA	f00000	 /  /  /  /  /  / B[	 /  /  /  /  /  / ネタ	False	statique, affichage à vérifier
+D19E407	B3E407	0f	2?K\k /  / n /  /  /  /  / 2+FJPs,HHH	2？さトゆ /  / ジ /  /  /  /  / 2＋かこたをっホホホ	False	statique, affichage à vérifier
+D19F9C2	B3F9C2	0f	IMAI /  /  /  /  /  /  /  /  /  / 3?0M4I9 /  /  /  /  /  /  /  /  / m	けすあけ /  /  /  /  /  /  /  /  /  / 3？0す4け9 /  /  /  /  /  /  /  /  / ザ	False	statique, affichage à vérifier
+D1A1035	B49035	0f	 / M4k?/pEp	 / す4ゆ？サれヒれ	False	statique, affichage à vérifier
+D1A24E9	B4A4E9	0f	GP	ヘヨ	False	statique, affichage à vérifier
+D1A2E9E	B4AE9E	0f	GNq}	きせろテ	False	statique, affichage à vérifier
+D1A374D	B4B74D	0e00	5 / 1u	5 / 1ぁ	False	statique, affichage à vérifier
+D1A3C15	B4BC15	0f	t'stFtn	んニんフんり	False	statique, affichage à vérifier
+D1A42C8	B4C2C8	0f	8−4435 / 0HN NIL+7+7536321mBHBKqMsUlNV26I1	8ー4435 / 0くせ　せけし＋7＋7536321らネくネさろすをロゴヤワ26マ1	False	statique, affichage à vérifier
+D1A449C	B4C49C	0f	56227Even	56227<J:307>	False	statique, affichage à vérifier
+D1A4934	B4C934	0f	CU	ノな	False	statique, affichage à vérifier
+D1A539E	B4D39E	0f	22P	22た	False	statique, affichage à vérifier
+D1A53BA	B4D3BA	Alpha45	 want me to say?	<J:0F7>ヴ	True	statique, affichage à vérifier
+D1A5718	B4D718	Alpha39/46	NNNNtt>HNoRGX I WILL LET YOU PASS. t	せせせせんんセホせズつきン<J:0EF>んん	False	statique, affichage à vérifier
+D1A59D1	B4D9D1	0f	 / 41 / 0 / 0 /  /  /  /  /  /  /  / l	 / 41 / 0 / 0 /  /  /  /  /  /  /  / よ	False	statique, affichage à vérifier
+D1A5CF7	B4DCF7	Alpha39/46	did it! Queen / <F8:1A0A>And theirTakethat	国ヴ<J:0F7>6<J:303>じっちゃん	False	statique, affichage à vérifier
+D1A5CF9	B4DCF9	0f	Queen / <F8:1A0A>And theirTakethat	<J:0F7>6<J:303>じっちゃん	False	statique, affichage à vérifier
+D1A60F1	B4E0F1	0f	0X2 <F8:04035E0170> Giv.	0ン2<J:0EF>2	False	statique, affichage à vérifier
+D1A60FF	B4E0FF	0f	ou'll be / all right, okay?	物今	False	statique, affichage à vérifier
+D1A6277	B4E277	Alpha39/46	 just kidding! did it!  want me to say?monks 	命ヴ国ヴ<J:0F7>ヴ<J:0F7>2	False	statique, affichage à vérifier
+D1A6279	B4E279	0f	did it!  want me to say?monks 	国ヴ<J:0F7>ヴ<J:0F7>2	False	statique, affichage à vérifier
+D1A627B	B4E27B	0f	 want me to say?monks 	<J:0F7>ヴ<J:0F7>2	False	statique, affichage à vérifier
+D1A627D	B4E27D	0f	monks 	<J:0F7>2	False	statique, affichage à vérifier
+D1A633A	B4E33A	0f	 / 2 /  /  /  / %'s	 / 2 /  /  /  / コニ	False	statique, affichage à vérifier
+D1A634C	B4E34C	0f	 /  /  /  / J	 /  /  /  / ミ	False	statique, affichage à vérifier
+D1A6671	B4E671	0f	2X2 we're saved, then...	2ン2死6	False	statique, affichage à vérifier
+D1A686E	B4E86E	f00000	 /  / IDJopen to me, but... s, but...	 /  / マハミ<J:0F7>ム<J:0EF>モ	False	statique, affichage à vérifier
+D1A8458	B58458	0f	ttHF	んんホフ	False	statique, affichage à vérifier
+D1A8493	B58493	0f	6N6n6about	6せ6ジ6ありがとう	False	statique, affichage à vérifier
+D1A8D46	B58D46	0f	UIToweryThanks. 	ロマ<J:3F7>ブ石物	False	statique, affichage à vérifier
+D1A8DB8	B58DB8	0f	going	メイルちゃん	False	statique, affichage à vérifier
+D1A96E3	B596E3	0f	G<	ヘス	False	statique, affichage à vérifier
+D1A96F9	B596F9	0f	 / d / 	 / ャ / 	False	statique, affichage à vérifier
+D1A98A4	B598A4	0f	]j	チや	False	statique, affichage à vérifier
+D1A9B57	B59B57	0f	 / t / 	 / ん / 	False	statique, affichage à vérifier
+D1AA9C0	B5A9C0	Alpha39/46	4cted a normal life, living / only to train my voice. rd. 	4石世国屋	False	statique, affichage à vérifier
+D1AAB55	B5AB55	0f	6NMNKtssttto	6せすせさんををんんんズ	False	statique, affichage à vérifier
+D1AAC11	B5AC11	0f	 / M / d /  so I / can't buy them! 	 / す / ほ / <J:0EF> / 	False	statique, affichage à vérifier
+D1AAEE4	B5AEE4	0f	4?230K / t / t / t	4？230さ / ん / ん / ん	False	statique, affichage à vérifier
+D1AB0F4	B5B0F4	0f	 /  /  /  /  /  /  /  /  /  /  /  / P	 /  /  /  /  /  /  /  /  /  /  /  / た	False	statique, affichage à vérifier
+D1AB375	B5B375	0f	 / N / tOHuHuHuK	 / せ / んそホぁホぁホぁム	False	statique, affichage à vérifier
+D1ABAF5	B5BAF5	0f	tN	んせ	False	statique, affichage à vérifier
+D1ABC1A	B5BC1A	0f	NNtrHF	せせんわホフ	False	statique, affichage à vérifier
+D1ABCBE	B5BCBE	0f	DH8	ハホ8	False	statique, affichage à vérifier
+D1AC0BF	B5C0BF	0f	70J ZG	70ミ　ィヘ	False	statique, affichage à vérifier
+D1AC5D3	B5C5D3	0f	0X3X0n / n / X / 	0ン3ン0ジ / ジ / ン / 	False	statique, affichage à vérifier
+D1AC812	B5C812	0f	6600 /  /  /  /  /  /  /  /  /  / 7 vendors 	6600 /  /  /  /  /  /  /  /  /  / 7<J:0F7> / 	False	statique, affichage à vérifier
+D1ACBB4	B5CBB4	0f	s?	を？	False	statique, affichage à vérifier
+D1AD26D	B5D26D	0f	OFO	そかそ	False	statique, affichage à vérifier
+D1AD8C0	B5D8C0	0f	"wG	キバヘ	False	statique, affichage à vérifier
+D1ADE19	B5DE19	0f	FN6N6N6K / K / K / K / K / K /  /  /  /  / 	かせ6せ6せ6さ / さ / さ / さ / さ / さ /  /  /  /  / 	False	statique, affichage à vérifier
+D1AE217	B5E217	0f	0N2N2N2N20	0せ2せ2せ2せ20	False	statique, affichage à vérifier
+D1AEA11	B5EA11	Alpha39/46	5N!N!tLtHHJHBHBi... 's going to / eat us. to <F8:0C01>.was talking about / is? aaah! <F8:00><F8:00>	5せ！せ！んしんくホこホいホい物ヴ命？国8命8<J:0F5>7物7<F8:00><F8:00>	False	statique, affichage à vérifier
+D1AEA22	B5EA22	0f	's going to / eat us. to <F8:0C01>.was talking about / is? aaah! <F8:00><F8:00>	命？国8命8<J:0F5>7物7<F8:00><F8:00>	False	statique, affichage à vérifier
+D1AEE1B	B5EE1B	0f	xCl#−x / O	ビうゴクービ / そ	False	statique, affichage à vérifier
+D1B0260	B68260	0f	HJ|R|R'sQ	ホミナリナリニラ	False	statique, affichage à vérifier
+D1B0A8D	B68A8D	0f	785 /  /  /  /  /  /  / 0 / 537 / 78 / = / HhKR	785 /  /  /  /  /  /  / 0 / 537 / 78 / ソ / ホめさつ	False	statique, affichage à vérifier
+D1B0ED3	B68ED3	0f	it / for 40 Giv. 	<J:0EF>ヴ	False	statique, affichage à vérifier
+D1B169C	B6969C	0f	 /  /  /  / sHsHs	 /  /  /  / をホをホを	False	statique, affichage à vérifier
+D1B1A1A	B69A1A	0f	 /  /  /  /  /  / A	 /  /  /  /  /  / ヌ	False	statique, affichage à vérifier
+D1B1F7A	B69F7A	0f	NNtttt	せせんんんん	False	statique, affichage à vérifier
+D1B2B63	B6AB63	0f	monks 	<J:0F7>2	False	statique, affichage à vérifier
+D1B3E58	B6BE58	0f	NNdtGH	せせほんヘホ	False	statique, affichage à vérifier
+D1B40AE	B6C0AE	0f	 / 6ttHH	 / 6んんホホ	False	statique, affichage à vérifier
+D1B50C6	B6D0C6	0f	NNNNNHHjT	せせせせせホホグレ	False	statique, affichage à vérifier
+D1B5153	B6D153	0f	3N−N−N!N!M+ML'Slightly raises all allies' ACT	3せーせーせ！せ！す＋すしゅ油	False	statique, affichage à vérifier
+D1B538C	B6D38C	Alpha45	1100Xface in the direction of an / object and push the action button. conducting	1100ン<J:0F7>話<J:2F8>	True	statique, affichage à vérifier
+D1B58EE	B6D8EE	0f	FNn	かせジ	False	statique, affichage à vérifier
+D1B8D02	B78D02	0f	 / L / N / 6 /  /  /  /  /  /  /  / 7 / M / N / 6 /  /  /  /  /  /  /  /  / K	 / し / せ / 6 /  /  /  /  /  /  /  / 7 / す / せ / 6 /  /  /  /  /  /  /  /  / さ	False	statique, affichage à vérifier
+D1B903D	B7903D	0f	 /  /  / C	 /  /  / ノ	False	statique, affichage à vérifier
+D1B94DA	B794DA	0f	N!M7N0tp	せ！す7せ0んれ	False	statique, affichage à vérifier
+D1B9ABD	B79ABD	0f	 /  /  / 2V2that	 /  /  / 2ワ2じっちゃん	False	statique, affichage à vérifier
+D1BAD2A	B7AD2A	f00000	 /  /  /  /  /  / t / H / 	 /  /  /  /  /  / ん / ホ / 	False	statique, affichage à vérifier
+D1BBEA1	B7BEA1	0f	=6A4AzmzmOKOK3mH / H / H / H / H / t / t / t / FFEEEEEEEEHH	ソ6ヌ4ヌゃらゃらそさそさ3らホ / ホ / ホ / ホ / ホ / ん / ん / ん / フフヒヒヒヒヒヒヒヒホホ	False	statique, affichage à vérifier
+D1BC502	B7C502	0f	G6 / non / H / 	き6 / ジズジ / ホ / 	False	statique, affichage à vérifier
+D1BC834	B7C834	0f	i... 	物ヴ	False	statique, affichage à vérifier
+D1BCDB4	B7CDB4	0f	i... 	物ヴ	False	statique, affichage à vérifier
+D1BCFBC	B7CFBC	0e00	G / O / 2 /  / 6 / 6 / 2 /  /  /  /  /  /  /  / 2 / 6 / 6 / 2 /  /  /  /  /  /  /  /  / 3<F8:04F803FC00>	き / そ / 2 /  / 6 / 6 / 2 /  /  /  /  /  /  /  / 2 / 6 / 6 / 2 /  /  /  /  /  /  /  /  / 3<F8:04F803FC00>	False	statique, affichage à vérifier
+D1BCFEC	B7CFEC	0f	 /  /  /  / whatwhat	 /  /  /  / ぁぁぁぁぁぁぁぁぁぁ	False	statique, affichage à vérifier
+D1BCFFB	B7CFFB	0f	 /  /  /  /  / OnutIH / 	 /  /  /  /  / そジぁんマホ / 	False	statique, affichage à vérifier
+D1BD1B3	B7D1B3	0f	 / N / t / H / 	 / せ / ん / ホ / 	False	statique, affichage à vérifier
+D1BD1CD	B7D1CD	0f	etu	まんぁ	False	statique, affichage à vérifier
+D1BD2EB	B7D2EB	Alpha39/46	i... er! Q0 / 6 / D−tKWell want me to say?	物ヴ物どラ0 / 6 / えーんさACTMAX<J:0F7>ヴ	False	statique, affichage à vérifier
+D1BD2ED	B7D2ED	0f	er! Q0 / 6 / D−tKWell want me to say?	物どラ0 / 6 / えーんさACTMAX<J:0F7>ヴ	False	statique, affichage à vérifier
+D1BD882	B7D882	0f	LEHcGdmdtVdetV7 / G / e / e / e / m / t / m / tyou, eh? 	しおくへきほらほんにほまんに7 / き / ま / ま / ま / ら / ん / ら / ん<J:0EF>に	False	statique, affichage à vérifier
+D1BDE60	B7DE60	0f	Hand in the shape he was in... 	ホ<J:0EF>ゆ	False	statique, affichage à vérifier
+D1BE1FE	B7E1FE	0f	 / NI	 / せマ	False	statique, affichage à vérifier
+D1BF4C6	B7F4C6	0f	F6??20 /  /  /  / 'ss shining! 	か6？？20 /  /  /  / ニ死ぺ	False	statique, affichage à vérifier
+D1C0D4B	B88D4B	0f	!MM	！すす	False	statique, affichage à vérifier
+D1C0D9E	B88D9E	0f	66}s! Be careful! 	66テ<J:0EF>テ	False	statique, affichage à vérifier
+D1C17B2	B897B2	0f	HN	ホせ	False	statique, affichage à vérifier
+D1C1A7E	B89A7E	0f	m6	ら6	False	statique, affichage à vérifier
+D1C1FFC	B89FFC	0f	utIH	ぁんマホ	False	statique, affichage à vérifier
+D1C202A	B8A02A	0f	nvR! UI	ジドつ！　なマ	False	statique, affichage à vérifier
+D1C23F2	B8A3F2	0f	ttttHHHH	んんんんホホホホ	False	statique, affichage à vérifier
+D1C2453	B8A453	0f	2N0t0	2せ0ん0	False	statique, affichage à vérifier
+D1C24FA	B8A4FA	0f	H6	ホ6	False	statique, affichage à vérifier
+D1C2657	B8A657	0f	 / 6 / 6 / 2 / 0 /  / u / u / u / u / xoN / 	 / 6 / 6 / 2 / 0 /  / ぁ / ぁ / ぁ / ぁ / ぇズせ / 	False	statique, affichage à vérifier
+D1C2B16	B8AB16	0f	N!	せ！	False	statique, affichage à vérifier
+D1C2C34	B8AC34	0f	 to climb / it. We should be happy.	物ン	False	statique, affichage à vérifier
+D1C2DF3	B8ADF3	0f	5X5say. 	5ン5<J:0EF>ヨ	False	statique, affichage à vérifier
+D1C301C	B8B01C	0f	tt	んん	False	statique, affichage à vérifier
+D1C31A2	B8B1A2	0f	 / N / N / H / 	 / せ / せ / ホ / 	False	statique, affichage à vérifier
+D1C31B1	B8B1B1	0f	 / N / N / H / 	 / せ / せ / ホ / 	False	statique, affichage à vérifier
+D1C3517	B8B517	0f	 / t?HN	 / ん？ホせ	False	statique, affichage à vérifier
+D1C3736	B8B736	0f	N / N0N0t2	せ / せ0せ0ん2	False	statique, affichage à vérifier
+D1C37FD	B8B7FD	0f	 /  /  / IH / 	 /  /  / マホ / 	False	statique, affichage à vérifier
+D1C3A99	B8BA99	0f	0t2H5	0ん2ホ5	False	statique, affichage à vérifier
+D1C3B3A	B8BB3A	0f	ttHs	んんホを	False	statique, affichage à vérifier
+D1C43BB	B8C3BB	0f	2H6	2ホ6	False	statique, affichage à vérifier
+D1C448E	B8C48E	0f	going	メイルちゃん	False	statique, affichage à vérifier
+D1C4A32	B8CA32	0f	tN	んせ	False	statique, affichage à vérifier
+D1C5844	B8D844	0f	n>	ジセ	False	statique, affichage à vérifier
+D1C58F5	B8D8F5	0f	this... <F8:00>	物6<F8:00>	False	statique, affichage à vérifier
+D1C5A6D	B8DA6D	f81a	<F8:1AF8>O0e0C0	<F8:1AF8>そ0ま0ノ0	False	statique, affichage à vérifier
+D1C848C	B9848C	0f	0M0s0se	0す0を0をま	False	tester décompression 1C8016
+D1C8B6A	B98B6A	0f	0M0s0se	0す0を0をま	False	tester décompression 1C8016
+D1C9331	B99331	Alpha39/46	<a7hurt!  your safety. to reach / the World Tree myself.... 	スゥ7物！石ヴ物魔物 / 	False	tester décompression 1C8DF4
+D1C9338	B99338	0f	to reach / the World Tree myself.... 	物魔物 / 	False	tester décompression 1C8DF4
+D1C940F	B9940F	0f	LNttE	しせんんヒ	False	tester décompression 1C8DF4
+D1C956C	B9956C	0f	our ancestors. 1	<J:0F5><J:302>	False	tester décompression 1C8DF4
+D1CA0D4	B9A0D4	0f	GNGNmtmtAHAHO	きせきせらんらんヌホヌホそ	False	tester décompression 1C9873
+D1CB200	B9B200	0f	−NGNGtete	ーせきせきんまんま	False	tester décompression 1CAB2C
+D1CB91E	B9B91E	0f	to power / up your SP, you'll do okay in the / end. 	<J:0F5>3	False	tester décompression 1CAB2C
+D1CBA69	B9BA69	0f	to power / up your SP, you'll do okay in the / end. 	<J:0F5>3	False	tester décompression 1CAB2C
+D1CD577	B9D577	0f	 / ?0Turn	 / ？0<J:302>	False	tester décompression 1CCA2B
+D1CE6E3	B9E6E3	0f	NNMN00Don't cry. (	せせすせ00物ヒび	False	tester décompression 1CDCC3
+D1CE98A	B9E98A	0f	tdtN	んほんせ	False	tester décompression 1CDCC3
+D1CED44	B9ED44	0f	st	をん	False	tester décompression 1CDCC3
+D1CF1C4	B9F1C4	0f	 / 504 / !n	 / 504 / ！ジ	False	tester décompression 1CF039
+D1D0889	BA8889	0f	beast was resurrected that laid waste	物き	False	tester décompression 1D0020
+D1D092B	BA892B	0f	4NFNNNttM	4せかせせせんんす	False	tester décompression 1D0020
+D1D09A0	BA89A0	Alpha39/46	 / NOt / tuHwHP	 / せそん / んぁホぅホヨ	False	tester décompression 1D0020
+D1D09C5	BA89C5	0f	 long collected / and manipulated the power of the	物し	False	tester décompression 1D0020
+D1D0CFB	BA8CFB	0f	 / NOtOt=H	 / せそんそんソホ	False	tester décompression 1D0B7C
+D1D1BFF	BA9BFF	0f	tt	んん	False	tester décompression 1D185B
+D1D24EF	BAA4EF	0f	 / languages around these parts, but / just a little while ago he left. 	逃ぃ	False	tester décompression 1D2346
+D1D353A	BAB53A	0f	road	<J:3F3>	False	tester décompression 1D2984
+D1D40E8	BAC0E8	0f	13K	13ム	False	tester décompression 1D3A7D
+D1D52CC	BAD2CC	0f	5 / 70?6827 / F7	5 / 70？6827 / か7	False	tester décompression 1D4BEB
+D1D5319	BAD319	0f	nHtin. 	りホん<J:0F7>ヨ	False	tester décompression 1D4BEB
+D1D550B	BAD50B	0f	66tt	66んん	False	tester décompression 1D4BEB
+D1D5A2D	BADA2D	0f	go, <F8:0C03>! 	物0	False	tester décompression 1D59C0
+D1D5E4F	BADE4F	0f	−QG	ーラヘ	False	tester décompression 1D59C0
+D1D73A3	BAF3A3	0f	6FK1	6フム1	False	tester décompression 1D6611
+D1D8890	BB8890	0f	Read / 40 / O /  / K2L / 1S7	<J:300> / 40 / そ /  / ム2メ / 1て7	False	statique, affichage à vérifier
+D1D99C9	BB99C9	0f	0 /  / 40 / O /  / K2L / 1S7	0 /  / 40 / そ /  / ム2メ / 1て7	False	statique, affichage à vérifier
+D1DAE1E	BBAE1E	0f	hwRead0I / 0 / 	ガぅ<J:300>0け / 0 / 	False	statique, affichage à vérifier
+D1DB5A0	BBB5A0	0f	ZV / 0 / 	ィに / 0 / 	False	statique, affichage à vérifier
+D1DEE63	BBEE63	0f	 your safety. sweet / 40 / O /  / K2L / 1S7	石ヴ<J:100> / 40 / そ /  / ム2メ / 1て7	False	statique, affichage à vérifier
+D1DEE65	BBEE65	0f	sweet / 40 / O /  / K2L / 1S7	<J:100> / 40 / そ /  / ム2メ / 1て7	False	statique, affichage à vérifier
+D1DF084	BBF084	0f	back to health.  / 0 / 	<J:0F5> /  / 0 / 	False	statique, affichage à vérifier
+D1E0175	BC8175	0f	=O	ソそ	False	tester décompression 1E0014
+D1E0293	BC8293	Alpha39/46	 you're / at it. s	死んを	False	tester décompression 1E0014
+D1E02A7	BC82A7	0f	? You don't have to go! 	物ホ	False	tester décompression 1E0014
+D1E039D	BC839D	0f	 / 6 / X2	 / 6 / ン2	False	tester décompression 1E0014
+D1E06FA	BC86FA	f81a	<F8:1AFB>o	<F8:1AFB>ズ	False	tester décompression 1E0014
+D1E076A	BC876A	0f	some	あああああ	False	tester décompression 1E0014
+D1E0C20	BC8C20	0f	 / t0	 / ん0	False	tester décompression 1E0014
+D1E0D0D	BC8D0D	0f	I?3F	マ？3か	False	tester décompression 1E0014
+D1E0D74	BC8D74	0f	NNHtW	せせホんヲ	False	tester décompression 1E0014
+D1E1316	BC9316	Alpha39/46	NMpKtsrNstttls you mean by "humans"? 	せすれさんをわせをんんんよを<J:0EF><J:0C3>	False	tester décompression 1E1019
+D1E16B8	BC96B8	Alpha39/46	tNtNHqHms caused by the / monsters? 	んせんせホろホら<J:0EF>タ	False	tester décompression 1E1019
+D1E1C0A	BC9C0A	0f	Ht	ホん	False	tester décompression 1E1019
+D1E1D08	BC9D08	0f	 Well then, I'll / guess I'll just give you some / advice. 	国5	False	tester décompression 1E1019
+D1E2713	BCA713	0f	22about	22ありがとう	False	tester décompression 1E2502
+D1E3356	BCB356	Alpha39/46	i... any closer. / Run away, quickly. they	物ヴ物1アーマー	False	tester décompression 1E2502
+D1E3358	BCB358	0f	any closer. / Run away, quickly. they	物1アーマー	False	tester décompression 1E2502
+D1E49B7	BCC9B7	0f	Hb	ホェ	False	tester décompression 1E4897
+D1E4EBA	BCCEBA	0f	so scram. 	石べ	False	tester décompression 1E4897
+D1E4EC1	BCCEC1	0f	be is a failure! 	ェ<J:0EF>メ	False	tester décompression 1E4897
+D1E51BC	BCD1BC	0f	FL	フメ	False	tester décompression 1E4897
+D1E54AA	BCD4AA	0f	rer... N	死せせ	False	tester décompression 1E4897
+D1E6A41	BCEA41	0f	 /  / number	 /  / 山	False	tester décompression 1E5E1E
+D1E6ADE	BCEADE	0f	JK63	こさ63	False	tester décompression 1E5E1E
+D1E6C17	BCEC17	0f	66P0J0	66た0ミ0	False	tester décompression 1E5E1E
+D1E6D20	BCED20	0f	 / happenedIH / 	 / 険マホ / 	False	tester décompression 1E5E1E
+D1E7DA4	BCFDA4	0f	eJ2N / 	ュこ2せ / 	False	tester décompression 1E7D9C
+D1E8BD6	BD8BD6	0f	jenemyj / 	や初グ / 	False	tester décompression 1E8010
+D1E9821	BD9821	0f	MM	すす	False	tester décompression 1E977B
+D1EA9A1	BDA9A1	0f	.M	ょモ	False	tester décompression 1EA591
+D1EB9DD	BDB9DD	0f	use all sorts of attacks to / take advantage of your enemy. For / instance, fire will do especially silence	国 / 験	False	tester décompression 1EB835
+D1EC4B4	BDC4B4	0f	O5<F8:00>0	ユ5<F8:00>0	False	tester décompression 1EC239
+D1EC628	BDC628	0f	HN	ホせ	False	tester décompression 1EC239
+D1ECC96	BDCC96	0f	HN	ホせ	False	tester décompression 1EC239
+D1ECE18	BDCE18	0e01	 / I9S / U−	 / マ9ル / ロー	False	tester décompression 1EC239
+D1ED3DF	BDD3DF	0f	6t6	6ん6	False	tester décompression 1ED3C4
+D1ED415	BDD415	0e00	N0t / H 	せ0ん / ホ　	False	tester décompression 1ED3C4
+D1ED4FD	BDD4FD	Alpha39/46	d / <F8:0C03>. Welcome, one and all. J / i...  / 	物<J:010>ミ / 物ヴ / 	False	tester décompression 1ED3C4
+D1EDD8E	BDDD8E	Alpha39/46	Shall I teach you how to hit / 	<J:0F7><J:4FF>思<J:0EF>マホマホ助ん助んっせ66 /  / せ<J:0EF>マ	False	tester décompression 1ED3C4
+D1EDEAC	BDDEAC	0e01	 / S;0HW−2 / 0	 / ルシ0ホヲー2 / 0	False	tester décompression 1ED3C4
+D1EE21E	BDE21E	0f	=X / 	ソン / 	False	tester décompression 1ED3C4
+D1EE239	BDE239	0e01	0I920 / 6L−10	0マ920 / 6メー10	False	tester décompression 1ED3C4
+D1EE67A	BDE67A	0f	t+	ん＋	False	tester décompression 1EE2C3
+D1EEA2A	BDEA2A	0f	t+	ん＋	False	tester décompression 1EE2C3
+D1EEFB0	BDEFB0	0f	W−	ヲー	False	tester décompression 1EE2C3
+D1EF231	BDF231	0e81	e4	ま4	False	tester décompression 1EE2C3
+D1EF27D	BDF27D	0e01	0U−0	0ロー0	False	tester décompression 1EF271
+D1EF900	BDF900	0f	still pounding!	物ヘ	False	tester décompression 1EF271
+D1EFB00	BDFB00	0f	i... It0tIN4J	物ヴマん0んマせ4ミ	False	tester décompression 1EF271
+D1EFB02	BDFB02	0f	It0tIN4J	マん0んマせ4ミ	False	tester décompression 1EF271
+D1EFD4F	BDFD4F	0f	oHF	ズホフ	False	tester décompression 1EF271
+D1EFD56	BDFD56	0f	rats!!m / 	物界ら / 	False	tester décompression 1EF271
+D1EFE04	BDFE04	0f	come0	ジュラハ0	False	tester décompression 1EF271
+D1F0653	BE8653	0f	gP / fixed?  / fixed? 	ッヨ<J:0EF>と<J:0EF>と	False	tester décompression 1F0012
+D1F0FB8	BE8FB8	0f	IXA	マンヌ	False	tester décompression 1F0012
+D1F1612	BE9612	0f	did it! research squad 	国ヴ<J:0F7>5	False	tester décompression 1F10F5
+D1F1614	BE9614	0f	research squad 	<J:0F7>5	False	tester décompression 1F10F5
+D1F1682	BE9682	0f	ttHH	んんホホ	False	tester décompression 1F10F5
+D1F174C	BE974C	0f	CGRead	うき<J:300>	False	tester décompression 1F10F5
+D1F175F	BE975F	0e01	02K081060−1a	02ム081060ー1ゥ	False	tester décompression 1F10F5
+D1F22B0	BEA2B0	0f	]NH	チせホ	False	tester décompression 1F2244
+D1F27A7	BEA7A7	0f	=−=M	ソーソす	False	tester décompression 1F2244
+D1F2965	BEA965	0f	going	メイルちゃん	False	tester décompression 1F2244
+D1F2B6F	BEAB6F	0f	mn	ザジ	False	tester décompression 1F2244
+D1F2E09	BEAE09	0f	Gvt	ヘぃん	False	tester décompression 1F2244
+D1F3062	BEB062	0f	's2	ニ2	False	tester décompression 1F2244
+D1F3A1C	BEBA1C	Alpha39/46	2+I can / make something useful for you, pwhat	2＋日<J:0F5>れぁぁぁぁぁ	False	tester décompression 1F309D
+D1F40E4	BEC0E4	0f	 /  so I / can't buy them! 	 / <J:0EF> / 	False	tester décompression 1F3D6A
+D1F5E3F	BEDE3F	0f	Ht	ホん	False	tester décompression 1F4FD2
+D1F6C6E	BEEC6E	0f	I am? 	<J:0EF>へ	False	tester décompression 1F6748
+D1F713A	BEF13A	0f	tt	んん	False	tester décompression 1F704D
+D1FCC65	BFCC65	0f	x / lQ!x	ビ / ゴラ！ビ	False	statique, affichage à vérifier
+D1FF7AE	BFF7AE	0f	Npx	ヤれビ	False	statique, affichage à vérifier
+D200289	C08289	0f	 / t2t2H?	 / ん2ん2ホ？	False	tester décompression 200014
+D200454	C08454	0f	Read	<J:300>	False	tester décompression 200014
+D2008CE	C088CE	0f	 / J / 	 / こ / 	False	tester décompression 200014
+D200EAC	C08EAC	Alpha39/46	did it! them	国ヴアタック	False	tester décompression 200A7C
+D200EAE	C08EAE	0f	them	アタック	False	tester décompression 200A7C
+D2016D0	C096D0	0f	 want me to say?	<J:0F7>ヴ	False	tester décompression 200A7C
+D201863	C09863	0f	your Daddy? 0	<J:0F5>ー0	False	tester décompression 200A7C
+D20202A	C0A02A	Alpha39/46	? You don't have to go! I	物ホマ	False	tester décompression 200A7C
+D202265	C0A265	0f	1200 / Giv! young	<J:0EF>9得	False	tester décompression 200A7C
+D202F9D	C0AF9D	0f	1t1H6	1ん1ホ6	False	tester décompression 2027F3
+D202FD2	C0AFD2	0f	experiments	<J:201>	False	tester décompression 2027F3
+D203471	C0B471	0f	go, <F8:0C03>! 	物0	False	tester décompression 2027F3
+D2035F7	C0B5F7	0f	 vendors 	<J:0F7> / 	False	tester décompression 2027F3
+D204904	C0C904	0f	1t3	1ん3	False	tester décompression 2041E4
+D204D06	C0CD06	0f	j /  / LBBZtO	グ /  / しいいはんユ	False	statique, affichage à vérifier
+D20519B	C0D19B	0f	1t5	1ん5	False	tester décompression 204D09
+D2051FC	C0D1FC	0f	1X / 'sgG	1ン / ニッき	False	tester décompression 204D09
+D2056D8	C0D6D8	0f	1t1H6	1ん1ホ6	False	tester décompression 204D09
+D2059F8	C0D9F8	0f	!tq	！んろ	False	tester décompression 204D09
+D205EB3	C0DEB3	0f	's sons. 	死ヴ	False	tester décompression 204D09
+D2060FE	C0E0FE	0f	1t3	1ん3	False	tester décompression 204D09
+D2067BF	C0E7BF	0f	0F3	0か3	False	tester décompression 2064FF
+D2069B3	C0E9B3	0e01	1J0+−fuHI	1ミ0＋ーみぁホマ	False	tester décompression 2064FF
+D207567	C0F567	0f	HH	ホホ	False	tester décompression 2064FF
+D208A8A	C18A8A	0f	RP;/	つたシサ	False	tester décompression 208014
+D20934F	C1934F	0f	! Hurry and kill it!! 	物っ	False	tester décompression 208014
+D209659	C19659	0f	aaah!  vendors 	物7<J:0F7> / 	False	tester décompression 208014
+D2099FD	C199FD	0f	aaah!  vendors 	物7<J:0F7> / 	False	tester décompression 208014
+D20A18E	C1A18E	0f	H650	く650	False	tester décompression 209ABA
+D20A24B	C1A24B	0f	X  a while since I've seen a 	ン　石 / 	False	tester décompression 209ABA
+D20A2FD	C1A2FD	0f	 / Imeet	 / マ逃ヴ込	False	tester décompression 209ABA
+D20A301	C1A301	0f	meet	込	False	tester décompression 209ABA
+D20A9D5	C1A9D5	0f	proceedP1 /  / <F8:209D>Qcn	・ヨ1 /  / <F8:209D>ラへジ	False	tester décompression 209ABA
+D20ABC4	C1ABC4	0f	of the wind?	死こ	False	tester décompression 209ABA
+D20B08E	C1B08E	0f	2N2r6	2せ2わ6	False	tester décompression 209ABA
+D20B111	C1B111	0f	Ht	ホん	False	tester décompression 209ABA
+D20B631	C1B631	Alpha39/46	 / 8more.  well!! succumbing to darkness, probably. ced / training, head downstairs! 	 / 8石石逃逃命命<J:0F7><J:0F7>	False	statique, affichage à vérifier
+D20B68D	C1B68D	0f	BNBN−	いせいせー	False	tester décompression 20B632
+D20B9BE	C1B9BE	0f	tt	んん	False	tester décompression 20B632
+D20BCC7	C1BCC7	0f	 I WILL LET YOU PASS. 	<J:0EF>ん	False	tester décompression 20B632
+D20BE29	C1BE29	0f	N / 3P	せ / 3ヨ	False	tester décompression 20B632
+D20C5BA	C1C5BA	0f	ah... A kid	物ー<J:0F7>7	False	tester décompression 20B632
+D20C960	C1C960	0f	 I WILL LET YOU PASS. 	<J:0EF>ん	False	tester décompression 20B632
+D20CB2A	C1CB2A	0f	k /  / 1	ゲ /  / 1	False	statique, affichage à vérifier
+D20CEA8	C1CEA8	0f	1l1 love to my / beloved Mio! along	1よ1<J:0EF>こ<J:348>	False	tester décompression 20CB2D
+D20D1C3	C1D1C3	0f	 / g	 / ッ	False	tester décompression 20CB2D
+D20D933	C1D933	0f	1l1 love to my / beloved Mio! along	1よ1<J:0EF>こ<J:348>	False	tester décompression 20CB2D
+D20F3E2	C1F3E2	Alpha39/46	i... day, on / Piesura Hill! 	物ヴ物<J:0E1>	False	tester décompression 20F10E
+D20F3E4	C1F3E4	0f	day, on / Piesura Hill! 	物<J:0E1>	False	tester décompression 20F10E
+D20F771	C1F771	0f	pray / that your travels are uneventful. for a trip. Ciao! 	石ー<J:0F7>！	False	tester décompression 20F10E
+D210D13	C28D13	0f	Ht	ホん	False	tester décompression 210024
+D2110E6	C290E6	0f	 monster in this cave / for them. 	日5	False	tester décompression 210024
+D2111A4	C291A4	0f	J= / 	ミソ / 	False	tester décompression 210024
+D21198E	C2998E	0f	 <F8:0C02> isn't here... 	物物	False	tester décompression 21134A
+D2123D5	C2A3D5	0f	5tJ	5んこ	False	tester décompression 21134A
+D2127C4	C2A7C4	0f	go, <F8:0C03>! 	物0	False	tester décompression 212451
+D213D57	C2BD57	Alpha39/46	prob and so / our supplies aren't coming in.  / rG	<J:353><J:0F7>わ / わき	False	tester décompression 21333A
+D21420A	C2C20A	0f	ah... e Fly Catching game! Go! thappenedK / 	物ー逃助ん険さ / 	False	tester décompression 21333A
+D214235	C2C235	0f	HX2	ホン2	False	tester décompression 21333A
+D2145CE	C2C5CE	0f	number	山	False	tester décompression 21333A
+D2146DF	C2C6DF	Alpha39/46	i... day, on / Piesura Hill! 	物ヴ物<J:0E1>	False	tester décompression 21333A
+D2146E1	C2C6E1	0f	day, on / Piesura Hill! 	物<J:0E1>	False	tester décompression 21333A
+D21495A	C2C95A	0e81	zG	ゃき	False	tester décompression 21333A
+D21D258	C3D258	0f	6tNHt	6んせホん	False	tester décompression 21C52C
+D21D404	C3D404	0f	gotta	<J:3FC>	False	tester décompression 21C52C
+D21D90D	C3D90D	0f	kTXdO−	ゲとンほそー	False	tester décompression 21D473
+D21E302	C3E302	0f	6H6	6ホ6	False	tester décompression 21D473
+D21EB80	C3EB80	0f	5ming right towards us. / It's... it's huge!	5死5	False	tester décompression 21D473
+D21F080	C3F080	0f	stGF / 	をんヘフ / 	False	tester décompression 21EFB2
+D21F1EC	C3F1EC	0f	 / 6Ic!0	 / 6マォ！0	False	tester décompression 21EFB2
+D21F253	C3F253	Alpha39/46	prano, it has / the volume of an adult. JtJ / 0... 00mKt!&BU	石界ミんミ / 0物ム00らムん！がネな	False	tester décompression 21EFB2
+D21F58D	C3F58D	0f	about	ありがとう	False	tester décompression 21EFB2
+D21FBFC	C3FBFC	0f	NNNt	せせせん	False	tester décompression 21EFB2
+D21FE74	C3FE74	0f	there	世界樹	False	tester décompression 21EFB2
+D22428B	C4C28B	0f	KNo	ムせる	False	tester décompression 2234F7
+D22429F	C4C29F	0f	GNMNMt0t0	きせモせモん0ん0	False	tester décompression 2234F7
+D2247C4	C4C7C4	0f	eVG6G	まにき6き	False	tester décompression 2234F7
+D224A4A	C4CA4A	0f	!RtN	！つんせ	False	tester décompression 2234F7
+D2288DF	C588DF	0f	yL	ぉメ	False	tester décompression 2282DA
+D228980	C58980	0f	−NMHG	ーせすホヘ	False	tester décompression 2282DA
+D228C37	C58C37	0f	Z−	ィー	False	tester décompression 2282DA
+D228ED6	C58ED6	0f	another adventure! Come on! Don't / leave... 	物マ	False	tester décompression 2282DA
+D2291BD	C591BD	0f	H<3tc	ホス3んへ	False	tester décompression 2282DA
+D229EBF	C59EBF	0f	encourage him! Q0	物ニラ0	False	tester décompression 229EAA
+D22A241	C5A241	0f	research squad 	<J:0F7>5	False	tester décompression 229EAA
+D22A2F5	C5A2F5	0f	Queen / <F8:1A0A>And their	<J:0F7>6	False	tester décompression 229EAA
+D22AAA3	C5AAA3	0f	Uh... what are you trying	逃ー	False	tester décompression 22A9F4
+D22AD2A	C5AD2A	0f	i... 	物ヴ	False	tester décompression 22A9F4
+D22C1B3	C5C1B3	0f	tH2	んホ2	False	tester décompression 22B75C
+D22C2CF	C5C2CF	0f	Adventure	隠	False	tester décompression 22B75C
+D22C422	C5C422	0f	?N2gB86ZNfHz	？せ2むネ86はせョホベ	False	tester décompression 22B75C
+D22C641	C5C641	0f	 / J / 	 / ミ / 	False	tester décompression 22B75C
+D22C955	C5C955	0f	 / N / t / 	 / せ / ん / 	False	tester décompression 22B75C
+D232DAF	C6ADAF	f802	<F8:027F80>HJHI946	<F8:027F80>ホミホマ946	False	tester décompression 232CDD
+D232FE6	C6AFE6	0f	n>	ジセ	False	tester décompression 232CDD
+D2330C7	C6B0C7	0f	 / s7	 / を7	False	tester décompression 232CDD
+D23341C	C6B41C	0f	 to climb / it. We should be happy.	物ン	False	tester décompression 232CDD
+D233544	C6B544	0f	Take	<J:303>	False	tester décompression 232CDD
+D2335F0	C6B5F0	0f	HN	ホせ	False	tester décompression 232CDD
+D23674C	C6E74C	0e01	LI−0IJN1	メマー0マミせ1	False	tester décompression 2365DD
+D236750	C6E750	0e01	IJN1	マミせ1	False	tester décompression 2365DD
+D2368D6	C6E8D6	0f	uH / 	ぁホ / 	False	tester décompression 2365DD
+D236FA3	C6EFA3	0f	tM	んす	False	tester décompression 2365DD
+D23706A	C6F06A	0f	 the town of / Rekur, it seems. 	<J:0EF>せ	False	tester décompression 2365DD
+D23712C	C6F12C	0f	tR of / adventure! 	んリ<J:0EF>ッ	False	tester décompression 2365DD
+D2377AA	C6F7AA	Alpha39/46	i... =X even checked it yet! 	物ヴソン　<J:0EF>ミ	False	tester décompression 2365DD
+D2377AC	C6F7AC	0f	=X even checked it yet! 	ソン　<J:0EF>ミ	False	tester décompression 2365DD
+D237A63	C6FA63	0f	lMhM	ゴすガす	False	tester décompression 2365DD
+D23811A	C7811A	0f	=X0	ソン0	False	tester décompression 238024
+D23822B	C7822B	0f	GX /  / 	ヘン /  / 	False	tester décompression 238024
+D23832A	C7832A	0f	=X0	ソン0	False	tester décompression 238024
+D238692	C78692	0f	=X0	ソン0	False	tester décompression 238024
+D238951	C78951	0f	=X0	ソン0	False	tester décompression 238024
+D238C5E	C78C5E	0f	=X0	ソン0	False	tester décompression 238024
+D238D73	C78D73	0f	=X / 	ソン / 	False	tester décompression 238024
+D23965B	C7965B	0f	this... <F8:00>	物6<F8:00>	False	tester décompression 238024
+D23A496	C7A496	0f	 / t / H / 36<is doing okay... 	 / ん / ホ / 36ス<J:0EF>者	False	tester décompression 23A45F
+D23AA61	C7AA61	Alpha39/46	ed how / much fun it is to swim, I can't / just sit around! {	石ンツ	False	tester décompression 23A45F
+D23AEA9	C7AEA9	0e00	 / 7 / K / G /  / 	 / 7 / さ / ヘ /  / 	False	tester décompression 23A45F
+D23B3B3	C7B3B3	Alpha45	mIFK5	ザマフム5	False	tester décompression 23A45F
+D23B407	C7B407	0f	 / H / 	 / ホ / 	False	tester décompression 23A45F
+D23B42B	C7B42B	0f	 / t / E / H	 / ん / ヒ / ホ	False	tester décompression 23A45F
+D23B5E5	C7B5E5	0f	t / 2 /  / 0 / 020R0n2	ん / 2 /  / 0 / 020つ0り2	False	tester décompression 23A45F
+D23C12E	C7C12E	0f	66 / N1M1that	66 / せ1す1じっちゃん	False	tester décompression 23BD3F
+D23C153	C7C153	Alpha39/46	H0 so I / can't buy them! i / that throwing / things is more effective for damage.eyesthat throwing / things is more effective for damage.+6J−lk	ホ0<J:0EF> / ギ / <J:0F5>0転<J:0F5>0＋6こーよゆ	False	tester décompression 23BD3F
+D2400CB	C880CB	0f	HN	ホせ	False	tester décompression 24001A
+D240DAF	C88DAF	0f	IHI	マホマ	False	tester décompression 24086B
+D241222	C89222	0f	KNGNmtmt=H	させきせらんらんソホ	False	tester décompression 24086B
+D2419A5	C899A5	0f	 <F8:0C02> isn't here... 	物物	False	tester décompression 2418D6
+D242718	C8A718	0f	OOhappened	そそ険	False	tester décompression 242576
+D242964	C8A964	0e00	 / HHNNHH	 / ホホせせホホ	False	tester décompression 24293E
+D242C14	C8AC14	0e00	 / HHNNHH	 / ホホせせホホ	False	tester décompression 24293E
+D2446F5	C8C6F5	0f	ENENqUfP!	ヒせヒせろロみた！	False	statique, affichage à vérifier
+D245735	C8D735	0f	ENENqUfP7	ヒせヒせろロみた7	False	statique, affichage à vérifier
+D245927	C8D927	0f	'Tn6X	ゅレり6ね	False	statique, affichage à vérifier
+D245947	C8D947	0f	'Tn6X	ゅレり6ね	False	statique, affichage à vérifier
+D2460A7	C8E0A7	0f	'Tn6X	ゅレり6ね	False	statique, affichage à vérifier
+D248651	C98651	0f	Li<F8:00> / 0 / k / 8	メも<F8:00> / 0 / ゲ / 8	False	statique, affichage à vérifier
+D249146	C99146	0f	!tf	！んみ	False	tester décompression 2490C7
+D249363	C99363	0f	8NB's's	8せいニニ	False	tester décompression 2490C7
+D24974D	C9974D	Alpha39/46	? You don't have to go! Iit saying? FLtimes / of my grandfather's grandfather.t	物ホマ日＋フメ<J:0EF>石ん	False	tester décompression 2490C7
+D24A24C	C9A24C	0f	7F=	7フソ	False	tester décompression 2490C7
+D24B335	C9B335	0f	help. We're / thinking of setting out tomorrow. n	<J:0F7>ホジ	False	tester décompression 24B13A
+D24B3C0	C9B3C0	0f	5tM	5んす	False	tester décompression 24B13A
+D24B496	C9B496	0f	Ht	ホん	False	tester décompression 24B13A
+D24B78C	C9B78C	0f	JHt	ミホん	False	tester décompression 24B13A
+D24B9C4	C9B9C4	0f	ring me. X	逃ホン	False	tester décompression 24B13A
+D24CD23	C9CD23	0f	H[	ホタ	False	tester décompression 24C943
+D24D23B	C9D23B	0f	=6A4C0	ソ6ヌ4ノ0	False	tester décompression 24CFC4
+D24F6AD	C9F6AD	0f	FNA	かせヌ	False	tester décompression 24F67B
+D24FEB1	C9FEB1	0f	2O	2ユ	False	tester décompression 24F67B
+D252C4F	CAAC4F	0f	relax	巨	False	tester décompression 2520FE
+D2551A9	CAD1A9	0e81	!8E	！8ヒ	False	tester décompression 254A7C
+D2567BA	CAE7BA	Alpha39/46	m getting / sleepy... sealed in crystals. it to me though, I'll / have her back in shape in no time / flat.	物じ物ほ物ソ	False	tester décompression 2561FC
+D257419	CAF419	0f	EvenHPFendless, / horrible delusions? thanks<F8:0CFC>O	<J:307>ホヨか<J:0EF>？我<F8:0CFC>ユ	False	tester décompression 25714E
+D257608	CAF608	0f	62XJt	62ンミん	False	tester décompression 25714E
+D25E09A	CBE09A	0f	G to me!cG	ヘ<J:0F7>ーへき	False	statique, affichage à vérifier
+D25EA17	CBEA17	0f	i... 	物ヴ	False	tester décompression 25E449
+D260F17	CC8F17	0f	rer... rer... 	死せ死せ	False	tester décompression 2601AE
+D261052	CC9052	0f	h / H	ガ / ホ	False	tester décompression 260F28
+D261070	CC9070	0f	 / Babel Dome! o?>	物持ズ？セ	False	tester décompression 260F28
+D261284	CC9284	0f	 / Z / Read / 	 / は / <J:300> / 	False	tester décompression 260F28
+D2612D2	CC92D2	Alpha39/46	de==ock / before entering! too! 	ほまソソ国ゆ国じ	False	tester décompression 260F28
+D26168B	CC968B	0f	 / 60 / I /  /  / uI2L / 1S7	 / 60 / マ /  /  / ぁマ2メ / 1て7	False	statique, affichage à vérifier
+D26346A	CCB46A	0f	d... 	物ぜ	False	tester décompression 263050
+D263F9F	CCBF9F	0f	I2IuI	マ2マぁマ	False	tester décompression 263050
+D264621	CCC621	0e01	M0G0	す0ヘ0	False	tester décompression 263050
+D264709	CCC709	0f	 Ciao! Y	物サァ	False	tester décompression 263050
+D264A9F	CCCA9F	0f	rning! A?weapon. 	物声あ？命 / 	False	tester décompression 264A2C
+D264AC1	CCCAC1	0f	Yeah!  / 	死　 / 	False	tester décompression 264A2C
+D264D52	CCCD52	0f	the sky like this at night? 	逃 / 	False	tester décompression 264A2C
+D265B65	CCDB65	0f	d... 	物ぜ	False	tester décompression 264A2C
+D268182	CD8182	0f	pG	ゼヘ	False	statique, affichage à vérifier
+D269CD7	CD9CD7	0f	? / N / t / H0H6	？ / せ / ん / ホ0ホ6	False	statique, affichage à vérifier
+D26A419	CDA419	0f	T / 	と / 	False	statique, affichage à vérifier
+D26B484	CDB484	0f	N4	ヤ4	False	statique, affichage à vérifier
+D26B817	CDB817	Alpha39/46	86422I%Huntil I fell off. experiments;0PSTE	86422マコく逃1<J:201>シ0たルレお	False	statique, affichage à vérifier
+D26BB61	CDBB61	f00000	=XJ0NtC / 	ソンミ0ヤんう / 	False	statique, affichage à vérifier
+D26BC77	CDBC77	0f	?!?!2!−7J23 / 	？！？！2！ー7ミ23 / 	False	statique, affichage à vérifier
+D26C1D9	CDC1D9	0f	nNP05investigationinvestigation	ジせヨ05丘丘	False	statique, affichage à vérifier
+D26C6C0	CDC6C0	0f	your Daddy? 	<J:0F5>ー	False	statique, affichage à vérifier
+D26CAA2	CDCAA2	0f	 / t1G8	 / ん1ヘ8	False	statique, affichage à vérifier
+D26D686	CDD686	0f	HIHI	ホマホマ	False	statique, affichage à vérifier
+D26F4D4	CDF4D4	0f	JR06I4H	ミつ06マ4く	False	statique, affichage à vérifier
+D26FAC6	CDFAC6	0f	j+l8m−iQa	グ＋ゴ8ザーギちゥ	False	statique, affichage à vérifier
+D2729EB	CEA9EB	0e81	 0&d	　0がャ	False	tester décompression 2725B5
+D2743A3	CEC3A3	0f	 / t / 	 / ん / 	False	tester décompression 274129
+D2744A0	CEC4A0	0f	 / t2	 / ん2	False	tester décompression 274129
+D274D20	CECD20	0f	Qh5	ちガ5	False	tester décompression 274129
+D274DF8	CECDF8	0e01	VJ	にミ	False	tester décompression 274129
+D275127	CED127	0f	HI	ホマ	False	tester décompression 274129
+D27533B	CED33B	0f	A kid	<J:0F7>7	False	tester décompression 274129
+D2762B2	CEE2B2	0f	1DDkEd /  /   / 	1ええゲヒャ /  / 　 / 	False	statique, affichage à vérifier
+D276F34	CEEF34	0f	I / 	マ / 	False	tester décompression 2762BA
+D278F53	CF8F53	0f	YVg	ァにッ	False	tester décompression 278028
+D27B970	CFB970	0f	J4 / 4 /  / 	ミ4 / 4 /  / 	False	statique, affichage à vérifier
+D27D65E	CFD65E	0e81	41I9J41M*I	41マ9ミ41モぎマ	False	tester décompression 27CBA0
+D27E89B	CFE89B	0e01	YVN0!irLH1	のワせ0！ギわメホ1	False	tester décompression 27E855
+D27EEB0	CFEEB0	0e00	M0!KndCK	す0！さりほノム	False	tester décompression 27ED7F
+D27F38F	CFF38F	0e00	g / 4CA kid	ッ / 4ノ<J:0F7>7	False	tester décompression 27ED7F
+D27F494	CFF494	0f	=3'!Wq	ソ3ゅ！ヲろ	False	tester décompression 27ED7F
+D27F4BE	CFF4BE	0f	 / NI802I42H / 	 / せマ802マ42ホ / 	False	tester décompression 27F4B4
+D27F4F6	CFF4F6	0f	I02N	マ02せ	False	tester décompression 27F4B4
+D280C1B	D08C1B	0e00	0Ir84 / 7	0マダ84 / 7	False	tester décompression 28002E
+D28158C	D0958C	0f	jsrK0	グヂわム0	False	tester décompression 28002E
+D281D37	D09D37	0f	 / H2	 / ホ2	False	tester décompression 281C1E
+D28234A	D0A34A	0f	jsrK0	グヂわム0	False	tester décompression 281C1E
+D2830FF	D0B0FF	0f	jsrK0	グヂわム0	False	tester décompression 281C1E
+D283B38	D0BB38	0f	 want me to say?	<J:0F7>ヴ	False	tester décompression 283A75
+D283F86	D0BF86	0f	fight with your grand-father?7 vendors 	<J:0F7>か7<J:0F7> / 	False	tester décompression 283E59
+D284119	D0C119	0f	xXC	ビンノ	False	tester décompression 283E59
+D284128	D0C128	Alpha39/46	 to climb / it. We should be happy.=	物ンソ	False	tester décompression 283E59
+D28485E	D0C85E	0f	GH	ヘホ	False	tester décompression 283E59
+D284A26	D0CA26	0f	as a reward? 	<J:0F7><J:0D8>	False	tester décompression 283E59
+D284FF2	D0CFF2	0e01	RJn2	つミり2	False	tester décompression 284F7A
+D285195	D0D195	0f	00II	00ママ	False	tester décompression 284F7A
+D285C35	D0DC35	0f	VX	ワン	False	tester décompression 285599
+D285C9B	D0DC9B	0f	this... Adventuresitting\k	物6隠<J:388>トゲ	False	tester décompression 285599
+D2861E2	D0E1E2	0f	tt	んん	False	tester décompression 285599
+D2866C6	D0E6C6	0f	MNFNtt0	すせかせんん0	False	tester décompression 286318
+D286F9E	D0EF9E	0f	EL	ヒメ	False	tester décompression 286DE4
+D287C9A	D0FC9A	0e00	d605k0hpJ6lt	ャ605ゲ0ガれミ6ゴん	False	tester décompression 287C91
+D2880C1	D180C1	0f	RtZ	つんィ	False	tester décompression 288018
+D288A7A	D18A7A	0f	RtZ	つんィ	False	tester décompression 288018
+D288D82	D18D82	0f	RtZ	つんィ	False	tester décompression 288018
+D289172	D19172	0f	−N / 	ーせ / 	False	tester décompression 288018
+D2891CE	D191CE	0f	come0	ジュラハ0	False	tester décompression 288018
+D289471	D19471	0f	e0	ま0	False	tester décompression 288018
+D28963F	D1963F	0f	rats!!m / 	物界ら / 	False	tester décompression 288018
+D2896E2	D196E2	0f	 soon? 	石＋	False	tester décompression 288018
+D289822	D19822	0e01	0U−0	0ロー0	False	tester décompression 289816
+D289EA5	D19EA5	0f	still pounding!	物ヘ	False	tester décompression 289816
+D28A112	D1A112	0f	 / N / tuHIH / 	 / せ / んぁホマホ / 	False	tester décompression 289816
+D28A343	D1A343	f802	<F8:02FC81>0KCI02	<F8:02FC81>0ムうマ02	False	tester décompression 289816
+D28B4BA	D1B4BA	0f	=G	ソヘ	False	tester décompression 28AE77
+D28D254	D1D254	0f	22GGeeN	22ききまませ	False	tester décompression 28C487
+D28DFBF	D1DFBF	0f	ek	まゲ	False	tester décompression 28DC0C
+D28E80F	D1E80F	0f	A6	ヌ6	False	tester décompression 28DC0C
+D28E98D	D1E98D	0f	[Xshinyabout	タン<J:38F>ありがとう	False	tester décompression 28DC0C
+D28EBA3	D1EBA3	0f	7?Mv	7？モぃ	False	tester décompression 28DC0C
+D28F6FA	D1F6FA	0f	thing it was about, he'd give me a / good smack. <F8:00>	逃5<F8:00>	False	tester décompression 28F6B5
+D28F84A	D1F84A	Alpha39/46	  / I / still pounding!I	　 / マ / 物ヘマ	False	tester décompression 28F6B5
+D29013B	D2813B	0f	 the town of / Rekur, it seems.  / 	<J:0EF>せ / 	False	tester décompression 290020
+D2902B5	D282B5	0f	monks 	<J:0F7>2	False	tester décompression 290020
+D291811	D29811	0f	Ldt%	メほヅコ	False	tester décompression 2916D0
+D291823	D29823	0f	NX	せン	False	tester décompression 2916D0
+D29196B	D2996B	0f	!X!M+mLHIHI	！ン！す＋ザしホマホマ	False	tester décompression 2916D0
+D291D5E	D29D5E	0f	suH / OQK / [0r2X0t2	をぁホ / ユラさ / タ0ダ2ン0ん2	False	tester décompression 2916D0
+D292985	D2A985	0f	HF	ホか	False	tester décompression 2916D0
+D292A10	D2AA10	Alpha39/46	age / from the fairies. age / from the fairies. what!? gesty... . I guess I'll just have to go / home. t giving you any / more. P{HX	逃<J:0E4>逃<J:0E4>石思石声石行石リヨツホン	False	tester décompression 2916D0
+D2930A7	D2B0A7	0f	N3F	ヤ3フ	False	tester décompression 2916D0
+D293276	D2B276	0f	qqDA	ろろハヌ	False	tester décompression 29316A
+D2938B6	D2B8B6	0f	 want me to say?	<J:0F7>ヴ	False	tester décompression 29316A
+D293D37	D2BD37	0f	C3!3−542	う3！3ー542	False	tester décompression 29316A
+D293E6B	D2BE6B	0f	N3F	ヤ3フ	False	tester décompression 29316A
+D29448B	D2C48B	0e00	hU / 6.	めロ / 6ょ	False	tester décompression 293ED5
+D29523C	D2D23C	0f	8NGtG / 	8せきんき / 	False	tester décompression 294FB8
+D2959E8	D2D9E8	Alpha39/46	 want me to say?Queen / <F8:1A0A>And theirEvenqueenDhere it is. 	<J:0F7>ヴ<J:0F7>6<J:307>皮ハ<J:0EF>い	False	tester décompression 294FB8
+D2959EA	D2D9EA	0f	Queen / <F8:1A0A>And theirEvenqueenDhere it is. 	<J:0F7>6<J:307>皮ハ<J:0EF>い	False	tester décompression 294FB8
+D296283	D2E283	0f	ares and / start crying, then I can't sleep.	<J:0EF>魔	False	tester décompression 294FB8
+D296E74	D2EE74	0f	 the town of / Rekur, it seems. 2	<J:0EF>せ2	False	tester décompression 29682B
+D2980D6	D380D6	0f	 / N / NOtetDH	 / せ / せそんまんハホ	False	statique, affichage à vérifier
+D298736	D38736	0f	2r0G7HG	2わ0ヘ7ホき	False	statique, affichage à vérifier
+D298AF7	D38AF7	0f	beast was resurrected that laid waste	物き	False	statique, affichage à vérifier
+D298C79	D38C79	0f	beast was resurrected that laid waste	物き	False	statique, affichage à vérifier
+D298DF9	D38DF9	0f	beast was resurrected that laid waste	物き	False	statique, affichage à vérifier
+D298E3E	D38E3E	0f	66J101MLO01T0	66ミ101モメユ01レ0	False	statique, affichage à vérifier
+D29983A	D3983A	0f	HNHH	くせホホ	False	statique, affichage à vérifier
+D29A818	D3A818	0f	FNNM	かせせす	False	statique, affichage à vérifier
+D29BA95	D3BA95	0f	Hn	ホジ	False	statique, affichage à vérifier
+D29C69E	D3C69E	0f	GN /  /  /  / NU'sBL	きせ /  /  /  / せなニネし	False	statique, affichage à vérifier
+D29C6B5	D3C6B5	0f	kLthat	ゆメじっちゃん	False	statique, affichage à vérifier
+D29C6BC	D3C6BC	0f	FK0	フム0	False	statique, affichage à vérifier
+D29C7BC	D3C7BC	0f	00 /  / Gour SP	00 /  / き<J:0F7>う	False	statique, affichage à vérifier
+D29C91E	D3C91E	0f	BNrH	いせわく	False	statique, affichage à vérifier
+D29CAF1	D3CAF1	0f	? / We're quite proud of it. for Marilyn. promise	<J:0F7>ほ<J:0F7>カ<J:3E1>	False	statique, affichage à vérifier
+D29CEB2	D3CEB2	0f	6600 /  / 006600 /  / R5 / 	6600 /  / 006600 /  / リ5 / 	False	statique, affichage à vérifier
+D29CF1E	D3CF1E	0f	BN /  /  /  / 	いせ /  /  /  / 	False	statique, affichage à vérifier
+D29DD92	D3DD92	0f	−−6666220022 /  / "S56 / 0L0J20	ーー6666220022 /  / キル56 / 0メ0ミ20	False	statique, affichage à vérifier
+D29DDB6	D3DDB6	0f	KLKL	ムメムメ	False	statique, affichage à vérifier
+D29ED3A	D3ED3A	0f	 / NOtP	 / せそんた	False	statique, affichage à vérifier
+D29EDAA	D3EDAA	0f	 / 2 /  /  /  / GHHH	 / 2 /  /  /  / ヘホホホ	False	statique, affichage à vérifier
+D29F294	D3F294	0f	MHt	すホん	False	statique, affichage à vérifier
+D29F618	D3F618	0f	 / N3Hm	 / せ3ホら	False	statique, affichage à vérifier
+D29F7B2	D3F7B2	0f	 / t / 	 / ん / 	False	statique, affichage à vérifier
+D2A083A	D4883A	0f	 / t / H / 	 / ん / ホ / 	False	statique, affichage à vérifier
+D2A08C1	D488C1	f00000	 /  /  /  /  / 0 /  /  / N /  /  /  /  / 0 / 6 / t / 	 /  /  /  /  / 0 /  /  / せ /  /  /  /  / 0 / 6 / ん / 	False	statique, affichage à vérifier
+D2A0901	D48901	f00000	 /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  / 0 / 2 / 2050−949DE8 / 	 /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  /  / 0 / 2 / 2050ー949えお8 / 	False	statique, affichage à vérifier
+D2A0B2E	D48B2E	0f	 /  /  /  /  /  /  /  /  /  / 66HH	 /  /  /  /  /  /  /  /  /  / 66ホホ	False	statique, affichage à vérifier
+D2A0B42	D48B42	0f	NNtt	せせんん	False	statique, affichage à vérifier
+D2A0C85	D48C85	0f	 / N / H / 	 / せ / ホ / 	False	statique, affichage à vérifier
+D2A1C28	D49C28	0f	MNFH	すせフホ	False	statique, affichage à vérifier
+D2A23A4	D4A3A4	Alpha39/46	's going to / eat us. whatFLnumber{X6	命？ぁぁぁぁぁフメ山ツン6	False	statique, affichage à vérifier
+D2A2452	D4A452	0f	FHU	フホロ	False	statique, affichage à vérifier
+D2A461A	D4C61A	0f	qtmore. UX /  /  /  / II <F8:0C02> isn't here... −	ろん石石ロン /  /  /  / ママ物物ー	False	statique, affichage à vérifier
+D2A490E	D4C90E	0f	9+HI	9＋ホマ	False	statique, affichage à vérifier
+D2A4F94	D4CF94	0f	mt=	らんソ	False	statique, affichage à vérifier
+D2A5997	D4D997	0f	trF ridiculous!	んわフ死死	False	statique, affichage à vérifier
+D2A88EA	D588EA	0f	 / svJ	 / をぃミ	False	tester décompression 2A801A
+D2A8D3D	D58D3D	0f	1N8	1せ8	False	tester décompression 2A8928
+D2A9994	D59994	0f	47376J0HmI	47376こ0くザマ	False	tester décompression 2A90E4
+D2AA4FA	D5A4FA	0e81	−I / E	ーけ / ヒ	False	tester décompression 2AA3C4
+D2ACFFD	D5CFFD	0f	... e monster's work. oN	物 / 物ずズせ	False	tester décompression 2AC7E0
+D2AF492	D5F492	0f	 / f / Ex	 / ョ / ヒぇ	False	tester décompression 2AE7E9
+D2AF64C	D5F64C	0f	go, <F8:0C03>! 	物0	False	tester décompression 2AE7E9
+D2B1825	D69825	0f	Ht	ホん	False	tester décompression 2B03A4
+D2B2CD7	D6ACD7	0f	eeek! 	物9	False	tester décompression 2B1B36
+D2B2DBA	D6ADBA	0f	Ht	ホん	False	tester décompression 2B1B36
+D2B365B	D6B65B	0f	tH	んホ	False	tester décompression 2B30CB
+D2B3EAB	D6BEAB	0f	3Even / 1H0J /  / 	3<J:307> / 1ホ0ミ /  / 	False	tester décompression 2B30CB
+D2B4269	D6C269	0f	tNHt /  / OK0sv	んせホん /  / そさ0をぃ	False	tester décompression 2B4151
+D2B56C6	D6D6C6	0f	 / 1 / l / O /  / 	 / 1 / よ / そ /  / 	False	tester décompression 2B55BC
+D2B5927	D6D927	0f	e Burning / Sword. 	物を	False	tester décompression 2B55BC
+D2B5933	D6D933	0f	could / have stayed hidden. 	石使	False	tester décompression 2B55BC
+D2B5B87	D6DB87	0f	Ho	ホズ	False	tester décompression 2B55BC
+D2B6E2B	D6EE2B	0f	A60	ヌ60	False	tester décompression 2B55BC
+D2B6F37	D6EF37	0f	2!6!676IJuN / 	2！6！676マミぁせ / 	False	tester décompression 2B55BC
+D2B70D3	D6F0D3	0f	−NM	ーせす	False	tester décompression 2B55BC
+D2B749A	D6F49A	0f	IHIH0	マホマホ0	False	tester décompression 2B714A
+D2B7675	D6F675	0f	 /  / NO	 /  / せそ	False	tester décompression 2B714A
+D2B787E	D6F87E	0f	 / 3L	 / 3メ	False	tester décompression 2B779B
+D2B8626	D78626	0f	HMAH	くすヌホ	False	tester décompression 2B8018
+D2B8CD4	D78CD4	0f	 / wu==ss	 / ぅぁソソをを	False	tester décompression 2B8018
+D2BA7C6	D7A7C6	0f	RtZ	つんィ	False	tester décompression 2BA7BB
+D2BAAE9	D7AAE9	0f	RtZ	つんィ	False	tester décompression 2BA7BB
+D2BB598	D7B598	0f	RtZ	つんィ	False	tester décompression 2BA7BB
+D2BB6BB	D7B6BB	0f	−N / 	ーせ / 	False	tester décompression 2BA7BB
+D2BB976	D7B976	0f	 NM	　せす	False	tester décompression 2BA7BB
+D2BC7FD	D7C7FD	0f	Hn	ホジ	False	tester décompression 2BC221
+D2BC9A5	D7C9A5	0f	NH	せホ	False	tester décompression 2BC221
+D2BCAF9	D7CAF9	0f	2t6HN	2ん6ホせ	False	tester décompression 2BC221
+D2BCCCF	D7CCCF	Alpha39/46	 two. The forces / of darkness are seeking them out / as we speak... Dn	物3ハジ	False	tester décompression 2BC221
+D2BCFC1	D7CFC1	0f	ONutIH / 	そせぁんマホ / 	False	tester décompression 2BC221
+D2BCFEA	D7CFEA	0f	630your	630じゃない	False	tester décompression 2BC221
+D2BD280	D7D280	0f	 9D− CdN	　9えー　ノャせ	False	tester décompression 2BC221
+D2BD649	D7D649	0f	leash / bonus power when attacking, and / evade lets you avoid attacks. 	<J:0F7>命	False	tester décompression 2BD637
+D2BD95D	D7D95D	0f	 the town of / Rekur, it seems. M	<J:0EF>せす	False	tester décompression 2BD637
+D2BD9DF	D7D9DF	0f	day, on / Piesura Hill! 	物<J:0E1>	False	tester décompression 2BD637
+D2BDB00	D7DB00	0f	mn	ザジ	False	tester décompression 2BD637
+D2BDB99	D7DB99	0f	{24J	ツ24ミ	False	tester décompression 2BD637
+D2BDBBE	D7DBBE	0f	, we'd plant / the Sword Sprout. sweet	物5<J:100>	False	tester décompression 2BD637
+D2C00EB	D880EB	0f	 want me to say?	<J:0F7>ヴ	False	tester décompression 2C001A
+D2C0EA8	D88EA8	0f	N07n7mPt0	せ07り7らヨん0	False	tester décompression 2C001A
+D2C131D	D8931D	0f	a+Teleport Trap7kq	ゥ＋全7ゲろ	False	tester décompression 2C001A
+D2C18C3	D898C3	0f	ri-ri-ri-riiiiii. A0!6	日4ヌ0！6	False	tester décompression 2C001A
+D2C1A26	D89A26	0f	nN	ジせ	False	tester décompression 2C001A
+D2C1D88	D89D88	0f	rer... M	死せす	False	tester décompression 2C001A
+D2C1EE2	D89EE2	0f	 / O72	 / ユ72	False	tester décompression 2C1E78
+D2C20FB	D8A0FB	0f	ObpZI	そふゼはけ	False	tester décompression 2C1E78
+D2C26B2	D8A6B2	0e01	this time! Try / again! zM!?	命ミゃモ！？	False	tester décompression 2C1E78
+D2C3DCD	D8BDCD	0f	Ht	ホん	False	tester décompression 2C393A
+D2C4D1D	D8CD1D	0e01	 / RjK / UtRI3	 / リグム / ロんリけ3	False	tester décompression 2C393A
+D2C7189	D8F189	0e01	s no / way he could've... N+	物ヨせ＋	False	tester décompression 2C5B07
+D2C72CA	D8F2CA	0f	what	ぁぁぁぁぁ	False	tester décompression 2C7212
+D2C7AC5	D8FAC5	0f	3R	3つ	False	tester décompression 2C7A8C
+D2CB0D6	D9B0D6	0e01	 / SF20	 / ルフ20	False	tester décompression 2CB04E
+D2CB52F	D9B52F	0f	 / N	 / せ	False	tester décompression 2CB04E
+D2CC276	D9C276	0f	them	アタック	False	tester décompression 2CB04E
+D2CC2E3	D9C2E3	0f	tc MgNdS	ヅへ　すッせほて	False	tester décompression 2CB04E
+D2CCCBC	D9CCBC	0f	 /  / q	 /  / ろ	False	tester décompression 2CC617
+D2CDEBA	D9DEBA	0f	must overcome them. become Guardians 	物む死ょ	False	tester décompression 2CDE07
+D2CDFA5	D9DFA5	f802	<F8:02FA09>Sorry for being so )?	<F8:02FA09>逃ムぶ？	False	tester décompression 2CDE07
+D2D26B4	DAA6B4	Alpha39/46	Gm / hurry and find your grandfather! 	きら逃石	False	tester décompression 2D2650
+D2D2962	DAA962	0f	tt	んん	False	tester décompression 2D2650
+D2D34E1	DAB4E1	0f	 / n / 	 / ジ / 	False	tester décompression 2D2650
+D2D40E7	DAC0E7	0f	tt	んん	False	tester décompression 2D4007
+D2D42C5	DAC2C5	0f	night... night... +	声せ声せ＋	False	tester décompression 2D4007
+D2D470C	DAC70C	0f	tt	んん	False	tester décompression 2D4007
+D2D4880	DAC880	0f	tt	んん	False	tester décompression 2D4007
+D2D4AB0	DACAB0	0f	77H	77ホ	False	tester décompression 2D4007
+D2D4BB3	DACBB3	0f	n well!! 	ジ逃逃	False	tester décompression 2D4007
+D2D4CC7	DACCC7	0f	e6m	ま6ら	False	tester décompression 2D4007
+D2D8352	DB8352	0f	 /  / K1	 /  / さ1	False	tester décompression 2D830A
+D2D88C4	DB88C4	0f	IH0	マホ0	False	tester décompression 2D830A
+D2D8AAF	DB8AAF	0f	eyes	転	False	tester décompression 2D830A
+D2D92D7	DB92D7	0f	... this	物 / ハバルトさん	False	tester décompression 2D830A
+D2DB3BC	DBB3BC	0f	!th	！んめ	False	tester décompression 2DAE1F
+D2DB3DF	DBB3DF	0f	tN	んせ	False	tester décompression 2DAE1F
+D2DBA64	DBBA64	0f	66n	66ジ	False	tester décompression 2DAE1F
+D2DC3E8	DBC3E8	0f	 / H / 	 / ホ / 	False	tester décompression 2DC14E
+D2E22B5	DCA2B5	0f	s our dad? 	<J:0EF>す	False	tester décompression 2E1AB6
+D2E3741	DCB741	0f	'sm	ニら	False	tester décompression 2E2C2D
+D2E3A7F	DCBA7F	0f	NNLNK	せせしせム	False	tester décompression 2E39B6
+D2E4766	DCC766	0f	C! / 	う！ / 	False	tester décompression 2E3B72
+D2E4D59	DCCD59	0f	7 a while since I've seen a 	7石 / 	False	tester décompression 2E3B72
+D2E51BB	DCD1BB	0f	dream	<J:30F>	False	tester décompression 2E4DBA
+D2E54F0	DCD4F0	0f	 <F8:0C02> isn't here... 6	物物6	False	tester décompression 2E4DBA
+D2E56F1	DCD6F1	0f	hH0	めく0	False	tester décompression 2E4DBA
+D2E56FE	DCD6FE	0f	jNcN	やせへせ	False	tester décompression 2E4DBA
+D2E6EB6	DCEEB6	0f	Jn0NI#y	ミジ0せマクぉ	False	tester décompression 2E6D02
+D2E70B2	DCF0B2	0f	6H / 	6ホ / 	False	tester décompression 2E6D02
+D2E715E	DCF15E	0f	 / NI0b−2 /  / 	 / せマ0ェー2 /  / 	False	tester décompression 2E6D02
+D2E75FF	DCF5FF	0f	m / 0NI0Qshield, but −G /  / 	ザ / 0せマ0ラ<J:0F5>ローき /  / 	False	tester décompression 2E6D02
+D2E781D	DCF81D	0f	0+2L2F2	0＋2し2フ2	False	tester décompression 2E6D02
+D2E7C48	DCFC48	0f	XKHKH	ンムホムホ	False	tester décompression 2E6D02
+D2E8966	DD8966	0f	that / 0 / 	じっちゃん / 0 / 	False	statique, affichage à vérifier
+D2EAC28	DDAC28	0f	NlRxN PDwAccording /  / 40 / O /  / K2L / 117	ヤよリビヤ　ヨハバ<J:2D8> /  / 40 / そ /  / ム2メ / 117	False	statique, affichage à vérifier
+D2ED39B	DDD39B	0f	QVback to health.  / 40 / O /  / K2L / 117	ラワ<J:0F5> /  / 40 / そ /  / ム2メ / 117	False	statique, affichage à vérifier
+D2F448C	DEC48C	Alpha39/46	OVYall the / monsters about these days, it'd be / better if you took your time in 	そにァ<J:0F7>マ	False	tester décompression 2F4025
+D2F521E	DED21E	0f	ttG	んんヘ	False	tester décompression 2F5076
+D2F56D1	DED6D1	0f	as a reward? 	<J:0F7><J:0D8>	False	tester décompression 2F5696
+D2F6E75	DEEE75	0f	t/eD / 	ヅサュえ / 	False	tester décompression 2F5A61
+D2F7804	DEF804	0f	ALhqhq	あしめろめろ	False	tester décompression 2F74BC
+D2F80AE	DF80AE	0f	?KNGFK0K	？させきかム0ム	False	tester décompression 2F8020
+D2F8171	DF8171	0f	KK3	ムさ3	False	tester décompression 2F8020
+D2FA8B6	DFA8B6	0f	 /     Eh?     Uki?    Eh?     Uki?	 / <J:0EF>物<J:0EF>物	False	tester décompression 2FA6B4
+D2FC1C0	DFC1C0	Alpha39/46	rry anymore! / Jeez... 3W[−the sky like this at night? 	物<J:304>ヲター逃 / 	False	tester décompression 2FBC55
+D2FCF4D	DFCF4D	0e81	JJ / 0\LN8	こミ / 0トメせ8	False	tester décompression 2FCF11
+D2FCF77	DFCF77	0e81	J2t	こ2ん	False	tester décompression 2FCF11
+D2FCFB2	DFCFB2	0e81	L4z	し4ゃ	False	tester décompression 2FCF11
+D2FDA2B	DFDA2B	0f	YX3NSHpNS	ァン3せてホれせて	False	tester décompression 2FCF11
+D2FF39B	DFF39B	0f	KnJl0	ムりミゴ0	False	tester décompression 2FF2EC
+D2FF5EF	DFF5EF	0f	 /  / HI	 /  / ホマ	False	tester décompression 2FF2EC

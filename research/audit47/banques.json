@@ -1,0 +1,2018 @@
+[
+ {
+  "lang": "EN",
+  "pc": "000000",
+  "bank": "80",
+  "sha256": "cf80c5859fef117ff84db0818d5cea7dc462145e14336dc1a33d1a9d14638d95",
+  "different": 26,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "EN",
+  "pc": "008000",
+  "bank": "81",
+  "sha256": "ac788762ee58a47b2412a0f6216cb904dec81a9c83df2db57820ec915b9e1855",
+  "different": 191,
+  "cat": 0,
+  "pistes_EN": 1
+ },
+ {
+  "lang": "EN",
+  "pc": "010000",
+  "bank": "82",
+  "sha256": "977b7b72832be8d7c8f37c1fea6a8054c5e554fc66718915036b7fe6658fd5c1",
+  "different": 1031,
+  "cat": 14,
+  "pistes_EN": 2
+ },
+ {
+  "lang": "EN",
+  "pc": "018000",
+  "bank": "83",
+  "sha256": "66389cfb34829726c0f79bee4a244ded87e2b31b2ac279697b27ebecb9f0a0d6",
+  "different": 973,
+  "cat": 30,
+  "pistes_EN": 6
+ },
+ {
+  "lang": "EN",
+  "pc": "020000",
+  "bank": "84",
+  "sha256": "74f027d9703b49410a121155d89580896a3d308e7be2e2940121aaf5ea9c7789",
+  "different": 1375,
+  "cat": 2,
+  "pistes_EN": 32
+ },
+ {
+  "lang": "EN",
+  "pc": "028000",
+  "bank": "85",
+  "sha256": "5314f766f3013cb14c490cda0fc9360c3eafec0a32a94c4960e88441843e21cf",
+  "different": 3267,
+  "cat": 140,
+  "pistes_EN": 16
+ },
+ {
+  "lang": "EN",
+  "pc": "030000",
+  "bank": "86",
+  "sha256": "5fdaa23729d93064966b035b8e29b471b2acc794a54e778c4540ab95b22c599a",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 10
+ },
+ {
+  "lang": "EN",
+  "pc": "038000",
+  "bank": "87",
+  "sha256": "627d649317d3784ea6e0e175c0e36edd6e929a102ec48881597cfd7acdd0c278",
+  "different": 296,
+  "cat": 9,
+  "pistes_EN": 5
+ },
+ {
+  "lang": "EN",
+  "pc": "040000",
+  "bank": "88",
+  "sha256": "a57f4d2c4479a4755c31bab862f46d21d83e0d118bd36d44e763ada337b58013",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "048000",
+  "bank": "89",
+  "sha256": "8f93842011bda1e1c377d93f98bae09f1e9480c51e2136e450585ade746d3c96",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "050000",
+  "bank": "8A",
+  "sha256": "24aaca76cbaebe751d19ed99fe39cb3b7fc97e385ee198fb546705f97b81db80",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 1
+ },
+ {
+  "lang": "EN",
+  "pc": "058000",
+  "bank": "8B",
+  "sha256": "f0c71f58359ab305ea22042540916b18e4cac620c954504745bd4d0c8463b314",
+  "different": 2039,
+  "cat": 62,
+  "pistes_EN": 24
+ },
+ {
+  "lang": "EN",
+  "pc": "060000",
+  "bank": "8C",
+  "sha256": "eac9930f79f0f5984cf33ae45f3a01cd9ba8dd341c417477e345efc2d90b8d45",
+  "different": 0,
+  "cat": 1,
+  "pistes_EN": 32
+ },
+ {
+  "lang": "EN",
+  "pc": "068000",
+  "bank": "8D",
+  "sha256": "e4d1f9a0bd67e391f0d1cc026e2020fb8b79560857a3e4ce2065b96aa183c4c5",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 28
+ },
+ {
+  "lang": "EN",
+  "pc": "070000",
+  "bank": "8E",
+  "sha256": "1c18f339551040b437249b065b49bc768fc6459f78a58e2a58a500d14674683d",
+  "different": 1,
+  "cat": 0,
+  "pistes_EN": 28
+ },
+ {
+  "lang": "EN",
+  "pc": "078000",
+  "bank": "8F",
+  "sha256": "e279c18a353867d8f579500570c7998fe429fa1bda7895b8b3bb49552a96b945",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 16
+ },
+ {
+  "lang": "EN",
+  "pc": "080000",
+  "bank": "90",
+  "sha256": "7fca60b3b5af1f520de1f9c8322b87224bc2c38fabd55caefc4eccc18d9643ad",
+  "different": 352,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "EN",
+  "pc": "088000",
+  "bank": "91",
+  "sha256": "f6a1d1791e776d6909d4220bf154bd4e83c509b9919b15c55aef6deb981bb974",
+  "different": 47,
+  "cat": 0,
+  "pistes_EN": 11
+ },
+ {
+  "lang": "EN",
+  "pc": "090000",
+  "bank": "92",
+  "sha256": "31da98fd1ef96c9a441e5095c92cb9f25c359e24b528ac64fa4b716934fc8b6a",
+  "different": 423,
+  "cat": 14,
+  "pistes_EN": 3
+ },
+ {
+  "lang": "EN",
+  "pc": "098000",
+  "bank": "93",
+  "sha256": "2ae6681a7a4f1ce69599d4f94edd27d9749b705786f6c3917377438805bc7c02",
+  "different": 3006,
+  "cat": 108,
+  "pistes_EN": 12
+ },
+ {
+  "lang": "EN",
+  "pc": "0A0000",
+  "bank": "94",
+  "sha256": "d3db29c28a82e4e159a25d47e6b539e63c45837ed5c59f3749b4ea4165b4b6e3",
+  "different": 10389,
+  "cat": 408,
+  "pistes_EN": 34
+ },
+ {
+  "lang": "EN",
+  "pc": "0A8000",
+  "bank": "95",
+  "sha256": "fa257ea02e5fd59c76e184c5f8950e0463541d9728626a9edbd125a8fcfd3ece",
+  "different": 10178,
+  "cat": 352,
+  "pistes_EN": 17
+ },
+ {
+  "lang": "EN",
+  "pc": "0B0000",
+  "bank": "96",
+  "sha256": "711e549641ae4d6ef98fd904e6398e3205d87f18777d45a6f06641b331af22ad",
+  "different": 5452,
+  "cat": 233,
+  "pistes_EN": 29
+ },
+ {
+  "lang": "EN",
+  "pc": "0B8000",
+  "bank": "97",
+  "sha256": "d5184a7aff90b6cee047800c8d4bc88c44b931bc0f2b8c65485456af056b881d",
+  "different": 6308,
+  "cat": 279,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "EN",
+  "pc": "0C0000",
+  "bank": "98",
+  "sha256": "22084a0815d1deb03da79c3a5aa21ffea77fcd1122eaae252eea1d05d6491038",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "EN",
+  "pc": "0C8000",
+  "bank": "99",
+  "sha256": "c50c8f793e05fe317677f9d751133fae78ada56fd7d649a774b8bcf84b3f2fc5",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 15
+ },
+ {
+  "lang": "EN",
+  "pc": "0D0000",
+  "bank": "9A",
+  "sha256": "022cc50dae709dffb26fb9f0eb798ce30d474e14168df6be5f4fd0e6e6383615",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "EN",
+  "pc": "0D8000",
+  "bank": "9B",
+  "sha256": "8f1f0dc579aea16e8566d6504b86c2c2b4a0faa8aa5d572a65a940e4580ea9f8",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 8
+ },
+ {
+  "lang": "EN",
+  "pc": "0E0000",
+  "bank": "9C",
+  "sha256": "f7e3b8d5dfef7c8dce75ca0d229a53e24b99e1f0234de8aed273a1561a0d91f1",
+  "different": 5016,
+  "cat": 449,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "EN",
+  "pc": "0E8000",
+  "bank": "9D",
+  "sha256": "e794736d7fdf2c18a2c15397ab6e20dae9c01380fd52e85c1bf97a0584a40f62",
+  "different": 4772,
+  "cat": 199,
+  "pistes_EN": 17
+ },
+ {
+  "lang": "EN",
+  "pc": "0F0000",
+  "bank": "9E",
+  "sha256": "9b7cf8ecf86228faf048b89f5631349ac7a77ed09e6b14a68f7f03052e349132",
+  "different": 6791,
+  "cat": 281,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "EN",
+  "pc": "0F8000",
+  "bank": "9F",
+  "sha256": "5204c0cff3a829826f0837240494006fa7bdaf83d113161793b8c7f489bada92",
+  "different": 5903,
+  "cat": 253,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "EN",
+  "pc": "100000",
+  "bank": "A0",
+  "sha256": "43e444abd5fede6ef762565713be8bdc5848816f59d24e73093b27e6048c1a3e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 21
+ },
+ {
+  "lang": "EN",
+  "pc": "108000",
+  "bank": "A1",
+  "sha256": "7903538e96069674e8f5b148c8912f4dbe103abe3456c86247e3e9b346fe91a8",
+  "different": 17593,
+  "cat": 46,
+  "pistes_EN": 11
+ },
+ {
+  "lang": "EN",
+  "pc": "110000",
+  "bank": "A2",
+  "sha256": "ac2a8cbfa773d48a50375683a06d3ccced7506615c7b5df1a7afeaef04a33ac8",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 52
+ },
+ {
+  "lang": "EN",
+  "pc": "118000",
+  "bank": "A3",
+  "sha256": "583eff3f46171a17aa81492259eb6394152f4463ae301dc9c08f9c5295c5335e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 40
+ },
+ {
+  "lang": "EN",
+  "pc": "120000",
+  "bank": "A4",
+  "sha256": "c9871c18e89544f0f5f4b0c95daf05aaa6b471146bec8efc73444f5b74d4b6cf",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 33
+ },
+ {
+  "lang": "EN",
+  "pc": "128000",
+  "bank": "A5",
+  "sha256": "7dea331c42440373dae45557677e8ab96116ddfeff948bb7baba422586852d01",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 20
+ },
+ {
+  "lang": "EN",
+  "pc": "130000",
+  "bank": "A6",
+  "sha256": "a2a4237494c3ecada3a9f78c13dce899688ae9c1d0d9373848573acf7ffee699",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 30
+ },
+ {
+  "lang": "EN",
+  "pc": "138000",
+  "bank": "A7",
+  "sha256": "8371e3a41fc2fddb05300005f3116da9e3588c38bc3f007ceea9f993f2b57805",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 40
+ },
+ {
+  "lang": "EN",
+  "pc": "140000",
+  "bank": "A8",
+  "sha256": "8dd99de2aa507387ee30107a46d57f3d25057a042160bafcc9fb6dab0cb3887d",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 34
+ },
+ {
+  "lang": "EN",
+  "pc": "148000",
+  "bank": "A9",
+  "sha256": "8b6a27550e7d569fc3c4ed5ae3594c4348e49d363ab66d3e6c5e8b7cfb776128",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 18
+ },
+ {
+  "lang": "EN",
+  "pc": "150000",
+  "bank": "AA",
+  "sha256": "b227fa07a2c282d40e4a68c89409da9e4a2314e657c5165796787a33c34627b9",
+  "different": 135,
+  "cat": 4,
+  "pistes_EN": 3
+ },
+ {
+  "lang": "EN",
+  "pc": "158000",
+  "bank": "AB",
+  "sha256": "1a619b7b31d3f2a992ab826d165eeddb29d26cba6697e003e7bdb45f35c0e252",
+  "different": 1866,
+  "cat": 69,
+  "pistes_EN": 8
+ },
+ {
+  "lang": "EN",
+  "pc": "160000",
+  "bank": "AC",
+  "sha256": "50155a73912679023e241b0347f2c4d7e51b79fca6a20b768a0cfa5e5867e1eb",
+  "different": 11698,
+  "cat": 106,
+  "pistes_EN": 9
+ },
+ {
+  "lang": "EN",
+  "pc": "168000",
+  "bank": "AD",
+  "sha256": "53f8401b838986d1f5b51f2f23623e02773af5013405f0588da39837afba8a8a",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 33
+ },
+ {
+  "lang": "EN",
+  "pc": "170000",
+  "bank": "AE",
+  "sha256": "3bd19815f62a724fdbb097fe07750dc4c65dbec5d9339fd65f919ffd59563691",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 20
+ },
+ {
+  "lang": "EN",
+  "pc": "178000",
+  "bank": "AF",
+  "sha256": "0934e393613b84e97afdc46e015fdcc652c4d2b03479b2274666b77c160cd4a0",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 28
+ },
+ {
+  "lang": "EN",
+  "pc": "180000",
+  "bank": "B0",
+  "sha256": "5e28a35a8f68034d79068f195c4f298c5c2f25c94646607e0d647178a6144e12",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "EN",
+  "pc": "188000",
+  "bank": "B1",
+  "sha256": "a805396177e0b4281b7ca166fe6cafb09f9640c8a5c320fbd02b239cc41e1455",
+  "different": 842,
+  "cat": 30,
+  "pistes_EN": 17
+ },
+ {
+  "lang": "EN",
+  "pc": "190000",
+  "bank": "B2",
+  "sha256": "6bf87dc359b8377cbb2b712c3d7210586d55d85f96ed8c7794c334998c9d52d7",
+  "different": 7414,
+  "cat": 331,
+  "pistes_EN": 38
+ },
+ {
+  "lang": "EN",
+  "pc": "198000",
+  "bank": "B3",
+  "sha256": "b7e2cd239b1494e448e3066696fe52912bcd576f8f81d3bb572c9aa518a15af4",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 24
+ },
+ {
+  "lang": "EN",
+  "pc": "1A0000",
+  "bank": "B4",
+  "sha256": "3ba8844be6a8f65f1e60f2727d1bf877e515abf8918024e694528f2111f5a681",
+  "different": 1787,
+  "cat": 104,
+  "pistes_EN": 30
+ },
+ {
+  "lang": "EN",
+  "pc": "1A8000",
+  "bank": "B5",
+  "sha256": "15defc2cf729b61ace8b8ad07fa48777f79f5296bed444d86b3e0c5bfda39724",
+  "different": 374,
+  "cat": 15,
+  "pistes_EN": 29
+ },
+ {
+  "lang": "EN",
+  "pc": "1B0000",
+  "bank": "B6",
+  "sha256": "3572c6f75c21fca79f9c8c50d4930b95c968accaff64fd9cc2abcf26c9261339",
+  "different": 106,
+  "cat": 4,
+  "pistes_EN": 21
+ },
+ {
+  "lang": "EN",
+  "pc": "1B8000",
+  "bank": "B7",
+  "sha256": "12b149b03c40ab1ddaf021484e55103bab0829e3890ae2d945f548c611ec5512",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 20
+ },
+ {
+  "lang": "EN",
+  "pc": "1C0000",
+  "bank": "B8",
+  "sha256": "24b73d7ec8f453741366a275434bebffdcdab4e1758d3216b8a5dbe898728202",
+  "different": 501,
+  "cat": 25,
+  "pistes_EN": 29
+ },
+ {
+  "lang": "EN",
+  "pc": "1C8000",
+  "bank": "B9",
+  "sha256": "7d19ce024522401c01e46cb2fdb7166232c610e4873b426082c40de707148ba9",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "EN",
+  "pc": "1D0000",
+  "bank": "BA",
+  "sha256": "2fd34a5ec8abed7e4c2debd74e4f3d295ef9846a5f35ce3cd6ec280088db4e04",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "EN",
+  "pc": "1D8000",
+  "bank": "BB",
+  "sha256": "b19cc5c101a6b4cbbd68df809dc6a0d0f0e85453a0cf2e68790b7b93fb64d7b4",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 12
+ },
+ {
+  "lang": "EN",
+  "pc": "1E0000",
+  "bank": "BC",
+  "sha256": "e13ca69c1a2a91316b8cb684009f4bb8b95a30555e8f3ad10a27fda75cf854e3",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 59
+ },
+ {
+  "lang": "EN",
+  "pc": "1E8000",
+  "bank": "BD",
+  "sha256": "26f25e3a0b79b46dd59a20c338a274aecd8f3ecd29f317117fdbc6d214248b36",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 48
+ },
+ {
+  "lang": "EN",
+  "pc": "1F0000",
+  "bank": "BE",
+  "sha256": "65cc1e6f16e74b06892da1b05555594086f529ef67dbbab34481abf7c39b87f1",
+  "different": 220,
+  "cat": 9,
+  "pistes_EN": 38
+ },
+ {
+  "lang": "EN",
+  "pc": "1F8000",
+  "bank": "BF",
+  "sha256": "d4a0ab0883b572deb24f5fbd00fee42fcaa8d24c8c0f938441b9d15e54244feb",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 2
+ },
+ {
+  "lang": "EN",
+  "pc": "200000",
+  "bank": "C0",
+  "sha256": "bfe14f15ec2c455fb486fc70c66a4cbe6064fa7f23e5b6730ff33d7c84c49134",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 50
+ },
+ {
+  "lang": "EN",
+  "pc": "208000",
+  "bank": "C1",
+  "sha256": "085377ab72cd548b6565f77ea97f3523cc9a41a9be75f7492008d8551f4ab0d9",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 53
+ },
+ {
+  "lang": "EN",
+  "pc": "210000",
+  "bank": "C2",
+  "sha256": "de7617f2551c3e84f338a61e96dc68ff39967c2d97401154eafe544ce766a71e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 42
+ },
+ {
+  "lang": "EN",
+  "pc": "218000",
+  "bank": "C3",
+  "sha256": "7271d0b0aab5074138041eb36e3b87a95c9a7fda1df9b1217999da7b1567fb37",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 22
+ },
+ {
+  "lang": "EN",
+  "pc": "220000",
+  "bank": "C4",
+  "sha256": "4c74fd40059844439f1e7ee335cae9f8e913bcabf2034679e08db4d039ea9949",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 18
+ },
+ {
+  "lang": "EN",
+  "pc": "228000",
+  "bank": "C5",
+  "sha256": "0c3ebd275ec74bbe121f192b2c53d35dd0502d385347845c859263ea4d3f9b16",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 39
+ },
+ {
+  "lang": "EN",
+  "pc": "230000",
+  "bank": "C6",
+  "sha256": "99017e594446dc22ed1a9f6a3bf59714c8d9370c09156bf4e966dec22522f56b",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 26
+ },
+ {
+  "lang": "EN",
+  "pc": "238000",
+  "bank": "C7",
+  "sha256": "86476514a36527a3621455111acc72bedca92419abf2ddb9c4781f7bd8c29d27",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 33
+ },
+ {
+  "lang": "EN",
+  "pc": "240000",
+  "bank": "C8",
+  "sha256": "f24eced8d517b3988707cced748be7c29c43c4fd04a2f1c4c9c02c1245a88a62",
+  "different": 1697,
+  "cat": 47,
+  "pistes_EN": 22
+ },
+ {
+  "lang": "EN",
+  "pc": "248000",
+  "bank": "C9",
+  "sha256": "ac5a14fd11b0a2d4589eb720793305ecdda1b0dedeff53707a060c3bc3e7c1d3",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 43
+ },
+ {
+  "lang": "EN",
+  "pc": "250000",
+  "bank": "CA",
+  "sha256": "c76b8210622a8ad1f5fab578a9a64296d9fd109641d1886cf03a7166ca7e66dc",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "EN",
+  "pc": "258000",
+  "bank": "CB",
+  "sha256": "62be55420c3cf9347d63880ca5d6f582d970087c446d5c3c25d4117d75bc108d",
+  "different": 1249,
+  "cat": 1,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "EN",
+  "pc": "260000",
+  "bank": "CC",
+  "sha256": "51c111965f50960bad0dff60947907eeac62779b194d373396ba2666cfa873a5",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "EN",
+  "pc": "268000",
+  "bank": "CD",
+  "sha256": "425710991dd716cc59c10a3fc2bc56957d397b9ce61e81b0bb360d5c1e73d349",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "EN",
+  "pc": "270000",
+  "bank": "CE",
+  "sha256": "bd6a2b18f006f523ec8c9ec2e7ce510ab0324f85c934574173964416c7d2f57a",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "EN",
+  "pc": "278000",
+  "bank": "CF",
+  "sha256": "0242569d6d28c3362e8bc718fd110c34f086c5a105e04b12f06cb3e1381f5cf2",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "EN",
+  "pc": "280000",
+  "bank": "D0",
+  "sha256": "203b83cd6b1c1f6df13bdd6d267bd67d830f06d1a66beaf4e41703271564fa0c",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 30
+ },
+ {
+  "lang": "EN",
+  "pc": "288000",
+  "bank": "D1",
+  "sha256": "4a74584c47245db83c9da34ff15a7c43e5e2aa535e5c501798049e07af5991f3",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "EN",
+  "pc": "290000",
+  "bank": "D2",
+  "sha256": "10068122a6781a14d5e5c12696a83d051d7a8fb28ae4589ea1471e6023a39075",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 39
+ },
+ {
+  "lang": "EN",
+  "pc": "298000",
+  "bank": "D3",
+  "sha256": "6650679faa3c9834f26cd709ab3f44bcf6ffcc86d8eeded936dc993a95ea080e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 24
+ },
+ {
+  "lang": "EN",
+  "pc": "2A0000",
+  "bank": "D4",
+  "sha256": "926d258d46fa4bb52e24f0f90154e1bb2b104861fe4f639b438792a9dbd418af",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "EN",
+  "pc": "2A8000",
+  "bank": "D5",
+  "sha256": "f005ec4e22226841a7f9a184fe55e9d7eeb212250a35ead847e4a22ba4b8db3d",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "EN",
+  "pc": "2B0000",
+  "bank": "D6",
+  "sha256": "5c51262e39f69af484c10fb2a817dd5b064a9af92894e156a97791013edfcf00",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 18
+ },
+ {
+  "lang": "EN",
+  "pc": "2B8000",
+  "bank": "D7",
+  "sha256": "fb3b2aef1f92d84f33051ed7defde36670e8332b78af692ed5a06c104214eacf",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 36
+ },
+ {
+  "lang": "EN",
+  "pc": "2C0000",
+  "bank": "D8",
+  "sha256": "ac3890670c33b3e83da12a67a8ce3881a7def05f806037bfd141d3e74cba3dd2",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 45
+ },
+ {
+  "lang": "EN",
+  "pc": "2C8000",
+  "bank": "D9",
+  "sha256": "67fa288b715ef72c9921bf365b6fc15e47b9ecea20675b07f6c598ee9121b985",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 19
+ },
+ {
+  "lang": "EN",
+  "pc": "2D0000",
+  "bank": "DA",
+  "sha256": "49826e9f3a255ee08053723857c2bde9cc7e4521c2eb5c4e97bbf049fa59b3ba",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 35
+ },
+ {
+  "lang": "EN",
+  "pc": "2D8000",
+  "bank": "DB",
+  "sha256": "4243ed2247391b7475765e691f2c58886d3703b6100ff16f31d1c1ef0ccc6488",
+  "different": 0,
+  "cat": 1,
+  "pistes_EN": 22
+ },
+ {
+  "lang": "EN",
+  "pc": "2E0000",
+  "bank": "DC",
+  "sha256": "89432459513596351b28f6688b4dee50d5ec3da351d41509e2ac602fef5f2ede",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "EN",
+  "pc": "2E8000",
+  "bank": "DD",
+  "sha256": "7f4b2daa5164a21b58c21a86e4fd35b2db4697c6f1a1e393fa35ae9e6a973c2b",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "EN",
+  "pc": "2F0000",
+  "bank": "DE",
+  "sha256": "5e22ee9f59bba3bf97ceacbfa2dcb51e943cc57dafefd1af7d558c15f9c7fa14",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 10
+ },
+ {
+  "lang": "EN",
+  "pc": "2F8000",
+  "bank": "DF",
+  "sha256": "1dadb29638be55c1243d64535f7ac691a805ee8cc80a042f79e4459eb8795b5d",
+  "different": 7327,
+  "cat": 5,
+  "pistes_EN": 22
+ },
+ {
+  "lang": "EN",
+  "pc": "300000",
+  "bank": "E0",
+  "sha256": "3855a593b668c8a2625c22dd4e4c59d6c0def6f45acb1e16c9e80878494ea212",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "308000",
+  "bank": "E1",
+  "sha256": "ca2c1c5dd159b90f1d9ea5008baeb937c891798a996d426fe0e57d51053a7a26",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "310000",
+  "bank": "E2",
+  "sha256": "c025221693f5e6c099fa0692e11123908f88ae51db3e87be380606315a53db73",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "318000",
+  "bank": "E3",
+  "sha256": "f525ae6c2595adb1f95351229c3a5351f7349d0c5995b40fa8bff8d3d4da3e28",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "320000",
+  "bank": "E4",
+  "sha256": "43dc84d4e02c9c9dcf75f36ca199c7b0ce6fac745bfad16071d193c2ac3f3bc6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "328000",
+  "bank": "E5",
+  "sha256": "de972dabae3be14da9f0120d41458b810cc8a22d89a22853ccc036a780734f1f",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "330000",
+  "bank": "E6",
+  "sha256": "1548d91150d506f19b00c013f8beee270b124ddc03da9bcb92782c46db2f4a4a",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "338000",
+  "bank": "E7",
+  "sha256": "cb4ba8f4f0df08be8c6ba79fb24c6dbabd31c2b0ce09bf9c8ecb030c5dd6b527",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "340000",
+  "bank": "E8",
+  "sha256": "56e911a2ad3e1081d32573e1dd0f702d3c7157e28dc2d6d1485e07a6454e5150",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "348000",
+  "bank": "E9",
+  "sha256": "5a79ee8dc5cc554b60b5ed03f8b50bed04977d60a73dcff78bbc641dbf39de0f",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "350000",
+  "bank": "EA",
+  "sha256": "45807faaa6968c530f0e343b93f11464afb866fecc28dc0f23c2ae3567a5d96d",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "358000",
+  "bank": "EB",
+  "sha256": "5e3a464999bfe24c1702278fd52d70ea38c142ed22fe077966ef1e10122b2c50",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "360000",
+  "bank": "EC",
+  "sha256": "2d864c0b789a43214eee8524d3182075125e5ca2cd527f3582ec87ffd94076bc",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "368000",
+  "bank": "ED",
+  "sha256": "2d864c0b789a43214eee8524d3182075125e5ca2cd527f3582ec87ffd94076bc",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "370000",
+  "bank": "EE",
+  "sha256": "2d864c0b789a43214eee8524d3182075125e5ca2cd527f3582ec87ffd94076bc",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "378000",
+  "bank": "EF",
+  "sha256": "2d864c0b789a43214eee8524d3182075125e5ca2cd527f3582ec87ffd94076bc",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "380000",
+  "bank": "F0",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "388000",
+  "bank": "F1",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "390000",
+  "bank": "F2",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "398000",
+  "bank": "F3",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3A0000",
+  "bank": "F4",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3A8000",
+  "bank": "F5",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3B0000",
+  "bank": "F6",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3B8000",
+  "bank": "F7",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3C0000",
+  "bank": "F8",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3C8000",
+  "bank": "F9",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3D0000",
+  "bank": "FA",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3D8000",
+  "bank": "FB",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3E0000",
+  "bank": "FC",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3E8000",
+  "bank": "FD",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3F0000",
+  "bank": "FE",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "EN",
+  "pc": "3F8000",
+  "bank": "FF",
+  "sha256": "477d29b1f1b2f49c267e60052f79567726d79729c7db928d43389977b59dacb6",
+  "different": null,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "JP",
+  "pc": "000000",
+  "bank": "80",
+  "sha256": "3a358adabb19ed6985b256a6352bf0b250d44a40279315cd7cc1b0bdccb59a93",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "JP",
+  "pc": "008000",
+  "bank": "81",
+  "sha256": "e036f38deda7097da6f2bf390f5086779be680369adf5b561a63f0aff4ec07ff",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 1
+ },
+ {
+  "lang": "JP",
+  "pc": "010000",
+  "bank": "82",
+  "sha256": "6b85d88ff14d0793d44342f0e688c8c4386206df4243944dda7862b072e0c9fc",
+  "different": 0,
+  "cat": 14,
+  "pistes_EN": 2
+ },
+ {
+  "lang": "JP",
+  "pc": "018000",
+  "bank": "83",
+  "sha256": "66e7d53642bcfb519422b5a2f0a75fab9571ee06c04c4aa3e0a9b6bfebe1c6b9",
+  "different": 0,
+  "cat": 30,
+  "pistes_EN": 6
+ },
+ {
+  "lang": "JP",
+  "pc": "020000",
+  "bank": "84",
+  "sha256": "8bd2425e7f26ba4309689d6e971366c218d32baa3f997a88bc6bf7f0d52f49e2",
+  "different": 0,
+  "cat": 2,
+  "pistes_EN": 32
+ },
+ {
+  "lang": "JP",
+  "pc": "028000",
+  "bank": "85",
+  "sha256": "be0c199e6793c0c77486fe40746c41baf0307ce4786a65d8215395cf1354b4e9",
+  "different": 0,
+  "cat": 140,
+  "pistes_EN": 16
+ },
+ {
+  "lang": "JP",
+  "pc": "030000",
+  "bank": "86",
+  "sha256": "5fdaa23729d93064966b035b8e29b471b2acc794a54e778c4540ab95b22c599a",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 10
+ },
+ {
+  "lang": "JP",
+  "pc": "038000",
+  "bank": "87",
+  "sha256": "1ddaa46b1f9d6800ce2940496ed3a7fd18a8a7998b59c643cb5130bed60da58c",
+  "different": 0,
+  "cat": 9,
+  "pistes_EN": 5
+ },
+ {
+  "lang": "JP",
+  "pc": "040000",
+  "bank": "88",
+  "sha256": "a57f4d2c4479a4755c31bab862f46d21d83e0d118bd36d44e763ada337b58013",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "JP",
+  "pc": "048000",
+  "bank": "89",
+  "sha256": "8f93842011bda1e1c377d93f98bae09f1e9480c51e2136e450585ade746d3c96",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 0
+ },
+ {
+  "lang": "JP",
+  "pc": "050000",
+  "bank": "8A",
+  "sha256": "24aaca76cbaebe751d19ed99fe39cb3b7fc97e385ee198fb546705f97b81db80",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 1
+ },
+ {
+  "lang": "JP",
+  "pc": "058000",
+  "bank": "8B",
+  "sha256": "257802ae065ff2a0525335f859229ae71783be3a9868a9f2789ecd1484ac5c99",
+  "different": 0,
+  "cat": 62,
+  "pistes_EN": 24
+ },
+ {
+  "lang": "JP",
+  "pc": "060000",
+  "bank": "8C",
+  "sha256": "eac9930f79f0f5984cf33ae45f3a01cd9ba8dd341c417477e345efc2d90b8d45",
+  "different": 0,
+  "cat": 1,
+  "pistes_EN": 32
+ },
+ {
+  "lang": "JP",
+  "pc": "068000",
+  "bank": "8D",
+  "sha256": "e4d1f9a0bd67e391f0d1cc026e2020fb8b79560857a3e4ce2065b96aa183c4c5",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 28
+ },
+ {
+  "lang": "JP",
+  "pc": "070000",
+  "bank": "8E",
+  "sha256": "0a96bf3f981e0bda7d710e96c74ca5384fff86e96bce5b3e3eb0cb0eeabd8178",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 28
+ },
+ {
+  "lang": "JP",
+  "pc": "078000",
+  "bank": "8F",
+  "sha256": "e279c18a353867d8f579500570c7998fe429fa1bda7895b8b3bb49552a96b945",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 16
+ },
+ {
+  "lang": "JP",
+  "pc": "080000",
+  "bank": "90",
+  "sha256": "12925eb129b0d63eb91a57cc101e4d2a414c608672503866ac79adb4dadbb94c",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "JP",
+  "pc": "088000",
+  "bank": "91",
+  "sha256": "52e946b8c414f9424ba71f8f9fd8e05a814c29bca740e281bac01e30613c1e9b",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 11
+ },
+ {
+  "lang": "JP",
+  "pc": "090000",
+  "bank": "92",
+  "sha256": "7b0990ce935774f8afdfee44e855112292cc570fbcf1ce0fc1ccfa111352a487",
+  "different": 0,
+  "cat": 14,
+  "pistes_EN": 3
+ },
+ {
+  "lang": "JP",
+  "pc": "098000",
+  "bank": "93",
+  "sha256": "b5b1ca05c2f38a646ab11bedbafdcfbfe360cd41306834c386ba6b1e637b8606",
+  "different": 0,
+  "cat": 108,
+  "pistes_EN": 12
+ },
+ {
+  "lang": "JP",
+  "pc": "0A0000",
+  "bank": "94",
+  "sha256": "0d2d1712bc211fa37eed286d3650dba3c54290e4824e1e450979468a42574740",
+  "different": 0,
+  "cat": 408,
+  "pistes_EN": 34
+ },
+ {
+  "lang": "JP",
+  "pc": "0A8000",
+  "bank": "95",
+  "sha256": "75a690b0201e2b901802070038970e047326308d8ff4a683ef0f8b6a41e3f1fd",
+  "different": 0,
+  "cat": 352,
+  "pistes_EN": 17
+ },
+ {
+  "lang": "JP",
+  "pc": "0B0000",
+  "bank": "96",
+  "sha256": "a9cd059b1953d0bca0b81b1579b805855f7daff1feb89399f3e171dc8908d311",
+  "different": 0,
+  "cat": 233,
+  "pistes_EN": 29
+ },
+ {
+  "lang": "JP",
+  "pc": "0B8000",
+  "bank": "97",
+  "sha256": "34820482beea336a3475bf3131fa38005d5d607079b1779310f774bf4dfcd7d4",
+  "different": 0,
+  "cat": 279,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "JP",
+  "pc": "0C0000",
+  "bank": "98",
+  "sha256": "22084a0815d1deb03da79c3a5aa21ffea77fcd1122eaae252eea1d05d6491038",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "JP",
+  "pc": "0C8000",
+  "bank": "99",
+  "sha256": "c50c8f793e05fe317677f9d751133fae78ada56fd7d649a774b8bcf84b3f2fc5",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 15
+ },
+ {
+  "lang": "JP",
+  "pc": "0D0000",
+  "bank": "9A",
+  "sha256": "022cc50dae709dffb26fb9f0eb798ce30d474e14168df6be5f4fd0e6e6383615",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "JP",
+  "pc": "0D8000",
+  "bank": "9B",
+  "sha256": "8f1f0dc579aea16e8566d6504b86c2c2b4a0faa8aa5d572a65a940e4580ea9f8",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 8
+ },
+ {
+  "lang": "JP",
+  "pc": "0E0000",
+  "bank": "9C",
+  "sha256": "7cc67957570e9bb4aacc787cc5d8006ca913bd6b362fa712ba913504639592a6",
+  "different": 0,
+  "cat": 449,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "JP",
+  "pc": "0E8000",
+  "bank": "9D",
+  "sha256": "fd88cf7daa6096a7de7c717c3909ea6d9142a1255c92b819de9dfe2b538ccee5",
+  "different": 0,
+  "cat": 199,
+  "pistes_EN": 17
+ },
+ {
+  "lang": "JP",
+  "pc": "0F0000",
+  "bank": "9E",
+  "sha256": "88fc513c8f9a2cd61825ae2810a0ac5907b99cd23206d7fdcb43f1f7b9ff4bde",
+  "different": 0,
+  "cat": 281,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "JP",
+  "pc": "0F8000",
+  "bank": "9F",
+  "sha256": "213ccc4c1f0f00e7fa505705a1b347f92ca062079187db25cf176e1989e84d8a",
+  "different": 0,
+  "cat": 253,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "JP",
+  "pc": "100000",
+  "bank": "A0",
+  "sha256": "43e444abd5fede6ef762565713be8bdc5848816f59d24e73093b27e6048c1a3e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 21
+ },
+ {
+  "lang": "JP",
+  "pc": "108000",
+  "bank": "A1",
+  "sha256": "8ea653c23fc245532806a7d6c76069c2cd3d6499a28ed662904f8978ab6508e3",
+  "different": 0,
+  "cat": 46,
+  "pistes_EN": 11
+ },
+ {
+  "lang": "JP",
+  "pc": "110000",
+  "bank": "A2",
+  "sha256": "ac2a8cbfa773d48a50375683a06d3ccced7506615c7b5df1a7afeaef04a33ac8",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 52
+ },
+ {
+  "lang": "JP",
+  "pc": "118000",
+  "bank": "A3",
+  "sha256": "583eff3f46171a17aa81492259eb6394152f4463ae301dc9c08f9c5295c5335e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 40
+ },
+ {
+  "lang": "JP",
+  "pc": "120000",
+  "bank": "A4",
+  "sha256": "c9871c18e89544f0f5f4b0c95daf05aaa6b471146bec8efc73444f5b74d4b6cf",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 33
+ },
+ {
+  "lang": "JP",
+  "pc": "128000",
+  "bank": "A5",
+  "sha256": "7dea331c42440373dae45557677e8ab96116ddfeff948bb7baba422586852d01",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 20
+ },
+ {
+  "lang": "JP",
+  "pc": "130000",
+  "bank": "A6",
+  "sha256": "a2a4237494c3ecada3a9f78c13dce899688ae9c1d0d9373848573acf7ffee699",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 30
+ },
+ {
+  "lang": "JP",
+  "pc": "138000",
+  "bank": "A7",
+  "sha256": "8371e3a41fc2fddb05300005f3116da9e3588c38bc3f007ceea9f993f2b57805",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 40
+ },
+ {
+  "lang": "JP",
+  "pc": "140000",
+  "bank": "A8",
+  "sha256": "8dd99de2aa507387ee30107a46d57f3d25057a042160bafcc9fb6dab0cb3887d",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 34
+ },
+ {
+  "lang": "JP",
+  "pc": "148000",
+  "bank": "A9",
+  "sha256": "8b6a27550e7d569fc3c4ed5ae3594c4348e49d363ab66d3e6c5e8b7cfb776128",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 18
+ },
+ {
+  "lang": "JP",
+  "pc": "150000",
+  "bank": "AA",
+  "sha256": "6b7abd62770415499794a5e8cc56b68bf848d1810cda6da0fdc00c5efb8649e9",
+  "different": 0,
+  "cat": 4,
+  "pistes_EN": 3
+ },
+ {
+  "lang": "JP",
+  "pc": "158000",
+  "bank": "AB",
+  "sha256": "ff37f2f1dbd5efc29a55e1815689424377f1d797f3c04c2306cae483791e39f1",
+  "different": 0,
+  "cat": 69,
+  "pistes_EN": 8
+ },
+ {
+  "lang": "JP",
+  "pc": "160000",
+  "bank": "AC",
+  "sha256": "f1f572ddd67089a9083cfafbd84ed1ed0a1cc6a6d154fa4a4568eb43db7c5107",
+  "different": 0,
+  "cat": 106,
+  "pistes_EN": 9
+ },
+ {
+  "lang": "JP",
+  "pc": "168000",
+  "bank": "AD",
+  "sha256": "53f8401b838986d1f5b51f2f23623e02773af5013405f0588da39837afba8a8a",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 33
+ },
+ {
+  "lang": "JP",
+  "pc": "170000",
+  "bank": "AE",
+  "sha256": "3bd19815f62a724fdbb097fe07750dc4c65dbec5d9339fd65f919ffd59563691",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 20
+ },
+ {
+  "lang": "JP",
+  "pc": "178000",
+  "bank": "AF",
+  "sha256": "0934e393613b84e97afdc46e015fdcc652c4d2b03479b2274666b77c160cd4a0",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 28
+ },
+ {
+  "lang": "JP",
+  "pc": "180000",
+  "bank": "B0",
+  "sha256": "5e28a35a8f68034d79068f195c4f298c5c2f25c94646607e0d647178a6144e12",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "JP",
+  "pc": "188000",
+  "bank": "B1",
+  "sha256": "43dbb213cbd4d16fabb4ea1343c22d334371bfe553f27913709bb63d7580dcb8",
+  "different": 0,
+  "cat": 30,
+  "pistes_EN": 17
+ },
+ {
+  "lang": "JP",
+  "pc": "190000",
+  "bank": "B2",
+  "sha256": "0143e737ef3168a4f9b64b3b0b3d7b62253eaf62b85e80f69eb0f5699daf6671",
+  "different": 0,
+  "cat": 331,
+  "pistes_EN": 38
+ },
+ {
+  "lang": "JP",
+  "pc": "198000",
+  "bank": "B3",
+  "sha256": "b7e2cd239b1494e448e3066696fe52912bcd576f8f81d3bb572c9aa518a15af4",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 24
+ },
+ {
+  "lang": "JP",
+  "pc": "1A0000",
+  "bank": "B4",
+  "sha256": "c44d9509f7487b37b374a5efb199c5ba38fedd30988ee36041ac69d8c9958942",
+  "different": 0,
+  "cat": 104,
+  "pistes_EN": 30
+ },
+ {
+  "lang": "JP",
+  "pc": "1A8000",
+  "bank": "B5",
+  "sha256": "75441edbe4255aa676924680929eeddc8db6f1716ac4b90073d5de65acfa3e25",
+  "different": 0,
+  "cat": 15,
+  "pistes_EN": 29
+ },
+ {
+  "lang": "JP",
+  "pc": "1B0000",
+  "bank": "B6",
+  "sha256": "b077861685278994b46c75e80e5c16a660044fd8510a192edf33944fff2a6e5b",
+  "different": 0,
+  "cat": 4,
+  "pistes_EN": 21
+ },
+ {
+  "lang": "JP",
+  "pc": "1B8000",
+  "bank": "B7",
+  "sha256": "12b149b03c40ab1ddaf021484e55103bab0829e3890ae2d945f548c611ec5512",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 20
+ },
+ {
+  "lang": "JP",
+  "pc": "1C0000",
+  "bank": "B8",
+  "sha256": "eab927cad7df5d3856ac6b0f84003d70010c876257c7585d9f9c5de9ee3efb16",
+  "different": 0,
+  "cat": 25,
+  "pistes_EN": 29
+ },
+ {
+  "lang": "JP",
+  "pc": "1C8000",
+  "bank": "B9",
+  "sha256": "7d19ce024522401c01e46cb2fdb7166232c610e4873b426082c40de707148ba9",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "JP",
+  "pc": "1D0000",
+  "bank": "BA",
+  "sha256": "2fd34a5ec8abed7e4c2debd74e4f3d295ef9846a5f35ce3cd6ec280088db4e04",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "JP",
+  "pc": "1D8000",
+  "bank": "BB",
+  "sha256": "b19cc5c101a6b4cbbd68df809dc6a0d0f0e85453a0cf2e68790b7b93fb64d7b4",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 12
+ },
+ {
+  "lang": "JP",
+  "pc": "1E0000",
+  "bank": "BC",
+  "sha256": "e13ca69c1a2a91316b8cb684009f4bb8b95a30555e8f3ad10a27fda75cf854e3",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 59
+ },
+ {
+  "lang": "JP",
+  "pc": "1E8000",
+  "bank": "BD",
+  "sha256": "26f25e3a0b79b46dd59a20c338a274aecd8f3ecd29f317117fdbc6d214248b36",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 48
+ },
+ {
+  "lang": "JP",
+  "pc": "1F0000",
+  "bank": "BE",
+  "sha256": "15f72eb75a8c15db1df82f535cd87ebfa421985739bfd791ee2a5643b346b126",
+  "different": 0,
+  "cat": 9,
+  "pistes_EN": 38
+ },
+ {
+  "lang": "JP",
+  "pc": "1F8000",
+  "bank": "BF",
+  "sha256": "d4a0ab0883b572deb24f5fbd00fee42fcaa8d24c8c0f938441b9d15e54244feb",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 2
+ },
+ {
+  "lang": "JP",
+  "pc": "200000",
+  "bank": "C0",
+  "sha256": "bfe14f15ec2c455fb486fc70c66a4cbe6064fa7f23e5b6730ff33d7c84c49134",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 50
+ },
+ {
+  "lang": "JP",
+  "pc": "208000",
+  "bank": "C1",
+  "sha256": "085377ab72cd548b6565f77ea97f3523cc9a41a9be75f7492008d8551f4ab0d9",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 53
+ },
+ {
+  "lang": "JP",
+  "pc": "210000",
+  "bank": "C2",
+  "sha256": "de7617f2551c3e84f338a61e96dc68ff39967c2d97401154eafe544ce766a71e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 42
+ },
+ {
+  "lang": "JP",
+  "pc": "218000",
+  "bank": "C3",
+  "sha256": "7271d0b0aab5074138041eb36e3b87a95c9a7fda1df9b1217999da7b1567fb37",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 22
+ },
+ {
+  "lang": "JP",
+  "pc": "220000",
+  "bank": "C4",
+  "sha256": "4c74fd40059844439f1e7ee335cae9f8e913bcabf2034679e08db4d039ea9949",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 18
+ },
+ {
+  "lang": "JP",
+  "pc": "228000",
+  "bank": "C5",
+  "sha256": "0c3ebd275ec74bbe121f192b2c53d35dd0502d385347845c859263ea4d3f9b16",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 39
+ },
+ {
+  "lang": "JP",
+  "pc": "230000",
+  "bank": "C6",
+  "sha256": "99017e594446dc22ed1a9f6a3bf59714c8d9370c09156bf4e966dec22522f56b",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 26
+ },
+ {
+  "lang": "JP",
+  "pc": "238000",
+  "bank": "C7",
+  "sha256": "86476514a36527a3621455111acc72bedca92419abf2ddb9c4781f7bd8c29d27",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 33
+ },
+ {
+  "lang": "JP",
+  "pc": "240000",
+  "bank": "C8",
+  "sha256": "629da8bf5fb19139d564448f5d49b121fd7a26369f0ed28b8cd8c9db79774d64",
+  "different": 0,
+  "cat": 47,
+  "pistes_EN": 22
+ },
+ {
+  "lang": "JP",
+  "pc": "248000",
+  "bank": "C9",
+  "sha256": "ac5a14fd11b0a2d4589eb720793305ecdda1b0dedeff53707a060c3bc3e7c1d3",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 43
+ },
+ {
+  "lang": "JP",
+  "pc": "250000",
+  "bank": "CA",
+  "sha256": "c76b8210622a8ad1f5fab578a9a64296d9fd109641d1886cf03a7166ca7e66dc",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "JP",
+  "pc": "258000",
+  "bank": "CB",
+  "sha256": "97a38c47d3d4d46d145172bf5e672b4b181577cd8ab52656a4b0090c1b92e8ab",
+  "different": 0,
+  "cat": 1,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "JP",
+  "pc": "260000",
+  "bank": "CC",
+  "sha256": "51c111965f50960bad0dff60947907eeac62779b194d373396ba2666cfa873a5",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "JP",
+  "pc": "268000",
+  "bank": "CD",
+  "sha256": "425710991dd716cc59c10a3fc2bc56957d397b9ce61e81b0bb360d5c1e73d349",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "JP",
+  "pc": "270000",
+  "bank": "CE",
+  "sha256": "bd6a2b18f006f523ec8c9ec2e7ce510ab0324f85c934574173964416c7d2f57a",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "JP",
+  "pc": "278000",
+  "bank": "CF",
+  "sha256": "0242569d6d28c3362e8bc718fd110c34f086c5a105e04b12f06cb3e1381f5cf2",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "JP",
+  "pc": "280000",
+  "bank": "D0",
+  "sha256": "203b83cd6b1c1f6df13bdd6d267bd67d830f06d1a66beaf4e41703271564fa0c",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 30
+ },
+ {
+  "lang": "JP",
+  "pc": "288000",
+  "bank": "D1",
+  "sha256": "4a74584c47245db83c9da34ff15a7c43e5e2aa535e5c501798049e07af5991f3",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 31
+ },
+ {
+  "lang": "JP",
+  "pc": "290000",
+  "bank": "D2",
+  "sha256": "10068122a6781a14d5e5c12696a83d051d7a8fb28ae4589ea1471e6023a39075",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 39
+ },
+ {
+  "lang": "JP",
+  "pc": "298000",
+  "bank": "D3",
+  "sha256": "6650679faa3c9834f26cd709ab3f44bcf6ffcc86d8eeded936dc993a95ea080e",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 24
+ },
+ {
+  "lang": "JP",
+  "pc": "2A0000",
+  "bank": "D4",
+  "sha256": "926d258d46fa4bb52e24f0f90154e1bb2b104861fe4f639b438792a9dbd418af",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 13
+ },
+ {
+  "lang": "JP",
+  "pc": "2A8000",
+  "bank": "D5",
+  "sha256": "f005ec4e22226841a7f9a184fe55e9d7eeb212250a35ead847e4a22ba4b8db3d",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 25
+ },
+ {
+  "lang": "JP",
+  "pc": "2B0000",
+  "bank": "D6",
+  "sha256": "5c51262e39f69af484c10fb2a817dd5b064a9af92894e156a97791013edfcf00",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 18
+ },
+ {
+  "lang": "JP",
+  "pc": "2B8000",
+  "bank": "D7",
+  "sha256": "fb3b2aef1f92d84f33051ed7defde36670e8332b78af692ed5a06c104214eacf",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 36
+ },
+ {
+  "lang": "JP",
+  "pc": "2C0000",
+  "bank": "D8",
+  "sha256": "ac3890670c33b3e83da12a67a8ce3881a7def05f806037bfd141d3e74cba3dd2",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 45
+ },
+ {
+  "lang": "JP",
+  "pc": "2C8000",
+  "bank": "D9",
+  "sha256": "67fa288b715ef72c9921bf365b6fc15e47b9ecea20675b07f6c598ee9121b985",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 19
+ },
+ {
+  "lang": "JP",
+  "pc": "2D0000",
+  "bank": "DA",
+  "sha256": "49826e9f3a255ee08053723857c2bde9cc7e4521c2eb5c4e97bbf049fa59b3ba",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 35
+ },
+ {
+  "lang": "JP",
+  "pc": "2D8000",
+  "bank": "DB",
+  "sha256": "4243ed2247391b7475765e691f2c58886d3703b6100ff16f31d1c1ef0ccc6488",
+  "different": 0,
+  "cat": 1,
+  "pistes_EN": 22
+ },
+ {
+  "lang": "JP",
+  "pc": "2E0000",
+  "bank": "DC",
+  "sha256": "89432459513596351b28f6688b4dee50d5ec3da351d41509e2ac602fef5f2ede",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 27
+ },
+ {
+  "lang": "JP",
+  "pc": "2E8000",
+  "bank": "DD",
+  "sha256": "7f4b2daa5164a21b58c21a86e4fd35b2db4697c6f1a1e393fa35ae9e6a973c2b",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 7
+ },
+ {
+  "lang": "JP",
+  "pc": "2F0000",
+  "bank": "DE",
+  "sha256": "5e22ee9f59bba3bf97ceacbfa2dcb51e943cc57dafefd1af7d558c15f9c7fa14",
+  "different": 0,
+  "cat": 0,
+  "pistes_EN": 10
+ },
+ {
+  "lang": "JP",
+  "pc": "2F8000",
+  "bank": "DF",
+  "sha256": "8142ac6831fcd5ffad854dbe32a7d4cf6eb87e751b48d2196adbeebed327731b",
+  "different": 0,
+  "cat": 5,
+  "pistes_EN": 22
+ }
+]

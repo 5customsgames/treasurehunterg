@@ -1,0 +1,52 @@
+[
+  {
+    "id": "D0F39F2",
+    "family": "audit49",
+    "category": "event_choices",
+    "kind": "message",
+    "offset": 997874,
+    "length": 8,
+    "raw_hex": "02f80003f80004fe",
+    "english": "1<F8:00>2<F8:00>3",
+    "references": [],
+    "controls": [
+      "<F8:00>",
+      "<F8:00>"
+    ],
+    "japanese": "ゲ<F8:00>グ<F8:00>ケ",
+    "jp_raw_hex": "9cf8009bf8006afe",
+    "jp_alignment": "record_pointer",
+    "subject": "Code de la grenouille · liste 1",
+    "confidence": "candidate",
+    "build_support": "choice_stream",
+    "active": true,
+    "french": "",
+    "status": "todo",
+    "note": "Conserver les indices de réponse. Le japonais distingue les syllabes. L’anglais utilise les chiffres 1, 2 et 3. Appel ROM 0F3815. Affichage à vérifier."
+  },
+  {
+    "id": "D0F3A0B",
+    "family": "audit49",
+    "category": "event_choices",
+    "kind": "message",
+    "offset": 997899,
+    "length": 8,
+    "raw_hex": "02f80003f80004fe",
+    "english": "1<F8:00>2<F8:00>3",
+    "references": [],
+    "controls": [
+      "<F8:00>",
+      "<F8:00>"
+    ],
+    "japanese": "ロ<F8:00>ケ<F8:00>ワ",
+    "jp_raw_hex": "8cf8006af8008dfe",
+    "jp_alignment": "record_pointer",
+    "subject": "Code de la grenouille · liste 2",
+    "confidence": "candidate",
+    "build_support": "choice_stream",
+    "active": true,
+    "french": "",
+    "status": "todo",
+    "note": "Conserver les indices de réponse. Le japonais distingue les syllabes. L’anglais utilise les chiffres 1, 2 et 3. Appel ROM 0F3835. Affichage à vérifier."
+  }
+]

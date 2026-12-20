@@ -1,0 +1,116 @@
+{
+  "version": "alpha41-unindexed-dialogues",
+  "base_alpha40_sha256": "943a0605c7e9946c9a9ad5a9dc2abd95e354e365454902f0af73664f83aa3bd4",
+  "source_us_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "source_jp_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "target_sha256": "df0914af1e17e534fdf35f5d5d44f5d895b1d4219489d04813b2bbf0f306ee7e",
+  "target_size": 4194304,
+  "checksum": "5499",
+  "dialogues_added": 15,
+  "ids": [
+    "D029BA2",
+    "D05E425",
+    "D0A2D30",
+    "D0ABFC7",
+    "D0B5577",
+    "D0B9CD5",
+    "D15C4C3",
+    "D194C31",
+    "D1AF951",
+    "D1AF9AC",
+    "D0F259D",
+    "D0F38F9",
+    "D0F62B0",
+    "D0F92D1",
+    "D1F7926"
+  ],
+  "us_ips": {
+    "size": 363089,
+    "sha256": "953b48e399918d8f47da21ddec91a224d601b9eb017f4349dd07febdba6df146",
+    "round_trip": true
+  },
+  "jp_ips": {
+    "size": 1232671,
+    "sha256": "9f63c6935e47e6205ec5d88210b262dd13c415f0f18d2333430c125f8a467522",
+    "round_trip": true
+  },
+  "changed_span_count": 53,
+  "allocations": [
+    [
+      3703248,
+      37
+    ],
+    [
+      3706096,
+      28
+    ],
+    [
+      3706128,
+      13
+    ],
+    [
+      3706144,
+      32
+    ],
+    [
+      3706176,
+      23
+    ],
+    [
+      3706208,
+      12
+    ],
+    [
+      3706224,
+      12
+    ],
+    [
+      3706240,
+      15
+    ],
+    [
+      3706256,
+      21
+    ],
+    [
+      3706288,
+      65
+    ],
+    [
+      3706368,
+      33
+    ],
+    [
+      3706416,
+      30
+    ],
+    [
+      3706448,
+      56
+    ],
+    [
+      3706512,
+      24
+    ],
+    [
+      3706544,
+      37
+    ]
+  ],
+  "audit_summary": {
+    "full_scan_unindexed_candidates": 154,
+    "selected_from_full_scan": 8,
+    "remaining_full_scan_candidates": 146,
+    "fe_candidate_roots_nonoverlapping_before_alpha41": 43,
+    "selected_from_fe_review": 8,
+    "remaining_fe_candidates_for_review": 35,
+    "additional_short_fe_roots": 7
+  },
+  "emulator_validation": "not run; no native scene capture or Mesen execution in this build",
+  "limits": [
+    "Les quinze racines 0F/FE ont été vérifiées dans les deux ROMs sources et ne chevauchent pas le catalogue Alpha 40.",
+    "Les traductions passent validate_translation : commandes, glyphes, largeur et nombre de lignes.",
+    "Les sauts F8:06, les terminateurs FE et les IPS US/JP ont été vérifiés structurellement.",
+    "Les divergences anglais/japonais sont signalées dans les notes ; les lignes restent en brouillon jusqu'à validation en jeu."
+  ]
+}

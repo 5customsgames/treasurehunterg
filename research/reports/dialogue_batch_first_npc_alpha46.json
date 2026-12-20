@@ -1,0 +1,36 @@
+{
+  "format": "thg-dialogue-batch-1",
+  "version": "alpha46-correction",
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "entries": [
+    {
+      "id": "D0A20BD",
+      "offset": 663741,
+      "marker_offset": 663740,
+      "english": "If you're lying, I'm gonna\nextract our expenses out of you. ",
+      "japanese": "ウソだったら　おこづかいくれるー？",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "64705348213811161b551713193b3a0e0bff",
+      "french_existing_draft": "Si tu mens, tu nous donnes\nde l'argent de poche ?",
+      "french_review": "La version anglaise est une traduction erronée du japonais. Le japonais signifie plutôt « Si c'est un mensonge, tu nous donnes de l'argent de poche ? ». Garder le sens japonais plutôt que traduire littéralement l'anglais.",
+      "status": "already_in_catalogue; runtime_seen; semantic_review_needed"
+    },
+    {
+      "id": "D0A20D2",
+      "offset": 663762,
+      "marker_offset": 663761,
+      "english": "Of course!  ",
+      "japanese": "ああ、いいとも！",
+      "jp_alignment": "same_offset_candidate",
+      "jp_raw_hex": "1212c4131325340cff",
+      "french_existing_draft": "Bien sûr !",
+      "status": "already_in_catalogue; runtime_seen; draft_acceptable"
+    }
+  ],
+  "correction": {
+    "prior_error": "Les adresses D0A20BC et D0A20D1 sont les octets marqueurs 0F, pas les débuts de texte. Les débuts exacts sont D0A20BD et D0A20D2.",
+    "prior_false_claim": "Ces dialogues ne sont pas de nouveaux textes absents du catalogue. Ils sont déjà présents dans projet_fr.json avec alignement japonais same_offset_candidate.",
+    "runtime_staging_copy": "E1:9312 est une copie/buffer de rendu observée à l'exécution, pas l'adresse source canonique.",
+    "rom_changes": "Aucune modification de ROM effectuée."
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "source_en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "source_jp_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "metadata_repaired": false,
+  "trace_ranges_verified": 35,
+  "additional_guarded_windows": 39,
+  "jp_alias_variations": [
+    {
+      "id": "D027C40",
+      "selector": "03",
+      "jp_pc": "0279E1"
+    },
+    {
+      "id": "D027C40",
+      "selector": "1D",
+      "jp_pc": "0279F1"
+    }
+  ],
+  "validations": {
+    "D0279B0": {
+      "bytes": 41,
+      "widths": [
+        110,
+        123
+      ]
+    },
+    "D0279D0": {
+      "bytes": 31,
+      "widths": [
+        175
+      ]
+    },
+    "D0279E0": {
+      "bytes": 18,
+      "widths": [
+        101
+      ]
+    },
+    "D027A00": {
+      "bytes": 12,
+      "widths": [
+        61
+      ]
+    },
+    "D027A10": {
+      "bytes": 21,
+      "widths": [
+        117
+      ]
+    },
+    "D027A20": {
+      "bytes": 42,
+      "widths": [
+        116,
+        122
+      ]
+    },
+    "D027A60": {
+      "bytes": 44,
+      "widths": [
+        156,
+        120
+      ]
+    },
+    "D027A90": {
+      "bytes": 30,
+      "widths": [
+        123,
+        69
+      ]
+    },
+    "D027AC0": {
+      "bytes": 25,
+      "widths": [
+        144
+      ]
+    },
+    "D027AE0": {
+      "bytes": 22,
+      "widths": [
+        125
+      ]
+    },
+    "D027AF0": {
+      "bytes": 23,
+      "widths": [
+        133
+      ]
+    },
+    "D027B01": {
+      "bytes": 22,
+      "widths": [
+        124
+      ]
+    },
+    "D027B20": {
+      "bytes": 12,
+      "widths": [
+        121
+      ]
+    },
+    "D027B40": {
+      "bytes": 12,
+      "widths": [
+        121
+      ]
+    },
+    "D027B60": {
+      "bytes": 12,
+      "widths": [
+        121
+      ]
+    },
+    "D027B80": {
+      "bytes": 12,
+      "widths": [
+        121
+      ]
+    },
+    "D027BA0": {
+      "bytes": 12,
+      "widths": [
+        121
+      ]
+    },
+    "D027BC0": {
+      "bytes": 12,
+      "widths": [
+        121
+      ]
+    },
+    "D027BE0": {
+      "bytes": 26,
+      "widths": [
+        144
+      ]
+    },
+    "D027C00": {
+      "bytes": 38,
+      "widths": [
+        128,
+        96
+      ]
+    },
+    "D027C20": {
+      "bytes": 20,
+      "widths": [
+        109
+      ]
+    },
+    "D027C40": {
+      "bytes": 16,
+      "widths": [
+        90
+      ]
+    },
+    "D027C50": {
+      "bytes": 27,
+      "widths": [
+        159
+      ]
+    },
+    "D027C70": {
+      "bytes": 25,
+      "widths": [
+        145
+      ]
+    },
+    "D027C90": {
+      "bytes": 24,
+      "widths": [
+        135
+      ]
+    },
+    "D027CB0": {
+      "bytes": 19,
+      "widths": [
+        113
+      ]
+    },
+    "D09E0A2": {
+      "bytes": 31,
+      "widths": [
+        73,
+        80,
+        28
+      ]
+    },
+    "D09ED18": {
+      "bytes": 8,
+      "widths": [
+        21,
+        23
+      ]
+    },
+    "D0A2AB1": {
+      "bytes": 25,
+      "widths": [
+        37,
+        44,
+        51
+      ]
+    },
+    "D0A2C0C": {
+      "bytes": 20,
+      "widths": [
+        92,
+        23
+      ]
+    },
+    "D0A3F41": {
+      "bytes": 21,
+      "widths": [
+        62,
+        47
+      ]
+    },
+    "D0A403C": {
+      "bytes": 20,
+      "widths": [
+        57,
+        56
+      ]
+    },
+    "D0A6B9A": {
+      "bytes": 21,
+      "widths": [
+        63,
+        57
+      ]
+    },
+    "D0AB25C": {
+      "bytes": 23,
+      "widths": [
+        44,
+        88
+      ]
+    },
+    "D0ABB04": {
+      "bytes": 17,
+      "widths": [
+        46,
+        51
+      ]
+    },
+    "D0BE8AA": {
+      "bytes": 13,
+      "widths": [
+        46,
+        23
+      ]
+    },
+    "D19169C": {
+      "bytes": 24,
+      "widths": [
+        46,
+        41,
+        50
+      ]
+    },
+    "D1B765A": {
+      "bytes": 12,
+      "widths": [
+        46,
+        23
+      ]
+    },
+    "D02FA6F": {
+      "bytes": 33,
+      "widths": [
+        107,
+        91
+      ]
+    },
+    "D082A44": {
+      "bytes": 18,
+      "widths": [
+        102
+      ]
+    },
+    "D082A5E": {
+      "bytes": 18,
+      "widths": [
+        143
+      ]
+    },
+    "D087395": {
+      "bytes": 23,
+      "widths": [
+        30,
+        111
+      ]
+    },
+    "D087864": {
+      "bytes": 22,
+      "widths": [
+        44,
+        86
+      ]
+    },
+    "D087886": {
+      "bytes": 12,
+      "widths": [
+        77
+      ]
+    },
+    "D0878A1": {
+      "bytes": 29,
+      "widths": [
+        91,
+        72
+      ]
+    },
+    "D087918": {
+      "bytes": 35,
+      "widths": [
+        110,
+        102
+      ]
+    },
+    "D087946": {
+      "bytes": 32,
+      "widths": [
+        113,
+        90
+      ]
+    },
+    "D08796F": {
+      "bytes": 27,
+      "widths": [
+        105,
+        60
+      ]
+    },
+    "D087991": {
+      "bytes": 27,
+      "widths": [
+        63,
+        102
+      ]
+    },
+    "D0879B4": {
+      "bytes": 27,
+      "widths": [
+        55,
+        107
+      ]
+    },
+    "D0879D9": {
+      "bytes": 28,
+      "widths": [
+        76,
+        91
+      ]
+    },
+    "D087A02": {
+      "bytes": 18,
+      "widths": [
+        113
+      ]
+    },
+    "D08DB57": {
+      "bytes": 4,
+      "widths": [
+        25
+      ]
+    },
+    "D08DB78": {
+      "bytes": 19,
+      "widths": [
+        58,
+        79
+      ]
+    },
+    "D08DBA9": {
+      "bytes": 16,
+      "widths": [
+        98
+      ]
+    },
+    "D08DBD6": {
+      "bytes": 11,
+      "widths": [
+        70
+      ]
+    },
+    "D09702D": {
+      "bytes": 15,
+      "widths": [
+        94
+      ]
+    },
+    "D097045": {
+      "bytes": 25,
+      "widths": [
+        58,
+        92
+      ]
+    },
+    "D0FBB10": {
+      "bytes": 10,
+      "widths": [
+        65
+      ]
+    },
+    "D0FBE4F": {
+      "bytes": 5,
+      "widths": [
+        31
+      ]
+    },
+    "D1928FA": {
+      "bytes": 7,
+      "widths": [
+        46
+      ]
+    },
+    "D1929D1": {
+      "bytes": 7,
+      "widths": [
+        46
+      ]
+    },
+    "D192EC8": {
+      "bytes": 4,
+      "widths": [
+        24
+      ]
+    },
+    "D19308B": {
+      "bytes": 7,
+      "widths": [
+        46
+      ]
+    },
+    "D194489": {
+      "bytes": 4,
+      "widths": [
+        28
+      ]
+    },
+    "D1944F8": {
+      "bytes": 7,
+      "widths": [
+        43
+      ]
+    },
+    "D015147": {
+      "bytes": 14,
+      "widths": [
+        66
+      ]
+    },
+    "D029426": {
+      "bytes": 16,
+      "widths": [
+        178
+      ]
+    },
+    "D02945E": {
+      "bytes": 16,
+      "widths": [
+        178
+      ]
+    },
+    "D05DC69": {
+      "bytes": 14,
+      "widths": [
+        82
+      ]
+    },
+    "D05DC98": {
+      "bytes": 14,
+      "widths": [
+        88
+      ]
+    },
+    "D05DF2A": {
+      "bytes": 16,
+      "widths": [
+        106
+      ]
+    },
+    "D05E567": {
+      "bytes": 4,
+      "widths": [
+        24
+      ]
+    },
+    "D082A2B": {
+      "bytes": 12,
+      "widths": [
+        75
+      ]
+    },
+    "D09DD8E": {
+      "bytes": 19,
+      "widths": [
+        116
+      ]
+    },
+    "D09DDC3": {
+      "bytes": 12,
+      "widths": [
+        141
+      ]
+    },
+    "D09DDF2": {
+      "bytes": 18,
+      "widths": [
+        115
+      ]
+    },
+    "D09E08B": {
+      "bytes": 10,
+      "widths": [
+        65
+      ]
+    },
+    "D09EFF6": {
+      "bytes": 13,
+      "widths": [
+        83
+      ]
+    },
+    "D0A0F3B": {
+      "bytes": 22,
+      "widths": [
+        135
+      ]
+    },
+    "D0A1022": {
+      "bytes": 12,
+      "widths": [
+        73
+      ]
+    },
+    "D0A1037": {
+      "bytes": 3,
+      "widths": [
+        21
+      ]
+    },
+    "D0A13C7": {
+      "bytes": 4,
+      "widths": [
+        26
+      ]
+    },
+    "D0A1503": {
+      "bytes": 5,
+      "widths": [
+        32
+      ]
+    },
+    "D0A24F3": {
+      "bytes": 17,
+      "widths": [
+        93
+      ]
+    },
+    "D0A2511": {
+      "bytes": 18,
+      "widths": [
+        97
+      ]
+    },
+    "D0A9135": {
+      "bytes": 29,
+      "widths": [
+        73,
+        96
+      ]
+    },
+    "D0A9165": {
+      "bytes": 7,
+      "widths": [
+        45
+      ]
+    },
+    "D0AE973": {
+      "bytes": 33,
+      "widths": [
+        106,
+        103
+      ]
+    },
+    "D0B3988": {
+      "bytes": 31,
+      "widths": [
+        86,
+        97
+      ]
+    },
+    "D0E8AD3": {
+      "bytes": 26,
+      "widths": [
+        75,
+        74
+      ]
+    },
+    "D0F0610": {
+      "bytes": 5,
+      "widths": [
+        31
+      ]
+    },
+    "D0F062C": {
+      "bytes": 4,
+      "widths": [
+        27
+      ]
+    },
+    "D0F898F": {
+      "bytes": 12,
+      "widths": [
+        141
+      ]
+    },
+    "D0FBC4A": {
+      "bytes": 13,
+      "widths": [
+        84
+      ]
+    },
+    "D0FBDF9": {
+      "bytes": 5,
+      "widths": [
+        35
+      ]
+    },
+    "D150D52": {
+      "bytes": 17,
+      "widths": [
+        121
+      ]
+    },
+    "D1905FA": {
+      "bytes": 18,
+      "widths": [
+        115
+      ]
+    },
+    "D1906F5": {
+      "bytes": 12,
+      "widths": [
+        141
+      ]
+    },
+    "D1907A0": {
+      "bytes": 13,
+      "widths": [
+        62
+      ]
+    },
+    "D1909A3": {
+      "bytes": 13,
+      "widths": [
+        84
+      ]
+    },
+    "D192E66": {
+      "bytes": 7,
+      "widths": [
+        44
+      ]
+    },
+    "D192F20": {
+      "bytes": 6,
+      "widths": [
+        36
+      ]
+    },
+    "D19450E": {
+      "bytes": 6,
+      "widths": [
+        40
+      ]
+    },
+    "D194974": {
+      "bytes": 7,
+      "widths": [
+        47
+      ]
+    },
+    "D1957A9": {
+      "bytes": 12,
+      "widths": [
+        141
+      ]
+    },
+    "D1B7410": {
+      "bytes": 18,
+      "widths": [
+        115
+      ]
+    },
+    "D1B7449": {
+      "bytes": 14,
+      "widths": [
+        153
+      ]
+    },
+    "D1B747A": {
+      "bytes": 12,
+      "widths": [
+        145
+      ]
+    },
+    "D1B74AA": {
+      "bytes": 13,
+      "widths": [
+        146
+      ]
+    },
+    "D1B74F9": {
+      "bytes": 10,
+      "widths": [
+        133
+      ]
+    },
+    "D1B7517": {
+      "bytes": 12,
+      "widths": [
+        141
+      ]
+    },
+    "D1B7536": {
+      "bytes": 12,
+      "widths": [
+        141
+      ]
+    },
+    "D0F39F2": {
+      "bytes": 7,
+      "widths": [
+        4,
+        6,
+        6
+      ]
+    },
+    "D0F3A0B": {
+      "bytes": 7,
+      "widths": [
+        4,
+        6,
+        6
+      ]
+    }
+  },
+  "builds": {
+    "isolated": {
+      "counts": {
+        "event_windows": 74,
+        "battle_objectives": 26,
+        "event_choices": 13
+      },
+      "aliases": 39,
+      "numeric_unchanged": 2,
+      "sha256": "ac0586f103ad37f4b289b8e08f7b33da9097c1b385e9ff5401f171c447ec5446",
+      "ips_sha256": "25a8ab8e37d67d5dd7b004314f08de66a2fab7ec5f93a630e298e8472072ae28",
+      "ips_bytes": 18953,
+      "translated": 113,
+      "checksum_header": "EC70",
+      "relocations": 8
+    },
+    "full": {
+      "counts": {
+        "event_windows": 74,
+        "battle_objectives": 26,
+        "event_choices": 13
+      },
+      "aliases": 39,
+      "numeric_unchanged": 2,
+      "sha256": "c5116399eab427e3f06f052a89c454d612b1ebd88ea4079e087f2e29bd289ae0",
+      "ips_sha256": "d61334842dc13421d9af07a6c3ca2a7334c5a18b245153eada80239abb8c6672",
+      "ips_bytes": 366965,
+      "translated": 3839,
+      "checksum_header": "8518",
+      "relocations": 10
+    }
+  },
+  "mesen": "not_run"
+}

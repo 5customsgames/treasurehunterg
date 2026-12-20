@@ -1,0 +1,16 @@
+{
+  "mode": "controller_widget_stubs",
+  "counts": {
+    "battle_objectives": 26,
+    "event_choices": 15,
+    "event_windows": 74,
+    "audit_events": 0
+  },
+  "validated_fields": 115,
+  "edit_save_reopen": true,
+  "export_us_rom": true,
+  "rom_sha256": "c5116399eab427e3f06f052a89c454d612b1ebd88ea4079e087f2e29bd289ae0",
+  "rom_bytes": 4194304,
+  "identical_to_full_build": true,
+  "mesen": "not_run"
+}

@@ -1,0 +1,36 @@
+{
+ "classes": {
+  "non résolu": 1191,
+  "faux positif": 747,
+  "probable": 173,
+  "confirmé": 113
+ },
+ "hors_catalogue": {
+  "non résolu": 1188,
+  "faux positif": 746,
+  "confirmé": 113,
+  "probable": 160
+ },
+ "tables": 19,
+ "series": {
+  "EN2": 486,
+  "EN3": 36,
+  "JP2": 479,
+  "JP3": 32
+ },
+ "lz": {
+  "EN": 1048,
+  "JP": 1048
+ },
+ "lz46": 99,
+ "descripteurs": 676,
+ "arrays": 45,
+ "references": 3757,
+ "glyphes": 62,
+ "remplacements": 1452,
+ "distincts": 104,
+ "catalogue": 3745,
+ "pc_catalogue": 3631,
+ "manifest": 2880,
+ "total": 2224
+}

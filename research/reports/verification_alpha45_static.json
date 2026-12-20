@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "performed_in_local_runtime": true,
+  "source_roms_sha256_match": true,
+  "map_table": {
+    "entries": 102,
+    "nonzero_pointers": 86,
+    "unique_targets": 53,
+    "arrays_from_map_table": 42,
+    "descriptors_from_map_table": 490
+  },
+  "additional_explicit_array": {
+    "file_offset": "01C307",
+    "descriptor_count": 97
+  },
+  "totals_including_additional_array": {
+    "arrays": 43,
+    "descriptors": 587
+  },
+  "verified_roots": [
+    "D061AB6",
+    "D1A53BA",
+    "D1B538C",
+    "D2DB3C7"
+  ],
+  "root_checks": "All four 0F markers, raw text bytes, terminators, descriptor records, text CPU pointers, and sprite CPU pointers matched the supplied ROM bytes.",
+  "runtime_emulation": "NOT RUN — this environment has no Mesen/Mesen-agent executable or Mesen save-state file."
+}

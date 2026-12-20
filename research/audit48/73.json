@@ -1,0 +1,20 @@
+{
+  "case": "73",
+  "expected": "84FAE0",
+  "english": "<F8:1E>Fight J-Elf!",
+  "japanese": "<F8:1E><J:010><F8:0C00>をたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 73 FAE0",
+    "A48 52248 render 0A 84FAE0",
+    "A48 52248 read 84FAE0 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "60916f8f29e3dcec182da6d1ede3aa23cc11fe84609e2144ec74e082feed5237",
+  "png": "8a1752647a88a3c439adb073c27f96439b55d9b1323c9113c9a61e5892156f8a"
+}

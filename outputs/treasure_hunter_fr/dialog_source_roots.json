@@ -1,7 +1,7 @@
 {
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
-  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review.",
+  "method": "Candidates after event byte 0F, excluding nested suffixes and unobserved ranges byte-identical to JP. Still requires event-script validation. Alpha39 adds eight complete 0F/FE roots from a targeted early-game scan; D0A1F40 is evidenced by the user's screenshot, the other seven align with coherent Japanese text and remain draft pending in-game review. Alpha41 ajoute quinze racines 0F/FE issues du scan complet et de la revue FE ; cinq racines courtes sont documentées dans reviewed_short_offsets. Les quinze traductions restent en brouillon jusqu'à validation en jeu. Alpha42 ajoute D18FCB2 (racine 0F/FE alignée JP) et deux racines manuelles non-0F observées dans les captures : D0A1D20 et D0AC054. Les signatures brutes et terminateurs sont contrôlés avant inclusion. Alpha43 ajoute quinze racines FE non indexées après revue du contexte local et signatures dans Alpha42 ; quatorze répliques parentes sont resegmentées pour éviter les répétitions. Les routes d'événement et l'alignement JP restent à confirmer en émulateur. Alpha44 : les deux ROMs sources exactes ont été fournies et leurs SHA-256 correspondent aux signatures attendues. Re-scan 0F avec comparaison JP : 145 candidats non indexés restants, tous octet-pour-octet identiques entre les ROMs ; aucun n'a été promu automatiquement. Les 20 candidats FE en attente ont été examinés : 2 fragments imbriqués et 18 faux positifs/flux de contrôle. Treize racines supplémentaires où seul l'anglais porte 0F sont des fragments courts de quatre octets, sans boîte autonome. Alpha45 : découverte statique d'une chaîne de pointeurs d'objets/dialogues. Table AD 90 à 02E1C8 (102 entrées, 86 pointeurs non nuls) vers des tableaux de descripteurs de 7 octets ; quatre racines supplémentaires référencées sont ajoutées comme candidates. Le pointeur texte n'embarque que 16 bits : la banque effective dépend du contexte et doit être confirmée à l'exécution. Le pointeur DB:B3C6/B3C7 est répété dans quatre descripteurs A0:B2A3 à A0:B2B8 ; D2DB3C7 est ajouté comme candidate à décodage partiel.",
   "offsets": [
     96553,
     96574,
@@ -36,6 +36,7 @@
     170673,
     170762,
     170783,
+    170914,
     171230,
     171259,
     171290,
@@ -67,6 +68,7 @@
     382679,
     382713,
     384198,
+    386085,
     386184,
     386356,
     387317,
@@ -119,6 +121,7 @@
     393029,
     393092,
     393151,
+    400054,
     610260,
     610302,
     611368,
@@ -337,6 +340,7 @@
     665530,
     665574,
     665606,
+    665623,
     665638,
     665670,
     665726,
@@ -346,9 +350,11 @@
     665869,
     665910,
     665976,
+    666008,
     666040,
     666102,
     666130,
+    666158,
     666189,
     666235,
     666331,
@@ -362,11 +368,13 @@
     666743,
     666795,
     666818,
+    666928,
     667006,
     667041,
     667086,
     667129,
     667241,
+    667258,
     667275,
     667328,
     667335,
@@ -527,6 +535,7 @@
     681155,
     681172,
     681200,
+    681224,
     681241,
     681279,
     681322,
@@ -557,6 +566,7 @@
     682748,
     682789,
     682859,
+    682894,
     682939,
     682963,
     682974,
@@ -570,8 +580,10 @@
     683442,
     683474,
     683554,
+    683599,
     683633,
     683691,
+    683744,
     683762,
     683781,
     683813,
@@ -580,6 +592,7 @@
     684013,
     684084,
     684160,
+    684184,
     684199,
     684257,
     684270,
@@ -740,6 +753,7 @@
     695824,
     695883,
     695948,
+    695963,
     696035,
     696080,
     696106,
@@ -828,6 +842,7 @@
     700921,
     700943,
     700962,
+    701005,
     701150,
     701190,
     701210,
@@ -877,6 +892,7 @@
     704123,
     704411,
     704428,
+    704455,
     704502,
     704548,
     704574,
@@ -919,9 +935,11 @@
     710286,
     710340,
     710410,
+    710422,
     710439,
     710462,
     710518,
+    710530,
     710547,
     710562,
     710617,
@@ -1022,6 +1040,7 @@
     727101,
     727135,
     727358,
+    727367,
     727384,
     727427,
     727445,
@@ -1154,6 +1173,7 @@
     741398,
     741431,
     741492,
+    741522,
     741544,
     741558,
     741572,
@@ -1162,6 +1182,7 @@
     742615,
     742661,
     742698,
+    742775,
     742814,
     742872,
     742897,
@@ -1255,6 +1276,7 @@
     760916,
     760941,
     760987,
+    761045,
     761079,
     761194,
     761225,
@@ -1800,6 +1822,7 @@
     992576,
     992593,
     992633,
+    992669,
     992711,
     993113,
     993144,
@@ -1894,6 +1917,7 @@
     997383,
     997491,
     997576,
+    997625,
     997983,
     998045,
     998080,
@@ -1939,6 +1963,7 @@
     1006402,
     1006578,
     1006977,
+    1008304,
     1008475,
     1008510,
     1008729,
@@ -2028,6 +2053,7 @@
     1020493,
     1020542,
     1020593,
+    1020625,
     1020672,
     1020717,
     1020743,
@@ -2301,6 +2327,7 @@
     1420900,
     1420933,
     1421415,
+    1426627,
     1430743,
     1430762,
     1430794,
@@ -2358,6 +2385,7 @@
     1636907,
     1637099,
     1637537,
+    1637554,
     1637589,
     1637611,
     1637721,
@@ -2580,6 +2608,7 @@
     1657825,
     1657849,
     1657894,
+    1657905,
     1657934,
     1657977,
     1658008,
@@ -2698,6 +2727,7 @@
     1670512,
     1670579,
     1670804,
+    1725370,
     1732620,
     1732633,
     1732648,
@@ -2814,6 +2844,9 @@
     1767142,
     1767188,
     1767222,
+    1767761,
+    1767852,
+    1790860,
     1799141,
     1863295,
     1863318,
@@ -2842,12 +2875,14 @@
     1866716,
     2062464,
     2062591,
+    2062630,
     2062661,
     2062765,
     2062802,
     2062840,
     2062960,
-    2062995
+    2062995,
+    2995143
   ],
   "fe_evidence": {
     "191492": "Bulk-buy confirmation after event 0F, FE terminator. JP same offset; item and quantity commands <F8:04015D0170> <F8:1642> <F8:04035E0170> preserved. Standard event-root jump relocation. No native capture; scene still to validate.",
@@ -2885,18 +2920,163 @@
     "191B2D": "Dr Hello doll sale 1220 Giv after event 0F, FE terminator. JP same offset; item reference <F8:1677> preserved. Standard event-root jump relocation. No native capture; scene still to validate.",
     "1933E7": "Gate guard Hi-potion demand after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
     "09D5A6": "Escaped-prisoner request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
-    "09ECDF": "Goat companion request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate."
+    "09ECDF": "Goat companion request after event 0F, FE terminator. JP same offset, same meaning; no references in text. Standard event-root jump relocation. No native capture; scene still to validate.",
+    "D18FCB2": "Racine 0F/FE ; texte Your name is <F8:0C00>-G, isn't it? ; référence du nom du joueur conservée ; japonais lisible au même offset ; traduction Alpha42 « Tu t'appelles <F8:0C00>-G ? » ; validation visuelle à effectuer.",
+    "0A2817": "Marqueur 0F/FE présent, texte anglais lisible via F7:CF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2817. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A2998": "Marqueur 0F/FE présent, texte anglais lisible via F7:D8 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2998. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A2A2E": "Marqueur 0F/FE présent, texte anglais lisible via F7:DC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2A2E. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A2E7A": "Marqueur 0F/FE présent, texte anglais lisible via F7:F1 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2E7A. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6508": "Marqueur 0F/FE présent, texte anglais lisible via F6:8E ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6508. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6B8E": "Marqueur 0F/FE présent, texte anglais lisible via F6:AD ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6B8E. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6E4F": "Marqueur 0F/FE présent, texte anglais lisible via F6:BC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6E4F. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A6EE0": "Marqueur 0F/FE présent, texte anglais lisible via F6:BF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6EE0. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A7098": "Marqueur 0F/FE présent, texte anglais lisible via F6:C9 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A7098. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0A9E9B": "Marqueur 0F/FE présent, texte anglais lisible via F5:65 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A9E9B. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0AB24D": "Marqueur 0F/FE présent, texte anglais lisible via F5:C0 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AB24D. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0AD716": "Marqueur 0F/FE présent, texte anglais lisible via F4:19 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD716. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0AD782": "Marqueur 0F/FE présent, texte anglais lisible via F4:1D ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD782. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0B1947": "Marqueur 0F/FE présent, texte anglais lisible via F4:7C ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B1947. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "0B5092": "Marqueur 0F/FE présent, texte anglais lisible via F3:03 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B5092. Alignement japonais et route d'événement active non revérifiés dans cette session.",
+    "061AB6": "FE-terminated root confirmed by a 7-byte dialogue descriptor at 83:C457 (04 80 B5 9A 41 C8 83), text pointer 8C:9AB5, sprite pointer 83:C841. Japanese stream has unidentified kanji 0F1 and 0D0; context still requires in-game verification.",
+    "2DB3C7": "FE-terminated root referenced four times by 7-byte descriptors in array A0:B28E: records A0:B2A3/A2AA/B2B1/B2B8, text pointer DB:B3C6/B3C7, sprite pointer 83:C86D. English dictionary expansion is partial; retain for manual context review."
   },
   "reviewed_short_offsets": [
-    1657550
+    666928,
+    761045,
+    992669,
+    997625,
+    1008304,
+    1657550,
+    1725370
   ],
   "short_evidence": {
-    "194ACE": "Three-byte FF stream after194A9B. Decodes again. and completes come again in preceding dialogue. Explicit manual source review, not emulator observation."
+    "194ACE": "Three-byte FF stream after194A9B. Decodes again. and completes come again in preceding dialogue. Explicit manual source review, not emulator observation.",
+    "0A2D30": "Racine courte FE, 0F présent dans les deux ROMs ; « Muki!! » / japonais « むきー！！！ », cri de frustration. Ajoutée au catalogue, traduction brouillon.",
+    "0B9CD5": "Racine courte FE, 0F présent dans les deux ROMs ; « Badam » / japonais « たらーり », onomatopée après échange de potion. Ajoutée au catalogue, adaptation française brouillon.",
+    "0F259D": "Seconde racine courte FE du même effet « Badam » / « たらーり » après échange de potion. Ajoutée au catalogue, adaptation française brouillon.",
+    "0F38F9": "Racine courte FE, 0F présent dans les deux ROMs ; « Next... » / japonais « つぎ…… », progression. Ajoutée au catalogue, traduction brouillon.",
+    "0F62B0": "Racine courte FE, 0F présent dans les deux ROMs ; « Yeouch! » / japonais « あちちち！ », interjection de chaleur. Ajoutée au catalogue, traduction brouillon.",
+    "1A53BA": "Three-byte FF-terminated text root referenced by descriptor A0:C38D (04 80 B9 D3 41 C8 83), text pointer B4:D3B9, sprite pointer 83:C841. Fragmentary wording; retain as todo."
   },
   "rejected_roots": [
     {
       "offset": 194075,
       "reason": "Dictionary index 0F inside FB:0F at 02F619, not event byte. Parent status stream starts 02F613, ends 02F625: <F8:0E> is dreaming of delusion."
+    },
+    {
+      "id": "D0A267F",
+      "offset": 665215,
+      "reason": "Fragment imbriqué dans la racine D0A2675 (même boîte « Well, the going price for frogs… ») ; le 0F intérieur est un faux début."
+    },
+    {
+      "id": "D0A5A77",
+      "offset": 678519,
+      "reason": "Référence F0:1C isolée, pas de réplique autonome ; octets identiques entre ROM anglaise et japonaise."
+    },
+    {
+      "id": "D0A74F4",
+      "offset": 685300,
+      "reason": "Fragment imbriqué dans la racine D0A74EE (« The going price is… ») ; le 0F intérieur est un faux début."
+    },
+    {
+      "id": "D0AF239",
+      "offset": 717369,
+      "reason": "Décodage anglais corrompu (« xylH… »), octets identiques entre ROM anglaise et japonaise."
+    },
+    {
+      "id": "D0B2788",
+      "offset": 731016,
+      "reason": "Fragment F0:01 et texte de contrôle « go, <F8:0C03>! » ; octets identiques, pas de phrase autonome."
+    },
+    {
+      "id": "D0B6884",
+      "offset": 747652,
+      "reason": "Fragment F0:01 tronqué ; octets identiques, pas de phrase autonome."
+    },
+    {
+      "id": "D0B7253",
+      "offset": 750163,
+      "reason": "Faux décodage de fragment dictionnaire F7:FC ; octets identiques."
+    },
+    {
+      "id": "D0B7495",
+      "offset": 750741,
+      "reason": "Mélange de fragments F4:BD/F0:01 et texte illisible ; octets identiques."
+    },
+    {
+      "id": "D0C44D5",
+      "offset": 804053,
+      "reason": "Flux de commandes/données FA:08, pas de phrase lisible ; octets identiques."
+    },
+    {
+      "id": "D0C7F5B",
+      "offset": 819035,
+      "reason": "Flux de commandes et caractères aléatoires ; octets identiques."
+    },
+    {
+      "id": "D0CCB77",
+      "offset": 838519,
+      "reason": "Données numériques/contrôle, pas de phrase ; octets identiques."
+    },
+    {
+      "id": "D0CE790",
+      "offset": 845712,
+      "reason": "Commande F8:02FF00 isolée ; pas de texte."
+    },
+    {
+      "id": "D0CF735",
+      "offset": 849717,
+      "reason": "Flux de commandes F3/F1 et données de mise en page ; fragments anglais accidentels, octets identiques."
+    },
+    {
+      "id": "D0D6136",
+      "offset": 876854,
+      "reason": "Suite de retours à la ligne uniquement ; pas de dialogue."
+    },
+    {
+      "id": "D0DA472",
+      "offset": 894066,
+      "reason": "Décodage aléatoire « NFtdk. », pas de phrase."
+    },
+    {
+      "id": "D0E0D65",
+      "offset": 920933,
+      "reason": "Données binaires et contrôles F4:2B, décodage anglais non linguistique ; octets identiques."
+    },
+    {
+      "id": "D0EB8A2",
+      "offset": 964770,
+      "reason": "Même faux décodage F7:FC que D0B7253 ; octets identiques."
+    },
+    {
+      "id": "D0F0121",
+      "offset": 983329,
+      "reason": "Séquence de valeurs numériques et caractères aléatoires ; octets identiques."
+    },
+    {
+      "id": "D0F6BC4",
+      "offset": 1010628,
+      "reason": "Même fragment F0:01 que D0B2788 ; octets identiques."
+    },
+    {
+      "id": "D0F6E09",
+      "offset": 1011209,
+      "reason": "Fragment F0:01 + référence EE:A9, décodage non linguistique ; octets identiques."
+    },
+    {
+      "id": "D16C196",
+      "offset": 1491350,
+      "reason": "Fragment FF mêlant octets de contrôle/binaire et fin de texte accidentelle ; pas de racine de dialogue indépendante."
+    },
+    {
+      "id": "D1CD111",
+      "offset": 1888529,
+      "reason": "Faux positif FE : séquence de données/arguments F8:00 ; décodage anglais et japonais incohérent, suffixe 82 FE après le terminateur apparent."
+    },
+    {
+      "id": "D1EDD8E",
+      "offset": 2022798,
+      "reason": "Fragment de référence dictionnaire F7:FC/FF, pas de réplique autonome."
     },
     {
       "offset": 3113614,
@@ -2937,6 +3117,11 @@
       "id": "D02938C",
       "offset": 168844,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D029BA2",
+      "offset": 170914,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Interjection ; le japonais ressemble plutôt à un rire, tandis que l’anglais exprime un grognement. Traduction basée sur l’anglais, à vérifier en scène."
     },
     {
       "id": "D029DBB",
@@ -2989,6 +3174,11 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D05E425",
+      "offset": 386085,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Divergence : le japonais parle de Mail et de l’amour qui brûle, l’anglais de la jambe. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
       "id": "D05E488",
       "offset": 386184,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
@@ -3034,6 +3224,31 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D0A2817",
+      "offset": 665623,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:CF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2817. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A2998",
+      "offset": 666008,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:D8 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2998. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A2A2E",
+      "offset": 666158,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:DC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2A2E. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A2D30",
+      "offset": 666928,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Cri de frustration (« むきー！！！ ») ; adaptation française de l’interjection."
+    },
+    {
+      "id": "D0A2E7A",
+      "offset": 667258,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F7:F1 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A2E7A. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
       "id": "D0A401B",
       "offset": 671771,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
@@ -3044,9 +3259,59 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D0A6508",
+      "offset": 681224,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:8E ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6508. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A6B8E",
+      "offset": 682894,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:AD ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6B8E. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A6E4F",
+      "offset": 683599,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:BC ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6E4F. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A6EE0",
+      "offset": 683744,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:BF ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A6EE0. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A7098",
+      "offset": 684184,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F6:C9 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A7098. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0A9E9B",
+      "offset": 695963,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F5:65 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0A9E9B. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0AB24D",
+      "offset": 701005,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F5:C0 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AB24D. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
       "id": "D0ABAC4",
       "offset": 703172,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0ABFC7",
+      "offset": 704455,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « なにをするんだ？ »."
+    },
+    {
+      "id": "D0AD716",
+      "offset": 710422,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F4:19 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD716. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0AD782",
+      "offset": 710530,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F4:1D ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0AD782. Alignement japonais et route d'événement active non revérifiés dans cette session."
     },
     {
       "id": "D0AE702",
@@ -3074,6 +3339,21 @@
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
     },
     {
+      "id": "D0B1947",
+      "offset": 727367,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F4:7C ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B1947. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0B5092",
+      "offset": 741522,
+      "evidence": "Marqueur 0F/FE présent, texte anglais lisible via F3:03 ; signature exacte vérifiée dans Alpha42. Traduction française resegmentée avec D0B5092. Alignement japonais et route d'événement active non revérifiés dans cette session."
+    },
+    {
+      "id": "D0B5577",
+      "offset": 742775,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « さっそく出発するかい？ »."
+    },
+    {
       "id": "D0B84E7",
       "offset": 754919,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
@@ -3082,6 +3362,336 @@
       "id": "D0B872F",
       "offset": 755503,
       "evidence": "Marqueur 0F dans les deux ROMs exactes ; décodage anglais FE lisible ; japonais lisible au même offset ; aucun chevauchement avec les racines curées."
+    },
+    {
+      "id": "D0B9CD5",
+      "offset": 761045,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Onomatopée après l’échange de potion ; le japonais évoque une goutte, « Tadam ! » adapte l’effet anglais « Badam ». À vérifier en scène."
+    },
+    {
+      "id": "D0F259D",
+      "offset": 992669,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Même onomatopée de présentation que D0B9CD5, dans une seconde occurrence ; adaptation de l’effet anglais « Badam ». À vérifier en scène."
+    },
+    {
+      "id": "D0F38F9",
+      "offset": 997625,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Libellé court de progression ; japonais « つぎ…… »."
+    },
+    {
+      "id": "D0F62B0",
+      "offset": 1008304,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Interjection ; japonais « あちちち！ »."
+    },
+    {
+      "id": "D0F92D1",
+      "offset": 1020625,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique du cheval ; le japonais évoque un entraînement et contient le kanji non identifié <J:3BC>. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
+      "id": "D15C4C3",
+      "offset": 1426627,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; conserver la variable du nom du personnage."
+    },
+    {
+      "id": "D18FCB2",
+      "offset": 1637554,
+      "evidence": "Marqueur 0F/FE présent ; texte anglais lisible avec variable de nom <F8:0C00> ; japonais lisible au même offset. Racine absente du catalogue précédent, ajoutée en Alpha42."
+    },
+    {
+      "id": "D194C31",
+      "offset": 1657905,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « それでも行くのですかぁぁぁ？ »."
+    },
+    {
+      "id": "D1AF951",
+      "offset": 1767761,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique de combat ; le japonais dit plutôt « pas encore ? », contrairement à la question anglaise. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
+      "id": "D1AF9AC",
+      "offset": 1767852,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique de combat ; le japonais signifie plutôt « ils ne viennent toujours pas ? », différent de l’anglais. Traduction basée sur l’anglais, à vérifier en scène."
+    },
+    {
+      "id": "D1F7926",
+      "offset": 2062630,
+      "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « あんたたちも修行していくかね？ »."
+    },
+    {
+      "id": "D0A20BC",
+      "offset": 663740,
+      "evidence": "Première réplique du premier PNJ, confirmée dans la sauvegarde Mesen fournie après appui sur A. Racine 0F/FF ; F7:B0 développe « I'm gonna\\nextract our expenses out of you. ». Traduction française en brouillon ; alignement japonais et contrôle de mise en page encore à faire."
+    },
+    {
+      "id": "D0A20D1",
+      "offset": 663761,
+      "evidence": "Réponse « Of course! » du premier PNJ, confirmée dans la capture Mesen ; racine 0F/FF immédiatement consécutive à D0A20BC. Traduction française en brouillon ; alignement japonais et contrôle de mise en page encore à faire."
+    }
+  ],
+  "manual_roots": [
+    {
+      "id": "D0A1D20",
+      "offset": 662816,
+      "prefix_hex": "",
+      "raw_hex": "1a11fd55001816251126210c0c0c0cfe",
+      "terminator": "FE",
+      "english": "I said\nGET UP!!!!",
+      "confidence": "observed",
+      "note": "Capture utilisateur : scène de réveil. Flux de texte hors marqueur 0F ; terminateur FE vérifié."
+    },
+    {
+      "id": "D0AC054",
+      "offset": 704596,
+      "prefix_hex": "7f228e10",
+      "raw_hex": "26210c0c0cff",
+      "terminator": "FF",
+      "english": "UP!!!",
+      "confidence": "observed",
+      "note": "Capture utilisateur. Le préfixe non textuel 7F 22 8E 10 est conservé ; le flux textuel débute à +4."
+    }
+  ],
+  "reviewed_manual_roots": [
+    {
+      "id": "D0A1D20",
+      "offset": 662816,
+      "evidence": "Capture utilisateur ; scène de réveil ; texte anglais décodé et terminateur FE vérifiés."
+    },
+    {
+      "id": "D0AC054",
+      "offset": 704596,
+      "evidence": "Capture utilisateur ; préfixe 7F 22 8E 10 conservé ; texte UP!!! et terminateur FF vérifiés."
+    }
+  ],
+  "reviewed_candidate_batches": [
+    {
+      "version": "alpha44-source-rom-audit",
+      "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "candidate_count": 145,
+      "ids": [
+        "D029185",
+        "D031091",
+        "D0603F8",
+        "D0604BE",
+        "D061AB6",
+        "D061D56",
+        "D062225",
+        "D063711",
+        "D064BB5",
+        "D066E68",
+        "D069D39",
+        "D06BB0C",
+        "D06CB29",
+        "D06CB53",
+        "D06E333",
+        "D06EBA9",
+        "D06FC78",
+        "D074DAE",
+        "D0750D5",
+        "D077CAC",
+        "D077E20",
+        "D07D6B0",
+        "D08C222",
+        "D08E6DD",
+        "D08F120",
+        "D094F44",
+        "D0AF4A7",
+        "D0B7253",
+        "D0C0CD8",
+        "D0CB84C",
+        "D0CF735",
+        "D0D9CD8",
+        "D0EB8A2",
+        "D117430",
+        "D11B4DE",
+        "D11B8C0",
+        "D121D0F",
+        "D1221F0",
+        "D1225B0",
+        "D127AC9",
+        "D128B8C",
+        "D12BF30",
+        "D12CDEC",
+        "D12F3F0",
+        "D130274",
+        "D13313D",
+        "D133D69",
+        "D133D9A",
+        "D135451",
+        "D136F83",
+        "D139472",
+        "D1397E6",
+        "D13A48E",
+        "D13C2E7",
+        "D1422B0",
+        "D142429",
+        "D1430A0",
+        "D14587C",
+        "D14D559",
+        "D14DDD7",
+        "D16246F",
+        "D16BDC4",
+        "D16C196",
+        "D174576",
+        "D179B7A",
+        "D17AABC",
+        "D17ACE8",
+        "D17E733",
+        "D18D219",
+        "D1968CC",
+        "D198AB9",
+        "D1A5718",
+        "D1A5CF7",
+        "D1A6277",
+        "D1AA9C0",
+        "D1AEA11",
+        "D1BD2EB",
+        "D1C9331",
+        "D1CD111",
+        "D1D09A0",
+        "D1D4495",
+        "D1D6CA1",
+        "D1E0293",
+        "D1E0369",
+        "D1E1316",
+        "D1E16B8",
+        "D1E1B08",
+        "D1E3356",
+        "D1E4D45",
+        "D1EC915",
+        "D1ED4FD",
+        "D1EDD8E",
+        "D1F3A1C",
+        "D200C85",
+        "D200EAC",
+        "D20202A",
+        "D20B631",
+        "D20C9BB",
+        "D20CE18",
+        "D20F3E2",
+        "D20FAB8",
+        "D210B98",
+        "D211E56",
+        "D212017",
+        "D21266B",
+        "D213D57",
+        "D2146DF",
+        "D21CEF3",
+        "D21F253",
+        "D22A4E3",
+        "D22A52B",
+        "D22B32D",
+        "D2377AA",
+        "D23AA61",
+        "D23B9B5",
+        "D23C153",
+        "D24882A",
+        "D248A19",
+        "D24974D",
+        "D24A08E",
+        "D24ED8B",
+        "D250BDB",
+        "D254238",
+        "D254BA9",
+        "D2567BA",
+        "D257801",
+        "D2612D2",
+        "D26B817",
+        "D281F55",
+        "D284128",
+        "D28F84A",
+        "D2904B9",
+        "D292A10",
+        "D2959E8",
+        "D2A23A4",
+        "D2AB48D",
+        "D2BCCCF",
+        "D2C26A9",
+        "D2D26B4",
+        "D2D51C6",
+        "D2DA58E",
+        "D2E151F",
+        "D2E4F9D",
+        "D2F448C",
+        "D2FC1C0"
+      ],
+      "classification": "not_promoted_same_raw_bytes",
+      "reason": "Les 145 candidats restants du scan 0F/alignement JP ont tous les mêmes octets bruts aux mêmes offsets dans les deux ROMs ; les décodages anglais sont des fragments, des données ou des faux positifs sans racine indépendante démontrée. Conservés dans le rapport pour réexamen, aucune traduction ajoutée."
+    },
+    {
+      "version": "alpha45-event-pointer-map",
+      "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "candidate_count": 4,
+      "ids": [
+        "D061AB6",
+        "D1A53BA",
+        "D1B538C",
+        "D2DB3C7"
+      ],
+      "classification": "promoted_pointer_verified_candidate",
+      "reason": "Quatre racines 0F/texte jusque-là absentes du catalogue sont référencées par des descripteurs de dialogue de 7 octets (mode, flags, pointeur texte 16 bits, pointeur sprite 24 bits). Elles passent le filtre canonique alpha de thg_project.candidates et ne se chevauchent pas. D2DB3C7 est référencée quatre fois mais son décodage reste partiel ; les quatre entrées restent non traduites et le contexte de banque doit être confirmé par trace Mesen."
+    }
+  ],
+  "pointer_verified_roots": [
+    {
+      "id": "D061AB6",
+      "offset": 400054,
+      "source_array": "01C307",
+      "source_record": "01C457",
+      "source_record_cpu": "83:C457",
+      "record_hex": "0480b59a41c883",
+      "text_pointer": "8C:9AB5",
+      "marker_offset": "061AB5",
+      "sprite_pointer": "83:C841",
+      "classification": "pointer_verified_candidate"
+    },
+    {
+      "id": "D1A53BA",
+      "offset": 1725370,
+      "source_array": "10437F",
+      "source_record": "10438D",
+      "source_record_cpu": "A0:C38D",
+      "record_hex": "0480b9d341c883",
+      "text_pointer": "B4:D3B9",
+      "marker_offset": "1A53B9",
+      "sprite_pointer": "83:C841",
+      "classification": "pointer_verified_candidate"
+    },
+    {
+      "id": "D1B538C",
+      "offset": 1790860,
+      "source_array": "102A9E",
+      "source_record": "102ACF",
+      "source_record_cpu": "A0:AACF",
+      "record_hex": "03808bd3a1c883",
+      "text_pointer": "B6:D38B",
+      "marker_offset": "1B538B",
+      "sprite_pointer": "83:C8A1",
+      "classification": "pointer_verified_candidate"
+    },
+    {
+      "id": "D2DB3C7",
+      "offset": 2995143,
+      "source_array": "10328E",
+      "source_records": [
+        "1032A3",
+        "1032AA",
+        "1032B1",
+        "1032B8"
+      ],
+      "source_record_cpu": "A0:B2A3..A0:B2B8",
+      "record_hex": [
+        "0100c6b36dc883",
+        "0180c6b36dc883",
+        "0100c7b36dc883",
+        "0180c7b36dc883"
+      ],
+      "text_pointer": "DB:B3C6/B3C7",
+      "marker_offset": "2DB3C6",
+      "sprite_pointer": "83:C86D",
+      "classification": "pointer_verified_candidate_repeated_four_times"
     }
   ]
 }

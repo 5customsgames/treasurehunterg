@@ -4,6 +4,7 @@ Projet de traduction SNES / Super Famicom en cours, accompagné d'un éditeur Py
 Le jeu n'est **pas encore entièrement traduit ni validé**.
 
 - [État actuel et pièges](HANDOFF.md)
+- [Rapport global du projet et cahier des charges d'audit ROM (20/12/2026)](RAPPORT_GLOBAL_PROJET_ET_AUDIT_ROM_2026-12-20.md)
 - [Procédure précise pour un autre LLM](REPRISE_LLM.md)
 - [Atelier alpha32, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha32.zip)
 - [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)

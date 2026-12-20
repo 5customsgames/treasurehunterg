@@ -1,5 +1,42 @@
 # Reprise du projet Treasure Hunter G FR
 
+## Validation Mesen Alpha45 — 20 décembre 2026
+
+MesenCE 2.2.1 Linux x64 AOT a été installé dans l'environnement de test depuis l'artefact officiel de build (workflow 49987792766, commit MesenCE `8c7f540a20797682c9937d44a05301fb6357166e`, artefact 17085514585). Exécutable : SHA-256 `c71458de1cfc3bb30954979a7838349ecfaf6271bb7311c667e87282e07c915a`.
+
+Le TestRunner headless charge la ROM EN exacte (SHA-1 `BF23C193159C89DFEE1CABC6C1B81CC3289E6805`), reconnaît Treasure Hunter G / SNES / NTSC / LoROM / FastROM et exécute 1800 frames avec le contrôleur SNES Port 1 ; code de sortie 0. Le même contrôle visuel à la frame 1800 a aussi chargé la ROM japonaise et la candidate Alpha43. L'écran d'ouverture Alpha43 affiche bien le texte en français ; l'EN source affiche l'anglais et la JP originale le japonais. C'est un smoke test du prologue, pas une validation complète du jeu.
+
+Trace des quatre racines Alpha45 pendant ce démarrage :
+- D2DB3C7 : 13 lectures à DB:B3C6–DB:B3D2, frame 390, PC observé 80:AE66 (avec quelques transitions 80:AE50/80:AE8C). Le pointeur source du lecteur générique est DP `$3E = DB:B3C4`, Y commence à 2. Octets lus : `0F003F81F71B06003E30EEE0FE`.
+- D061AB6, D1A53BA et D1B538C : aucune lecture pendant ces 1800 frames.
+- Attention : 80:AE66 est un lecteur générique de données ROM, pas une routine exclusivement dédiée aux dialogues. Le fait que D2DB3C7 soit lu ne prouve donc pas à lui seul que le texte apparaît à l'écran. De plus, ses octets sont identiques dans les ROM EN et JP et le décodage reste partiel : le garder en `todo`, sans traduction ni promotion.
+- Les anciens points d'accroche 84:E3B8 et 84:E30D n'ont pas été exécutés (0 hit). Ne plus les considérer comme des points d'entrée validés. Le script de trace a été remplacé par une observation du lecteur générique et des lectures candidates.
+
+Script reproductible : `research/scripts/mesen_alpha45_runtime_probe.lua` (headless) ; trace interactive Mesen : `research/scripts/trace_event_dialogue_banks.lua`. Rapport : `research/reports/verification_alpha45_event_pointer_chain.json`. Aucun savestate utilisateur n'était disponible ; les événements hors séquence d'ouverture ne sont pas encore validés.
+
+
+
+## Mise à jour Alpha44 — audit des ROM sources, 19 décembre 2026
+
+Les deux archives fournies par l'utilisateur ont été extraites et vérifiées. ROM anglaise traduite : 4 194 304 octets, SHA-256 `aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b`. ROM japonaise originale : 3 145 728 octets, SHA-256 `683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005`. Les deux empreintes correspondent exactement aux constantes du codec.
+
+Le scan 0F/alignement japonais a été reproduit. Les 145 candidats non indexés restant après Alpha43 ont tous les mêmes octets bruts aux mêmes offsets dans les deux ROMs ; les lectures anglaises sont des fragments/données ou des faux positifs. Aucun n'est promu. Les 20 candidats FE en attente sont classés : deux fragments imbriqués dans des racines parentes, les autres des séquences de contrôle, données ou décodages illisibles. Un scan complémentaire des marqueurs 0F présents uniquement dans la ROM anglaise a trouvé 13 fragments de quatre octets, sans dialogue autonome.
+
+Aucune ROM Alpha44 n'est créée : Alpha43 reste la dernière version compilée. La prochaine passe doit s'appuyer sur l'analyse des pointeurs et des scripts événementiels, avec traces Mesen, plutôt que sur l'import automatique des candidats 0F.
+
+
+## Mise à jour Alpha43 — 19 décembre 2026
+
+La branche de travail actuelle est `alpha43-fe-followups`. L'utilisateur a confirmé en jeu les trois textes Alpha42 (D18FCB2, D0A1D20 et D0AC054).
+
+Le candidat ROM Alpha43 ajoute 15 racines de dialogue 0F/FE non indexées et resegmente 14 répliques parentes pour éviter les phrases françaises complètes suivies d'un fragment redondant. Le projet retouchable passe à 2 908 entrées ; le manifeste des racines passe à 2 876 offsets. Les nouvelles traductions restent en brouillon jusqu'à vérification en contexte.
+
+ROM candidate Alpha43 : SHA-256 `4b5554e5d5959c3a1de03811c3b7ee2ce6a8abcceca8f1ad0f92009fa94f5015`, somme SNES `BF33`. Delta Alpha42 → Alpha43 : 1 644 octets, SHA-256 `031c660861676414e691f4c9180c0d76e9b293a5e07124382b1a154247cbf468`. IPS complets composés : US `7554c45ee706f8fb9e071f7d011d2e6f8c0a95a8a4bc3b2fbceaef7f55dc5554`, JP `a3e42bb25a4d0b415710685ca434efdf355ed0948a4e0f8b8515a9781516b080`.
+
+Limites : les ROM sources originales US/JP n'étaient pas présentes lors de la composition Alpha43 ; les IPS complets avaient été composés à partir des patches Alpha42 et du delta, sans nouvelle application depuis les ROM sources. **Mise à jour du 20 décembre :** Alpha43 a depuis été chargé dans MesenCE 2.2.1 ; le prologue d'ouverture s'affiche en français à la frame 1800. Cela valide ce contrôle visuel précis, pas l'ensemble des dialogues ni les déclencheurs. Quinze racines lisibles ont des signatures et terminateurs vérifiés dans Alpha42, mais leur déclenchement réel et leur alignement japonais restent à confirmer. Vingt autres candidats FE restent en attente.
+
+Ne pas présenter Alpha43 comme une traduction complète ou validée en jeu. Le prologue est maintenant contrôlé dans Mesen ; la prochaine vérification utile est une trace avec une sauvegarde placée avant l'événement ou le PNJ concerné, puis une passe sur les vingt candidats FE restants.
+
 État du 15 décembre 2026. **Lire ce guide, puis REPRISE_LLM.md avant toute action.**
 
 ## Objectif et état réel
@@ -1103,3 +1140,13 @@ Le dépôt demandé est `https://github.com/spamkenny02/treasure`, branche `main
 Consulter `git status`, `git log -5 --oneline` et ce guide, puis inspecter les fichiers
 actuels avant de reprendre. Committer les changements vérifiés et les recherches
 explicitement marquées comme telles ; ne jamais pousser une ROM ou forcer l'historique.
+
+## Alpha45 — chaîne de pointeurs dialogue/NPC (19 décembre 2026)
+
+Analyse statique des deux ROM sources exactes, empreintes toujours conformes. Une table de placements/objets marquée AD 90 a été identifiée en banque CPU 85:E1C8 (102 entrées, 86 pointeurs non nuls). Ses pointeurs 24 bits conduisent à des tableaux d'enregistrements de 7 octets : mode, flags, offset texte 16 bits, pointeur sprite/portrait 24 bits (souvent en banque 83). 42 tableaux ont été décodés, soit 490 descripteurs.
+
+Quatre racines 0F auparavant absentes du catalogue sont maintenant référencées par ces descripteurs et ajoutées au projet en statut todo : D061AB6, D1A53BA, D1B538C et D2DB3C7. Elles ne sont pas traduites. D'autres cibles (D0DB088, D207F04, D23B3B3, D255392) restent ambiguës et ne sont pas importées.
+
+Limite importante : le descripteur ne stocke que l'offset texte sur 16 bits, pas la banque. Plusieurs banques peuvent donc donner une lecture plausible au même offset. Il faut une trace en jeu pour connaître la banque réellement sélectionnée. Le script Mesen research/scripts/trace_event_dialogue_banks.lua enregistre le pointeur 24 bits lu par le moteur, le PC/DBR et les variables de contexte. Charger une sauvegarde juste avant de parler à un PNJ, lancer ce script, effectuer l'interaction, puis transmettre les fichiers event_pointer_reader.tsv et event_pointer_setup.tsv.
+
+Aucune ROM n'est recompilée à cette étape : aucune traduction française nouvelle n'a encore été saisie.

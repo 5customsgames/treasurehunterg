@@ -1,0 +1,37 @@
+﻿ID combat	CPU	EN	JP	capture	SHA256 pixels fenêtre
+base	84F894	default		base.png	0c2b2b50ae49ffc66f01b65947bee079252976435acee6440fe6ad16b400530e
+2d	84F9B0	<F8:1E>Do not /     kill the rats!	<F8:1E>ネズミをたおさずに / 修行者の幻をたおせ！	2d.png	32df6fe9cd1b8ab498be595e949117bc6b745e2d245e15fcdd84996adefb604f
+63	84F9B0	<F8:1E>Do not /     kill the rats!	<F8:1E>ネズミをたおさずに / 修行者の幻をたおせ！	63.png	32df6fe9cd1b8ab498be595e949117bc6b745e2d245e15fcdd84996adefb604f
+2e	84F9D0	<F8:1E>Fight Monks!	<F8:1E>修行者の幻をたおせ！	2e.png	78ccfe6560d11dfebfdbf194def9b6d2d4c6aaa5919961189a8055e8eb789c17
+47	84F9E0	<F8:1E>Fight the Old Cat!	<F8:1E>猫ばばをたおせ！	47.png	31ee211b5675a2df92881649a4eb20c9e9c6b2a151fd5ca5281591e80a82ca26
+35	84FA00	<F8:1E>Fight Hel!	<F8:1E>ヘルをたおせ！	35.png	cd15e7e36f53174b3f7c60c3bafc979d708cabe6b68e400e8d1cd9fb303cf4fd
+44	84FA00	<F8:1E>Fight Hel!	<F8:1E>ヘルをたおせ！	44.png	cd15e7e36f53174b3f7c60c3bafc979d708cabe6b68e400e8d1cd9fb303cf4fd
+70	84FA10	<F8:1E>Fight Rogues!	<F8:1E>ごろつきをたおせ！	70.png	8c6241b597f5eea6985f21e6c9b583b447365cb0e3ba1f8a4d1f80ec360a8d81
+82	84FA20	<F8:1E>Surprised! / DEF-10, ACT-10!	<F8:1E><F8:0C00>のACT10ダウン！ / 　　　　ガード10ダウン！	82.png	f150ad6f8ef484e92d2d68ff98eaccf2c0212a9b34b33fe790cab20610e7cd66
+3b	84FA60	<F8:1E><F8:0C01> is seasick! / ACT-15, DEF-15!	<F8:1E><F8:0C01>はクジラ<J:26E>いで / ACT15ダウン！	3b.png	0a43d0c25ec1538d325d9f85e630d1d251e415da281ddb4aea4eed6f6b3a4cb1
+19	84FA90	<F8:1E><F8:0C03> is hurt! / DEF-15!	<F8:1E><F8:0C03>はケガで / ガード15ダウン！	19.png	afd489c25f3ce673339fb82ce02823067edd61c79e2131bf6399305dcd75fcb6
+50	84FAC0	<F8:1E>Get the frog to win!	<F8:1E>すごいカエルをいただきだっ！	50.png	588ba71e62995e8e373107f37f16a02554bbe14ff79bae4af1d17b31eade7888
+73	84FAE0	<F8:1E>Fight J-Elf!	<F8:1E><J:010><F8:0C00>をたおせ！	73.png	4543d124d388939482f480eb1cb0c9cfb1dd70ef1f4b5e49dd13e421babc5eb5
+9d	84FAF0	<F8:1E>Fight Artemis!	<F8:1E>巨像を<J:34B>る者をたおせ！	9d.png	13fdbdc79190aac153f542e62786ac3b4e8fac0b5805828167f9141fa4699737
+cb	84FB01	<F8:1E>Meet the Dark Lord!	<F8:1E><J:0D5>王をたおせ！	cb.png	008b0b43caaab5bf280209fe29bec0301e1fbc2e52291529b0a20b9aed944d18
+7a	84FB20	<F8:1E>Fight <F8:1026>!	<F8:1E><F8:1026>をたおせ！	7a.png	8e36522415851288f6ac943b4cbb6677d7dc68ae6c6fed28d6102896ec2097c9
+bb	84FB40	<F8:1E>Fight <F8:103B>!	<F8:1E><F8:103B>をたおせ！	bb.png	73be9166db5ed4f9fb04cd308fa61152cec281ca7dcfa74b60855cc4bfee94a8
+f0	84FB60	<F8:1E>Fight <F8:1070>!	<F8:1E><F8:1070>をたおせ！	f0.png	5a77a501c361670e9023f18e96815cdce9843e6f7d304cad38cd72a1e109c885
+f1	84FB80	<F8:1E>Fight <F8:106F>!	<F8:1E><F8:106F>をたおせ！	f1.png	cd3d4b83f2d4bd3f657308e3234b7cb96b2a45732d55fda49a47f45cd57ab5d3
+f2	84FBA0	<F8:1E>Fight <F8:106E>!	<F8:1E><F8:106E>をたおせ！	f2.png	3239a5ec35dab7581d0f25d6e81ad360bb0e750018a945136767557048756fc9
+f3	84FBC0	<F8:1E>Fight <F8:1068>!	<F8:1E><F8:1068>をたおせ！	f3.png	81acc9f5fafd636dbae7c8fa8bf6d2fe70097e3c35c46e1ea0375ae4abbada4f
+f4	84FBE0	<F8:1E>Hel's Ghost	<F8:1E>ヘルの滅霊をたおせ！	f4.png	9873eef6ac06e3fdf18254bb688b9c2cd71e5000a5e550802e43d105dcf3d047
+f5	84FC00	<F8:1E>The Dark Lord's / true form!	<F8:1E><J:0D5>王の最<J:314>形をたおせ！	f5.png	39af82ccca0e95fe590bc866c65c6694a9ffc89eb10b7fb51244e15c396ce5c1
+72	84FC20	<F8:1E>Some soldiers!	　兵士たちをたおせ！	72.png	a51d321729b96fdfa2adef17b4930a9c99205278eee27d7f36fb191f2423b3f7
+02	84FC40	<F8:1E>Train Hard!!!	おりゃ！　トレーニングだ！！	02.png	9f4428372f1083aac842d1418900762904da2924d7523c8c468dff9e62107568
+03	84FC40	<F8:1E>Train Hard!!!	おりゃ！　トレーニングだ！！	03.png	9f4428372f1083aac842d1418900762904da2924d7523c8c468dff9e62107568
+1d	84FC40	<F8:1E>Train Hard!!!	おりゃ！　トレーニングだ！！	1d.png	9f4428372f1083aac842d1418900762904da2924d7523c8c468dff9e62107568
+1e	84FC50	<F8:1E>Fight Leonardo!	わけわからぬヤツをたおせ！	1e.png	f95be9fda9d7589bc38297bbd4af1caa49515098bd050b6011273c11f89e1f9e
+60	84FC70	<F8:1E>Fight strange / Robots!	すべてのフランケンをたおせ！	60.png	b64b542705b73b383a09696ee6254aabb527241371dd30c317e74a9cb7f7be22
+61	84FC70	<F8:1E>Fight strange / Robots!	すべてのフランケンをたおせ！	61.png	b64b542705b73b383a09696ee6254aabb527241371dd30c317e74a9cb7f7be22
+5b	84FC90	<F8:1E>Fight some Robots!	すべてのメカをたおせ！	5b.png	6f455a39ad933b0b0b7d3e173bdec49f909c84f646d981118dff6e8265add62b
+5c	84FC90	<F8:1E>Fight some Robots!	すべてのメカをたおせ！	5c.png	6f455a39ad933b0b0b7d3e173bdec49f909c84f646d981118dff6e8265add62b
+5d	84FC90	<F8:1E>Fight some Robots!	すべてのメカをたおせ！	5d.png	6f455a39ad933b0b0b7d3e173bdec49f909c84f646d981118dff6e8265add62b
+5e	84FC90	<F8:1E>Fight some Robots!	すべてのメカをたおせ！	5e.png	6f455a39ad933b0b0b7d3e173bdec49f909c84f646d981118dff6e8265add62b
+5f	84FC90	<F8:1E>Fight some Robots!	すべてのメカをたおせ！	5f.png	6f455a39ad933b0b0b7d3e173bdec49f909c84f646d981118dff6e8265add62b
+f6	84FCB0	<F8:1E>Fight Bone Dino!	<F8:1E>世界蛇をたおせ！	f6.png	7cbb1e877927ba51965c817f3112f35693331302cf2edad80a68d541f24236d3

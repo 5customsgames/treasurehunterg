@@ -1,0 +1,20 @@
+{
+  "case": "1e",
+  "expected": "84FC50",
+  "english": "<F8:1E>Fight Leonardo!",
+  "japanese": "わけわからぬヤツをたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 1E FC50",
+    "A48 52248 render 0A 84FC50",
+    "A48 52248 read 84FC50 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "62af89103881196f18d44e3fbab509c5443b24dad61e4291ddd20293c3157056",
+  "png": "3719c50e9c9d97be218e042c57e99852e9dd9cb644403e8996e41090f42a5fbb"
+}

@@ -1,0 +1,20 @@
+{
+  "case": "19",
+  "expected": "84FA90",
+  "english": "<F8:1E><F8:0C03> is hurt!\nDEF-15!",
+  "japanese": "<F8:1E><F8:0C03>はケガで\nガード15ダウン！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 19 FA90",
+    "A48 52248 render 0A 84FA90",
+    "A48 52248 read 84FA90 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "68b65c946e36f81673e2b74ae7163b45e3e436c6bef3f360e76acca25f7a91d2",
+  "png": "111e0f68a47ab21891b4959f11582d79d56ae1b6a1c8cb9a7d7945e146d96408"
+}

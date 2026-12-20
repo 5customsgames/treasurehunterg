@@ -1,0 +1,20 @@
+{
+  "case": "f1",
+  "expected": "84FB80",
+  "english": "<F8:1E>Fight <F8:106F>!",
+  "japanese": "<F8:1E><F8:106F>をたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected F1 FB80",
+    "A48 52248 render 0A 84FB80",
+    "A48 52248 read 84FB80 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "93c4ea02b906b9a703b37cc2389194794b654d43a0028d9db98385c538cb9684",
+  "png": "a012d0ac7763551033e8c9957a8c71c7f4b4b124913adbd7803646990e1e41a5"
+}
