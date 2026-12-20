@@ -15,3 +15,4 @@ __pycache__/
 *.log
 *.zip
 !/outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha*.zip
+!/outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_[0-9]*.zip
