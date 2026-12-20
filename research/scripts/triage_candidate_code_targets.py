@@ -36,9 +36,9 @@ def main():
     args = parser.parse_args()
     rom = read_rom(args.rom)
 
-    # At PC 91:DC43 the routine ends in JMP ($DC49,X).
+    # At PC 91:DC3D the routine ends in JMP ($DC49,X).
     code = bytes.fromhex("8b4babda ad0619 0aaa 7c49dc".replace(" ", ""))
-    if rom[0x08DC43:0x08DC43 + len(code)] != code:
+    if rom[0x08DC3D:0x08DC3D + len(code)] != code:
         raise ValueError("Signature du dispatcher 91:DC43 différente.")
 
     table = bytes.fromhex("59dca3dca8dcaddcb2dcfadc44dd8edd")
