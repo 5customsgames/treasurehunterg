@@ -1,0 +1,87 @@
+"""Optional source extension. The original project is never migrated on disk at startup."""
+import hashlib
+import json
+from pathlib import Path
+from thg_codec import encode, special_tokens, SOURCE_SHA256
+
+LABELS={'battle_objectives':'Consignes de combat','event_choices':'Choix événementiels',
+        'audit_events':'Événements à vérifier'}
+DIGEST='b9f565f99bc3a091af018810ab7cf2c81447e4163bcd154fd28ec614e711acc3'
+
+def sources(rom=None):
+    data=Path(__file__).with_name('audit_sources49.json').read_bytes()
+    if hashlib.sha256(data).hexdigest()!=DIGEST:
+        raise ValueError('Sources Alpha49 modifiées ou incompatibles.')
+    rows=json.loads(data)
+    for row in rows:row.update(record_id=None,game_id=None,pointer_offset=None)
+    if rom is not None:
+        for row in rows:
+            p=row['offset']
+            if rom[p:p+row['length']].hex()!=row['raw_hex']:
+                raise ValueError('Signature incompatible '+row['id'])
+    return rows
+
+def attach(project):
+    if project.get('source_sha256')!=SOURCE_SHA256:return
+    assets=project.setdefault('assets',[])
+    by_id={x['id']:x for x in project['entries']+assets}
+    missing=[]
+    for row in sources():
+        old=by_id.get(row['id'])
+        if old is None:
+            missing.append(row)
+        elif any(old.get(k)!=row[k] for k in row if k not in ('status','note','french')):
+            raise ValueError('Conflit de source '+row['id'])
+    assets.extend(missing)
+    for k,label in LABELS.items():
+        project.setdefault('categories',{}).setdefault(k,dict(label=label,extraction='partial'))
+
+def validate(row,rom,font,widths):
+    text=row['french']
+    if not row['active']:raise ValueError('Source en consultation uniquement.')
+    if special_tokens(row['english'])!=special_tokens(text):
+        raise ValueError('Conserver toutes les commandes et leur ordre.')
+    raw=encode(text)
+    if len(raw)>240 or any(b in (254,255) for b in raw):
+        raise ValueError('Maximum 240 octets, sans terminateur.')
+    if row['category']=='event_choices':
+        parts=text.split('<F8:00>')
+        if len(parts)!=row['english'].count('<F8:00>')+1 or any(not p.strip() or '\n' in p for p in parts):
+            raise ValueError('Conserver chaque réponse sur une ligne non vide.')
+        measured=[widths(encode(p),rom,font)[0] for p in parts]
+        if max(measured)>96:raise ValueError('Réponse trop longue pour la limite provisoire de 96 px.')
+    else:
+        if not text.startswith('<F8:1E>') or any(not p.strip() for p in text[7:].split('\n')):
+            raise ValueError('Conserver <F8:1E> au début et remplir chaque ligne.')
+        measured=widths(raw,rom,font)
+        if len(measured)>2 or max(measured)>224:
+            raise ValueError('Consigne limitée à deux lignes de 224 px.')
+    return raw,measured
+
+def battle_writes(rom,rows,compiled,allocator):
+    """Reuse the original slot when possible. Relocate all aliases as one unit."""
+    for row in rows:
+        pc=row['offset']
+        body=compiled[row['id']][0]+b'\xff'
+        refs=[i for i in range(0x277d3,0x27893,5)
+              if int.from_bytes(rom[i:i+2],'little')+0x18000==pc]
+        if not refs or rom[pc:pc+row['length']].hex()!=row['raw_hex']:
+            raise ValueError('Table de combat incompatible '+row['id'])
+        # Use trailing FF padding only within the known announcement region.
+        end=pc+len(body)
+        padding=rom[pc+row['length']:end]
+        fits=(end<=0x27e7c and not padding.strip(b'\xff')
+              and not any(pc<a+n and end>a for a,n in allocator.regions)
+              and not any(a!=pc and pc<b and end>a for a,b in allocator.reserved))
+        if len(body)<=row['length'] or fits:
+            allocator.reserved.append((pc,end))
+            yield pc,body,row['id']
+        else:
+            target=allocator.allocate(len(body))
+            if not 0x278a8<=target<target+len(body)<=0x27e7c:
+                raise ValueError('Relocalisation de combat hors banque 84.')
+            yield target,body,row['id']
+            for i in refs:
+                yield i,(target-0x18000).to_bytes(2,'little'),row['id']
+
+

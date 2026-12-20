@@ -18,6 +18,7 @@ import thg_battle_tutorials
 import thg_battle_announcements
 import thg_battle_banner
 import thg_bases
+import thg_audit49
 import thg_cine
 from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
                        encode, special_tokens, french_font, FONT, FR_CODES,
@@ -114,6 +115,8 @@ CATEGORIES={'dialogues':'Dialogues','items':'Objets','equipment':'Équipements',
             'skills':'Compétences','places':'Lieux','menus':'Menus','tutorials':'Tutoriels','combat_messages':'Messages de combat','hud':'HUD / panneau de statut',
             'credits':'Crédits de fin','intro':'Intro','place_banners':'Lieux en jeu (bannières)'}
 
+
+CATEGORIES.update(thg_audit49.LABELS)
 
 def inventory_entries(rom,jp=None,kanji=None):
     """138 records of 15 bytes; three 16-bit text pointers in fixed bank 9C.
@@ -289,7 +292,7 @@ def extract_project(rom,jp=None,kanji=None,english_traces=(),japanese_traces=())
                 row.update(japanese=text,jp_raw_hex=jp[p:p+n].hex(),
                            jp_alignment='observed' if p in jp_observed else 'same_offset_identical_header' if p in thg_battle_tutorials.OFFSETS else 'same_offset_candidate')
             except (ValueError,IndexError,KeyError):pass
-    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_places_banners.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom,jp)+thg_hud_status.entries(rom,jp)+thg_inventory_commands.entries(rom,jp)+thg_battle_announcements.entries(rom,jp,kanji)+thg_battle_banner.entries(rom,jp)
+    assets=inventory_entries(rom,jp,kanji)+battle_entries(rom,jp,kanji)+ability_entries(rom,jp,kanji)+menu_entries(rom,jp,kanji)+combat_message_entries(rom,jp,kanji)+thg_graphics.entries(rom)+thg_places.entries(rom,jp)+thg_places_banners.entries(rom,jp)+thg_title.entries(rom)+thg_interface.entries(rom,jp)+thg_hud_status.entries(rom,jp)+thg_inventory_commands.entries(rom,jp)+thg_battle_announcements.entries(rom,jp,kanji)+thg_battle_banner.entries(rom,jp)+thg_audit49.sources(rom)
     return dict(format='thg-fr-dialogs-1',source_sha256=SOURCE_SHA256,
                 japanese_sha256=JP_SHA256 if jp is not None else None,
                 scope='Event-0F candidates plus guarded event-0E00 battle tutorials; complete text coverage remains unproven.',
@@ -419,6 +422,7 @@ def encoded_widths(raw,rom,font):
 
 
 def validate_asset(row,rom,font):
+    if row.get('family')=='audit49':return thg_audit49.validate(row,rom,font,encoded_widths)
     if row.get('family')=='place_banners':return thg_places_banners.validate_text(row['id'],row['french'])
     if row.get('family')=='battle_banner':return thg_battle_banner.validate_text(row['id'],row['french'])
     if row.get('family')=='battle_announcements':return thg_battle_announcements.validate(row,rom,font,encoded_widths)
@@ -677,6 +681,8 @@ def build_project(rom,project):
             if row.get(field)!=ref[field]:raise ValueError(f"{row['id']} : métadonnée source modifiée ({field}).")
         if row.get('french'):selected.append(row)
     asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_places_banners.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_hud_status.entries(rom)+thg_inventory_commands.entries(rom)+thg_battle_announcements.entries(rom)+thg_battle_banner.entries(rom)
+    if any(x.get('family')=='audit49' for x in project.get('assets',[])):
+        asset_source+=thg_audit49.sources(rom)
     asset_canonical={e['id']:e for e in asset_source};asset_rows=project.get('assets',[])
     if len(asset_rows)!=len(asset_canonical) or {e['id'] for e in asset_rows}!=set(asset_canonical):
         raise ValueError('Catalogue inventaire / bestiaire / compétences / menus / lieux incomplet ou dupliqué. Mettre à jour le projet avec conservation des retouches.')
@@ -719,7 +725,7 @@ def build_project(rom,project):
     selected_by_id={e['id']:e for e in selected_assets}
     original_stubs={};private_stubs={}
     for row in selected_assets:
-        if row.get('build_support') in ('choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','bitmap_hud','inventory_command_graphics','direct_announcement','compressed_battle_banner') or row.get('family')=='place_banners':continue
+        if row.get('build_support') in ('battle_table','choice_stream','far_stream','compressed_tilemap','compressed_places','compressed_title','compressed_interface','bitmap_hud','inventory_command_graphics','direct_announcement','compressed_battle_banner') or row.get('family')=='place_banners':continue
         raw,widths=compiled_assets[row['id']]
         if row['family']=='battle_units':
             body=near_battle.allocate(len(raw)+1)
@@ -839,6 +845,15 @@ def build_project(rom,project):
         for row in announcements:
             changes.append(dict(id=row['id'],family=row['family'],widths=compiled_assets[row['id']][1]))
             if row.get('status')!='reviewed':warnings.append(f"{row['id']} : traduction non marquée relue.")
+    objectives=[row for row in selected_assets if row.get('build_support')=='battle_table']
+    for start,data,key in thg_audit49.battle_writes(rom,objectives,compiled_assets,near_announcements):
+        if any(start<p+n and start+len(data)>p for p,n in protected_writes):
+            raise ValueError('Chevauchement de consigne '+key)
+        result[start:start+len(data)]=data
+        protected_writes.append((start,len(data)))
+        changes.append(dict(id=key,offset=start,length=len(data),widths=compiled_assets[key][1]))
+    for row in objectives:
+        warnings.append(row['id']+' : vérifier le rendu de la retouche en combat.')
     banner_details=None
     banners=[row for row in selected_assets if row.get('family')=='battle_banner']
     if banners:
@@ -917,7 +932,7 @@ def build_project(rom,project):
             protected_writes.append((start,length))
     counts=Counter(e['family'] for e in selected_assets);category_counts=Counter(e['category'] for e in selected_assets)
     return bytes(result),dict(translated=len(selected)+len(selected_assets),dialog_translated=len(selected),
-                             inventory_translated=counts['inventory'],bestiary_translated=counts['battle_units'],ability_translated=counts['abilities'],menu_translated=category_counts['menus'],combat_message_translated=category_counts['combat_messages'],graphics_translated=counts['menu_graphics']+counts['title_graphics']+counts['interface_graphics']+counts['inventory_commands']+counts['battle_banner'],inventory_commands_translated=counts['inventory_commands'],interface_translated=counts['interface_graphics'],title_translated=counts['title_graphics'],places_translated=counts['place_labels'],hud_translated=counts['hud_status'],
+                             battle_objectives_translated=len(objectives),event_choices_translated=category_counts['event_choices'],inventory_translated=counts['inventory'],bestiary_translated=counts['battle_units'],ability_translated=counts['abilities'],menu_translated=category_counts['menus'],combat_message_translated=category_counts['combat_messages'],graphics_translated=counts['menu_graphics']+counts['title_graphics']+counts['interface_graphics']+counts['inventory_commands']+counts['battle_banner'],inventory_commands_translated=counts['inventory_commands'],interface_translated=counts['interface_graphics'],title_translated=counts['title_graphics'],places_translated=counts['place_labels'],hud_translated=counts['hud_status'],
                              allocations=allocator.regions,near_item_allocations=near_items.regions,
                              near_battle_allocations=near_battle.regions,near_menu_allocations=near_menu.regions,native_table_banks=sorted(native.used_banks),
                              allowed_write_spans=protected_writes,

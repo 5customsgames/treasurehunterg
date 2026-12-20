@@ -11,6 +11,7 @@ import tkinter as tk
 from tkinter import ttk,filedialog,messagebox
 from thg_codec import load_rom,french_font
 import thg_bases
+import thg_audit49
 from thg_project import build_project,make_ips,validate_translation,validate_asset,wrap_dialogue,CATEGORIES,validate_screen_line,CREDITS_LINE_MAX,INTRO_LINE_MAX
 
 HERE=Path(__file__).resolve().parent
@@ -179,7 +180,7 @@ class Editor:
         self.field_filter.set('Tous les champs');self.role_filter.set('Tous les rôles')
         category=next((key for key,label in CATEGORIES.items() if label==self.category.get()),None)
         values=('Tous les champs','Répliques') if category in ('dialogues','tutorials') else ('Tous les champs','Noms') if category=='bestiary' else ('Tous les champs','Noms','Descriptions') if category=='skills' else ('Tous les champs','Noms','Descriptions','Effets en combat') if category in ('items','equipment','key_items') else ('Tous les champs','Noms') if category in ('places','place_banners') else ('Tous les champs','Noms','Descriptions','Effets en combat','Répliques')
-        if category in ('menus','combat_messages','hud','credits','intro'):values=('Tous les champs','Messages')
+        if category in thg_audit49.LABELS or category in ('menus','combat_messages','hud','credits','intro'):values=('Tous les champs','Messages')
         elif category is None:values=(*values,'Messages')
         self.fields_widget.configure(values=values)
         self.roles_widget.configure(state='readonly' if category in (None,'bestiary') else 'disabled')
@@ -198,6 +199,18 @@ class Editor:
             actif=bool(self.project.get('place_banners_active')) if self.project else False
             etat='drapeau place_banners_active actif : écriture au build' if actif else 'drapeau place_banners_active inactif : aucune écriture au build, ROM de référence inchangée'
             self.validation.set(f"Pool de bannières 2472A7 : {len(row['french'])}/{thg_places_banners.MAX_TEXT} caractères ({widths[0]} px) · police événement sans accents ni chiffres · {etat}.");return
+        if row.get('family')=='audit49':
+            if not row['active']:
+                self.validation.set('Consultation et notes uniquement. Réinsertion à vérifier.');return
+            choice=row['category']=='event_choices'
+            hint=(str(row['english'].count('<F8:00>')+1)+' réponses séparées par <F8:00> · 96 px par réponse (provisoire)' if choice else 'Conserver <F8:1E> · deux lignes de 224 px maximum')
+            if not row['french'] or self.rom is None:
+                self.validation.set(hint+' · '+('Source anglaise conservée.' if not row['french'] else 'Choisir la ROM US pour vérifier.'));return
+            try:
+                raw,widths=validate_asset(row,self.rom,self.font)
+                self.validation.set(hint+' · '+str(widths)+' px · vérifier en jeu.')
+            except ValueError as exc:self.validation.set(str(exc))
+            return
         if not row.get('active',True):
             self.validation.set('Champ de remplissage ou inutilisé : conserver la valeur source.');return
         if not row['french']:self.validation.set('Vide : le texte anglais sera conservé.');return
@@ -334,6 +347,7 @@ class Editor:
     def open_project(self,path):
         contents=Path(path).read_bytes();project=json.loads(contents.decode('utf-8'))
         if project.get('format')!='thg-fr-dialogs-1':raise ValueError('Format de projet incompatible.')
+        thg_audit49.attach(project)
         self.project=None;self.current=None;self.query.set('');self.category.set('Toutes les catégories')
         self.filter.set('Tous');self.field_filter.set('Tous les champs');self.role_filter.set('Tous les rôles')
         self.project=project;self.path=Path(path);self.rows={e['id']:e for e in project['entries']+project.get('assets',[])}
