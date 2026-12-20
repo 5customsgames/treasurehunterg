@@ -4,11 +4,12 @@ Lire `HANDOFF.md`, puis `REPRISE_LLM.md` avant de poursuivre, puis les sources a
 L'objectif reste la traduction française complète de Treasure Hunter G et un
 éditeur exploitable, avec catégories distinctes. Il n'est pas atteint.
 
-- La référence distribuée est l'alpha32 dans `outputs/treasure_hunter_fr/`.
-  Elle inclut13 commandes d'inventaire,30 conseils de combat supplémentaires et
-  deux annonces, le bandeau COMBAT !, trois commandes de combat retouchables,
-  dix libellés du panneau de statut et le « PV » de la barre d'action du
-  bas. Elle reste incomplète. Lire HANDOFF.md.
+- La référence distribuée est l'alpha55 dans `outputs/treasure_hunter_fr/`.
+  Elle reprend intégralement l'alpha54 (dont les 115 champs d'audit Alpha 49–54,
+  `N000`/`N001` recâblés, intro et crédits) et ajoute 147 oublis vérifiés
+  (3 consignes `F8:1E` hors table, `D09E0FE` du prêtre, 12 cartes du générique
+  de fin `D05D4FD`–`D05D70F`, 131 lignes `0F`/`10`/`0E81`). Elle reste incomplète
+  et non vérifiée dans Mesen pour Alpha 54/55. Lire `research/audit55/RAPPORT55.md`.
   Les prototypes alpha25/26 et DMA à descripteurs en banque FF sont invalidés.
 - Utiliser le japonais pour vérifier le sens ; l'anglais est la base technique.
 - Conserver CONTINUE, NOUVEAU JEU, leur police harmonisée, et les crédits

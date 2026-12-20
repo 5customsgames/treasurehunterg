@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.40",
-  "date_client": "2026-12-19",
+  "version": "alpha 0.55",
+  "date_client": "2026-12-20",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "943a0605c7e9946c9a9ad5a9dc2abd95e354e365454902f0af73664f83aa3bd4",
+  "built_rom_sha256": "f1602ce69740c04ea8b8e4cae8297641839f7ddb4a90ac55fa4812a43733a781",
   "dialog_candidates": 2875,
   "inventory": {
     "records": 138,
@@ -31,8 +31,10 @@
     "manually_reviewed_short_entries": 1
   },
   "unextracted_categories": [
-    "Battle announcements N000/N001 have French drafts but their native pointers were never rewired (inherited from audit28)",
-    "Other bitmap/HUD labels and text engines beyond the status panel and bottom bar; exhaustive coverage unproven"
+    "D094F44 (0x094F44): fragment EN avec octets voisins divergents EN/JP — à inspecter dans Mesen",
+    "47 bannières de lieux désactivées (place_banners_active=false, consommateur non observé)",
+    "ouverts.tsv (dont 246 pistes >=4 kana / ponctuation JP à trier)",
+    "Autres libellés bitmap/HUD et moteurs éventuels hors atelier"
   ],
   "remaining_work": [
     "Revoir manuellement les 154 candidats non indexés signalés par audit_unlisted_event_text.py",
@@ -48,7 +50,7 @@
     "final_in_game_review": false,
     "renderer_validation": "Targeted alpha07 evidence: all 34 distinct name/description pairs viewed in native scrolling menus with WRAM fixtures; no natural learning or combat validation."
   },
-  "total_french_drafts": 3693,
+  "total_french_drafts": 3986,
   "menus": {
     "extracted_entries": 80,
     "french_drafts": 79,
@@ -415,6 +417,42 @@
       "Aucun parcours intégral ni test sur console physique.",
       "Les 30 nouveaux dialogues restent des brouillons à relire en contexte.",
       "Les bannières de lieux restent désactivées car leur consommateur n’est pas observé."
+    ]
+  },
+  "alpha54": {
+    "audit49_fields": 115,
+    "n000_n001_rewired": true,
+    "rom_sha256": "c5116399eab427e3f06f052a89c454d612b1ebd88ea4079e087f2e29bd289ae0",
+    "us_ips_sha256": "d61334842dc13421d9af07a6c3ca2a7334c5a18b245153eada80239abb8c6672",
+    "synced_into_git_projet_fr": true
+  },
+  "alpha55": {
+    "new_fields": 147,
+    "breakdown": {
+      "battle_objectives_extra": 3,
+      "priest_donation_D09E0FE": 1,
+      "cast_roll_cards": 12,
+      "event_lines_0f_10_0e81": 131
+    },
+    "write_modes": {
+      "inline": 53,
+      "far_stream_jump": 46,
+      "far_stream_trampoline": 48
+    },
+    "excluded_absorbed_window_tails": 14,
+    "translated_total": 3986,
+    "rom_sha256": "f1602ce69740c04ea8b8e4cae8297641839f7ddb4a90ac55fa4812a43733a781",
+    "us_ips_sha256": "3b70fab4ddccf15ef3878d5d3204e6b316399584963d71197d6a4a9d180c0dd6",
+    "us_ips_bytes": 370799,
+    "checksum_header": "069C",
+    "isolated_rom_sha256": "9663103e066eeb6fed721ed9819afa6a15122efec3c40199ff2735096442b2f0",
+    "mesen_verified": false,
+    "remaining_open": [
+      "D094F44",
+      "4 todo roots (D061AB6, D1A53BA, D1B538C, D2DB3C7)",
+      "47 disabled place_banners",
+      "ouverts.tsv triage",
+      "draft proofreading and Mesen playthrough"
     ]
   }
 }

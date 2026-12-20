@@ -6,7 +6,9 @@ Le jeu n'est **pas encore entièrement traduit ni validé**.
 - [État actuel et pièges](HANDOFF.md)
 - [Rapport global du projet et cahier des charges d'audit ROM (20/12/2026)](RAPPORT_GLOBAL_PROJET_ET_AUDIT_ROM_2026-12-20.md)
 - [Procédure précise pour un autre LLM](REPRISE_LLM.md)
-- [Atelier alpha32, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha32.zip)
+- [Atelier alpha55, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha55.zip)
+- [Rapport Alpha 55 (147 oublis vérifiés)](research/audit55/RAPPORT55.md)
+- [Rapport Alpha 54 (115 champs d'audit)](research/audit54/RAPPORT54.md)
 - [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
 

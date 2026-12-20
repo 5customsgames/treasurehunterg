@@ -19,6 +19,7 @@ import thg_battle_announcements
 import thg_battle_banner
 import thg_bases
 import thg_audit49
+import thg_audit55
 import thg_cine
 from thg_codec import (Decoder, load_rom, SOURCE_SHA256, JP_SHA256, japanese_view,
                        encode, special_tokens, french_font, FONT, FR_CODES,
@@ -117,6 +118,7 @@ CATEGORIES={'dialogues':'Dialogues','items':'Objets','equipment':'Équipements',
 
 
 CATEGORIES.update(thg_audit49.LABELS)
+CATEGORIES.update(thg_audit55.LABELS)
 
 def inventory_entries(rom,jp=None,kanji=None):
     """138 records of 15 bytes; three 16-bit text pointers in fixed bank 9C.
@@ -423,6 +425,7 @@ def encoded_widths(raw,rom,font):
 
 def validate_asset(row,rom,font):
     if row.get('family')=='audit49':return thg_audit49.validate(row,rom,font,encoded_widths)
+    if row.get('family')=='audit55':return thg_audit55.validate(row,rom,font,encoded_widths)
     if row.get('family')=='place_banners':return thg_places_banners.validate_text(row['id'],row['french'])
     if row.get('family')=='battle_banner':return thg_battle_banner.validate_text(row['id'],row['french'])
     if row.get('family')=='battle_announcements':return thg_battle_announcements.validate(row,rom,font,encoded_widths)
@@ -683,6 +686,8 @@ def build_project(rom,project):
     asset_source=inventory_entries(rom)+battle_entries(rom)+ability_entries(rom)+menu_entries(rom)+combat_message_entries(rom)+thg_graphics.entries(rom)+thg_places.entries(rom)+thg_places_banners.entries(rom)+thg_title.entries(rom)+thg_interface.entries(rom)+thg_hud_status.entries(rom)+thg_inventory_commands.entries(rom)+thg_battle_announcements.entries(rom)+thg_battle_banner.entries(rom)
     if any(x.get('family')=='audit49' for x in project.get('assets',[])):
         asset_source+=thg_audit49.sources(rom)
+    if any(x.get('family')=='audit55' for x in project.get('assets',[])):
+        asset_source+=thg_audit55.sources(rom)
     asset_canonical={e['id']:e for e in asset_source};asset_rows=project.get('assets',[])
     if len(asset_rows)!=len(asset_canonical) or {e['id'] for e in asset_rows}!=set(asset_canonical):
         raise ValueError('Catalogue inventaire / bestiaire / compétences / menus / lieux incomplet ou dupliqué. Mettre à jour le projet avec conservation des retouches.')

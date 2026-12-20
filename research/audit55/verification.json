@@ -1,0 +1,1069 @@
+{
+  "source_en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "alpha54_backward_compat_sha256": "c5116399eab427e3f06f052a89c454d612b1ebd88ea4079e087f2e29bd289ae0",
+  "excluded_absorbed_tails": 14,
+  "validations": {
+    "D02793F": {
+      "bytes": 19,
+      "widths": [
+        49,
+        52
+      ],
+      "mode": "event_inline"
+    },
+    "D02796C": {
+      "bytes": 12,
+      "widths": [
+        62
+      ],
+      "mode": "event_inline"
+    },
+    "D027979": {
+      "bytes": 10,
+      "widths": [
+        111
+      ],
+      "mode": "event_inline"
+    },
+    "D09E0FE": {
+      "bytes": 14,
+      "widths": [
+        86
+      ],
+      "mode": "event_inline"
+    },
+    "D05D4FD": {
+      "bytes": 9,
+      "widths": [
+        63
+      ],
+      "mode": "far_stream"
+    },
+    "D05D583": {
+      "bytes": 16,
+      "widths": [
+        100
+      ],
+      "mode": "far_stream"
+    },
+    "D05D5A0": {
+      "bytes": 5,
+      "widths": [
+        34
+      ],
+      "mode": "event_inline"
+    },
+    "D05D5D2": {
+      "bytes": 21,
+      "widths": [
+        137
+      ],
+      "mode": "far_stream"
+    },
+    "D05D5ED": {
+      "bytes": 8,
+      "widths": [
+        51
+      ],
+      "mode": "far_stream"
+    },
+    "D05D634": {
+      "bytes": 9,
+      "widths": [
+        61
+      ],
+      "mode": "far_stream"
+    },
+    "D05D648": {
+      "bytes": 16,
+      "widths": [
+        104
+      ],
+      "mode": "far_stream"
+    },
+    "D05D663": {
+      "bytes": 18,
+      "widths": [
+        116
+      ],
+      "mode": "far_stream"
+    },
+    "D05D686": {
+      "bytes": 11,
+      "widths": [
+        66
+      ],
+      "mode": "event_inline"
+    },
+    "D05D6A7": {
+      "bytes": 11,
+      "widths": [
+        71
+      ],
+      "mode": "far_stream"
+    },
+    "D05D6BB": {
+      "bytes": 17,
+      "widths": [
+        107
+      ],
+      "mode": "far_stream"
+    },
+    "D05D70F": {
+      "bytes": 21,
+      "widths": [
+        117
+      ],
+      "mode": "far_stream"
+    },
+    "D029488": {
+      "bytes": 7,
+      "widths": [
+        40
+      ],
+      "mode": "event_inline"
+    },
+    "D0297A0": {
+      "bytes": 8,
+      "widths": [
+        48
+      ],
+      "mode": "far_stream"
+    },
+    "D0297C0": {
+      "bytes": 7,
+      "widths": [
+        43
+      ],
+      "mode": "far_stream"
+    },
+    "D029AA3": {
+      "bytes": 6,
+      "widths": [
+        35
+      ],
+      "mode": "far_stream"
+    },
+    "D029ACC": {
+      "bytes": 8,
+      "widths": [
+        50
+      ],
+      "mode": "far_stream"
+    },
+    "D029AE0": {
+      "bytes": 8,
+      "widths": [
+        50
+      ],
+      "mode": "far_stream"
+    },
+    "D029AF5": {
+      "bytes": 7,
+      "widths": [
+        40
+      ],
+      "mode": "event_inline"
+    },
+    "D029B38": {
+      "bytes": 7,
+      "widths": [
+        42
+      ],
+      "mode": "far_stream"
+    },
+    "D029B59": {
+      "bytes": 8,
+      "widths": [
+        50
+      ],
+      "mode": "event_inline"
+    },
+    "D029B71": {
+      "bytes": 7,
+      "widths": [
+        40
+      ],
+      "mode": "event_inline"
+    },
+    "D03CF4D": {
+      "bytes": 12,
+      "widths": [
+        98
+      ],
+      "mode": "far_stream"
+    },
+    "D05DBF8": {
+      "bytes": 9,
+      "widths": [
+        58
+      ],
+      "mode": "event_inline"
+    },
+    "D05E95C": {
+      "bytes": 8,
+      "widths": [
+        51
+      ],
+      "mode": "event_inline"
+    },
+    "D05E9BA": {
+      "bytes": 8,
+      "widths": [
+        42
+      ],
+      "mode": "far_stream"
+    },
+    "D05FBC4": {
+      "bytes": 4,
+      "widths": [
+        25
+      ],
+      "mode": "far_stream"
+    },
+    "D05FBD3": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "far_stream"
+    },
+    "D09C143": {
+      "bytes": 11,
+      "widths": [
+        68
+      ],
+      "mode": "far_stream"
+    },
+    "D0A17F6": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "far_stream"
+    },
+    "D0A45D3": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "event_inline"
+    },
+    "D0A4652": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "far_stream"
+    },
+    "D0A47DC": {
+      "bytes": 6,
+      "widths": [
+        30
+      ],
+      "mode": "far_stream"
+    },
+    "D0A5225": {
+      "bytes": 5,
+      "widths": [
+        31
+      ],
+      "mode": "event_inline"
+    },
+    "D0A73C7": {
+      "bytes": 7,
+      "widths": [
+        44
+      ],
+      "mode": "far_stream"
+    },
+    "D0A7D4F": {
+      "bytes": 5,
+      "widths": [
+        30
+      ],
+      "mode": "event_inline"
+    },
+    "D0AA5DC": {
+      "bytes": 5,
+      "widths": [
+        30
+      ],
+      "mode": "event_inline"
+    },
+    "D0AA786": {
+      "bytes": 5,
+      "widths": [
+        30
+      ],
+      "mode": "far_stream"
+    },
+    "D0AAC26": {
+      "bytes": 6,
+      "widths": [
+        37
+      ],
+      "mode": "far_stream"
+    },
+    "D0AB1E3": {
+      "bytes": 9,
+      "widths": [
+        61
+      ],
+      "mode": "far_stream"
+    },
+    "D0AB467": {
+      "bytes": 7,
+      "widths": [
+        38
+      ],
+      "mode": "event_inline"
+    },
+    "D0AB47F": {
+      "bytes": 5,
+      "widths": [
+        31
+      ],
+      "mode": "far_stream"
+    },
+    "D0AF16C": {
+      "bytes": 7,
+      "widths": [
+        44
+      ],
+      "mode": "far_stream"
+    },
+    "D0B1CA0": {
+      "bytes": 5,
+      "widths": [
+        22
+      ],
+      "mode": "event_inline"
+    },
+    "D0B2048": {
+      "bytes": 8,
+      "widths": [
+        51
+      ],
+      "mode": "far_stream"
+    },
+    "D0B34B6": {
+      "bytes": 9,
+      "widths": [
+        48
+      ],
+      "mode": "far_stream"
+    },
+    "D0B40E8": {
+      "bytes": 5,
+      "widths": [
+        34
+      ],
+      "mode": "event_inline"
+    },
+    "D0B4C1A": {
+      "bytes": 6,
+      "widths": [
+        31
+      ],
+      "mode": "far_stream"
+    },
+    "D0B4C42": {
+      "bytes": 4,
+      "widths": [
+        26
+      ],
+      "mode": "far_stream"
+    },
+    "D0B4C95": {
+      "bytes": 8,
+      "widths": [
+        49
+      ],
+      "mode": "far_stream"
+    },
+    "D0B4D5B": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "far_stream"
+    },
+    "D0B637D": {
+      "bytes": 8,
+      "widths": [
+        54
+      ],
+      "mode": "far_stream"
+    },
+    "D0B7675": {
+      "bytes": 11,
+      "widths": [
+        73
+      ],
+      "mode": "far_stream"
+    },
+    "D0B76AC": {
+      "bytes": 7,
+      "widths": [
+        44
+      ],
+      "mode": "far_stream"
+    },
+    "D0B7B1A": {
+      "bytes": 8,
+      "widths": [
+        51
+      ],
+      "mode": "far_stream"
+    },
+    "D0B7B7D": {
+      "bytes": 6,
+      "widths": [
+        35
+      ],
+      "mode": "event_inline"
+    },
+    "D0BA9EF": {
+      "bytes": 5,
+      "widths": [
+        32
+      ],
+      "mode": "event_inline"
+    },
+    "D0BBCD4": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "event_inline"
+    },
+    "D0BBD05": {
+      "bytes": 4,
+      "widths": [
+        23
+      ],
+      "mode": "event_inline"
+    },
+    "D0BCD94": {
+      "bytes": 6,
+      "widths": [
+        40
+      ],
+      "mode": "far_stream"
+    },
+    "D0BCE41": {
+      "bytes": 6,
+      "widths": [
+        36
+      ],
+      "mode": "event_inline"
+    },
+    "D0BD43D": {
+      "bytes": 7,
+      "widths": [
+        44
+      ],
+      "mode": "event_inline"
+    },
+    "D0BD7B5": {
+      "bytes": 3,
+      "widths": [
+        19
+      ],
+      "mode": "event_inline"
+    },
+    "D0BD7F3": {
+      "bytes": 4,
+      "widths": [
+        26
+      ],
+      "mode": "far_stream"
+    },
+    "D0BE5E2": {
+      "bytes": 6,
+      "widths": [
+        36
+      ],
+      "mode": "far_stream"
+    },
+    "D0E9E40": {
+      "bytes": 6,
+      "widths": [
+        37
+      ],
+      "mode": "far_stream"
+    },
+    "D0EABEC": {
+      "bytes": 5,
+      "widths": [
+        32
+      ],
+      "mode": "far_stream"
+    },
+    "D0ECB82": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "event_inline"
+    },
+    "D0EDD78": {
+      "bytes": 6,
+      "widths": [
+        33
+      ],
+      "mode": "event_inline"
+    },
+    "D0EDDB7": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "far_stream"
+    },
+    "D0EE226": {
+      "bytes": 4,
+      "widths": [
+        26
+      ],
+      "mode": "far_stream"
+    },
+    "D0EE246": {
+      "bytes": 5,
+      "widths": [
+        31
+      ],
+      "mode": "far_stream"
+    },
+    "D0EE52E": {
+      "bytes": 6,
+      "widths": [
+        39
+      ],
+      "mode": "far_stream"
+    },
+    "D0EE555": {
+      "bytes": 6,
+      "widths": [
+        30
+      ],
+      "mode": "far_stream"
+    },
+    "D0EF7E7": {
+      "bytes": 7,
+      "widths": [
+        44
+      ],
+      "mode": "event_inline"
+    },
+    "D0EFCEB": {
+      "bytes": 6,
+      "widths": [
+        34
+      ],
+      "mode": "far_stream"
+    },
+    "D0F101B": {
+      "bytes": 11,
+      "widths": [
+        84
+      ],
+      "mode": "event_inline"
+    },
+    "D0F102F": {
+      "bytes": 5,
+      "widths": [
+        32
+      ],
+      "mode": "far_stream"
+    },
+    "D0F12FC": {
+      "bytes": 6,
+      "widths": [
+        39
+      ],
+      "mode": "far_stream"
+    },
+    "D0F2BA9": {
+      "bytes": 4,
+      "widths": [
+        26
+      ],
+      "mode": "far_stream"
+    },
+    "D0F50C8": {
+      "bytes": 12,
+      "widths": [
+        68
+      ],
+      "mode": "far_stream"
+    },
+    "D0F6F48": {
+      "bytes": 6,
+      "widths": [
+        37
+      ],
+      "mode": "far_stream"
+    },
+    "D0F6F9D": {
+      "bytes": 12,
+      "widths": [
+        100
+      ],
+      "mode": "far_stream"
+    },
+    "D0F70C4": {
+      "bytes": 7,
+      "widths": [
+        44
+      ],
+      "mode": "far_stream"
+    },
+    "D0F7C41": {
+      "bytes": 8,
+      "widths": [
+        44
+      ],
+      "mode": "far_stream"
+    },
+    "D0F8256": {
+      "bytes": 6,
+      "widths": [
+        29
+      ],
+      "mode": "far_stream"
+    },
+    "D0F825F": {
+      "bytes": 5,
+      "widths": [
+        25
+      ],
+      "mode": "far_stream"
+    },
+    "D0F8268": {
+      "bytes": 5,
+      "widths": [
+        31
+      ],
+      "mode": "far_stream"
+    },
+    "D0FA7A1": {
+      "bytes": 13,
+      "widths": [
+        99
+      ],
+      "mode": "far_stream"
+    },
+    "D0FA7DC": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "event_inline"
+    },
+    "D0FA871": {
+      "bytes": 6,
+      "widths": [
+        30
+      ],
+      "mode": "event_inline"
+    },
+    "D0FA990": {
+      "bytes": 7,
+      "widths": [
+        46
+      ],
+      "mode": "event_inline"
+    },
+    "D0FABE2": {
+      "bytes": 5,
+      "widths": [
+        31
+      ],
+      "mode": "event_inline"
+    },
+    "D0FABEE": {
+      "bytes": 6,
+      "widths": [
+        30
+      ],
+      "mode": "event_inline"
+    },
+    "D0FC1CF": {
+      "bytes": 6,
+      "widths": [
+        30
+      ],
+      "mode": "far_stream"
+    },
+    "D0FC1F7": {
+      "bytes": 3,
+      "widths": [
+        17
+      ],
+      "mode": "far_stream"
+    },
+    "D0FC594": {
+      "bytes": 6,
+      "widths": [
+        30
+      ],
+      "mode": "far_stream"
+    },
+    "D0FC5D1": {
+      "bytes": 3,
+      "widths": [
+        17
+      ],
+      "mode": "far_stream"
+    },
+    "D0FD09C": {
+      "bytes": 5,
+      "widths": [
+        33
+      ],
+      "mode": "far_stream"
+    },
+    "D0FE81B": {
+      "bytes": 4,
+      "widths": [
+        25
+      ],
+      "mode": "event_inline"
+    },
+    "D0FE876": {
+      "bytes": 6,
+      "widths": [
+        31
+      ],
+      "mode": "far_stream"
+    },
+    "D0FE899": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "event_inline"
+    },
+    "D0FEBB0": {
+      "bytes": 5,
+      "widths": [
+        32
+      ],
+      "mode": "far_stream"
+    },
+    "D0FEED4": {
+      "bytes": 6,
+      "widths": [
+        37
+      ],
+      "mode": "event_inline"
+    },
+    "D0FF0B4": {
+      "bytes": 6,
+      "widths": [
+        39
+      ],
+      "mode": "event_inline"
+    },
+    "D0FF7A7": {
+      "bytes": 5,
+      "widths": [
+        31
+      ],
+      "mode": "far_stream"
+    },
+    "D0FF80D": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "far_stream"
+    },
+    "D0FF982": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "event_inline"
+    },
+    "D0FFC75": {
+      "bytes": 7,
+      "widths": [
+        36
+      ],
+      "mode": "event_inline"
+    },
+    "D0FFE49": {
+      "bytes": 5,
+      "widths": [
+        31
+      ],
+      "mode": "far_stream"
+    },
+    "D10F89D": {
+      "bytes": 6,
+      "widths": [
+        39
+      ],
+      "mode": "event_inline"
+    },
+    "D10FA03": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "event_inline"
+    },
+    "D10FA66": {
+      "bytes": 6,
+      "widths": [
+        36
+      ],
+      "mode": "event_inline"
+    },
+    "D10FB07": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "far_stream"
+    },
+    "D10FECE": {
+      "bytes": 6,
+      "widths": [
+        37
+      ],
+      "mode": "far_stream"
+    },
+    "D15C4ED": {
+      "bytes": 6,
+      "widths": [
+        37
+      ],
+      "mode": "far_stream"
+    },
+    "D15C83E": {
+      "bytes": 9,
+      "widths": [
+        62
+      ],
+      "mode": "event_inline"
+    },
+    "D15CDD6": {
+      "bytes": 16,
+      "widths": [
+        173
+      ],
+      "mode": "far_stream"
+    },
+    "D15DAA9": {
+      "bytes": 9,
+      "widths": [
+        55
+      ],
+      "mode": "far_stream"
+    },
+    "D18F8E3": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "far_stream"
+    },
+    "D18FAA7": {
+      "bytes": 11,
+      "widths": [
+        69
+      ],
+      "mode": "far_stream"
+    },
+    "D190C7E": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "event_inline"
+    },
+    "D193442": {
+      "bytes": 6,
+      "widths": [
+        35
+      ],
+      "mode": "event_inline"
+    },
+    "D19453C": {
+      "bytes": 7,
+      "widths": [
+        41
+      ],
+      "mode": "event_inline"
+    },
+    "D194556": {
+      "bytes": 9,
+      "widths": [
+        54
+      ],
+      "mode": "event_inline"
+    },
+    "D194DF3": {
+      "bytes": 4,
+      "widths": [
+        25
+      ],
+      "mode": "far_stream"
+    },
+    "D194F9C": {
+      "bytes": 6,
+      "widths": [
+        39
+      ],
+      "mode": "far_stream"
+    },
+    "D1954D1": {
+      "bytes": 6,
+      "widths": [
+        39
+      ],
+      "mode": "far_stream"
+    },
+    "D195576": {
+      "bytes": 9,
+      "widths": [
+        134
+      ],
+      "mode": "event_inline"
+    },
+    "D195A2B": {
+      "bytes": 11,
+      "widths": [
+        69
+      ],
+      "mode": "far_stream"
+    },
+    "D1963D0": {
+      "bytes": 6,
+      "widths": [
+        38
+      ],
+      "mode": "event_inline"
+    },
+    "D196508": {
+      "bytes": 6,
+      "widths": [
+        40
+      ],
+      "mode": "far_stream"
+    },
+    "D196587": {
+      "bytes": 7,
+      "widths": [
+        47
+      ],
+      "mode": "far_stream"
+    },
+    "D19675D": {
+      "bytes": 7,
+      "widths": [
+        45
+      ],
+      "mode": "far_stream"
+    },
+    "D196E80": {
+      "bytes": 6,
+      "widths": [
+        40
+      ],
+      "mode": "far_stream"
+    },
+    "D1A70DE": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "far_stream"
+    },
+    "D1A7796": {
+      "bytes": 10,
+      "widths": [
+        114
+      ],
+      "mode": "event_inline"
+    },
+    "D1A77E1": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "far_stream"
+    },
+    "D1A77E8": {
+      "bytes": 6,
+      "widths": [
+        39
+      ],
+      "mode": "far_stream"
+    },
+    "D1A7860": {
+      "bytes": 4,
+      "widths": [
+        24
+      ],
+      "mode": "far_stream"
+    },
+    "D1A788D": {
+      "bytes": 5,
+      "widths": [
+        32
+      ],
+      "mode": "event_inline"
+    },
+    "D1AF75D": {
+      "bytes": 38,
+      "widths": [
+        72,
+        168
+      ],
+      "mode": "far_stream"
+    },
+    "D1C7AEE": {
+      "bytes": 8,
+      "widths": [
+        51
+      ],
+      "mode": "far_stream"
+    }
+  },
+  "builds": {
+    "isolated": {
+      "counts": {
+        "battle_objectives_extra": 3,
+        "audit_extra": 144
+      },
+      "inline": 53,
+      "jump": 46,
+      "trampoline": 48,
+      "sha256": "9663103e066eeb6fed721ed9819afa6a15122efec3c40199ff2735096442b2f0",
+      "ips_sha256": "65dc9bac254df3387510519826f21e997f35e917ecfef6e8c07e4b1e8d8034b1",
+      "ips_bytes": 19647,
+      "translated": 147,
+      "checksum_header": "650F"
+    },
+    "full": {
+      "counts": {
+        "battle_objectives_extra": 3,
+        "audit_extra": 144
+      },
+      "inline": 53,
+      "jump": 46,
+      "trampoline": 48,
+      "sha256": "f1602ce69740c04ea8b8e4cae8297641839f7ddb4a90ac55fa4812a43733a781",
+      "ips_sha256": "3b70fab4ddccf15ef3878d5d3204e6b316399584963d71197d6a4a9d180c0dd6",
+      "ips_bytes": 370799,
+      "translated": 3986,
+      "checksum_header": "069C"
+    }
+  },
+  "mesen": "not_run"
+}
