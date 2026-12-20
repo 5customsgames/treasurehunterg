@@ -1,0 +1,77 @@
+{
+  "source_en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "alpha55_backward_compat_sha256": "f1602ce69740c04ea8b8e4cae8297641839f7ddb4a90ac55fa4812a43733a781",
+  "validations": {
+    "D087A24": {
+      "bytes": 12,
+      "widths": [
+        76
+      ],
+      "mode": "far_stream"
+    },
+    "D094F23": {
+      "bytes": 40,
+      "widths": [
+        144,
+        96
+      ],
+      "mode": "far_stream"
+    },
+    "D094F44": {
+      "bytes": 47,
+      "widths": [
+        170,
+        133
+      ],
+      "mode": "far_stream"
+    },
+    "D0B3512": {
+      "bytes": 5,
+      "widths": [
+        35
+      ],
+      "mode": "event_inline"
+    },
+    "D0B3534": {
+      "bytes": 5,
+      "widths": [
+        35
+      ],
+      "mode": "event_inline"
+    },
+    "D0B3564": {
+      "bytes": 6,
+      "widths": [
+        36
+      ],
+      "mode": "event_inline"
+    },
+    "D0BBBCE": {
+      "bytes": 9,
+      "widths": [
+        61
+      ],
+      "mode": "event_inline"
+    }
+  },
+  "builds": {
+    "isolated": {
+      "inline": 4,
+      "jump": 3,
+      "sha256": "7ed01eaefb4fd2afb11ad8ffe763a73a506b930e529c234bd51b34bc500b4372",
+      "ips_sha256": "157854e2f08776531db1d5fb6d364bb6cee1a0aa429c0ec47df1fa9911c2d064",
+      "ips_bytes": 15667,
+      "translated": 7,
+      "checksum_header": "98DB"
+    },
+    "full": {
+      "inline": 4,
+      "jump": 3,
+      "sha256": "2ea8209fac7801c6e4ecf85f7644804876d29d75041adf70272ef254850c14d0",
+      "ips_sha256": "0508862fee16d0dc21235ebce930cae384bda4361d22f35d6e6cad40ff9b8525",
+      "ips_bytes": 371052,
+      "translated": 3993,
+      "checksum_header": "AD68"
+    }
+  }
+}
