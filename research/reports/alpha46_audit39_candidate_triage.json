@@ -13,11 +13,12 @@
     "already_in_project_catalogue": 40,
     "not_in_project_catalogue": 144,
     "unindexed_with_identical_raw_bytes_in_both_roms": 141,
-    "unindexed_with_different_raw_bytes": 3
+    "unindexed_with_different_raw_bytes": 3,
+    "different_byte_cases_classified_as_binary_or_code": 3
   },
-  "finding": "Of the 144 offsets absent from projet_fr.json, 141 have raw_hex identical to jp_raw_hex. Three differ: D16C196 and D1CD111 decode as noisy/control-fragment data; D1EDD8E is a short F7:FC fragment expansion (« Shall I teach you how to hit ») and is the only plausible text-root lead, but it duplicates the opening of the already catalogued D0A30A0 tutorial and still needs runtime validation.",
+  "finding": "The 144 offsets absent from projet_fr.json are not safely classifiable by raw-byte equality: the English and Japanese ROMs can use different dictionary semantics, while the current JP decoder is partial. Of these, 141 have identical raw bytes and remain unresolved; identical bytes alone do not prove a false positive. The three differing cases were inspected: D16C196 and D1CD111 land in structured binary/control data; D1EDD8E is definitively a false 0F-root caused by code data.",
   "validated": "Both supplied ROM archives were unpacked and their SHA-256 values match the expected project signatures. The audit JSON signatures match those ROMs.",
-  "action": "No candidate from this set was added to the dialogue catalogue and no ROM bytes were changed.",
+  "action": "No candidate from this set was added to the dialogue catalogue and no ROM bytes were changed. The previous blanket inference that raw-identical English/Japanese bytes imply non-dialogue has been withdrawn.",
   "indexed_candidates": [
     {
       "id": "D02938C",
@@ -1807,22 +1808,30 @@
       "raw_identical": true
     }
   ],
-  "next": "Prioritize a Mesen/event-script trace of D1EDD8E. Keep the 141 shared-byte candidates and the two noisy exceptions out of the translation catalogue. Continue scanning FE roots and pointer tables rather than bulk-importing 0F hits.",
+  "next": "Keep the 141 raw-identical candidates unresolved rather than discarding them. Prioritize a systematic scan of event/descriptor/pointer tables and a fuller Japanese dictionary decoder. For any promising offset, verify the pointer bank and actual text-buffer copy in Mesen before adding it. Do not bulk-import candidates.",
   "special_cases": [
     {
       "id": "D16C196",
       "offset": 1491350,
-      "assessment": "False-positive/control-data candidate: mixed numeric/control bytes and incoherent English/Japanese decode."
+      "assessment": "False positive. The preceding 0F is followed by a structured numeric/control byte sequence (37 0C 34 00 80 00 03 04 ...), not a coherent standalone dialogue."
     },
     {
       "id": "D1CD111",
       "offset": 1888529,
-      "assessment": "False-positive/fragment-data candidate: mixed numeric bytes and F8 command; not a coherent standalone line."
+      "assessment": "False positive. The preceding 0F is followed by a numeric/resource record (07 01 02 03 05 06 05 06 83 0D 0A F8 ...), not a coherent standalone dialogue."
     },
     {
       "id": "D1EDD8E",
       "offset": 2022798,
-      "assessment": "Potential short text root: English expands to « Shall I teach you how to hit ». Similar opening already exists at D0A30A0 (« Shall I teach you how to hit enemies in their weak points? »). Needs event-script/runtime trace to determine whether it is a separate line, suffix, or false marker."
+      "assessment": "Definitive false positive. The apparent text bytes F7 FC FF decode to a dictionary fragment, but the preceding 0F occurs in the middle of a code/data region. The value DD8E is the final entry of a 7-entry 65816 indirect-jump table at PC 0x08DC49; the routine at PC 0x08DC43 executes JMP ($DC49,X). The actual jump target at PC 0x08DD8E begins FA AB A9 01 9D 15 17..., valid 65816 code, not ROM text. The similar phrase is already part of dialogue D0A30A0."
     }
-  ]
+  ],
+  "mesen_probe": {
+    "emulator": "MesenCE 2.2.1 Linux x64 TestRunner",
+    "state": "existing first-NPC savestate treasure(1).mss",
+    "frames": 900,
+    "observed_reads_of_D1EDD8E": 0,
+    "observed_exec_hits_of_91DC57": 0,
+    "interpretation": "The current savestate does not visit the routine containing the jump table; this is not a runtime test of the suspected dialogue, but static disassembly already disproves D1EDD8E as a text root."
+  }
 }
