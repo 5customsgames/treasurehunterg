@@ -1,0 +1,20 @@
+{
+  "case": "2e",
+  "expected": "84F9D0",
+  "english": "<F8:1E>Fight Monks!",
+  "japanese": "<F8:1E>修行者の幻をたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 2E F9D0",
+    "A48 52248 render 0A 84F9D0",
+    "A48 52248 read 84F9D0 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "bb8e8ac322505e14446d9a06f4bac61bf5a07403e9d7cbd37ba840dc7b620ff1",
+  "png": "05a4ea26124d43db54ed039991393986e448e239cb14d4fa24a3299908148c1c"
+}

@@ -1,0 +1,20 @@
+{
+  "case": "base",
+  "expected": "84F894",
+  "english": "default",
+  "japanese": null,
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 0A F7C2",
+    "A48 52248 render 0A 84F894",
+    "A48 52248 read 84F894 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "e4cba5c61e0f3ec853673f7775c824b4a2c4c4a52c947558112dcc84374dfa4a",
+  "png": "0d09df31e8fb61f6025c19561825e3c40cf363975a58cc22841f97e8c83f1200"
+}

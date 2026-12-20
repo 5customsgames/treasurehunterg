@@ -1,0 +1,20 @@
+{
+  "case": "f4",
+  "expected": "84FBE0",
+  "english": "<F8:1E>Hel's Ghost",
+  "japanese": "<F8:1E>ヘルの滅霊をたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected F4 FBE0",
+    "A48 52248 render 0A 84FBE0",
+    "A48 52248 read 84FBE0 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "17a10c7794c79c36dcb723c18799170545007b3ebe1fe7062b5fb4965633652e",
+  "png": "018e5d98540cbd3027488ba4c8a8e5619aca92ede61d70fbd19bca6ee9fca295"
+}

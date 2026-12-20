@@ -1,0 +1,20 @@
+{
+  "case": "9d",
+  "expected": "84FAF0",
+  "english": "<F8:1E>Fight Artemis!",
+  "japanese": "<F8:1E>巨像を<J:34B>る者をたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 9D FAF0",
+    "A48 52248 render 0A 84FAF0",
+    "A48 52248 read 84FAF0 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "04d87aff4949bf9dc15fe01714e92ec87cc9db450a318d2e1de75717c8274b16",
+  "png": "170b9fd2eb0ca446520807270194fb0a6fabf8b1972cb2975c313a3c33dfcd92"
+}

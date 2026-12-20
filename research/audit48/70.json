@@ -1,0 +1,20 @@
+{
+  "case": "70",
+  "expected": "84FA10",
+  "english": "<F8:1E>Fight Rogues!",
+  "japanese": "<F8:1E>ごろつきをたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected 70 FA10",
+    "A48 52248 render 0A 84FA10",
+    "A48 52248 read 84FA10 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "42a9db3a684f1d5323a666a61035ca15e5aa0d56bacf9a123a5aa02ae9009b6f",
+  "png": "9828a8b4b92642f4154694f148a510cf11fb8ad272cedd5b2be6986ad9087434"
+}

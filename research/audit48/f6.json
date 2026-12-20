@@ -1,0 +1,20 @@
+{
+  "case": "f6",
+  "expected": "84FCB0",
+  "english": "<F8:1E>Fight Bone Dino!",
+  "japanese": "<F8:1E>世界蛇をたおせ！",
+  "trace": [
+    "A48 51930 load 51940",
+    "A48 52248 battle 0A",
+    "A48 52248 selected F6 FCB0",
+    "A48 52248 render 0A 84FCB0",
+    "A48 52248 read 84FCB0 F8",
+    "A48 52398 end"
+  ],
+  "exit": 0,
+  "rom": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "state": "68757d3719854ad24c692a32e7830604cb1efed293df517f4ad3f55c50c7cb87",
+  "mesen": "d2eb03c2590c648bf329f127ebcfefd70130e7690a9e2ccdba8616faea1fe96b",
+  "script": "2aff8811068a60da9b045b48c1a0e87108d2d967d524c6bbb2c8f9a568e480b2",
+  "png": "9f2fd0f42edccdf49bcd3348bc6c1c9fbdebe9e87aff3e34cfa6aadff329db09"
+}
