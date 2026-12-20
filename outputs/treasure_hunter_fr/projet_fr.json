@@ -8823,7 +8823,7 @@
       "japanese": "やっつけてくれたのか。ありがとう。\nおれいは　どのくらいはらえばいいのかな？",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "3548231a24193b212a17c5fd07c500163b132b11572a1938132b38155813132a17260bfe",
-      "french": "Les rats sont vaincus ? Merci !\nCombien voulez-vous",
+      "french": "Les rats sont vaincus ? Merci !\nCombien voulez-vous ?",
       "status": "draft",
       "note": "Alpha43 : la question est répartie sur D0A2998.",
       "category": "dialogues",
@@ -70944,7 +70944,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +1",
+      "french": "GARDE +1",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71027,7 +71027,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +3",
+      "french": "GARDE +3",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71110,7 +71110,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +6",
+      "french": "GARDE +6",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71193,7 +71193,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +10",
+      "french": "GARDE +10",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71279,7 +71279,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +9, protection foudre",
+      "french": "GARDE +9, protection foudre",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71365,7 +71365,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +7, protection feu",
+      "french": "GARDE +7, protection feu",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71448,7 +71448,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +14",
+      "french": "GARDE +14",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71533,7 +71533,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +19",
+      "french": "GARDE +19",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71619,7 +71619,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +5, peut endormir un ennemi",
+      "french": "GARDE +5, peut endormir un ennemi",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71701,7 +71701,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +22",
+      "french": "GARDE +22",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71786,7 +71786,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +15, protection élémentaire",
+      "french": "GARDE +15, protection élémentaire",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71869,7 +71869,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +2",
+      "french": "GARDE +2",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -71952,7 +71952,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +6",
+      "french": "GARDE +6",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72038,7 +72038,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +6, protection feu",
+      "french": "GARDE +6, protection feu",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72121,7 +72121,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +5",
+      "french": "GARDE +5",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72204,7 +72204,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +7",
+      "french": "GARDE +7",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72287,7 +72287,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +9",
+      "french": "GARDE +9",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72370,7 +72370,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +10",
+      "french": "GARDE +10",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72456,7 +72456,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +9, protection foudre",
+      "french": "GARDE +9, protection foudre",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72539,7 +72539,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +2",
+      "french": "GARDE +2",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72625,7 +72625,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +1, coup de poing enflammé",
+      "french": "GARDE +1, coup de poing enflammé",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72708,7 +72708,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +3",
+      "french": "GARDE +3",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72791,7 +72791,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +5",
+      "french": "GARDE +5",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72876,7 +72876,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +1, belle décoration",
+      "french": "GARDE +1, belle décoration",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -72959,7 +72959,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF +10",
+      "french": "GARDE +10",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -73295,7 +73295,7 @@
       "confidence": "table_structure",
       "build_support": "native_dictionary",
       "active": true,
-      "french": "DEF du porteur +6",
+      "french": "GARDE du porteur +6",
       "status": "draft",
       "note": "Nom, description et effet séparés. Retouche individuelle même si le texte anglais est partagé. Brouillon FR. Valeurs et effets repris du texte anglais ; japonais consulté lorsqu’il est lisible. Contrôle en situation et relecture encore nécessaires."
     },
@@ -93808,7 +93808,7 @@
       "controls": [],
       "active": true,
       "build_support": "far_stream",
-      "french": "  Whoa !",
+      "french": "  Ouah !",
       "status": "draft",
       "note": "Relocalisation F8:06 / trampoline Alpha55. Affichage à vérifier dans Mesen."
     },
@@ -93829,7 +93829,7 @@
       "controls": [],
       "active": true,
       "build_support": "far_stream",
-      "french": "  Gyah !",
+      "french": "  Hiya !",
       "status": "draft",
       "note": "Relocalisation F8:06 / trampoline Alpha55. Affichage à vérifier dans Mesen."
     },
@@ -93913,7 +93913,7 @@
       "controls": [],
       "active": true,
       "build_support": "event_inline",
-      "french": "  Yii !",
+      "french": "  Aïe !",
       "status": "draft",
       "note": "Écriture en place bornée Alpha55. Affichage à vérifier dans Mesen."
     },

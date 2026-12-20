@@ -1,0 +1,262 @@
+{
+  "source_en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "alpha56_base_rom_sha256": "2ea8209fac7801c6e4ecf85f7644804876d29d75041adf70272ef254850c14d0",
+  "polished_count": 30,
+  "changes": [
+    {
+      "id": "I042.description",
+      "old": "DEF +1",
+      "new": "GARDE +1",
+      "widths": [
+        54
+      ]
+    },
+    {
+      "id": "I043.description",
+      "old": "DEF +3",
+      "new": "GARDE +3",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I044.description",
+      "old": "DEF +6",
+      "new": "GARDE +6",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I045.description",
+      "old": "DEF +10",
+      "new": "GARDE +10",
+      "widths": [
+        61
+      ]
+    },
+    {
+      "id": "I046.description",
+      "old": "DEF +9, protection foudre",
+      "new": "GARDE +9, protection foudre",
+      "widths": [
+        175
+      ]
+    },
+    {
+      "id": "I047.description",
+      "old": "DEF +7, protection feu",
+      "new": "GARDE +7, protection feu",
+      "widths": [
+        156
+      ]
+    },
+    {
+      "id": "I048.description",
+      "old": "DEF +14",
+      "new": "GARDE +14",
+      "widths": [
+        61
+      ]
+    },
+    {
+      "id": "I049.description",
+      "old": "DEF +19",
+      "new": "GARDE +19",
+      "widths": [
+        60
+      ]
+    },
+    {
+      "id": "I050.description",
+      "old": "DEF +5, peut endormir un ennemi",
+      "new": "GARDE +5, peut endormir un ennemi",
+      "widths": [
+        218
+      ]
+    },
+    {
+      "id": "I051.description",
+      "old": "DEF +22",
+      "new": "GARDE +22",
+      "widths": [
+        62
+      ]
+    },
+    {
+      "id": "I052.description",
+      "old": "DEF +15, protection élémentaire",
+      "new": "GARDE +15, protection élémentaire",
+      "widths": [
+        209
+      ]
+    },
+    {
+      "id": "I053.description",
+      "old": "DEF +2",
+      "new": "GARDE +2",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I054.description",
+      "old": "DEF +6",
+      "new": "GARDE +6",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I055.description",
+      "old": "DEF +6, protection feu",
+      "new": "GARDE +6, protection feu",
+      "widths": [
+        155
+      ]
+    },
+    {
+      "id": "I056.description",
+      "old": "DEF +5",
+      "new": "GARDE +5",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I057.description",
+      "old": "DEF +7",
+      "new": "GARDE +7",
+      "widths": [
+        57
+      ]
+    },
+    {
+      "id": "I058.description",
+      "old": "DEF +9",
+      "new": "GARDE +9",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I059.description",
+      "old": "DEF +10",
+      "new": "GARDE +10",
+      "widths": [
+        61
+      ]
+    },
+    {
+      "id": "I060.description",
+      "old": "DEF +9, protection foudre",
+      "new": "GARDE +9, protection foudre",
+      "widths": [
+        175
+      ]
+    },
+    {
+      "id": "I061.description",
+      "old": "DEF +2",
+      "new": "GARDE +2",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I062.description",
+      "old": "DEF +1, coup de poing enflammé",
+      "new": "GARDE +1, coup de poing enflammé",
+      "widths": [
+        208
+      ]
+    },
+    {
+      "id": "I063.description",
+      "old": "DEF +3",
+      "new": "GARDE +3",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I064.description",
+      "old": "DEF +5",
+      "new": "GARDE +5",
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "I065.description",
+      "old": "DEF +1, belle décoration",
+      "new": "GARDE +1, belle décoration",
+      "widths": [
+        164
+      ]
+    },
+    {
+      "id": "I066.description",
+      "old": "DEF +10",
+      "new": "GARDE +10",
+      "widths": [
+        61
+      ]
+    },
+    {
+      "id": "I070.description",
+      "old": "DEF du porteur +6",
+      "new": "GARDE du porteur +6",
+      "widths": [
+        127
+      ]
+    },
+    {
+      "id": "D0A2978",
+      "old": "Les rats sont vaincus ? Merci !\nCombien voulez-vous",
+      "new": "Les rats sont vaincus ? Merci !\nCombien voulez-vous ?",
+      "widths": [
+        193,
+        142
+      ]
+    },
+    {
+      "id": "D029ACC",
+      "old": "  Whoa !",
+      "new": "  Ouah !",
+      "widths": [
+        50
+      ]
+    },
+    {
+      "id": "D029AE0",
+      "old": "  Gyah !",
+      "new": "  Hiya !",
+      "widths": [
+        49
+      ]
+    },
+    {
+      "id": "D029B71",
+      "old": "  Yii !",
+      "new": "  Aïe !",
+      "widths": [
+        40
+      ]
+    }
+  ],
+  "rom_sha256": "2e0f57eb8f325d789ff7af2bfc5373f95564d2b8b71f036982bbfb05ad19d131",
+  "ips_sha256": "8685838ef12e0fcead1a85ac2d2910e7ca2974fb1e39c21fb6b1da0f9b2fd157",
+  "ips_bytes": 371087,
+  "checksum_header": "862B",
+  "translated_total": 3993,
+  "place_banners_investigation": {
+    "block": "0x2472A7-0x2473EF",
+    "contiguous_ptr_table_found": false,
+    "pointer_24bit_found": false,
+    "bank_c8_code_ref_found": false,
+    "raw_jp_entries_in_en_rom": 28,
+    "place_banners_active": false,
+    "conclusion": "Unreferenced dead/legacy JP table; keep disabled."
+  }
+}

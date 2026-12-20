@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.56",
+  "version": "alpha 0.57",
   "date_client": "2026-12-20",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "2ea8209fac7801c6e4ecf85f7644804876d29d75041adf70272ef254850c14d0",
+  "built_rom_sha256": "2e0f57eb8f325d789ff7af2bfc5373f95564d2b8b71f036982bbfb05ad19d131",
   "dialog_candidates": 2875,
   "inventory": {
     "records": 138,
@@ -496,5 +496,22 @@
     "checksum_header": "AD68",
     "isolated_rom_sha256": "7ed01eaefb4fd2afb11ad8ffe763a73a506b930e529c234bd51b34bc500b4372",
     "mesen_verified": "targeted_2.1.1"
+  },
+  "alpha57": {
+    "polish_edits": 30,
+    "def_to_garde_count": 26,
+    "onomatopoeia_and_punct": [
+      "D029ACC",
+      "D029AE0",
+      "D029B71",
+      "D0A2978"
+    ],
+    "place_banners_active": false,
+    "place_banners_verdict": "table morte non référencée (0 pointeur 16/24 bits, 28/47 encore en JP brut en EN v1.0b2)",
+    "rom_sha256": "2e0f57eb8f325d789ff7af2bfc5373f95564d2b8b71f036982bbfb05ad19d131",
+    "us_ips_sha256": "8685838ef12e0fcead1a85ac2d2910e7ca2974fb1e39c21fb6b1da0f9b2fd157",
+    "us_ips_bytes": 371087,
+    "checksum_header": "862B",
+    "translated_total": 3993
   }
 }
