@@ -446,13 +446,34 @@
     "us_ips_bytes": 370799,
     "checksum_header": "069C",
     "isolated_rom_sha256": "9663103e066eeb6fed721ed9819afa6a15122efec3c40199ff2735096442b2f0",
-    "mesen_verified": false,
+    "mesen_verified": "targeted_2.1.1",
     "remaining_open": [
       "D094F44",
       "4 todo roots (D061AB6, D1A53BA, D1B538C, D2DB3C7)",
       "47 disabled place_banners",
       "ouverts.tsv triage",
       "draft proofreading and Mesen playthrough"
-    ]
+    ],
+    "mesen_checks": {
+      "emulator": "Mesen Windows 2.1.1 (D:\\Mesen\\Mesen.exe)",
+      "natural_screens": [
+        "intro_fr.png",
+        "titre_logo_fr.png",
+        "titre_menu_fr.png",
+        "menu_statut_fr.png",
+        "reglages_fr.png",
+        "pnj_dialogue_fr.png",
+        "pnj_bien_sur_fr.png"
+      ],
+      "redirected_alpha55_65816_renders": [
+        "D09E0FE (event_inline): Offrez 50 Giv.",
+        "D05D4FD (F8:06 jump): Marchands",
+        "D05D5D2 (F8:06 jump, É): Équipe de la pyramide",
+        "D05D6A7 (E4..EC trampoline): Mio la mage",
+        "D15DAA9 (E4..EC trampoline): Je vois !",
+        "D1AF75D (F8:06 jump, 2 lignes, ù): ATTENTION ! / Regardez où vous marchez !"
+      ],
+      "limits": "Les 6 rendus Alpha 55 ont été forcés par redirection RAM à - (ROM non modifiée) ; les déclencheurs naturels, combats et crédits de fin restent non parcourus."
+    }
   }
 }

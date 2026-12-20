@@ -29,7 +29,16 @@ Les **14 entrées `suite de fenêtre`** de `research/audit47/probables.tsv` (`D0
   - Checksum en-tête SNES : `069C`
   - Réapplication de l'IPS sur la ROM anglaise v1.0b2 identique octet pour octet.
 - **Contrôle binaire des 147 fiches** : terminateurs `FE`/`FF` intacts, en-têtes/suites externes intacts (comparés à Alpha 54 pour le build complet), contenu inline et cibles `F8:06` / trampolines `E4..EC` décodés et vérifiés octet par octet.
-- **Mesen non disponible dans cet environnement** : aucun rendu visuel ni déclencheur naturel vérifié. Toutes les 147 fiches restent au statut `draft`.
+- **Validation Mesen 2.1.1 (`D:\Mesen\Mesen.exe`) réussie** — captures archivées dans `research/audit55/captures/` :
+  - **Écrans naturels** : `intro_fr.png` (accents `é`/`è`), `titre_logo_fr.png`, `titre_menu_fr.png` (`Traduction Française` / `5CUSTOMS`, `NOUVEAU JEU` / `CONTINUE`), `menu_statut_fr.png` (`OBJETS`/`TALENTS`/`RÉGLER`/`QUITTER`, `NIV : 1`, `PV`, `SP`, `ATTAQUE`, `GARDE AV`, `GARDE AR`, `VITESSE`, `CRITIQUE`, `ESQUIVE`, `FAIBLE` parfaitement alignés), `reglages_fr.png` (`CURSEUR COMBAT`, `CURSEUR MENU`, `TOUCHES`, `SON`, `DÉBUT`/`MÉMOIRE`, `BASE`/`PERSO`, `MONO`/`STÉRÉO`), `pnj_dialogue_fr.png` et `pnj_bien_sur_fr.png` (depuis copie privée de `treasure.mss`).
+  - **6 rendus Alpha 55 exécutés par le vrai moteur 65816** (redirection RAM `$18C1–$18C3` à la lecture de `94:A0BD`, ROM intacte) :
+    - `D09E0FE` (`event_inline`) : `Offrez 50 Giv.` — complet, 0 troncature.
+    - `D05D4FD` (`F8:06` jump) : `Marchands` — complet.
+    - `D05D5D2` (`F8:06` jump + majuscule accentuée `É`) : `Équipe de la pyramide` — complet.
+    - `D05D6A7` (trampoline `E4..EC`) : `Mio la mage` — complet.
+    - `D15DAA9` (trampoline `E4..EC`) : `Je vois !` — complet.
+    - `D1AF75D` (`F8:06` jump, 2 lignes + `ù`) : `ATTENTION ! / Regardez où vous marchez !` — complet.
+  - **Limite assumée** : ces 6 rendus valident le décodage 65816, les polices et les sauts/trampolines, mais les déclencheurs naturels, combats (dont les 3 `F8:1E` hors table) et crédits de fin complets restent à parcourir. Toutes les 147 fiches restent au statut `draft`.
 
 ## Reste ouvert
 
