@@ -1,0 +1,38 @@
+{
+  "version": "alpha46-first-npc-review",
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "savestate": "treasure(1).mss",
+  "runtime_capture": "First NPC dialogue and response captured after pressing A.",
+  "corrected_source_mapping": [
+    {
+      "id": "D0A20BD",
+      "marker": "0x0A20BC",
+      "text_offset": "0x0A20BD",
+      "status": "already_in_catalogue",
+      "japanese_alignment": "same_offset_candidate"
+    },
+    {
+      "id": "D0A20D2",
+      "marker": "0x0A20D1",
+      "text_offset": "0x0A20D2",
+      "status": "already_in_catalogue",
+      "japanese_alignment": "same_offset_candidate"
+    }
+  ],
+  "findings": [
+    "The first NPC's two displayed lines are already in projet_fr.json; they are not missing roots.",
+    "The previous D0A20BC/D0A20D1 identifiers pointed to 0F marker bytes, not text starts. Manifest offsets were corrected and the erroneous additions removed.",
+    "The English first line differs substantially from the Japanese. Existing French follows the Japanese sense about pocket money; retain that approach.",
+    "The second line's French « Bien sûr ! » is consistent with Japanese ああ、いいとも！.",
+    "The following reaction D0A2230 was changed from « Quoi ?! Une pièce cachée ? » to « Quoi ?! » because Japanese contains only ええええ！？; the English adds the hidden-room detail."
+  ],
+  "changes": {
+    "project_catalogue": "D0A20BD and D0A20D2 annotated; D0A2230 aligned to Japanese.",
+    "source_manifest": "Removed mistaken marker offsets 0x0A20BC and 0x0A20D1; original text-root offsets retained.",
+    "rom_bytes_changed": false,
+    "ips_compiled": false,
+    "in_game_french_validation": "pending"
+  },
+  "next": "Continue reviewing remaining unindexed candidates from the Alpha39 audit against Japanese and runtime context. The exact Alpha39 audit JSON and original Japanese ROM archive are not present in the current working directory, so no fresh 146-candidate scan was claimed."
+}
