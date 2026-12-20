@@ -206,6 +206,10 @@ class Editor:
             hint=(str(row['english'].count('<F8:00>')+1)+' réponses séparées par <F8:00> · 96 px par réponse (provisoire)' if choice else 'Conserver <F8:1E> · deux lignes de 224 px maximum')
             if row['build_support']=='event_inline':
                 hint=f"{row['length']-1} octets disponibles · {row['english'].count(chr(10))+1} ligne(s) maximum · 216 px par ligne"
+            if row['id'] in thg_audit49.LAYOUT54:
+                hint='Disposition fixe : conserver les espaces et les références d’origine'
+            if row['id'] in thg_audit49.NUMERIC54:
+                hint='Code numérique : conserver 1 / 2 / 3 ; aucune réécriture ROM'
             if not row['french'] or self.rom is None:
                 self.validation.set(hint+' · '+('Source anglaise conservée.' if not row['french'] else 'Choisir la ROM US pour vérifier.'));return
             try:

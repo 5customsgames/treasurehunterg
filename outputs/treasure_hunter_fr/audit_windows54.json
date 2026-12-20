@@ -1,0 +1,236 @@
+{
+  "D015147": {
+    "header_en": "6b5c698381",
+    "header_jp": "6b5c698381",
+    "tail": "ff20f681",
+    "length": 21
+  },
+  "D029426": {
+    "header_en": "2094100410",
+    "header_jp": "2094100410",
+    "tail": "ff055992",
+    "length": 17
+  },
+  "D02945E": {
+    "header_en": "2094100410",
+    "header_jp": "2094100410",
+    "tail": "ff055992",
+    "length": 17
+  },
+  "D05DC69": {
+    "header_en": "5b00049a0f",
+    "header_jp": "5b00049a0f",
+    "tail": "fe02b48a",
+    "length": 15
+  },
+  "D05DC98": {
+    "header_en": "5b0004a10f",
+    "header_jp": "5b00049a0f",
+    "tail": "fe02b48a",
+    "length": 16
+  },
+  "D05DF2A": {
+    "header_en": "04023c9a0f",
+    "header_jp": "04023c9a0f",
+    "tail": "fe02b48a",
+    "length": 17
+  },
+  "D05E567": {
+    "header_en": "0d00140e01",
+    "header_jp": "0d00140e01",
+    "tail": "fe02b40d",
+    "length": 5
+  },
+  "D09DD8E": {
+    "header_en": "6002000310",
+    "header_jp": "6002000310",
+    "tail": "fe37cff5",
+    "length": 20
+  },
+  "D09DDC3": {
+    "header_en": "6002000310",
+    "header_jp": "6002000310",
+    "tail": "ff057cfd",
+    "length": 13
+  },
+  "D09DDF2": {
+    "header_en": "6002000310",
+    "header_jp": "6002000310",
+    "tail": "ff057cfd",
+    "length": 19
+  },
+  "D09E08B": {
+    "header_en": "8a00069a10",
+    "header_jp": "8a00069a10",
+    "tail": "fe7f040d",
+    "length": 12
+  },
+  "D09EFF6": {
+    "header_en": "a011b40000",
+    "header_jp": "a011b40000",
+    "tail": "ff8a3830",
+    "length": 14
+  },
+  "D0A0F3B": {
+    "header_en": "a011f00000",
+    "header_jp": "a011f00000",
+    "tail": "fe8a0c01",
+    "length": 24
+  },
+  "D0A1022": {
+    "header_en": "a011f00000",
+    "header_jp": "a011f00000",
+    "tail": "fe393b90",
+    "length": 13
+  },
+  "D0A1037": {
+    "header_en": "9211f00000",
+    "header_jp": "9211f00000",
+    "tail": "fe8a0c01",
+    "length": 4
+  },
+  "D0A13C7": {
+    "header_en": "9211f00000",
+    "header_jp": "9211f00000",
+    "tail": "fe8a0c01",
+    "length": 5
+  },
+  "D0A1503": {
+    "header_en": "9211f00000",
+    "header_jp": "9211f00000",
+    "tail": "fe8a0c01",
+    "length": 6
+  },
+  "D0A24F3": {
+    "header_en": "a011f00000",
+    "header_jp": "a011f00000",
+    "tail": "fe8a0137",
+    "length": 18
+  },
+  "D0A2511": {
+    "header_en": "a011f00000",
+    "header_jp": "a011f00000",
+    "tail": "fe8a3805",
+    "length": 19
+  },
+  "D0A9135": {
+    "header_en": "a311680100",
+    "header_jp": "a311680100",
+    "tail": "ff8a1c3d",
+    "length": 34
+  },
+  "D0A9165": {
+    "header_en": "9c11f00000",
+    "header_jp": "9c11f00000",
+    "tail": "fe8a4075",
+    "length": 11
+  },
+  "D0AE973": {
+    "header_en": "c400020e00",
+    "header_jp": "c400020e00",
+    "tail": "ff8a0552",
+    "length": 34
+  },
+  "D0B3988": {
+    "header_en": "a3113c0000",
+    "header_jp": "a3113c0000",
+    "tail": "fe8a5b00",
+    "length": 33
+  },
+  "D0F898F": {
+    "header_en": "c211f00000",
+    "header_jp": "c211f00000",
+    "tail": "fe8a0228",
+    "length": 13
+  },
+  "D0FBC4A": {
+    "header_en": "ce0370a010",
+    "header_jp": "ce0370a010",
+    "tail": "fe3715f6",
+    "length": 17
+  },
+  "D150D52": {
+    "header_en": "6042000310",
+    "header_jp": "6042000310",
+    "tail": "ff8a0108",
+    "length": 19
+  },
+  "D1905FA": {
+    "header_en": "0311f00000",
+    "header_jp": "0311f00000",
+    "tail": "fe8a01a0",
+    "length": 19
+  },
+  "D1906F5": {
+    "header_en": "0311f00000",
+    "header_jp": "0311f00000",
+    "tail": "fe8a01bd",
+    "length": 13
+  },
+  "D1907A0": {
+    "header_en": "c211f00000",
+    "header_jp": "c211f00000",
+    "tail": "fe8a38da",
+    "length": 14
+  },
+  "D1909A3": {
+    "header_en": "096b06a010",
+    "header_jp": "096b06a010",
+    "tail": "fe3715f6",
+    "length": 17
+  },
+  "D19450E": {
+    "header_en": "0100000e01",
+    "header_jp": "0100000e01",
+    "tail": "ff8a478b",
+    "length": 7
+  },
+  "D1957A9": {
+    "header_en": "0311f00000",
+    "header_jp": "0311f00000",
+    "tail": "fe8a0228",
+    "length": 13
+  },
+  "D1B7410": {
+    "header_en": "0311f00000",
+    "header_jp": "0311f00000",
+    "tail": "fe8a38a9",
+    "length": 19
+  },
+  "D1B7449": {
+    "header_en": "000d80c210",
+    "header_jp": "000d80c210",
+    "tail": "fe39bcf4",
+    "length": 15
+  },
+  "D1B747A": {
+    "header_en": "000d80c210",
+    "header_jp": "000d80c210",
+    "tail": "fe39bcf4",
+    "length": 14
+  },
+  "D1B74AA": {
+    "header_en": "000d80c210",
+    "header_jp": "000d80c210",
+    "tail": "fe8b02b4",
+    "length": 18
+  },
+  "D1B74F9": {
+    "header_en": "0311f00000",
+    "header_jp": "0311f00000",
+    "tail": "fe8a3805",
+    "length": 12
+  },
+  "D1B7517": {
+    "header_en": "0311f00000",
+    "header_jp": "0311f00000",
+    "tail": "fe8a3805",
+    "length": 13
+  },
+  "D1B7536": {
+    "header_en": "0311f00000",
+    "header_jp": "0311f00000",
+    "tail": "fe8a38a9",
+    "length": 13
+  }
+}

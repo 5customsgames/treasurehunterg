@@ -691,7 +691,10 @@ def build_project(rom,project):
         ref=asset_canonical[row['id']]
         for field in ('family','category','kind','record_id','game_id','pointer_offset','offset','length','raw_hex','english','references','controls','active','build_support'):
             if row.get(field)!=ref[field]:raise ValueError(f"{row['id']} : métadonnée source modifiée ({field}).")
-        if row.get('french'):selected_assets.append(row)
+        # Numeric puzzle answers are already language-neutral. Preserve their bytes,
+        # without creating an unnecessary jump or changing the selector indices.
+        if row.get('french') and not thg_audit49.numeric_passthrough(row):
+            selected_assets.append(row)
     if not selected and not selected_assets:
         return rom,dict(translated=0,dialog_translated=0,inventory_translated=0,bestiary_translated=0,ability_translated=0,menu_translated=0,graphics_translated=0,title_translated=0,places_translated=0,combat_message_translated=0,allocations=[],warnings=[])
     selected.sort(key=lambda e:e['offset'])
