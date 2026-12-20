@@ -8053,9 +8053,9 @@
       "japanese": "ええええ！？",
       "jp_alignment": "same_offset_candidate",
       "jp_raw_hex": "151515150c0bff",
-      "french": "Quoi ?! Une pièce cachée ?",
+      "french": "Quoi ?!",
       "status": "draft",
-      "note": "Lot Rouen/Iraat : brouillon confronté au japonais. Relecture en contexte et présentation en jeu à terminer.",
+      "note": "Réplique de surprise après l'annonce de la pièce cachée. Le japonais source est uniquement « ええええ！？ » (exclamation de surprise) ; la précision « A hidden room? » est ajoutée dans la traduction anglaise. Le français suit le japonais pour éviter d'ajouter une information absente de l'original.",
       "category": "dialogues",
       "kind": "dialog",
       "family": "events"
