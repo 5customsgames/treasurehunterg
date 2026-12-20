@@ -1,13 +1,13 @@
 -- Alpha52: trace runtime reads of the 35 Alpha51 event windows.
--- Mesen 2.x GUI, with a matching US/FR ROM and a savestate for the scene:
---   mesen.exe --load-state <state.mss> --script trace_alpha51_windows.lua
--- Or set STATE and OUT below and start the ROM normally; the state is loaded
--- at the first execution of 00:FF77, following the Alpha48 probe convention.
+-- Mesen 2.x GUI. With an SRAM save, place the .srm beside the ROM using the
+-- same basename, then start the ROM normally; the game should offer its slots.
+-- The optional STATE path can instead load an .mss at the first 00:FF77 hook.
+-- This uploaded SRAM has not yet been confirmed in-game to contain an Atlantis slot.
 --
 -- ROM file offsets are mapped to LoROM CPU addresses. 80:AE66 is logged only
 -- as a generic ROM-data reader; a read hit is evidence of access, not proof
 -- that the text was rendered. Pair hits with the captured screenshots.
-local STATE = "@STATE"
+local STATE = "" -- empty = use the ROM's automatically loaded .srm
 local OUT = "@OUT"
 local EXPECTED_US_SHA1 = "BF23C193159C89DFEE1CABC6C1B81CC3289E6805"
 
@@ -90,15 +90,20 @@ emu.addMemoryCallback(function()
   readerExecs = readerExecs + 1
 end, emu.callbackType.exec, 0x80AE66)
 
-emu.addMemoryCallback(function()
-  if loaded then return end
+if STATE ~= "" then
+  emu.addMemoryCallback(function()
+    if loaded then return end
+    loaded = true
+    local f = assert(io.open(STATE, "rb"))
+    local data = f:read("*a"); f:close()
+    emu.loadSavestate(data)
+    frame = 0
+    print("ALPHA51_STATE_LOADED")
+  end, emu.callbackType.exec, 0x00FF77)
+else
   loaded = true
-  local f = assert(io.open(STATE, "rb"))
-  local data = f:read("*a"); f:close()
-  emu.loadSavestate(data)
-  frame = 0
-  print("ALPHA51_STATE_LOADED")
-end, emu.callbackType.exec, 0x00FF77)
+  print("ALPHA51_SRAM_MODE: use the .srm sidecar loaded by Mesen; no savestate injected.")
+end
 
 emu.addEventCallback(function()
   frame = frame + 1
