@@ -1,0 +1,194 @@
+80AE4B P 0x20
+002E4B  a0 00 00    LDY #$0000
+002E4E  b7 3e       LDA [$3E],Y
+002E50  d0 04       BNE $002E56
+002E52  e2 10       SEP #$10
+002E54  18          CLC 
+002E55  60          RTS 
+80AE56 P 0x20
+002E56  89 80       BIT #$80
+002E58  d0 28       BNE $002E82
+002E5A  85 41       STA $41
+002E5C  a4 3e       LDY $3E
+002E5E  c8          INY 
+002E5F  84 3e       STY $3E
+002E61  a0 00 00    LDY #$0000
+002E64  b7 3e       LDA [$3E],Y
+002E66  97 47       STA [$47],Y
+002E68  c8          INY 
+002E69  c6 41       DEC $41
+002E6B  d0 f7       BNE $002E64
+002E6D  c2 20       REP #$20
+002E6F  98          TYA 
+002E70  18          CLC 
+002E71  65 3e       ADC $3E
+002E73  85 3e       STA $3E
+002E75  98          TYA 
+002E76  18          CLC 
+002E77  65 47       ADC $47
+002E79  85 47       STA $47
+002E7B  a9 00 00    LDA #$0000
+002E7E  e2 20       SEP #$20
+002E80  80 c2       BRA $002E44
+002E82  29 7f       AND #$7F
+002E84  18          CLC 
+002E85  69 03       ADC #$03
+002E87  85 41       STA $41
+002E89  c8          INY 
+002E8A  b7 3e       LDA [$3E],Y
+002E8C  a4 3e       LDY $3E
+002E8E  c8          INY 
+002E8F  c8          INY 
+002E90  84 3e       STY $3E
+002E92  18          CLC 
+002E93  69 01       ADC #$01
+002E95  85 4a       STA $4A
+002E97  a9 00       LDA #$00
+002E99  69 00       ADC #$00
+002E9B  85 4b       STA $4B
+002E9D  c2 20       REP #$20
+002E9F  38          SEC 
+002EA0  a5 47       LDA $47
+002EA2  e5 4a       SBC $4A
+002EA4  85 4a       STA $4A
+002EA6  a0 00 00    LDY #$0000
+002EA9  98          TYA 
+002EAA  e2 20       SEP #$20
+002EAC  b7 4a       LDA [$4A],Y
+002EAE  97 47       STA [$47],Y
+002EB0  c8          INY 
+002EB1  c6 41       DEC $41
+002EB3  d0 f7       BNE $002EAC
+84E843 P 0x30
+026843  c8          INY 
+026844  5a          PHY 
+026845  c2 20       REP #$20
+026847  29 ff 00    AND #$00FF
+02684A  0a          ASL 
+02684B  20 46 ff    JSR $FF46
+02684E  85 3e       STA $3E
+026850  a7 3e       LDA [$3E]
+026852  85 3e       STA $3E
+026854  a9 00 00    LDA #$0000
+026857  e2 20       SEP #$20
+026859  a9 c0       LDA #$C0
+02685B  85 3b       STA $3B
+02685D  a9 f7       LDA #$F7
+02685F  85 3c       STA $3C
+026861  a9 7e       LDA #$7E
+026863  85 3d       STA $3D
+026865  a0 00       LDY #$00
+026867  b7 3e       LDA [$3E],Y
+026869  c9 ff       CMP #$FF
+02686B  f0 05       BEQ $026872
+02686D  97 3b       STA [$3B],Y
+02686F  c8          INY 
+026870  80 f5       BRA $026867
+026872  68          PLA 
+026873  18          CLC 
+84FF46 P 0x10
+027F46  48          PHA 
+027F47  e2 20       SEP #$20
+027F49  a5 3e       LDA $3E
+027F4B  c9 f9       CMP #$F9
+027F4D  b0 07       BCS $027F56
+027F4F  c2 21       REP #$21
+027F51  68          PLA 
+027F52  69 00 80    ADC #$8000
+027F55  60          RTS 
+84FF56 P 0x30
+027F56  c9 fd       CMP #$FD
+027F58  d0 07       BNE $027F61
+027F5A  c2 21       REP #$21
+027F5C  68          PLA 
+027F5D  69 00 80    ADC #$8000
+027F60  60          RTS 
+84FF61 P 0x30
+027F61  c9 fb       CMP #$FB
+027F63  d0 07       BNE $027F6C
+027F65  c2 21       REP #$21
+027F67  68          PLA 
+027F68  69 00 a0    ADC #$A000
+027F6B  60          RTS 
+84FF6C P 0x30
+027F6C  c9 fa       CMP #$FA
+027F6E  d0 07       BNE $027F77
+027F70  c2 21       REP #$21
+027F72  68          PLA 
+027F73  69 00 c0    ADC #$C000
+027F76  60          RTS 
+84FF77 P 0x30
+027F77  c2 21       REP #$21
+027F79  68          PLA 
+027F7A  69 00 e0    ADC #$E000
+027F7D  60          RTS 
+84F78C P 0x30
+02778C  a9 c0       LDA #$C0
+02778E  8d c1 18    STA $18C1
+027791  a9 f7       LDA #$F7
+027793  8d c2 18    STA $18C2
+027796  a9 84       LDA #$84
+027798  8d c3 18    STA $18C3
+02779B  22 0d e3 84 JSL $84E30D
+02779F  a9 01       LDA #$01
+0277A1  22 5d 87 aa JSL $AA875D
+0277A5  90 0a       BCC $0277B1
+0277A7  a9 94       LDA #$94
+0277A9  8d c1 18    STA $18C1
+0277AC  a9 f8       LDA #$F8
+0277AE  8d c2 18    STA $18C2
+0277B1  a9 84       LDA #$84
+0277B3  8d c3 18    STA $18C3
+0277B6  a9 08       LDA #$08
+0277B8  8d ca 18    STA $18CA
+0277BB  22 0d e3 84 JSL $84E30D
+0277BF  6b          RTL 
+AA875D P 0x30
+15075D  85 3b       STA $3B
+15075F  8b          PHB 
+150760  a9 84       LDA #$84
+150762  48          PHA 
+150763  ab          PLB 
+150764  a0 00       LDY #$00
+150766  b9 d0 f7    LDA $F7D0,Y
+150769  f0 2e       BEQ $150799
+15076B  cd 48 1b    CMP $1B48
+15076E  d0 22       BNE $150792
+150770  a5 3b       LDA $3B
+150772  f0 0f       BEQ $150783
+150774  b9 d3 f7    LDA $F7D3,Y
+150777  8d c1 18    STA $18C1
+15077A  b9 d4 f7    LDA $F7D4,Y
+15077D  8d c2 18    STA $18C2
+150780  ab          PLB 
+150781  18          CLC 
+150782  6b          RTL 
+150783  b9 d2 f7    LDA $F7D2,Y
+150786  f0 0a       BEQ $150792
+150788  85 3c       STA $3C
+15078A  b9 d1 f7    LDA $F7D1,Y
+15078D  85 3b       STA $3B
+15078F  ab          PLB 
+150790  18          CLC 
+150791  6b          RTL 
+150792  c8          INY 
+150793  c8          INY 
+150794  c8          INY 
+150795  c8          INY 
+150796  c8          INY 
+150797  80 cd       BRA $150766
+150799  ab          PLB 
+91DC3D P 0x30
+08DC3D  8b          PHB 
+08DC3E  4b          PHK 
+08DC3F  ab          PLB 
+08DC40  da          PHX 
+08DC41  ad 06 19    LDA $1906
+08DC44  0a          ASL 
+08DC45  aa          TAX 
+08DC46  7c 49 dc    JMP ($DC49),X
+91DD8E P 0x30
+08DD8E  fa          PLX 
+08DD8F  ab          PLB 
+08DD90  a9 01       LDA #$01
+08DD92  9d 15 17    STA $1715,X

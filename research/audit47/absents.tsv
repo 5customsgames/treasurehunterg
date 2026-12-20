@@ -1,0 +1,114 @@
+﻿id	cpu	type	english	japanese	catalogue	validation
+D015147	82D147	événement f802	<F8:02000C>Who is selling? 	<F8:02000C>だれから買い取りましょうか？	False	statique, affichage à vérifier
+D0279B0	84F9B0	combat	<F8:1E>Do not /     kill the rats!	<F8:1E>ネズミをたおさずに / 修行者の幻をたおせ！	False	statique, affichage à vérifier
+D0279D0	84F9D0	combat	<F8:1E>Fight Monks!	<F8:1E>修行者の幻をたおせ！	False	statique, affichage à vérifier
+D0279E0	84F9E0	combat	<F8:1E>Fight the Old Cat!	<F8:1E>猫ばばをたおせ！	False	statique, affichage à vérifier
+D027A00	84FA00	combat	<F8:1E>Fight Hel!	<F8:1E>ヘルをたおせ！	False	statique, affichage à vérifier
+D027A10	84FA10	combat	<F8:1E>Fight Rogues!	<F8:1E>ごろつきをたおせ！	False	statique, affichage à vérifier
+D027A20	84FA20	combat	<F8:1E>Surprised! / DEF-10, ACT-10!	<F8:1E><F8:0C00>のACT10ダウン！ / 　　　　ガード10ダウン！	False	statique, affichage à vérifier
+D027A60	84FA60	combat	<F8:1E><F8:0C01> is seasick! / ACT-15, DEF-15!	<F8:1E><F8:0C01>はクジラ<J:26E>いで / ACT15ダウン！	False	statique, affichage à vérifier
+D027A90	84FA90	combat	<F8:1E><F8:0C03> is hurt! / DEF-15!	<F8:1E><F8:0C03>はケガで / ガード15ダウン！	False	statique, affichage à vérifier
+D027AC0	84FAC0	combat	<F8:1E>Get the frog to win!	<F8:1E>すごいカエルをいただきだっ！	False	statique, affichage à vérifier
+D027AE0	84FAE0	combat	<F8:1E>Fight J-Elf!	<F8:1E><J:010><F8:0C00>をたおせ！	False	statique, affichage à vérifier
+D027AF0	84FAF0	combat	<F8:1E>Fight Artemis!	<F8:1E>巨像を<J:34B>る者をたおせ！	False	statique, affichage à vérifier
+D027B01	84FB01	combat	<F8:1E>Meet the Dark Lord!	<F8:1E><J:0D5>王をたおせ！	False	statique, affichage à vérifier
+D027B20	84FB20	combat	<F8:1E>Fight <F8:1026>!	<F8:1E><F8:1026>をたおせ！	False	statique, affichage à vérifier
+D027B40	84FB40	combat	<F8:1E>Fight <F8:103B>!	<F8:1E><F8:103B>をたおせ！	False	statique, affichage à vérifier
+D027B60	84FB60	combat	<F8:1E>Fight <F8:1070>!	<F8:1E><F8:1070>をたおせ！	False	statique, affichage à vérifier
+D027B80	84FB80	combat	<F8:1E>Fight <F8:106F>!	<F8:1E><F8:106F>をたおせ！	False	statique, affichage à vérifier
+D027BA0	84FBA0	combat	<F8:1E>Fight <F8:106E>!	<F8:1E><F8:106E>をたおせ！	False	statique, affichage à vérifier
+D027BC0	84FBC0	combat	<F8:1E>Fight <F8:1068>!	<F8:1E><F8:1068>をたおせ！	False	statique, affichage à vérifier
+D027BE0	84FBE0	combat	<F8:1E>Hel's Ghost	<F8:1E>ヘルの滅霊をたおせ！	False	statique, affichage à vérifier
+D027C00	84FC00	combat	<F8:1E>The Dark Lord's / true form!	<F8:1E><J:0D5>王の最<J:314>形をたおせ！	False	statique, affichage à vérifier
+D027C20	84FC20	combat	<F8:1E>Some soldiers!	　兵士たちをたおせ！	False	statique, affichage à vérifier
+D027C40	84FC40	combat	<F8:1E>Train Hard!!!	おりゃ！　トレーニングだ！！	False	statique, affichage à vérifier
+D027C50	84FC50	combat	<F8:1E>Fight Leonardo!	わけわからぬヤツをたおせ！	False	statique, affichage à vérifier
+D027C70	84FC70	combat	<F8:1E>Fight strange / Robots!	すべてのフランケンをたおせ！	False	statique, affichage à vérifier
+D027C90	84FC90	combat	<F8:1E>Fight some Robots!	すべてのメカをたおせ！	False	statique, affichage à vérifier
+D027CB0	84FCB0	combat	<F8:1E>Fight Bone Dino!	<F8:1E>世界蛇をたおせ！	False	statique, affichage à vérifier
+D029426	859426	événement 10	  Hm?     Huh?    Eh?     Uki?	　ン？　　ヘ？　　え？　　うき？	False	statique, affichage à vérifier
+D02945E	85945E	événement 10	  Hm?     Huh?    Eh?     Uki?	　ン？　　ヘ？　　え？　　うき？	False	statique, affichage à vérifier
+D02FA6F	85FA6F	événement 0e00	Use the LR buttons to change / direction. No ACT is used.	<J:1C0><J:1C1>ボタンで向きがかわるぞ。 / 向きを変えるだけならACTはへらぬ。	False	statique, affichage à vérifier
+D05DC69	8BDC69	événement 0f	Life means training oneself.  	人生、これ修行なり。うむ。	False	statique, affichage à vérifier
+D05DC98	8BDC98	événement 0f	Everything means training / oneself.	すべて、これ修行なり。うむ。	False	statique, affichage à vérifier
+D05DF2A	8BDF2A	événement 0f	Hey, when's my turn?	オレの出<J:258>がすくなすぎるッ！！	False	statique, affichage à vérifier
+D05E567	8BE567	événement 0e01	Hello! 	ハロー！	False	statique, affichage à vérifier
+D082A2B	90AA2B	événement 0e00	(What's going on?)	（<F8:14>が危ない！）	False	statique, affichage à vérifier
+D082A44	90AA44	événement 0e00	What's this strange feeling?	なに？　あうっ………体があついっ！	False	statique, affichage à vérifier
+D082A5E	90AA5E	événement 0e00	<F8:0C02> learned Cure1! 	<F8:0C02>はプチヒーリングを身につけた。	False	statique, affichage à vérifier
+D087395	90F395	événement 0e00	I HATE pain! I won't take it! / See you all in hell, failures!!	痛いのキライじゃ！ / 自<J:2F9>スイッチオーン！！	False	statique, affichage à vérifier
+D087864	90F864	événement 0e00	H... how could that be? / You're too strong!!!	な、なんだ、このガキどもは？ / つ、つ、つよすぎるっ！！！	False	statique, affichage à vérifier
+D087886	90F886	événement 0e00	W... we won't forget this!	お、お、おぼえてろよっ！	False	statique, affichage à vérifier
+D0878A1	90F8A1	événement 0e00	My home of Atlantis made the / same mistake as this land...	ワガ<J:23A>国アトランティスト同ジ / アヤマチハ　クリ返スナ………。	False	statique, affichage à vérifier
+D087918	90F918	événement 0e00	By trying to harness the power / of the earth, we disturbed it...	アトランティスノ民ハ地ノ技術ヲ / 使イスギテ大地ノ<J:22C>レヲ乱シテシマッタ。	False	statique, affichage à vérifier
+D087946	90F946	événement 0e00	Our selfishness prevented us / from listening to her warnings...	ワタシタチハ　自分タチノパワーヲ / 過信シスギテイタノダ………。	False	statique, affichage à vérifier
+D08796F	90F96F	événement 0e00	But you... you are the destined / saviours of this world,	ダガ　オマエタチナラ / 正シキ方法デ　チカラヲ使イ、	False	statique, affichage à vérifier
+D087991	90F991	événement 0e00	but you must act quick, for I / feel a strong force building...	オマエタチノ世界ヲ<J:15B>ルコトガ / デキルカモシレナイ………。	False	statique, affichage à vérifier
+D0879B4	90F9B4	événement 0e00	I will teach you, sword-wielder, / a technique I developped...	ワタシガ人デアッタ時ニ使ッテイタ / 剣技ヲサズケヨウ………。	False	statique, affichage à vérifier
+D0879D9	90F9D9	événement 0e00	The world is now yours to / protect. Please do not fail...	コノ世界ヲ<J:15B>ルコトガ / デキルコトヲ祈ッテイル………。	False	statique, affichage à vérifier
+D087A02	90FA02	événement 0e00	Atlantis... mistake...?	アトランティスと同じあやまち………。	False	statique, affichage à vérifier
+D08DB57	91DB57	événement 0e00	Hey! 	あややー！	False	statique, affichage à vérifier
+D08DB78	91DB78	événement 0e00	Wow <F8:0C02>! This magic sure / will come in handy!	すごいよ<F8:0C02>！ / 魔法が使えるなんて！	False	statique, affichage à vérifier
+D08DBA9	91DBA9	événement 0e00	He can do magic! 	あややー！　まほーがつかえるのー！	False	statique, affichage à vérifier
+D08DBD6	91DBD6	événement 0e00	How can he?	魔法を使うおさる！？	False	statique, affichage à vérifier
+D09702D	92F02D	événement 0e00	Damn you! Don't think you won!	うううぬ！　逃げるが勝ちだぁ！	False	statique, affichage à vérifier
+D097045	92F045	événement 0e00	You beasts! Don't think you won / just because I run...	ち！　ちくしょう！ / おぼえてろよ！　逃げちゃったりするー！	False	statique, affichage à vérifier
+D09DD8E	93DD8E	événement 10	Can we afford it?  	お金がたりませんが、手にいれますか？	False	statique, affichage à vérifier
+D09DDC3	93DDC3	événement 10	<F8:1A00>You found <F8:18>	<F8:1A00><F8:18>を手にいれた。	False	statique, affichage à vérifier
+D09DDF2	93DDF2	événement 10	Can't take any more.  	それ<J:1C6>上、アイテムは持てません。	False	statique, affichage à vérifier
+D09E08B	93E08B	événement 10	Can I be of any help?	どうなさったのですか？	False	statique, affichage à vérifier
+D09E0A2	93E0A2	choix F8:00	Save journey <F8:00>Raise our SP<F8:00>No thanks	記<J:318>をつけに<F8:00>SPアップに<F8:00>ようはない	False	statique, affichage à vérifier
+D09ED18	93ED18	choix F8:00	Yes<F8:00>No 	いいぞ<F8:00>だめだ	False	statique, affichage à vérifier
+D09EFF6	93EFF6	événement 0000	3000 Giv taken! 	3000G<J:0B4>取られてしまった	False	statique, affichage à vérifier
+D0A0F3B	948F3B	événement f00000	Come in if you need rest.	HPとSP回復の宿屋でございます。	False	statique, affichage à vérifier
+D0A1022	949022	événement f00000	...who's there?  	………はい。どなたですか？	False	statique, affichage à vérifier
+D0A1037	949037	événement f00000	Uh?	だれ？	False	statique, affichage à vérifier
+D0A13C7	9493C7	événement f00000	Yes!	ほーい。	False	statique, affichage à vérifier
+D0A1503	949503	événement f00000	Hello?  	だれだい？	False	statique, affichage à vérifier
+D0A24F3	94A4F3	événement f00000	<F8:1A00>It's grandpa's old diary.	<F8:1A00>じっちゃんが<J:20E>いころの<F8:1680>だ。	False	statique, affichage à vérifier
+D0A2511	94A511	événement f00000	<F8:1A00>Just some of grandpa's pants.	<F8:1A00>じっちゃんの　ももひきがあるだけだ。	False	statique, affichage à vérifier
+D0A2AB1	94AAB1	choix F8:00	10Giv<F8:00>100Giv<F8:00>1000Giv	　　10G<J:0B4><F8:00>　100G<J:0B4><F8:00>1000G<J:0B4>	False	statique, affichage à vérifier
+D0A2C0C	94AC0C	choix F8:00	Please!<F8:00>Nope.  	おねがいします<F8:00>いやだ	False	statique, affichage à vérifier
+D0A3F41	94BF41	choix F8:00	Of course!<F8:00>Sorry... 	もちろんだよ。<F8:00>ごめん。	False	statique, affichage à vérifier
+D0A403C	94C03C	choix F8:00	Fine!<F8:00>Nope!	かえす<F8:00>かえさない	False	statique, affichage à vérifier
+D0A6B9A	94EB9A	choix F8:00	Awesome!<F8:00>So what? 	そうりきむな。<F8:00>がんばれよ。	False	statique, affichage à vérifier
+D0A9135	959135	événement 0100	Hey, long time no see! I was / getting kinda worried about you.	おお。ひさしぶりだな。 / ずっと家を空けていたから心配したぞ。	False	statique, affichage à vérifier
+D0A9165	959165	événement f00000	What's up? 	よぉ。なんかようか？	False	statique, affichage à vérifier
+D0AB25C	95B25C	choix F8:00	Yeah<F8:00>No...	行く<F8:00>行かない	False	statique, affichage à vérifier
+D0ABB04	95BB04	choix F8:00	Go inside<F8:00>Talk more	家にもどる<F8:00>話をする	False	statique, affichage à vérifier
+D0AE973	95E973	événement 0e00	The Dark Lord had been sealed / for 1000 years, until one day...	おろかな者が　<J:0D5>王を<J:3A1>年の<J:3A2><J:3A3>から / よみがえらせてしまったの。	False	statique, affichage à vérifier
+D0B3988	96B988	événement 0000	That was a tough hit! I like a / girl who can discipline even me!	あなたのチカラをひきだすため / あらっぽい手<J:176>をつかってしまったわ。	False	statique, affichage à vérifier
+D0BE8AA	97E8AA	choix F8:00	Yeah<F8:00>Nope	そうだよ<F8:00>ちがうよ	False	statique, affichage à vérifier
+D0E8AD3	9D8AD3	choix F8:00	Try again<F8:00>Open it 	もう一度<J:24C>ぶ<F8:00><J:24C>ばない	False	statique, affichage à vérifier
+D0F0610	9E8610	événement 0e01	Meet again!	トキマデ！	False	statique, affichage à vérifier
+D0F062C	9E862C	événement 0e01	Farewell...	サラバ！	False	statique, affichage à vérifier
+D0F898F	9F898F	événement f00000	<F8:1A00>Found <F8:18> 	<F8:1A00><F8:18>を手に入れた。	False	statique, affichage à vérifier
+D0FBB10	9FBB10	événement 0e01	Recovery machine!  	キロクカイフクマシーン！	False	statique, affichage à vérifier
+D0FBC4A	9FBC4A	événement 10	Want to save?   	今までのことを　きろくしますか？	False	statique, affichage à vérifier
+D0FBDF9	9FBDF9	événement 0e01	Saved it!	タノダナ。	False	statique, affichage à vérifier
+D0FBE4F	9FBE4F	événement 0e01	Take-off!	ハッシン！	False	statique, affichage à vérifier
+D150D52	AA8D52	événement 10	<F8:0C00>'s party fell. 	<F8:0C00>たちは気をうしなってしまった。	False	statique, affichage à vérifier
+D1905FA	B285FA	événement f00000	<F8:1A00>Found  <F8:04035E0170> Giv 	<F8:1A00><F8:04035E0170>G<J:0B4>を手に入れた。	False	statique, affichage à vérifier
+D1906F5	B286F5	événement f00000	<F8:1A00>Found <F8:18> 	<F8:1A00><F8:18>を手に入れた。	False	statique, affichage à vérifier
+D1907A0	B287A0	événement f00000	<F8:1A00>No space! 	<F8:1A00>これいじょうもてない	False	statique, affichage à vérifier
+D1909A3	B289A3	événement 10	Save your Game? 	今までのことを　きろくしますか？	False	statique, affichage à vérifier
+D19169C	B2969C	choix F8:00	Buying <F8:00>Selling <F8:00>Neither 	買う<F8:00>売る<F8:00>やめとく	False	statique, affichage à vérifier
+D1928FA	B2A8FA	événement 0e01	Please look! 	ミルノダァー！	False	statique, affichage à vérifier
+D1929D1	B2A9D1	événement 0e01	Please look! 	ミルノダァー！	False	statique, affichage à vérifier
+D192E66	B2AE66	événement 0e01	Who I am?  	シッテルカネ？	False	statique, affichage à vérifier
+D192EC8	B2AEC8	événement 0e01	Helloo!	ハロー！	False	statique, affichage à vérifier
+D192F20	B2AF20	événement 0e01	Hello!	ヨブヨウニ。	False	statique, affichage à vérifier
+D19308B	B2B08B	événement 0e01	A look!	イッテミヨウ！	False	statique, affichage à vérifier
+D194489	B2C489	événement 0e01	What!?	ナゼダ？	False	statique, affichage à vérifier
+D1944F8	B2C4F8	événement 0e01	On a rampage! 	マクッテイル！	False	statique, affichage à vérifier
+D19450E	B2C50E	événement 0e01	Ahhhh!	うぺぽぉー！	False	statique, affichage à vérifier
+D194974	B2C974	événement 0e01	Oh No! 	モカァァァァ！	False	statique, affichage à vérifier
+D1957A9	B2D7A9	événement f00000	<F8:1A00>Found <F8:18> 	<F8:1A00><F8:18>を手に入れた。	False	statique, affichage à vérifier
+D1B7410	B6F410	événement f00000	<F8:1A00>Got <F8:04035E0170> Giv.	<F8:1A00><F8:04035E0170>G<J:0B4>を手に入れた。	False	statique, affichage à vérifier
+D1B7449	B6F449	événement 10	<F8:1A00>Learned <F8:18>!	<F8:1A00><F8:18>を<J:13D>得したぜ！	False	statique, affichage à vérifier
+D1B747A	B6F47A	événement 10	<F8:1A00>Learned <F8:18>!  	<F8:1A00><F8:18>をみにつけたよー	False	statique, affichage à vérifier
+D1B74AA	B6F4AA	événement 10	<F8:1A00>Learned <F8:18>.   	<F8:1A00><F8:18>の魔法を身につけた。	False	statique, affichage à vérifier
+D1B74F9	B6F4F9	événement f00000	<F8:1A00>Found <F8:18>   	<F8:1A00><F8:18>をみつけた。	False	statique, affichage à vérifier
+D1B7517	B6F517	événement f00000	<F8:1A00>Found <F8:18> 	<F8:1A00><F8:18>を手に入れた。	False	statique, affichage à vérifier
+D1B7536	B6F536	événement f00000	<F8:1A00>Found <F8:18> 	<F8:1A00><F8:18>を手に入れた。	False	statique, affichage à vérifier
+D1B765A	B6F65A	choix F8:00	Buy<F8:00>Nope 	買う<F8:00>買わない	False	statique, affichage à vérifier

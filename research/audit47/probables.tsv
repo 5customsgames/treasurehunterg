@@ -1,0 +1,174 @@
+﻿id	cpu	type	english	japanese	catalogue	validation
+D02793F	84F93F	combat hors table	<F8:1E>Fight the King's / evil guard!	<F8:1E>王様を<J:15B>り魔<J:0B8>をたおせ！	False	statique, affichage à vérifier
+D02796C	84F96C	combat hors table	<F8:1E>Fight slaves!	<F8:1E>どれいしょうにんをたおせ！	False	statique, affichage à vérifier
+D027979	84F979	combat hors table	<F8:1E>Fight <F8:1040>	<F8:1E><F8:1040>をたおせ！	False	statique, affichage à vérifier
+D029488	859488	événement 0f	  Yeaargh!	　ひゃぁぁぁぁぁァァァァ！	False	statique, affichage à vérifier
+D0297A0	8597A0	événement 0f	  Ahhh!	　うげげげげげ	False	statique, affichage à vérifier
+D0297C0	8597C0	événement 0f	  Uh?	　げげ！？	False	statique, affichage à vérifier
+D029AA3	859AA3	événement 0f	  Woah!	　うわ！	False	statique, affichage à vérifier
+D029ACC	859ACC	événement 0f	  Wah!	　うおおお！	False	statique, affichage à vérifier
+D029AE0	859AE0	événement 0f	  Gyah!	　ひゃふぅぅ！	False	statique, affichage à vérifier
+D029AF5	859AF5	événement 0f	  Eeek!	　きゃぁぁぁ！	False	statique, affichage à vérifier
+D029B38	859B38	événement 0f	  Oof!	　ういッす！	False	statique, affichage à vérifier
+D029B59	859B59	événement 0f	  Waaah!	　うひゃぁぁぁ！	False	statique, affichage à vérifier
+D029B71	859B71	événement 0f	  Yiii!	　きゃぁぁぁ！	False	statique, affichage à vérifier
+D03CF4D	87CF4D	événement 0f	What!? <F8:0C02>!	おまえか！？　<F8:0C02>！	False	statique, affichage à vérifier
+D05D4FD	8BD4FD	événement 0f	Shop vendors 	<J:193>の人たち	False	statique, affichage à vérifier
+D05D583	8BD583	événement 0f	The Wild Men + 1	<J:0B8>人トリオ＋1	False	statique, affichage à vérifier
+D05D5A0	8BD5A0	événement 0f	J-Elf  	J・<F8:0C00>	False	statique, affichage à vérifier
+D05D5D2	8BD5D2	événement 0f	Pyramid research squad  	ピラミッド調<J:282>隊	False	statique, affichage à vérifier
+D05D5ED	8BD5ED	événement 0f	Carbukles    	コロボックル	False	statique, affichage à vérifier
+D05D634	8BD634	événement 0f	A kid  	ショネン	False	statique, affichage à vérifier
+D05D648	8BD648	événement 0f	Galbani  Galgaga   	ガルバニ　ガルガガ	False	statique, affichage à vérifier
+D05D663	8BD663	événement 0f	Mora  Harbatle  Mail  	モーラ　ハバルト　メイル	False	statique, affichage à vérifier
+D05D686	8BD686	événement 0f	      Borun	　　　　　　　ボルンマ	False	statique, affichage à vérifier
+D05D6A7	8BD6A7	événement 0f	Mio the witch  	魔人ミオ	False	statique, affichage à vérifier
+D05D6BB	8BD6BB	événement 0f	Dr. Hello and Polly 	ハロー博士<J:3C2>カケス	False	statique, affichage à vérifier
+D05D70F	8BD70F	événement 0f	Silver-G   <F8:1A0A>Brown-G  	G・シルバー<F8:1A0A>　G・ブラウン	False	statique, affichage à vérifier
+D05DBF8	8BDBF8	événement 0f	Kyaaaaa!!	あちょぉぉぉぉ！！	False	statique, affichage à vérifier
+D05E95C	8BE95C	événement 0f	Ukikiiki ki!	うきききーきー！	False	statique, affichage à vérifier
+D05E9BA	8BE9BA	événement 0f	...Eh? 	………おう！	False	statique, affichage à vérifier
+D05FBC4	8BFBC4	événement 0f	Ha!	はっ！	False	statique, affichage à vérifier
+D05FBD3	8BFBD3	événement 0f	Haha!	ひっ！	False	statique, affichage à vérifier
+D09C143	93C143	événement 0f	Enjoy.   	どうぞごゆっくり。	False	statique, affichage à vérifier
+D09E076	93E076	suite de fenêtre	do for you?  	すか？	False	statique, affichage à vérifier
+D0A0A8D	948A8D	Alpha44	this town.  	いい。	True	déjà indexé
+D0A17F6	9497F6	événement 10	Ukikiiki!	うきーっ！	False	statique, affichage à vérifier
+D0A2785	94A785	suite de fenêtre	Go!	いっ！	False	statique, affichage à vérifier
+D0A32F6	94B2F6	suite de fenêtre	look. 	い。	False	statique, affichage à vérifier
+D0A3900	94B900	Alpha44	up, and then...  	て………	True	déjà indexé
+D0A45D3	94C5D3	événement 0f	Yeah. 	そうよ。	False	statique, affichage à vérifier
+D0A4652	94C652	événement 0f	Ukii!	うきーっ！	False	statique, affichage à vérifier
+D0A47DC	94C7DC	événement 0f	Yeah... 	うん………	False	statique, affichage à vérifier
+D0A5225	94D225	événement 0f	Ukiii. 	うきぃー。	False	statique, affichage à vérifier
+D0A6559	94E559	suite de fenêtre	get. 	さ。	False	statique, affichage à vérifier
+D0A7066	94F066	suite de fenêtre	crab!  	うよ。	False	statique, affichage à vérifier
+D0A71AA	94F1AA	suite de fenêtre	for ya. 	ぉ。	False	statique, affichage à vérifier
+D0A73C7	94F3C7	événement 0f	Huh!?	えええ！？	False	statique, affichage à vérifier
+D0A7B68	94FB68	Alpha44	you'll get hurt even when / walking!  	らねぇ	True	déjà indexé
+D0A7D4F	94FD4F	événement 0f	Ouch!  	あちちち！	False	statique, affichage à vérifier
+D0AA5DC	95A5DC	événement 0f	Yowch!	あいたたた！	False	statique, affichage à vérifier
+D0AA786	95A786	événement 0f	Ouch! 	いたい！	False	statique, affichage à vérifier
+D0AAC26	95AC26	événement 0f	Okay!  	うぃッす！	False	statique, affichage à vérifier
+D0AAD0D	95AD0D	suite de fenêtre	right? 	う？	False	statique, affichage à vérifier
+D0AAD51	95AD51	Alpha44	world seems to be darkening.  	です。	True	déjà indexé
+D0AB1E3	95B1E3	événement 0f	How?   	どうやってー？	False	statique, affichage à vérifier
+D0AB467	95B467	événement 0f	We...    	わたしたちは………。	False	statique, affichage à vérifier
+D0AB47F	95B47F	événement 0f	Yes!  	はい！	False	statique, affichage à vérifier
+D0AF16C	95F16C	événement 0f	Bingo!	こ、これか。	False	statique, affichage à vérifier
+D0B11F6	9691F6	suite de fenêtre	best. 	い。	False	statique, affichage à vérifier
+D0B183D	96983D	Alpha44	be really good.  	ゃぞ。	True	déjà indexé
+D0B1CA0	969CA0	événement 0f	And...  	言ったとおもうが	False	statique, affichage à vérifier
+D0B2048	96A048	événement 0f	OPART?   	オーパーツ？	False	statique, affichage à vérifier
+D0B34B6	96B4B6	événement 0f	...What? 	………なに？	False	statique, affichage à vérifier
+D0B40E8	96C0E8	événement 0f	Uuumu! 	うううむ！	False	statique, affichage à vérifier
+D0B4C1A	96CC1A	événement 0f	Um... 	あのォー	False	statique, affichage à vérifier
+D0B4C42	96CC42	événement 0f	Huh? 	え？	False	statique, affichage à vérifier
+D0B4C62	96CC62	suite de fenêtre	right?  	しょ。	False	statique, affichage à vérifier
+D0B4C95	96CC95	événement 0f	What?!!? 	君が魔人！？	False	statique, affichage à vérifier
+D0B4D5B	96CD5B	événement 0f	Vase?  	ツボ？	False	statique, affichage à vérifier
+D0B637D	96E37D	événement 0f	R... Run!!! 	に、逃げるぞ！	False	statique, affichage à vérifier
+D0B7675	96F675	événement 0f	A... bomb?  	ば　<F8:1A05>ばくだん？	False	statique, affichage à vérifier
+D0B76AC	96F6AC	événement 0f	Huh?!? 	えええ！？	False	statique, affichage à vérifier
+D0B7B1A	96FB1A	événement 10	ukikiu!	うきききぃー！	False	statique, affichage à vérifier
+D0B7B7D	96FB7D	événement 10	You?! 	おまえは！？	False	statique, affichage à vérifier
+D0B9C54	979C54	Alpha44	this frog?	っくり。くれるのか？	True	déjà indexé
+D0BA9EF	97A9EF	événement 0f	Phew!    	びっくりぃー！	False	statique, affichage à vérifier
+D0BBCD4	97BCD4	événement 0f	Go! 	ゴォォ！	False	statique, affichage à vérifier
+D0BBD05	97BD05	événement 0f	No...	アワワ。	False	statique, affichage à vérifier
+D0BCD94	97CD94	événement 0f	Lion? 	リオン？	False	statique, affichage à vérifier
+D0BCE41	97CE41	événement 0f	Hi.   	こんちわぁ。	False	statique, affichage à vérifier
+D0BD43D	97D43D	événement 0f	W... what!? 	な、なんだ！？	False	statique, affichage à vérifier
+D0BD7B5	97D7B5	événement 0f	Hm.  	うむ。	False	statique, affichage à vérifier
+D0BD7F3	97D7F3	événement 0f	Huh? 	ん？	False	statique, affichage à vérifier
+D0BE5E2	97E5E2	événement 0f	Harii. 	はりぃ。	False	statique, affichage à vérifier
+D0E9E40	9D9E40	événement 0f	Hello! 	ハロー！	False	statique, affichage à vérifier
+D0EABEC	9DABEC	événement 0f	Phew! 	ふひーぃ	False	statique, affichage à vérifier
+D0EC065	9DC065	Alpha44	something to help us contain / these monsters, it'd be located / somewhere around here. 	ある。	True	déjà indexé
+D0ECB82	9DCB82	événement 0f	Ukki! 	うききーっ！	False	statique, affichage à vérifier
+D0EDD78	9DDD78	événement 0f	Hmmm...	ううむ………。	False	statique, affichage à vérifier
+D0EDDB7	9DDDB7	événement 0f	Dead? 	死んだ？	False	statique, affichage à vérifier
+D0EE226	9DE226	événement 0f	Eh? 	ん？	False	statique, affichage à vérifier
+D0EE246	9DE246	événement 0f	Huh!?  	え！？	False	statique, affichage à vérifier
+D0EE52E	9DE52E	événement 0f	Shhh! 	しーっ！	False	statique, affichage à vérifier
+D0EE555	9DE555	événement 0f	Yeah... 	うん………	False	statique, affichage à vérifier
+D0EF7E7	9DF7E7	événement 0f	Die!       	おまえたちには死んでもらう！	False	statique, affichage à vérifier
+D0EFCEB	9DFCEB	événement 0f	Go!!!	ゴォォォ！	False	statique, affichage à vérifier
+D0F1007	9E9007	Alpha44	never does anything for us.  	んだ。	True	déjà indexé
+D0F101B	9E901B	événement 0f	Say, <F8:0C00>...	ねえ、<F8:1A0A><F8:0C00><F8:1A04>…<F8:1A06>…<F8:1A08>…	False	statique, affichage à vérifier
+D0F102F	9E902F	événement 0f	Yeah?  	うん？	False	statique, affichage à vérifier
+D0F12FC	9E92FC	événement 0f	What?  	ええ？	False	statique, affichage à vérifier
+D0F1FFB	9E9FFB	Alpha44	to decipher.  	だよ。	True	déjà indexé
+D0F247F	9EA47F	Alpha44	move for a while.  	んだ。	True	déjà indexé
+D0F2BA9	9EABA9	événement 0f	Huh? 	ん？	False	statique, affichage à vérifier
+D0F2C83	9EAC83	suite de fenêtre	more.  	よん。	False	statique, affichage à vérifier
+D0F2E2E	9EAE2E	suite de fenêtre	or not. 	ら。	False	statique, affichage à vérifier
+D0F2ECA	9EAECA	suite de fenêtre	try. 	よ。	False	statique, affichage à vérifier
+D0F50C8	9ED0C8	événement 10	  Help!!	　　きゃぁぁぁ！	False	statique, affichage à vérifier
+D0F6F48	9EEF48	événement 0f	Mail! 	メイル！	False	statique, affichage à vérifier
+D0F6F9D	9EEF9D	événement 0f	<F8:0C03>! Mail! 	<F8:0C03>！　メイル！	False	statique, affichage à vérifier
+D0F70C4	9EF0C4	événement 0f	Uukii!	うーきーっ！	False	statique, affichage à vérifier
+D0F7C41	9EFC41	événement 0f	Bye...	さよなら………	False	statique, affichage à vérifier
+D0F8256	9F8256	événement 0f	Oww... 	いててて	False	statique, affichage à vérifier
+D0F825F	9F825F	événement 0f	Aaah... 	きゃっ。	False	statique, affichage à vérifier
+D0F8268	9F8268	événement 0f	Uki... 	うきっ。	False	statique, affichage à vérifier
+D0FA7A1	9FA7A1	événement 0f	<F8:0C02>!! B, but...!!  	<F8:0C02>！！　で、でも！！	False	statique, affichage à vérifier
+D0FA7DC	9FA7DC	événement 0f	Ukiki!	うききーっ！	False	statique, affichage à vérifier
+D0FA871	9FA871	événement 0f	Mio... 	ミオさん………。	False	statique, affichage à vérifier
+D0FA990	9FA990	événement 0f	M-Mio!  	あ！　ミオさん！	False	statique, affichage à vérifier
+D0FABE2	9FABE2	événement 0f	Mio! 	魔人ミオ！	False	statique, affichage à vérifier
+D0FABEE	9FABEE	événement 0f	Mio...	ミオさんだー	False	statique, affichage à vérifier
+D0FC1CF	9FC1CF	événement 0f	Yeah... 	うん………	False	statique, affichage à vérifier
+D0FC1F7	9FC1F7	événement 0f	Ok.	うん	False	statique, affichage à vérifier
+D0FC594	9FC594	événement 0f	Yeah... 	うん………	False	statique, affichage à vérifier
+D0FC5D1	9FC5D1	événement 0f	Ok.	うん	False	statique, affichage à vérifier
+D0FD09C	9FD09C	événement 0f	Yah!	わぁっ！	False	statique, affichage à vérifier
+D0FE81B	9FE81B	événement 0f	Ook.	うぅっ。	False	statique, affichage à vérifier
+D0FE876	9FE876	événement 0f	Um.  	ええ………。	False	statique, affichage à vérifier
+D0FE899	9FE899	événement 0f	Ukiki!	うききーっ！	False	statique, affichage à vérifier
+D0FEBB0	9FEBB0	événement 0f	Huh?  	うん？	False	statique, affichage à vérifier
+D0FEED4	9FEED4	événement 0f	Him!!!!	な、何者ッ！？	False	statique, affichage à vérifier
+D0FF0B4	9FF0B4	événement 0f	What?    	な、なにぃっ？	False	statique, affichage à vérifier
+D0FF7A7	9FF7A7	événement 0f	Yeah! 	おー！	False	statique, affichage à vérifier
+D0FF80D	9FF80D	événement 0f	Dad!	おやじ！	False	statique, affichage à vérifier
+D0FF982	9FF982	événement 0f	Dad!  	とうちゃん！	False	statique, affichage à vérifier
+D0FFC75	9FFC75	événement 0f	Good...  	ああ、そうだな。	False	statique, affichage à vérifier
+D0FFE49	9FFE49	événement 0f	Yeah!  	おう！	False	statique, affichage à vérifier
+D10F89D	A1F89D	événement 0f	Dad?  	おやじかっ？	False	statique, affichage à vérifier
+D10FA03	A1FA03	événement 0f	Yeah. 	あおいね	False	statique, affichage à vérifier
+D10FA66	A1FA66	événement 0f	Mio!! 	ミオさん！！	False	statique, affichage à vérifier
+D10FB07	A1FB07	événement 0f	Okay!  	うん！	False	statique, affichage à vérifier
+D10FECE	A1FECE	événement 0f	Ciao! 	チャオ！	False	statique, affichage à vérifier
+D15C4ED	ABC4ED	événement 0f	Fly!!	飛ぶッ！！	False	statique, affichage à vérifier
+D15C83E	ABC83E	événement 0f	Uuwaaaaaaahhhh! 	うわわわああああ！	False	statique, affichage à vérifier
+D15CDD6	ABCDD6	événement 0f	<F8:1689>, it's shining!  	<F8:1689>が、光ってる！	False	statique, affichage à vérifier
+D15DAA9	ABDAA9	événement 0f	I see! 	そうか！	False	statique, affichage à vérifier
+D18F8E3	B1F8E3	événement 0f	Dad!	おやじ！	False	statique, affichage à vérifier
+D18FAA7	B1FAA7	événement 0f	Dad, no!!!	おやじが　いない！	False	statique, affichage à vérifier
+D190C7E	B28C7E	événement 0f	Right.  	そうだな。	False	statique, affichage à vérifier
+D191743	B29743	suite de fenêtre	Jeez... 	ー。	False	statique, affichage à vérifier
+D193442	B2B442	événement 0f	Pass.  	トオリャンセ。	False	statique, affichage à vérifier
+D19453C	B2C53C	événement 10	Stop NOW!!!!	とめてくれぇっ！！！	False	statique, affichage à vérifier
+D194556	B2C556	événement 0e81	Yeah!!!  	トメテクレッ！！！	False	statique, affichage à vérifier
+D1949DB	B2C9DB	suite de fenêtre	Hmmmm... 	うううむ………。	False	statique, affichage à vérifier
+D194DF3	B2CDF3	événement 0f	Wow!  	ほー！	False	statique, affichage à vérifier
+D194F9C	B2CF9C	événement 0f	Wha?	なにっ？	False	statique, affichage à vérifier
+D195458	B2D458	Alpha44	lives away!  	かん。	True	déjà indexé
+D1954D1	B2D4D1	événement 0f	What?  	何を？	False	statique, affichage à vérifier
+D195576	B2D576	événement 0f	Using <F8:1689>. 	<F8:1689>を取りつけた。	False	statique, affichage à vérifier
+D195A2B	B2DA2B	événement 0f	Me too! 	ぼくもー！	False	statique, affichage à vérifier
+D1963D0	B2E3D0	événement 0f	Daaad!  	とうちゃぁんッ！	False	statique, affichage à vérifier
+D19649C	B2E49C	Alpha44	no need to worry.  	らな。	True	déjà indexé
+D196508	B2E508	événement 0f	Aaah!	きゃぁっ！	False	statique, affichage à vérifier
+D196587	B2E587	événement 0f	Waaah!	わぁぁぁー！	False	statique, affichage à vérifier
+D19675D	B2E75D	événement 0f	Saved! 	助かった！	False	statique, affichage à vérifier
+D196E80	B2EE80	événement 0f	Aaaah! 	きゃぁっ！	False	statique, affichage à vérifier
+D1A70DE	B4F0DE	événement 0f	Okay!  	うん！	False	statique, affichage à vérifier
+D1A7796	B4F796	événement 0f	Mr. <F8:0C03>, Mr. <F8:0C03>! 	<F8:0C03>くん　<F8:0C03>くーん！	False	statique, affichage à vérifier
+D1A77E1	B4F7E1	événement 0f	Hey! 	ねえ	False	statique, affichage à vérifier
+D1A77E8	B4F7E8	événement 0f	What? 	なんだ？	False	statique, affichage à vérifier
+D1A7860	B4F860	événement 0f	Yes.	はい	False	statique, affichage à vérifier
+D1A788D	B4F88D	événement 0f	Y, yes? 	は、はい？	False	statique, affichage à vérifier
+D1AF75D	B5F75D	événement 10	WARNING! / Better watch your steps!!!      	　　　　　　　　<J:143>忘！ / 　<J:0D8>とし物が<J:221>いので気をつけるように。	False	statique, affichage à vérifier
+D1C7AEE	B8FAEE	événement 0f	Now! 	やらぬッ！	False	statique, affichage à vérifier
+D1C7B18	B8FB18	Alpha44	will give only death.  	うぞ。	True	déjà indexé
