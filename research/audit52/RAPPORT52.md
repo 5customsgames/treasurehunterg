@@ -14,7 +14,13 @@ Le traceur surveille les plages ROM des 35 fenêtres et enregistre :
 - le pointeur long du lecteur générique (DP $3E) et Y ;
 - une capture PPM environ 45 frames après le premier accès à chaque fenêtre.
 
-Il reprend le principe de chargement d'état employé dans le probe Alpha48. Renseigner les chemins `STATE` et `OUT` au début du script avant de le lancer dans Mesen. Utiliser une ROM compatible avec le savestate. Les adresses de surveillance sont calculées depuis les offsets LoROM des 35 fenêtres.
+Il reprend le principe de chargement d'état employé dans le probe Alpha48. Renseigner `OUT` au début du script. Pour utiliser un fichier SRAM, laisser `STATE = ""` (valeur par défaut), placer le fichier .srm dans le même dossier que la ROM avec exactement le même nom de base, puis lancer cette ROM dans Mesen. Le jeu chargera alors sa SRAM et proposera les emplacements présents. Pour un savestate .mss, renseigner au contraire le chemin dans `STATE`. Les adresses de surveillance sont calculées depuis les offsets LoROM des 35 fenêtres.
+
+## Fichiers de test reçus le 20/12/2026
+
+- SRAM `15 Point of no return.srm` : 8 192 octets, SHA256 `978993634c9865c0377c97e6aa674fcffc6173166ef2166fc052ee2205b64a5c`.
+- Archive `Treasure Hunter G (Japan) (T-En by Metalhawk and Obsolete Translations v1.0b2).zip` : contient une image SFC de 4 194 304 octets. Après extraction, sa SHA256 est `aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b`, exactement celle de la base US attendue par le projet. SHA1 `BF23C193159C89DFEE1CABC6C1B81CC3289E6805`. Malgré le nom de l'archive, l'empreinte confirme qu'il s'agit bien de la base US patchée en anglais attendue par l'atelier.
+- La SRAM et la ROM sont donc disponibles et compatibles au niveau de l'identité de la ROM. **Le contenu de la sauvegarde et la présence effective d'un emplacement Atlantis restent à confirmer en lançant le jeu dans Mesen.**
 
 **Un accès à une plage ROM n'est pas une preuve d'affichage.** Il faut rapprocher la trace de la capture d'écran et vérifier que le texte est effectivement visible. Le lecteur 80:AE66 est générique et ne doit pas être interprété comme une routine dédiée aux dialogues.
 
