@@ -7,6 +7,7 @@ Le jeu compte **3993 champs renseignés** (majoritairement au statut `draft`), c
 
 - [Atelier `0.58` (éditeur + projet)](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_0.58.zip)
 - [Patch IPS US → FR `0.58`](outputs/treasure_hunter_fr/Treasure_Hunter_G_FR_0.58_US.ips) (`371070` octets, SHA-256 `4490ac5298f132873df0cc1422cd254332df7cf6f0ca358e82e3e998f0118e1c`)
+- [Patch IPS JP → FR `0.58`](outputs/treasure_hunter_fr/Treasure_Hunter_G_FR_0.58_JP.ips) (`1232919` octets, 3 Mio → 4 Mio, SHA-256 `f477e90b7c6b2c36ac258b65764c446f10676559982c7707e58a268d74289dbb`)
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
 - [Glossaire terminologique](outputs/treasure_hunter_fr/GLOSSAIRE.md)
 - [Rapport `0.58` (cohérence EN / FR / JP)](research/audit_0.58/RAPPORT_0.58.md)
@@ -14,6 +15,7 @@ Le jeu compte **3993 champs renseignés** (majoritairement au statut `draft`), c
 | Image | Taille | SHA-256 |
 |---|---:|---|
 | Base anglaise v1.0b2 (sans en-tête) | 4 194 304 octets | `aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b` |
+| Base japonaise originale (sans en-tête) | 3 145 728 octets | `683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005` |
 | ROM FR `0.58` compilée (checksum `77D7`) | 4 194 304 octets | `59b0cbc163b7cb96fab69dba7eed6f5c8f0a6e7010c5e6becb3f8f5e459829b9` |
 
 ## Utilisation

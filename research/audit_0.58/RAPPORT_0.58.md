@@ -30,6 +30,7 @@ Cette version applique **19 corrections trilingues** issues de l'audit complet E
 
 - ROM FR `0.58` (4 Mio) : `59b0cbc163b7cb96fab69dba7eed6f5c8f0a6e7010c5e6becb3f8f5e459829b9` (checksum en-tête `77D7`)
 - IPS US → FR `0.58` (`371070` octets) : `4490ac5298f132873df0cc1422cd254332df7cf6f0ca358e82e3e998f0118e1c`
+- IPS JP → FR `0.58` (`1232919` octets, 3 Mio → 4 Mio) : `f477e90b7c6b2c36ac258b65764c446f10676559982c7707e58a268d74289dbb` (réapplication sur base JP exacte `683f5755…` vérifiée identique octet pour octet à la ROM FR `0.58`)
 - Total champs renseignés : **`3993`**
 - Recompilation propre depuis `Atelier_Treasure_Hunter_FR_0.58.zip` vérifiée identique octet pour octet.
 
