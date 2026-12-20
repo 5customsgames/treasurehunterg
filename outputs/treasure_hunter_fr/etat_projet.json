@@ -1,10 +1,10 @@
 {
-  "version": "alpha 0.57",
+  "version": "0.58",
   "date_client": "2026-12-20",
   "goal_status": "active",
   "game_fully_translated": false,
   "source_rom_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
-  "built_rom_sha256": "2e0f57eb8f325d789ff7af2bfc5373f95564d2b8b71f036982bbfb05ad19d131",
+  "built_rom_sha256": "59b0cbc163b7cb96fab69dba7eed6f5c8f0a6e7010c5e6becb3f8f5e459829b9",
   "dialog_candidates": 2875,
   "inventory": {
     "records": 138,
@@ -512,6 +512,35 @@
     "us_ips_sha256": "8685838ef12e0fcead1a85ac2d2910e7ca2974fb1e39c21fb6b1da0f9b2fd157",
     "us_ips_bytes": 371087,
     "checksum_header": "862B",
+    "translated_total": 3993
+  },
+  "release_0_58": {
+    "edits_count": 19,
+    "edited_ids": [
+      "D05E425",
+      "D1AF951",
+      "D1AF9AC",
+      "D1C6F2A",
+      "D19589A",
+      "D05D6BB",
+      "D05D5ED",
+      "I063.name",
+      "D196587",
+      "D159D98",
+      "B077.name",
+      "D0279E0",
+      "D09BE60",
+      "D0B768C",
+      "D0BEAA4",
+      "D0F2EE9",
+      "D1B7449",
+      "D1B747A",
+      "D1B74F9"
+    ],
+    "rom_sha256": "59b0cbc163b7cb96fab69dba7eed6f5c8f0a6e7010c5e6becb3f8f5e459829b9",
+    "us_ips_sha256": "4490ac5298f132873df0cc1422cd254332df7cf6f0ca358e82e3e998f0118e1c",
+    "us_ips_bytes": 371070,
+    "checksum_header": "77D7",
     "translated_total": 3993
   }
 }

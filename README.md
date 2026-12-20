@@ -1,93 +1,52 @@
-# Treasure Hunter G — traduction française 5CUSTOMS
+# Treasure Hunter G — Traduction française (`0.58`)
 
-Projet de traduction SNES / Super Famicom en cours, accompagné d'un éditeur Python.
-Le jeu n'est **pas encore entièrement traduit ni validé**.
+Traduction française de **Treasure Hunter G** (SNES / Super Famicom), accompagnée d'un éditeur Python (`tkinter`).
+Le jeu compte **3993 champs renseignés** (majoritairement au statut `draft`), construits sur la ROM anglaise v1.0b2 et vérifiés face à la ROM japonaise.
 
-- [État actuel et pièges](HANDOFF.md)
-- [Rapport global du projet et cahier des charges d'audit ROM (20/12/2026)](RAPPORT_GLOBAL_PROJET_ET_AUDIT_ROM_2026-12-20.md)
-- [Procédure précise pour un autre LLM](REPRISE_LLM.md)
-- [Atelier alpha57, dernière version distribuée](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_alpha57.zip)
-- [Rapport Alpha 57 (polish + enquête bannières)](research/audit57/RAPPORT57.md)
-- [Rapport Alpha 56 (4 oublis EN + 3 bugs JP bruts corrigés)](research/audit56/RAPPORT56.md)
-- [Rapport Alpha 55 (147 oublis vérifiés)](research/audit55/RAPPORT55.md)
-- [Rapport Alpha 54 (115 champs d'audit)](research/audit54/RAPPORT54.md)
-- [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)
+## Version actuelle : `0.58`
+
+- [Atelier `0.58` (éditeur + projet)](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_0.58.zip)
+- [Patch IPS US → FR `0.58`](outputs/treasure_hunter_fr/Treasure_Hunter_G_FR_0.58_US.ips) (`371070` octets, SHA-256 `4490ac5298f132873df0cc1422cd254332df7cf6f0ca358e82e3e998f0118e1c`)
 - [Projet français retouchable](outputs/treasure_hunter_fr/projet_fr.json)
+- [Glossaire terminologique](outputs/treasure_hunter_fr/GLOSSAIRE.md)
+- [Rapport `0.58` (cohérence EN / FR / JP)](research/audit_0.58/RAPPORT_0.58.md)
 
-L'éditeur distingue dialogues, tutoriels, objets, équipements, objets clés,
-bestiaire, compétences, messages de combat, menus, lieux et HUD / panneau de
-statut. Les textes restent majoritairement des brouillons à relire en contexte.
+| Image | Taille | SHA-256 |
+|---|---:|---|
+| Base anglaise v1.0b2 (sans en-tête) | 4 194 304 octets | `aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b` |
+| ROM FR `0.58` compilée (checksum `77D7`) | 4 194 304 octets | `59b0cbc163b7cb96fab69dba7eed6f5c8f0a6e7010c5e6becb3f8f5e459829b9` |
 
 ## Utilisation
 
-Python 3.10+ avec tkinter ; aucune bibliothèque tierce pour l'atelier.
-Décompresser l'archive puis lancer `Lancer_editeur.cmd`, ou exécuter :
+Prérequis : Python 3.10+ avec `tkinter` (aucune bibliothèque tierce pour l'atelier).
+Décompresser [Atelier_Treasure_Hunter_FR_0.58.zip](outputs/treasure_hunter_fr/Atelier_Treasure_Hunter_FR_0.58.zip) puis lancer `Lancer_editeur.cmd`, ou exécuter depuis la racine du dépôt :
 
 ```powershell
 python outputs/treasure_hunter_fr/thg_editor.py
 ```
 
-La base technique est la version anglaise v1.0b2 Metalhawk / Obsolete Translations.
-La ROM japonaise sert de référence éditoriale. Aucune ROM n'est distribuée.
+Aucune ROM, sauvegarde SRAM ni savestate n'est distribuée dans ce dépôt (`work/` est ignoré par Git).
 
-SHA-256 de la ROM anglaise sans en-tête :
-`aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b`
+## Ce qui est couvert
 
-La valeur exacte de référence, contrôlée par le chargeur, est dans
-`outputs/treasure_hunter_fr/inventaire_roms.json` et `thg_codec.py`.
+- **Dialogues & tutoriels** (`2 908 / 2 912` entrées traduites), **intro** (`20` lignes), **crédits de fin** (`31` lignes).
+- **Objets, équipements, objets clés** (`414` champs), **bestiaire** (`105`), **compétences** (`80`), **lieux** (`28`).
+- **Menus, écran titre, réglages, touches, commandes d'inventaire, panneau de statut et barre d'action** (`PV`/`ACT`, `NIV`, `SP`, `ATTAQUE`, `VITESSE`, `GARDE AV`/`GARDE AR`, `CRITIQUE`, `ESQUIVE`, `FAIBLE`).
+- **Messages, bandeau et consignes de combat** (`N000`/`N001` recâblés, `39/39` alias de table + `3` consignes `F8:1E` hors table).
+- **Correctifs d'audit & cohérence (Alpha 49 → `0.58`)** : `115` fiches d'audit, `147` oublis vérifiés (dont `12` cartes du générique de fin et `D09E0FE`), `4` derniers oublis EN + `3` bugs JP bruts laissés dans la ROM anglaise (`D087A24`, `D094F23`, `D094F44`), harmonisation `DEF` → `GARDE` et alignements EN/FR/JP (dont `D05E425`, `D1AF951`, `D1AF9AC`, `Roi obscur`, `Geai`, `Koropokkuru`, `Nekobaba`).
 
-## Sources et recherches
+## Validations et limites restantes
 
-`outputs/treasure_hunter_fr/` contient l'atelier, les données, IPS, aperçus et rapports.
-`research/` conserve une copie des scripts, catalogues historiques et notes issus
-du travail local. Ces scripts sont de la recherche : certains essais sont invalides
-ou dangereux à réexécuter sans lecture préalable. Voir `research/SNAPSHOT.json`.
+- **Mesen Windows 2.1.1** : intro, écran titre (`Traduction Française` / `5CUSTOMS`, `NOUVEAU JEU` / `CONTINUE`), menu principal, panneau de statut, réglages, premier PNJ, ainsi que des rendus ciblés 65816 (sauts `F8:06`, trampolines `E4..EC`, écritures en place et correctifs JP bruts) vérifiés visuellement. Voir `research/audit55/RAPPORT55.md` et `research/audit56/RAPPORT56.md`.
+- **Encore ouvert** :
+  - `4` racines `status: todo` non confirmées comme dialogues autonomes (`D061AB6`, `D1A53BA`, `D1B538C`, `D2DB3C7`).
+  - `47` bannières de lieux (`0x2472A7–0x2473EF`) conservées **inactives** (`place_banners_active: false`) : table morte non référencée (`research/audit57/RAPPORT57.md`).
+  - Relecture en contexte et parcours complet du jeu en émulateur / sur console physique.
 
-`work/` reste ignoré : ROMs personnelles, émulateur, savestates, captures intermédiaires
-et diagnostics. Sur la machine d'origine, c'est une jonction vers l'ancien dossier
-de recherche. Les tests natifs nécessitent ces ressources locales ; ils ne sont pas
-entièrement exécutables sur un clone vierge sans reconstruire leurs préconditions.
+## Historique et documentation
 
-Les archives alpha20 à alpha31 sont conservées comme livraisons historiques.
-Les recherches alpha25 ne sont pas une livraison : l'extension globale de police
-fonctionne dans certains menus mais corrompt l'affichage en combat.
-
-L’alpha27 ajoute treize commandes d’inventaire retouchables, avec police française
-et restauration testées dans le monde et en combat. Le ZIP extrait reconstruit
-le patch à l’octet près. Les versions alpha25/26 sont des recherches non distribuées.
-
-L’alpha28 ajoute30 conseils de combat dans Tutoriels et deux annonces dans
-Messages de combat, avec nombre dynamique et centrage. Les textes restent des
-brouillons ; leurs déclencheurs et le jeu complet ne sont pas tous validés.
-
-L’alpha29 ajoute le bandeau COMBAT ! retouchable, avec police bitmap française
-embarquée. Le paquet extrait reconstruit exactement le patch distribué.
-
-L’alpha30 ajoute ALLIÉS, EXAMINER et FIN TOUR dans Menus. Les variantes de
-police d’inventaire conservent ces commandes après fermeture. Les 69 contrôles
-dédiés couvrent le premier combat et certains menus ; le jeu reste incomplet.
-
-L’alpha31 ajoute dix libellés du panneau de statut (NIV, PV, SP, ATTAQUE,
-VITESSE, GARDE AV, CRITIQUE, GARDE AR, ESQUIVE, FAIBLE) dans la catégorie
-HUD / panneau de statut. La sémantique est validée sur le japonais (SP =
-pouvoir spécial propre au jeu ; FAIBLE pour 弱点 ; GARDE AV/GARDE AR pour
-Fガード/Bガード) et harmonisée dans les tutoriels et graines associées.
-La ROM `8b50ac64…` est prouvée naturellement à la frame 53500 (0 échec) et
-vider ces champs reconstruit alpha30 à l'octet près. Glossaire :
-`outputs/treasure_hunter_fr/GLOSSAIRE.md`.
-
-L’alpha32 repasse la barre d’action du bas en « PV » : copies de tuiles
-natives P/V en banque0 uniquement (la police du panneau n’y sert pas),
-tilemap intacte, « ACT » inchangé. La ROM livrée `d1178b68…` diffère du
-candidat prouvé nativement `c8a52327…` de 4 octets (champ checksum SNES
-recalculé par le pipeline) : « PV 62/62 » à la frame 53500 et barre de
-portraits à la frame 52900 lui sont donc transposables. Drapeau projet
-`bottom_bar_pv` : désactivé, il reconstruit alpha31 à l’octet près (champs
-HUD présents) ou alpha30 (champs vidés).
-
-Le candidat alpha33 (non empaqueté) rétablit les deux-points de ATTAQUE:,
-GARDE AV: et GARDE AR: dans les deux derniers pixels de la dernière tuile,
-sans nouvelle cellule de carte. La ROM `3c09c0ec…` est prouvée nativement à
-la frame 53500 (31/31 tuiles, 0 échec) ; retirer les trois deux-points
-reconstruit alpha32 `d1178b68…` à l’octet près. Alpha32 reste la version
-distribuée ; voir `research/reports/hud_colons33.json`.
+- [Rapport Alpha 57 (polish & enquête bannières)](research/audit57/RAPPORT57.md)
+- [Rapport Alpha 56 (oublis EN & bugs JP bruts)](research/audit56/RAPPORT56.md)
+- [Rapport Alpha 55 (147 oublis vérifiés & Mesen)](research/audit55/RAPPORT55.md)
+- [Rapport global d'audit ROM](RAPPORT_GLOBAL_PROJET_ET_AUDIT_ROM_2026-12-20.md)
+- [État détaillé et pièges](HANDOFF.md) · [Guide de reprise LLM](REPRISE_LLM.md) · [Mode d'emploi](outputs/treasure_hunter_fr/LIRE_MOI.txt)

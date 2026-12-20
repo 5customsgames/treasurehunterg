@@ -1,0 +1,189 @@
+{
+  "version": "0.58",
+  "source_en_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "alpha57_base_rom_sha256": "2e0f57eb8f325d789ff7af2bfc5373f95564d2b8b71f036982bbfb05ad19d131",
+  "edits_count": 19,
+  "changes": [
+    {
+      "id": "D05E425",
+      "old": "Mail ! Ma jambe brûle !",
+      "new": "Mail !\nMon amour brûle pour toi !",
+      "bytes": 33,
+      "widths": [
+        37,
+        169
+      ]
+    },
+    {
+      "id": "D1AF951",
+      "old": "<F8:0C00> !! Il y en a encore ?!\nD’où sortent-ils tous ?!",
+      "new": "<F8:0C00> !! Pas encore ?!\nIls n'arrivent pas ?!",
+      "bytes": 42,
+      "widths": [
+        148,
+        128
+      ]
+    },
+    {
+      "id": "D1AF9AC",
+      "old": "D’où sortent-ils ?!",
+      "new": "Ils n'arrivent toujours pas ?",
+      "bytes": 29,
+      "widths": [
+        181
+      ]
+    },
+    {
+      "id": "D1C6F2A",
+      "old": "Seigneur des ténèbres !",
+      "new": "Roi obscur !",
+      "bytes": 12,
+      "widths": [
+        76
+      ]
+    },
+    {
+      "id": "D19589A",
+      "old": "Roi démooon !",
+      "new": "Roi obscuuur !",
+      "bytes": 14,
+      "widths": [
+        92
+      ]
+    },
+    {
+      "id": "D05D6BB",
+      "old": "Dr Hello et Polly",
+      "new": "Dr Hello et Geai",
+      "bytes": 16,
+      "widths": [
+        99
+      ]
+    },
+    {
+      "id": "D05D5ED",
+      "old": "Koropok.",
+      "new": "Koropokkuru",
+      "bytes": 11,
+      "widths": [
+        77
+      ]
+    },
+    {
+      "id": "I063.name",
+      "old": "<ICON:52>De Goose",
+      "new": "<ICON:52>Gants Goose",
+      "bytes": 12,
+      "widths": [
+        78
+      ]
+    },
+    {
+      "id": "D196587",
+      "old": "Waaah !",
+      "new": "Aaah !",
+      "bytes": 6,
+      "widths": [
+        40
+      ]
+    },
+    {
+      "id": "D159D98",
+      "old": "Scellement !!",
+      "new": "Le sceau !!",
+      "bytes": 11,
+      "widths": [
+        66
+      ]
+    },
+    {
+      "id": "B077.name",
+      "old": "Mémé chat",
+      "new": "Nekobaba",
+      "bytes": 8,
+      "widths": [
+        56
+      ]
+    },
+    {
+      "id": "D0279E0",
+      "old": "<F8:1E>Bats Mémé chat !",
+      "new": "<F8:1E>Bats Nekobaba !",
+      "bytes": 17,
+      "widths": [
+        97
+      ]
+    },
+    {
+      "id": "D09BE60",
+      "old": "Bienvenue à l'auberge de Sebia.\nCe sera <F8:04025E0170> Giv d'avance.",
+      "new": "Auberge de Sebia.\n<F8:04025E0170> Giv d'avance. OK ?",
+      "bytes": 43,
+      "widths": [
+        105,
+        151
+      ]
+    },
+    {
+      "id": "D0B768C",
+      "old": "Oh ! Y a quelqu'un, là-bas !",
+      "new": "Oh ! Y a quelqu'un, là-bas !?",
+      "bytes": 29,
+      "widths": [
+        180
+      ]
+    },
+    {
+      "id": "D0BEAA4",
+      "old": "<F8:0C02> ! Interroge-le sur la\ngrotte des Koropokkuru du carnet\nde Papa.",
+      "new": "<F8:0C02> ! Tu peux l'interroger\nsur la grotte des Koropokkuru\ndu carnet de Papa ?",
+      "bytes": 76,
+      "widths": [
+        187,
+        186,
+        121
+      ]
+    },
+    {
+      "id": "D0F2EE9",
+      "old": "Allez, essaie, je t'en prie !",
+      "new": "Allez, tu veux bien essayer ?",
+      "bytes": 29,
+      "widths": [
+        181
+      ]
+    },
+    {
+      "id": "D1B7449",
+      "old": "<F8:1A00>Appris : <F8:18>",
+      "new": "<F8:1A00>Appris <F8:18>",
+      "bytes": 12,
+      "widths": [
+        145
+      ]
+    },
+    {
+      "id": "D1B747A",
+      "old": "<F8:1A00>Appris <F8:18>",
+      "new": "<F8:1A00>Appris <F8:18>",
+      "bytes": 12,
+      "widths": [
+        145
+      ]
+    },
+    {
+      "id": "D1B74F9",
+      "old": "<F8:1A00>Reçu <F8:18>",
+      "new": "<F8:1A00>Pris <F8:18>",
+      "bytes": 10,
+      "widths": [
+        130
+      ]
+    }
+  ],
+  "rom_sha256": "59b0cbc163b7cb96fab69dba7eed6f5c8f0a6e7010c5e6becb3f8f5e459829b9",
+  "ips_sha256": "4490ac5298f132873df0cc1422cd254332df7cf6f0ca358e82e3e998f0118e1c",
+  "ips_bytes": 371070,
+  "checksum_header": "77D7",
+  "translated_total": 3993
+}
