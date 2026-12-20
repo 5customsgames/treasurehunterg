@@ -1,0 +1,1810 @@
+{
+  "format": "thg-unindexed-event-candidate-triage-1",
+  "version": "alpha46-audit39-recheck",
+  "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+  "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "inputs": {
+    "audit_file": "audit_unindexed_event_text_alpha39(2).json",
+    "english_rom": "Treasure Hunter G (Japan) (T-En by Metalhawk and Obsolete Translations v1.0b2)",
+    "japanese_rom": "Treasure Hunter G (Japan)"
+  },
+  "counts": {
+    "audit_candidates": 184,
+    "already_in_project_catalogue": 40,
+    "not_in_project_catalogue": 144,
+    "unindexed_with_identical_raw_bytes_in_both_roms": 141,
+    "unindexed_with_different_raw_bytes": 3
+  },
+  "finding": "The 144 offsets not present in projet_fr.json all have raw_hex identical to jp_raw_hex. These are not English-only strings missing from the French catalogue. The scan is finding shared bytes after 0F markers; the marker can occur in data/dictionary payloads. Do not import or translate them as dialogue without an event-script pointer or runtime trace.",
+  "validated": "Both supplied ROM archives were unpacked and their SHA-256 values match the expected project signatures. The audit JSON signatures match those ROMs.",
+  "action": "No candidate from this set was added to the dialogue catalogue and no ROM bytes were changed.",
+  "indexed_candidates": [
+    {
+      "id": "D02938C",
+      "offset": 168844,
+      "english": "Alright, let's get going."
+    },
+    {
+      "id": "D029BA2",
+      "offset": 170914,
+      "english": "  Urk, not again... glaaaarg!"
+    },
+    {
+      "id": "D029DBB",
+      "offset": 171451,
+      "english": "The wave! It's here already!"
+    },
+    {
+      "id": "D05D513",
+      "offset": 382227,
+      "english": "Mr. Tenzu and the\nguys from the dojo   "
+    },
+    {
+      "id": "D05D535",
+      "offset": 382261,
+      "english": "The man and the boy\nfrom the mill "
+    },
+    {
+      "id": "D05D553",
+      "offset": 382291,
+      "english": "The monks "
+    },
+    {
+      "id": "D05D569",
+      "offset": 382313,
+      "english": "The Old Cat woman\nand her friends "
+    },
+    {
+      "id": "D05D5B7",
+      "offset": 382391,
+      "english": "People from Atlantis   "
+    },
+    {
+      "id": "D05D60E",
+      "offset": 382478,
+      "english": "Aroshu's King and Queen\n<F8:1A0A>And their soldiers "
+    },
+    {
+      "id": "D05D6D7",
+      "offset": 382679,
+      "english": "Master Falua and\nthe choir kids "
+    },
+    {
+      "id": "D05D6F9",
+      "offset": 382713,
+      "english": "The fairies"
+    },
+    {
+      "id": "D05DCC6",
+      "offset": 384198,
+      "english": "Umm, omm, umm...\nthis is training oneself."
+    },
+    {
+      "id": "D05E425",
+      "offset": 386085,
+      "english": "Mail!\nMy leg is burning!"
+    },
+    {
+      "id": "D05E488",
+      "offset": 386184,
+      "english": "I'm going for a trip. Ciao!   "
+    },
+    {
+      "id": "D05E534",
+      "offset": 386356,
+      "english": "I am the world's last mad\nscientist, Dr. Hello!   "
+    },
+    {
+      "id": "D05E8F5",
+      "offset": 387317,
+      "english": "Well then, let's get the two main\nactors on the stage...  "
+    },
+    {
+      "id": "D05E9CF",
+      "offset": 387535,
+      "english": "That's not true!\nWhat do you want me to say?"
+    },
+    {
+      "id": "D05E9F6",
+      "offset": 387574,
+      "english": "All right!\nLet's all do the guts pose!"
+    },
+    {
+      "id": "D05EA6D",
+      "offset": 387693,
+      "english": "Yo bro, now what?"
+    },
+    {
+      "id": "D05EA8D",
+      "offset": 387725,
+      "english": "You're not listening to me!"
+    },
+    {
+      "id": "D05EAAB",
+      "offset": 387755,
+      "english": "I don't know either!\nHow about we do the guts pose!  "
+    },
+    {
+      "id": "D05EB0E",
+      "offset": 387854,
+      "english": "Come on <F8:0C03>, you too!"
+    },
+    {
+      "id": "D061AB6",
+      "offset": 400054,
+      "english": "N)(heard a voice! And somehow, it never stopped\nticking. That's the power of love D"
+    },
+    {
+      "id": "D0A401B",
+      "offset": 671771,
+      "english": "Come on... give the money back. "
+    },
+    {
+      "id": "D0A6476",
+      "offset": 681078,
+      "english": "Would you fellas mind takin'\nout those nasty rats?  "
+    },
+    {
+      "id": "D0ABAC4",
+      "offset": 703172,
+      "english": "Let's go talk to some more people...\nunless you think that we should just\npack in for the night."
+    },
+    {
+      "id": "D0AE702",
+      "offset": 714498,
+      "english": "Won't you stop for training? "
+    },
+    {
+      "id": "D0AE7A7",
+      "offset": 714663,
+      "english": "Try again?   "
+    },
+    {
+      "id": "D0B138D",
+      "offset": 725901,
+      "english": "Did you come here to train? "
+    },
+    {
+      "id": "D0B1479",
+      "offset": 726137,
+      "english": "Are you gonna try again? "
+    },
+    {
+      "id": "D0B16BF",
+      "offset": 726719,
+      "english": "Did you guys come to train? "
+    },
+    {
+      "id": "D0B84E7",
+      "offset": 754919,
+      "english": "I saw it in the forest behind the\ncastle. It's really cool, but you\ngotta promise not to tell anyone."
+    },
+    {
+      "id": "D0B872F",
+      "offset": 755503,
+      "english": "Have you heard about Stonehenge?"
+    },
+    {
+      "id": "D0F92D1",
+      "offset": 1020625,
+      "english": "Hey there! I'm a scholar horse.\nWould you mind if I came with you?  "
+    },
+    {
+      "id": "D15C4C3",
+      "offset": 1426627,
+      "english": "<F8:0C00>, what do we do!? "
+    },
+    {
+      "id": "D18FCB2",
+      "offset": 1637554,
+      "english": "Your name is <F8:0C00>-G, isn't it? "
+    },
+    {
+      "id": "D194C31",
+      "offset": 1657905,
+      "english": "Despite that, you're still going?"
+    },
+    {
+      "id": "D1AF951",
+      "offset": 1767761,
+      "english": "<F8:0C00>!! There's more! Where are\nthey all coming from!? "
+    },
+    {
+      "id": "D1AF9AC",
+      "offset": 1767852,
+      "english": "Where're they coming from!?  "
+    },
+    {
+      "id": "D1F7926",
+      "offset": 2062630,
+      "english": "Do you want to study, too?  "
+    }
+  ],
+  "remaining_candidates": [
+    {
+      "id": "D029185",
+      "offset": 168325,
+      "length": 24,
+      "terminator": "FF",
+      "english": "xI!pGxclIt's here already!xZlB9%x is good-bye. EN{x",
+      "japanese": "ビマ！れきビォゴ死8ビィゴい9コビ物ヤヒヤツビ",
+      "raw_hex": "a9800c3b18a9949dee09a9919d130a6ba9f0857c8573a9ff",
+      "jp_raw_hex": "a9800c3b18a9949dee09a9919d130a6ba9f0857c8573a9ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D031091",
+      "offset": 200849,
+      "length": 7,
+      "terminator": "FF",
+      "english": "gRI.\nIt's too late for me... &",
+      "japanese": "ッリマ物2が",
+      "raw_hex": "988980f00349ff",
+      "jp_raw_hex": "988980f00349ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D0603F8",
+      "offset": 394232,
+      "length": 6,
+      "terminator": "FE",
+      "english": "i−other\ntime and we'll play some more. i",
+      "japanese": "ギー石<J:0F1>も",
+      "raw_hex": "9a0ef3f134fe",
+      "jp_raw_hex": "9a0ef3f134fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D0604BE",
+      "offset": 394430,
+      "length": 12,
+      "terminator": "FF",
+      "english": "S9MxsUh... what are you tryinge4Sv",
+      "japanese": "ル9すぇを<J:0F1>ーま4ルぃ",
+      "raw_hex": "8a0a1e433ef10e30058a41ff",
+      "jp_raw_hex": "8a0a1e433ef10e30058a41ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D061D56",
+      "offset": 400726,
+      "length": 8,
+      "terminator": "FF",
+      "english": "ll it all for  <F8:04035E0170> Giv?A C0N",
+      "japanese": "死<J:0EF>あ　ノ0せ",
+      "raw_hex": "eeef12117a011fff",
+      "jp_raw_hex": "eeef12117a011fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D062225",
+      "offset": 401957,
+      "length": 6,
+      "terminator": "FF",
+      "english": "gyou know now. sv",
+      "japanese": "む物はをド",
+      "raw_hex": "32f02b3ea7ff",
+      "jp_raw_hex": "32f02b3ea7ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D063711",
+      "offset": 407313,
+      "length": 4,
+      "terminator": "FE",
+      "english": "Ne of the\nearth's energy changed, and we",
+      "japanese": "せ物そ",
+      "raw_hex": "1ff020fe",
+      "jp_raw_hex": "1ff020fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D064BB5",
+      "offset": 412597,
+      "length": 6,
+      "terminator": "FF",
+      "english": "0−get back to\nwhat it used to be. y",
+      "japanese": "0ー国ぺブ",
+      "raw_hex": "010ef660aaff",
+      "jp_raw_hex": "010ef660aaff",
+      "raw_identical": true
+    },
+    {
+      "id": "D066E68",
+      "offset": 421480,
+      "length": 10,
+      "terminator": "FE",
+      "english": "sound like he's crying, doesn't\nit.  BSARQ0",
+      "japanese": "<J:0F1>す　いルあつち0",
+      "raw_hex": "f11e11138a12232201fe",
+      "jp_raw_hex": "f11e11138a12232201fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D069D39",
+      "offset": 433465,
+      "length": 6,
+      "terminator": "FF",
+      "english": "catastrophe, however, by creating thesthe sky like this at night? ",
+      "japanese": "物てを<J:0F1>\n",
+      "raw_hex": "f0243ef100ff",
+      "jp_raw_hex": "f0243ef100ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D06BB0C",
+      "offset": 441100,
+      "length": 6,
+      "terminator": "FE",
+      "english": "all of the Ferric\nFalcon except for the power supply.AsB",
+      "japanese": "<J:0EF>たあヂい",
+      "raw_hex": "ef2112a413fe",
+      "jp_raw_hex": "ef2112a413fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D06CB29",
+      "offset": 445225,
+      "length": 5,
+      "terminator": "FF",
+      "english": "uisn't moving\nat all.v",
+      "japanese": "デ死2ぃ",
+      "raw_hex": "a6ee0341ff",
+      "jp_raw_hex": "a6ee0341ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D06CB53",
+      "offset": 445267,
+      "length": 10,
+      "terminator": "FF",
+      "english": "\n order to participate. 0 It's about time!2w",
+      "japanese": "\n　<J:0F1>ブ0声<J:0D0>2ぅ",
+      "raw_hex": "0011f1aa01edd00342ff",
+      "jp_raw_hex": "0011f1aa01edd00342ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D06E333",
+      "offset": 451379,
+      "length": 8,
+      "terminator": "FF",
+      "english": "'t help\nagainst the power of stinky boots. yf    Eh?     Uki?\n",
+      "japanese": "<J:0EF>4ブみ<J:0EF>物\n",
+      "raw_hex": "ef05aa31eff000ff",
+      "jp_raw_hex": "ef05aa31eff000ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D06EBA9",
+      "offset": 453545,
+      "length": 10,
+      "terminator": "FE",
+      "english": "f−!Afor you to help\nyourselves to the Giv. Get the\nfalling coins as quickly as ydark! 3",
+      "japanese": "みー！あ<J:0F1><J:0C2>日物3",
+      "raw_hex": "310e0c12f1c2f2f004fe",
+      "jp_raw_hex": "310e0c12f1c2f2f004fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D06FC78",
+      "offset": 457848,
+      "length": 9,
+      "terminator": "FF",
+      "english": " here you go.  after me and chase me $xwO",
+      "japanese": "死物<J:0F1>0ケぇぅそ",
+      "raw_hex": "eef0f1016a434220ff",
+      "jp_raw_hex": "eef0f1016a434220ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D074DAE",
+      "offset": 478638,
+      "length": 5,
+      "terminator": "FF",
+      "english": "a little lonely... ord!",
+      "japanese": "物<J:0EF>声ぜ",
+      "raw_hex": "f0efed51ff",
+      "jp_raw_hex": "f0efed51ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D0750D5",
+      "offset": 479445,
+      "length": 11,
+      "terminator": "FF",
+      "english": "yRrer... ... I can't control it!q1Cy",
+      "japanese": "ブつ死せ物<J:0C0>ろ1うブ",
+      "raw_hex": "aa23ee1ff0c03c0214aaff",
+      "jp_raw_hex": "aa23ee1ff0c03c0214aaff",
+      "raw_identical": true
+    },
+    {
+      "id": "D077CAC",
+      "offset": 490668,
+      "length": 12,
+      "terminator": "FE",
+      "english": "clittle back, then. it>gs",
+      "japanese": "ォゴルゴビナの<J:324><J:0F7>　<J:0F7>ごギんセッを",
+      "raw_hex": "94fd1211f74d9a3f6f983efe",
+      "jp_raw_hex": "94fd1211f74d9a3f6f983efe",
+      "raw_identical": true
+    },
+    {
+      "id": "D077E20",
+      "offset": 491040,
+      "length": 5,
+      "terminator": "FE",
+      "english": "clook at this. S",
+      "japanese": "へ声　て",
+      "raw_hex": "2eed1124fe",
+      "jp_raw_hex": "2eed1124fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D07D6B0",
+      "offset": 513712,
+      "length": 5,
+      "terminator": "FE",
+      "english": "kP\nman-eating plants as fast as you\nwent in! ",
+      "japanese": "ゲた<J:0F5>ス",
+      "raw_hex": "9c21f56efe",
+      "jp_raw_hex": "9c21f56efe",
+      "raw_identical": true
+    },
+    {
+      "id": "D08C222",
+      "offset": 573986,
+      "length": 23,
+      "terminator": "FE",
+      "english": "\n<F8:08060A08>75ttles become\nmuch more difficult... what's this\n<F8:06F608F8>55-dee-dum. 2?\n",
+      "japanese": "\n<F8:08060A08>75命3<F8:06F608F8>55国う2？\n",
+      "raw_hex": "00f808060a080806f404f806f608f80606f614030b00fe",
+      "jp_raw_hex": "00f808060a080806f404f806f608f80606f614030b00fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D08E6DD",
+      "offset": 583389,
+      "length": 26,
+      "terminator": "FE",
+      "english": "2\n\n4\n\nAre you\nready? Are you\nready? Are you\nready? Are you\nready? Are you\nready? Are you\nready? Are you\nready? Are you\nready? 36\n",
+      "japanese": "2\n\n4\n\n石話石話石話石話石話石話石話石話36\n",
+      "raw_hex": "030000050000f3e6f3e6f3e6f3e6f3e6f3e6f3e6f3e6040700fe",
+      "jp_raw_hex": "030000050000f3e6f3e6f3e6f3e6f3e6f3e6f3e6f3e6040700fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D08F120",
+      "offset": 586016,
+      "length": 25,
+      "terminator": "FF",
+      "english": "\n\n5\n\njand build\nanother ship! and build\nanother ship! and build\nanother ship! and build\nanother ship! and build\nanother ship! and build\nanother ship! and build\nanother ship! until I fell off. 9\n",
+      "japanese": "\n\n5\n\nや<J:0F1>や<J:0F1>や<J:0F1>や<J:0F1>や<J:0F1>や<J:0F1>や<J:0F1>や<J:0F1>19\n",
+      "raw_hex": "000006000035f135f135f135f135f135f135f135f1020a00ff",
+      "jp_raw_hex": "000006000035f135f135f135f135f135f135f135f1020a00ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D094F44",
+      "offset": 610116,
+      "length": 31,
+      "terminator": "FF",
+      "english": "GSKe! rprpi \nB,L.V If\nnot, the nighttime cries of the\nmonsters will keep us awake. euuuuuuM!",
+      "japanese": "ヘルさま！　われわれも　\nいっしょに　<J:0F1>げまぁぁぁぁぁぁす！",
+      "raw_hex": "7e8a1c300c113d3b3d3b34110013481d472711f14c304040404040401e0cff",
+      "jp_raw_hex": "7e8a1c300c113d3b3d3b34110013481d472711f14c304040404040401e0cff",
+      "raw_identical": true
+    },
+    {
+      "id": "D0AF4A7",
+      "offset": 717991,
+      "length": 7,
+      "terminator": "FF",
+      "english": "0x is good-bye. {x",
+      "japanese": "0ビ物ヤツビ",
+      "raw_hex": "01a9f08573a9ff",
+      "jp_raw_hex": "01a9f08573a9ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D0B7253",
+      "offset": 750163,
+      "length": 7,
+      "terminator": "FE",
+      "english": "QShall I teach you how to hit\nIQB",
+      "japanese": "ち<J:0F7><J:480>ちネ",
+      "raw_hex": "22f7fc802279fe",
+      "jp_raw_hex": "22f7fc802279fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D0C0CD8",
+      "offset": 789720,
+      "length": 28,
+      "terminator": "FF",
+      "english": "\n\n\n\n\n\n\n\nw\nwe'll still be together... whatFalconthat6\n\n\n\n\n\ndou. Please accept my appologies.",
+      "japanese": "\n\n\n\n\n\n\n\nぅ声0ぁぁぁぁぁ底じっちゃん6\n\n\n\n\n\nほ声ヘ",
+      "raw_hex": "000000000000000042ed01fd03fb01fd00070000000000002fed7eff",
+      "jp_raw_hex": "000000000000000042ed01fd03fb01fd00070000000000002fed7eff",
+      "raw_identical": true
+    },
+    {
+      "id": "D0CB84C",
+      "offset": 833612,
+      "length": 13,
+      "terminator": "FF",
+      "english": "\n6\n0600\nthe sky like this at night? that",
+      "japanese": "\n6\n0600\n<J:0F1>\nじっちゃん",
+      "raw_hex": "0007000107010100f100fd00ff",
+      "jp_raw_hex": "0007000107010100f100fd00ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D0CF735",
+      "offset": 849717,
+      "length": 28,
+      "terminator": "FE",
+      "english": "1602\n\n\n\n\n\n\n+ a while since I've seen a N−the sky like this at night? I\n\n\n\n\n\n\n\n",
+      "japanese": "1602\n\n\n\n\n\n\n＋石\nせー<J:0F1>\nマ\n\n\n\n\n\n\n\n",
+      "raw_hex": "02070103000000000000000df3001f0ef100800000000000000000fe",
+      "jp_raw_hex": "02070103000000000000000df3001f0ef100800000000000000000fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D0D9CD8",
+      "offset": 892120,
+      "length": 14,
+      "terminator": "FF",
+      "english": "\n\n\n\n\n\n\n\n\n a while since I've seen a that",
+      "japanese": "\n\n\n\n\n\n\n\n\n石\nじっちゃん",
+      "raw_hex": "000000000000000000f300fd00ff",
+      "jp_raw_hex": "000000000000000000f300fd00ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D0EB8A2",
+      "offset": 964770,
+      "length": 7,
+      "terminator": "FE",
+      "english": "QShall I teach you how to hit\nIQB",
+      "japanese": "ち<J:0F7><J:480>ちネ",
+      "raw_hex": "22f7fc802279fe",
+      "jp_raw_hex": "22f7fc802279fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D117430",
+      "offset": 1143856,
+      "length": 12,
+      "terminator": "FE",
+      "english": "ed by\nyour childish tricks!!\n5\n1\nXIJ4",
+      "japanese": "物ザ\n5\n1\nンマこ4",
+      "raw_hex": "f09e00060002008f801b05fe",
+      "jp_raw_hex": "f09e00060002008f801b05fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D11B4DE",
+      "offset": 1160414,
+      "length": 7,
+      "terminator": "FF",
+      "english": "1lall the\nmonsters about these days, it'd be\nbetter if you took your time in )5",
+      "japanese": "1ゴ<J:0F7>マぶ5",
+      "raw_hex": "029df7805a06ff",
+      "jp_raw_hex": "029df7805a06ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D11B8C0",
+      "offset": 1161408,
+      "length": 9,
+      "terminator": "FF",
+      "english": "B6 off? JGlike he only\nhas carcasses for friends. ",
+      "japanese": "い6<J:0F1>2ミヘ石ヒ",
+      "raw_hex": "1307f103817ef37cff",
+      "jp_raw_hex": "1307f103817ef37cff",
+      "raw_identical": true
+    },
+    {
+      "id": "D121D0F",
+      "offset": 1187087,
+      "length": 5,
+      "terminator": "FE",
+      "english": "far as I\ncan go...NI",
+      "japanese": "物メせけ",
+      "raw_hex": "f0831f1afe",
+      "jp_raw_hex": "f0831f1afe",
+      "raw_identical": true
+    },
+    {
+      "id": "D1221F0",
+      "offset": 1188336,
+      "length": 6,
+      "terminator": "FF",
+      "english": " is good-bye. 0C\n",
+      "japanese": "物ヤ0う\n",
+      "raw_hex": "f085011400ff",
+      "jp_raw_hex": "f085011400ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1225B0",
+      "offset": 1189296,
+      "length": 19,
+      "terminator": "FF",
+      "english": "4!5\nG1B2N\nRRJ's?! a while since I've seen a ",
+      "japanese": "4！5\nき1い2せ\nつつミニ？！石\n",
+      "raw_hex": "050c0600180213031f00232381770b0cf300ff",
+      "jp_raw_hex": "050c0600180213031f00232381770b0cf300ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D127AC9",
+      "offset": 1211081,
+      "length": 11,
+      "terminator": "FF",
+      "english": "X! The\nFerric Falcon is too heavy! t\n0\nM\n0",
+      "japanese": "ン<J:0EF>ダん\n0\nモ\n0",
+      "raw_hex": "8fefa33f000100840001ff",
+      "jp_raw_hex": "8fefa33f000100840001ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D128B8C",
+      "offset": 1215372,
+      "length": 8,
+      "terminator": "FF",
+      "english": "MH(s\nplace was...? his\npathetic world to rest!",
+      "japanese": "モホび<J:0EF>け声<J:0C0>",
+      "raw_hex": "847f59ef1aedc0ff",
+      "jp_raw_hex": "847f59ef1aedc0ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D12BF30",
+      "offset": 1228592,
+      "length": 18,
+      "terminator": "FE",
+      "english": "I40\nJ−05I\n9 and bother my customers?diary, riddles... But the\nhandwriting is terrible. ",
+      "japanese": "マ40\nミー05マ\n9声<J:0DF><J:0EF><J:0DF><J:0F5><J:0F7>",
+      "raw_hex": "80050100810e010680000aeddfefdff5f7fe",
+      "jp_raw_hex": "80050100810e010680000aeddfefdff5f7fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D12CDEC",
+      "offset": 1232364,
+      "length": 5,
+      "terminator": "FF",
+      "english": "another adventure! Come on! Don't\nleave... [+",
+      "japanese": "物マタ＋",
+      "raw_hex": "f080710dff",
+      "jp_raw_hex": "f080710dff",
+      "raw_identical": true
+    },
+    {
+      "id": "D12F3F0",
+      "offset": 1242096,
+      "length": 6,
+      "terminator": "FF",
+      "english": " the town of\nRekur, it seems. jHL",
+      "japanese": "<J:0EF>せグホし",
+      "raw_hex": "ef1f9b7f1dff",
+      "jp_raw_hex": "ef1f9b7f1dff",
+      "raw_identical": true
+    },
+    {
+      "id": "D130274",
+      "offset": 1245812,
+      "length": 29,
+      "terminator": "FF",
+      "english": "0aKnLNJF1S7I0I4NRLNJF2:7*U0I",
+      "japanese": "0ひムジメせミか1て7マ0マ4ヤつメせミフ2げ7ぎロ0マ",
+      "raw_hex": "012c829f831f8117022408800180058523831f817d034c084a8c0180ff",
+      "jp_raw_hex": "012c829f831f8117022408800180058523831f817d034c084a8c0180ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D13313D",
+      "offset": 1257789,
+      "length": 6,
+      "terminator": "FF",
+      "english": "IR0Steals a lot of HP from the target",
+      "japanese": "マつ0復",
+      "raw_hex": "802301f980ff",
+      "jp_raw_hex": "802301f980ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D133D69",
+      "offset": 1260905,
+      "length": 9,
+      "terminator": "FF",
+      "english": "lonely!  too...\njust west of Tania. 4gotta2",
+      "japanese": "国ョ<J:0F5>冒<J:3FC>2",
+      "raw_hex": "f697f5f905fbfc03ff",
+      "jp_raw_hex": "f697f5f905fbfc03ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D133D9A",
+      "offset": 1260954,
+      "length": 5,
+      "terminator": "FF",
+      "english": "days could you lend us <F8:0C01>? d ",
+      "japanese": "日マャ　",
+      "raw_hex": "f2809511ff",
+      "jp_raw_hex": "f2809511ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D135451",
+      "offset": 1266769,
+      "length": 13,
+      "terminator": "FF",
+      "english": "0WKTN..\nI wonder what he's dreaming of?w8\"GK",
+      "japanese": "0ぬムとヤ声3ぅ8キきム",
+      "raw_hex": "0128822585ed044209681882ff",
+      "jp_raw_hex": "0128822585ed044209681882ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D136F83",
+      "offset": 1273731,
+      "length": 9,
+      "terminator": "FF",
+      "english": "another adventure! Come on! Don't\nleave... J0&PW4",
+      "japanese": "物マミ0がヨヲ4",
+      "raw_hex": "f080810149878e05ff",
+      "jp_raw_hex": "f080810149878e05ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D139472",
+      "offset": 1283186,
+      "length": 12,
+      "terminator": "FE",
+      "english": "I00\nI L\nJCat woman\nand her friends ",
+      "japanese": "マ00\nマ　メ\nこ<J:0F7>3",
+      "raw_hex": "80010100801183001bf704fe",
+      "jp_raw_hex": "80010100801183001bf704fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D1397E6",
+      "offset": 1284070,
+      "length": 11,
+      "terminator": "FF",
+      "english": "\"yget back to our\nhouse. rG<WHe",
+      "japanese": "キぉ命ドわきスぬホま",
+      "raw_hex": "6844f4a73d186e287f30ff",
+      "jp_raw_hex": "6844f4a73d186e287f30ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D13A48E",
+      "offset": 1287310,
+      "length": 10,
+      "terminator": "FF",
+      "english": "\nwas talking about\nis? TU9R−K",
+      "japanese": "\n<J:0F5>7とな9つーム",
+      "raw_hex": "00f50825260a230e82ff",
+      "jp_raw_hex": "00f50825260a230e82ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D13C2E7",
+      "offset": 1295079,
+      "length": 7,
+      "terminator": "FE",
+      "english": "? You don't have to go! It move a muscle.q",
+      "japanese": "物ホマ石<J:4A2>",
+      "raw_hex": "f07f80f3fca2fe",
+      "jp_raw_hex": "f07f80f3fca2fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D1422B0",
+      "offset": 1319600,
+      "length": 5,
+      "terminator": "FF",
+      "english": " your safety. <F8:0C01>. Nice to meet\nya! ",
+      "japanese": "石ヴ<J:0F7>ン",
+      "raw_hex": "f30ff78fff",
+      "jp_raw_hex": "f30ff78fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D142429",
+      "offset": 1319977,
+      "length": 5,
+      "terminator": "FF",
+      "english": "another adventure! Come on! Don't\nleave... 's7",
+      "japanese": "物マニ7",
+      "raw_hex": "f0807708ff",
+      "jp_raw_hex": "f0807708ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1430A0",
+      "offset": 1323168,
+      "length": 4,
+      "terminator": "FF",
+      "english": "e baby\nbrought back from Hell. G",
+      "japanese": "物屋き",
+      "raw_hex": "f0e718ff",
+      "jp_raw_hex": "f0e718ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D14587C",
+      "offset": 1333372,
+      "length": 5,
+      "terminator": "FE",
+      "english": " want me to say? your safety. ",
+      "japanese": "<J:0F7>ヴ石ヴ",
+      "raw_hex": "f70ff30ffe",
+      "jp_raw_hex": "f70ff30ffe",
+      "raw_identical": true
+    },
+    {
+      "id": "D14D559",
+      "offset": 1365337,
+      "length": 16,
+      "terminator": "FE",
+      "english": "2HHall the\nmonsters about these days, it'd be\nbetter if you took your time in \n0HI\nIJP\n2",
+      "japanese": "2ホホ<J:0F7>マ\n0ホマ\nマこヨ\n2",
+      "raw_hex": "037f7ff78000017f8000801b870003fe",
+      "jp_raw_hex": "037f7ff78000017f8000801b870003fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D14DDD7",
+      "offset": 1367511,
+      "length": 16,
+      "terminator": "FE",
+      "english": "2HHall the\nmonsters about these days, it'd be\nbetter if you took your time in \n0HI\nIJP\n2",
+      "japanese": "2ホホ<J:0F7>マ\n0ホマ\nマこヨ\n2",
+      "raw_hex": "037f7ff78000017f8000801b870003fe",
+      "jp_raw_hex": "037f7ff78000017f8000801b870003fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D16246F",
+      "offset": 1451119,
+      "length": 9,
+      "terminator": "FF",
+      "english": "tNuHuIwants to\nmake amends. ",
+      "japanese": "んせぁホぁマ命＋",
+      "raw_hex": "3f1f407f4080f40dff",
+      "jp_raw_hex": "3f1f407f4080f40dff",
+      "raw_identical": true
+    },
+    {
+      "id": "D16BDC4",
+      "offset": 1490372,
+      "length": 9,
+      "terminator": "FE",
+      "english": "UNBHis there nothing I\ncan do? Falcon",
+      "japanese": "ロせいく<J:0EF>6底",
+      "raw_hex": "8c1f1319ef07fb01fe",
+      "jp_raw_hex": "8c1f1319ef07fb01fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D16C196",
+      "offset": 1491350,
+      "length": 26,
+      "terminator": "FF",
+      "english": "l!i\nI\n23\nsI00tI00qJ−I\n9Well, see you later.",
+      "japanese": "よ！も\nマ\n23\nをマ00んマ00ろミーマ\n9物<J:4FF><J:0C0>ヌ界ソ魔そ地モ<J:010>マ\n0ぁマ0？ん\nミホマホ\n",
+      "raw_hex": "370c340080000304003e8001013f8001013c810e80000af0fcff",
+      "jp_raw_hex": "370c340080000304003e8001013f8001013c810e80000af0fcffc078c770cf20bf84108000014080010b3f00817f807f00ff",
+      "raw_identical": false
+    },
+    {
+      "id": "D174576",
+      "offset": 1525110,
+      "length": 6,
+      "terminator": "FF",
+      "english": "a after me and chase me BN",
+      "japanese": "ひ<J:0F1>0いせ",
+      "raw_hex": "2cf101131fff",
+      "jp_raw_hex": "2cf101131fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D179B7A",
+      "offset": 1547130,
+      "length": 12,
+      "terminator": "FF",
+      "english": "\n2\n\nIR0another adventure! Come on! Don't\nleave... xD",
+      "japanese": "\n2\n\nマつ0物マぇえ",
+      "raw_hex": "00030000802301f0804315ff",
+      "jp_raw_hex": "00030000802301f0804315ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D17AABC",
+      "offset": 1551036,
+      "length": 6,
+      "terminator": "FF",
+      "english": "pray\nthat your travels are uneventful. ing Sword. \n",
+      "japanese": "石ー物ん\n",
+      "raw_hex": "f30ef03f00ff",
+      "jp_raw_hex": "f30ef03f00ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D17ACE8",
+      "offset": 1551592,
+      "length": 8,
+      "terminator": "FE",
+      "english": "0X\nx|Uh... what are you trying",
+      "japanese": "0ン\nビナ<J:0F1>ー",
+      "raw_hex": "018f00a976f10efe",
+      "jp_raw_hex": "018f00a976f10efe",
+      "raw_identical": true
+    },
+    {
+      "id": "D17E733",
+      "offset": 1566515,
+      "length": 7,
+      "terminator": "FF",
+      "english": "MWowzers. I wonder if there are any dU\"",
+      "japanese": "モ<J:0F5>ユャロキ",
+      "raw_hex": "84f586958c68ff",
+      "jp_raw_hex": "84f586958c68ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D18D219",
+      "offset": 1626649,
+      "length": 7,
+      "terminator": "FF",
+      "english": "ladyC<m\ntaking over and running it as a\nweapon shop. ",
+      "japanese": "光ノス<J:0F7>へ",
+      "raw_hex": "faaf7a6ef72eff",
+      "jp_raw_hex": "faaf7a6ef72eff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1968CC",
+      "offset": 1665228,
+      "length": 27,
+      "terminator": "FE",
+      "english": "xmlK9xulsee why I would... he x0lE?xIlAEx0llEx",
+      "japanese": "ビらゴム9ビぁゴ<J:0F1>9ビ0ゴお？ビマゴあおビ0ゴよおビ",
+      "raw_hex": "a9389d820aa9409df10aa9019d160ba9809d1216a9019d3716a9fe",
+      "jp_raw_hex": "a9389d820aa9409df10aa9019d160ba9809d1216a9019d3716a9fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D198AB9",
+      "offset": 1673913,
+      "length": 7,
+      "terminator": "FF",
+      "english": "HN the town of\nRekur, it seems. it\nfor 40 Giv. ",
+      "japanese": "ホせ<J:0EF>せ<J:0EF>ヴ",
+      "raw_hex": "7f1fef1fef0fff",
+      "jp_raw_hex": "7f1fef1fef0fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1A5718",
+      "offset": 1726232,
+      "length": 17,
+      "terminator": "FF",
+      "english": "NNNNtt>HNoRGX I WILL LET YOU PASS. t",
+      "japanese": "せせせせんんセホせズつきン<J:0EF>んん",
+      "raw_hex": "1f1f1f1f3f3f6f7f1fa023188fef3f3fff",
+      "jp_raw_hex": "1f1f1f1f3f3f6f7f1fa023188fef3f3fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1A5CF7",
+      "offset": 1727735,
+      "length": 9,
+      "terminator": "FF",
+      "english": "did it! Queen\n<F8:1A0A>And theirTakethat",
+      "japanese": "国ヴ<J:0F7>6<J:303>じっちゃん",
+      "raw_hex": "f60ff707fb03fd00ff",
+      "jp_raw_hex": "f60ff707fb03fd00ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1A6277",
+      "offset": 1729143,
+      "length": 9,
+      "terminator": "FF",
+      "english": " just kidding! did it!  want me to say?monks ",
+      "japanese": "命ヴ国ヴ<J:0F7>ヴ<J:0F7>2",
+      "raw_hex": "f40ff60ff70ff703ff",
+      "jp_raw_hex": "f40ff60ff70ff703ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1AA9C0",
+      "offset": 1747392,
+      "length": 6,
+      "terminator": "FF",
+      "english": "4cted a normal life, living\nonly to train my voice. rd. ",
+      "japanese": "4石世国屋",
+      "raw_hex": "05f3c6f6e7ff",
+      "jp_raw_hex": "05f3c6f6e7ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1AEA11",
+      "offset": 1763857,
+      "length": 32,
+      "terminator": "FF",
+      "english": "5N!N!tLtHHJHBHBi... 's going to\neat us. to <F8:0C01>.was talking about\nis? aaah! <F8:00><F8:00>",
+      "japanese": "5せ！せ！んしんくホこホいホい物ヴ命？国8命8<J:0F5>7物7<F8:00><F8:00>",
+      "raw_hex": "061f0c1f0c3f1d3f197f1b7f137f13f00ff40bf609f409f508f008f800f800ff",
+      "jp_raw_hex": "061f0c1f0c3f1d3f197f1b7f137f13f00ff40bf609f409f508f008f800f800ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1BD2EB",
+      "offset": 1823467,
+      "length": 18,
+      "terminator": "FE",
+      "english": "i... er! Q0\n6\nD−tKWell want me to say?",
+      "japanese": "物ヴ物どラ0\n6\nえーんさACTMAX<J:0F7>ヴ",
+      "raw_hex": "f00ff0578801000700150e3f1cfd1ef70ffe",
+      "jp_raw_hex": "f00ff0578801000700150e3f1cfd1ef70ffe",
+      "raw_identical": true
+    },
+    {
+      "id": "D1C9331",
+      "offset": 1872689,
+      "length": 12,
+      "terminator": "FF",
+      "english": "<a7hurt!  your safety. to reach\nthe World Tree myself.... ",
+      "japanese": "スゥ7物！石ヴ物魔物\n",
+      "raw_hex": "6e9208f00cf30ff0cff000ff",
+      "jp_raw_hex": "6e9208f00cf30ff0cff000ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1CD111",
+      "offset": 1888529,
+      "length": 19,
+      "terminator": "FE",
+      "english": "60124545L+9<F8:00>omwill come in handy!K",
+      "japanese": "60124545メ＋9<F8:00>るら<J:0F7>",
+      "raw_hex": "0701020305060506830d0af8003a38f7fe82fe",
+      "jp_raw_hex": "0701020305060506830d0af8003a38f7fe",
+      "raw_identical": false
+    },
+    {
+      "id": "D1D09A0",
+      "offset": 1903008,
+      "length": 12,
+      "terminator": "FF",
+      "english": "\nNOt\ntuHwHP",
+      "japanese": "\nせそん\nんぁホぅホヨ",
+      "raw_hex": "001f203f003f407f427f87ff",
+      "jp_raw_hex": "001f203f003f407f427f87ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1D4495",
+      "offset": 1918101,
+      "length": 9,
+      "terminator": "FF",
+      "english": "7KCof you guys coming into my hole.cmedicine",
+      "japanese": "7さう<J:0EF><J:32E>周",
+      "raw_hex": "081c14effb2efb2aff",
+      "jp_raw_hex": "081c14effb2efb2aff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1D6CA1",
+      "offset": 1928353,
+      "length": 9,
+      "terminator": "FF",
+      "english": "L+9IIEean and taking every human, no,",
+      "japanese": "メ＋9ママヒ物ね",
+      "raw_hex": "830d0a80807cf029ff",
+      "jp_raw_hex": "830d0a80807cf029ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1E0293",
+      "offset": 1966739,
+      "length": 4,
+      "terminator": "FF",
+      "english": " you're\nat it. s",
+      "japanese": "死んを",
+      "raw_hex": "ee3f3eff",
+      "jp_raw_hex": "ee3f3eff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1E0369",
+      "offset": 1966953,
+      "length": 18,
+      "terminator": "FF",
+      "english": "I7 and... Tadaa! Look at this! E\nq2q4M3N1N\nN",
+      "japanese": "け7国9ヒ\nろ2ろ4す3せ1せ\nせ",
+      "raw_hex": "1a08f60a7c003c033c051e041f021f001fff",
+      "jp_raw_hex": "1a08f60a7c003c033c051e041f021f001fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1E1316",
+      "offset": 1970966,
+      "length": 17,
+      "terminator": "FF",
+      "english": "NMpKtsrNstttls you mean by \"humans\"? ",
+      "japanese": "せすれさんをわせをんんんよを<J:0EF><J:0C3>",
+      "raw_hex": "1f1e3b1c3f3e3d1f3e3f3f3f373eefc3ff",
+      "jp_raw_hex": "1f1e3b1c3f3e3d1f3e3f3f3f373eefc3ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1E16B8",
+      "offset": 1971896,
+      "length": 11,
+      "terminator": "FF",
+      "english": "tNtNHqHms caused by the\nmonsters? ",
+      "japanese": "んせんせホろホら<J:0EF>タ",
+      "raw_hex": "3f1f3f1f7f3c7f38ef71ff",
+      "jp_raw_hex": "3f1f3f1f7f3c7f38ef71ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1E1B08",
+      "offset": 1973000,
+      "length": 6,
+      "terminator": "FE",
+      "english": "another adventure! Come on! Don't\nleave... r7I",
+      "japanese": "物マわ7マ",
+      "raw_hex": "f0803d0880fe",
+      "jp_raw_hex": "f0803d0880fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D1E3356",
+      "offset": 1979222,
+      "length": 7,
+      "terminator": "FF",
+      "english": "i... any closer.\nRun away, quickly. they",
+      "japanese": "物ヴ物1アーマー",
+      "raw_hex": "f00ff002fd20ff",
+      "jp_raw_hex": "f00ff002fd20ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1E4D45",
+      "offset": 1985861,
+      "length": 10,
+      "terminator": "FF",
+      "english": "?othe\nguys from the dojo H062t",
+      "japanese": "？る<J:0F7>0ホ062ん",
+      "raw_hex": "0b3af7017f0107033fff",
+      "jp_raw_hex": "0b3af7017f0107033fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1EC915",
+      "offset": 2017557,
+      "length": 23,
+      "terminator": "FF",
+      "english": "I00NK0U−5M>− want me to say?open to me, but... V7whatthis",
+      "japanese": "マ00せム0ロー5すセー<J:0F7>ヴ<J:0F7>ムワ7ぁぁぁぁぁハバルトさん",
+      "raw_hex": "8001011f82018c0e061e6f0ef70ff7828d08fd03fd01ff",
+      "jp_raw_hex": "8001011f82018c0e061e6f0ef70ff7828d08fd03fd01ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1ED4FD",
+      "offset": 2020605,
+      "length": 8,
+      "terminator": "FF",
+      "english": "d\n<F8:0C03>. Welcome, one and all. J\ni... \n",
+      "japanese": "物<J:010>ミ\n物ヴ\n",
+      "raw_hex": "f0108100f00f00ff",
+      "jp_raw_hex": "f0108100f00f00ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D1EDD8E",
+      "offset": 2022798,
+      "length": 3,
+      "terminator": "FF",
+      "english": "Shall I teach you how to hit\n",
+      "japanese": "<J:0F7><J:4FF>思<J:0EF>マホマホ<J:0C0>ん<J:0C0>んっせ66\n\nせ<J:0EF>マ",
+      "raw_hex": "f7fcff",
+      "jp_raw_hex": "f7fcffe0ef807f807fc03fc03f481f070700001fef80ff",
+      "raw_identical": false
+    },
+    {
+      "id": "D1F3A1C",
+      "offset": 2046492,
+      "length": 8,
+      "terminator": "FE",
+      "english": "2+I can\nmake something useful for you, pwhat",
+      "japanese": "2＋日<J:0F5>れぁぁぁぁぁ",
+      "raw_hex": "030df2f53bfd03fe",
+      "jp_raw_hex": "030df2f53bfd03fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D200C85",
+      "offset": 2100357,
+      "length": 19,
+      "terminator": "FF",
+      "english": "K\nJ\n0\n2\n1\nK\neJt?drafted\nwhen the war came along. ",
+      "japanese": "さ\nミ\n0\n2\n1\nさ\nまミん？国出",
+      "raw_hex": "1c0081000100030002001c0030813f0bf6ccff",
+      "jp_raw_hex": "1c0081000100030002001c0030813f0bf6ccff",
+      "raw_identical": true
+    },
+    {
+      "id": "D200EAC",
+      "offset": 2100908,
+      "length": 5,
+      "terminator": "FF",
+      "english": "did it! them",
+      "japanese": "国ヴアタック",
+      "raw_hex": "f60ffd1fff",
+      "jp_raw_hex": "f60ffd1fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D20202A",
+      "offset": 2105386,
+      "length": 4,
+      "terminator": "FF",
+      "english": "? You don't have to go! I",
+      "japanese": "物ホマ",
+      "raw_hex": "f07f80ff",
+      "jp_raw_hex": "f07f80ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D20B631",
+      "offset": 2143793,
+      "length": 11,
+      "terminator": "FF",
+      "english": "\n8more.  well!! succumbing to darkness, probably. ced\ntraining, head downstairs! ",
+      "japanese": "\n8石石<J:0F1><J:0F1>命命<J:0F7><J:0F7>",
+      "raw_hex": "0009f3f3f1f1f4f4f7f7ff",
+      "jp_raw_hex": "0009f3f3f1f1f4f4f7f7ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D20C9BB",
+      "offset": 2148795,
+      "length": 10,
+      "terminator": "FF",
+      "english": "E This is\nterrible! e my eyes shut\nit's all dark. It doesn't hurt at all anymore.It doesn't hurt at all anymore.",
+      "japanese": "お<J:0F7>思<J:0EF>話<J:0EF><J:0EC><J:0EF><J:0EC>",
+      "raw_hex": "16f7e0efe6efecefecff",
+      "jp_raw_hex": "16f7e0efe6efecefecff",
+      "raw_identical": true
+    },
+    {
+      "id": "D20CE18",
+      "offset": 2149912,
+      "length": 27,
+      "terminator": "FF",
+      "english": "I00NK00tI0K\n133ONKuntil I fell off. 3danger62\n",
+      "japanese": "マ00せム00んマ0ム\n133ユせム<J:0F1>13<J:383>62\n",
+      "raw_hex": "8001011f8201013f80018200020404861f82f10204fb83070300ff",
+      "jp_raw_hex": "8001011f8201013f80018200020404861f82f10204fb83070300ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D20F3E2",
+      "offset": 2159586,
+      "length": 5,
+      "terminator": "FF",
+      "english": "i... day, on\nPiesura Hill! ",
+      "japanese": "物ヴ物<J:0E1>",
+      "raw_hex": "f00ff0e1ff",
+      "jp_raw_hex": "f00ff0e1ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D20FAB8",
+      "offset": 2161336,
+      "length": 6,
+      "terminator": "FF",
+      "english": "Hpray\nthat your travels are uneventful. for a trip. Ciao! ",
+      "japanese": "ホ石ー<J:0F7>！",
+      "raw_hex": "7ff30ef70cff",
+      "jp_raw_hex": "7ff30ef70cff",
+      "raw_identical": true
+    },
+    {
+      "id": "D210B98",
+      "offset": 2165656,
+      "length": 26,
+      "terminator": "FF",
+      "english": "6NI5K00NI00tI06read it!\nDon't even think about throwing it\naway before you read it! \ncouldn't understand me.  than using\nthem. others07",
+      "japanese": "6せマ5ム00せマ00んマ06物<J:0E8>死<J:4F6>命毎07",
+      "raw_hex": "071f80068201011f8001013f800107f0e8eefcf6f4fa840108ff",
+      "jp_raw_hex": "071f80068201011f8001013f800107f0e8eefcf6f4fa840108ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D211E56",
+      "offset": 2170454,
+      "length": 7,
+      "terminator": "FF",
+      "english": "n talk to plants!? I!4−",
+      "japanese": "命！マ！4ー",
+      "raw_hex": "f40c800c050eff",
+      "jp_raw_hex": "f40c800c050eff",
+      "raw_identical": true
+    },
+    {
+      "id": "D212017",
+      "offset": 2170903,
+      "length": 10,
+      "terminator": "FF",
+      "english": "MG0the\nadventures, the memories... Thank you.7866",
+      "japanese": "モき0物モ7866",
+      "raw_hex": "841801f08408090707ff",
+      "jp_raw_hex": "841801f08408090707ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D21266B",
+      "offset": 2172523,
+      "length": 15,
+      "terminator": "FF",
+      "english": "HJvI1I0I6M\nJuse it! ",
+      "japanese": "ホミぃマ1マ0マ6モ\nこ<J:0EF>ペ",
+      "raw_hex": "7f814180028001800784001befb0ff",
+      "jp_raw_hex": "7f814180028001800784001befb0ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D213D57",
+      "offset": 2178391,
+      "length": 8,
+      "terminator": "FF",
+      "english": "prob and so\nour supplies aren't coming in. \nrG",
+      "japanese": "<J:353><J:0F7>わ\nわき",
+      "raw_hex": "fb53f73d003d18ff",
+      "jp_raw_hex": "fb53f73d003d18ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2146DF",
+      "offset": 2180831,
+      "length": 5,
+      "terminator": "FF",
+      "english": "i... day, on\nPiesura Hill! ",
+      "japanese": "物ヴ物<J:0E1>",
+      "raw_hex": "f00ff0e1ff",
+      "jp_raw_hex": "f00ff0e1ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D21CEF3",
+      "offset": 2215667,
+      "length": 5,
+      "terminator": "FE",
+      "english": "the\nadventures, the memories... Thank you.H8",
+      "japanese": "物モホ8",
+      "raw_hex": "f0847f09fe",
+      "jp_raw_hex": "f0847f09fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D21F253",
+      "offset": 2224723,
+      "length": 19,
+      "terminator": "FE",
+      "english": "prano, it has\nthe volume of an adult. JtJ\n0... 00mKt!&BU",
+      "japanese": "石界ミんミ\n0物ム00らムん！がネな",
+      "raw_hex": "f3c7813f810001f082010138823f0c497926fe",
+      "jp_raw_hex": "f3c7813f810001f082010138823f0c497926fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D22A4E3",
+      "offset": 2270435,
+      "length": 17,
+      "terminator": "FF",
+      "english": " want me to say?Queen\n<F8:1A0A>And theirin. pthroat, is no good in court. JW4HIHI",
+      "japanese": "<J:0F7>ヴ<J:0F7>6<J:0F7>ヨれ石者ミぬ4ホマホマ",
+      "raw_hex": "f70ff707f7873bf3e38128057f807f80ff",
+      "jp_raw_hex": "f70ff707f7873bf3e38128057f807f80ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D22A52B",
+      "offset": 2270507,
+      "length": 14,
+      "terminator": "FF",
+      "english": " to climb\nit. We should be happy.s no\nway he could've... tAIta little lonely... =t\n",
+      "japanese": "物ン物ヨんあマん物<J:0EF>ソん\n",
+      "raw_hex": "f08ff0873f12803ff0ef703f00ff",
+      "jp_raw_hex": "f08ff0873f12803ff0ef703f00ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D22B32D",
+      "offset": 2274093,
+      "length": 9,
+      "terminator": "FF",
+      "english": "R?J0GOou  <F8:04035E0170> Giv. Here\nyou go.",
+      "japanese": "リ？ミ0きそ<J:0EF><J:010>",
+      "raw_hex": "890b81011820ef10ff",
+      "jp_raw_hex": "890b81011820ef10ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2377AA",
+      "offset": 2324394,
+      "length": 8,
+      "terminator": "FF",
+      "english": "i... =X even checked it yet! ",
+      "japanese": "物ヴソン　<J:0EF>ミ",
+      "raw_hex": "f00f708f11ef81ff",
+      "jp_raw_hex": "f00f708f11ef81ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D23AA61",
+      "offset": 2337377,
+      "length": 4,
+      "terminator": "FF",
+      "english": "ed how\nmuch fun it is to swim, I can't\njust sit around! {",
+      "japanese": "石ンツ",
+      "raw_hex": "f38f73ff",
+      "jp_raw_hex": "f38f73ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D23B9B5",
+      "offset": 2341301,
+      "length": 14,
+      "terminator": "FF",
+      "english": "\nhappenedthe sky like this at night? JK0NL\n6\n",
+      "japanese": "\n険<J:0F1>\nミム0せメ\n6\n",
+      "raw_hex": "00f906f1008182011f83000700ff",
+      "jp_raw_hex": "00f906f1008182011f83000700ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D23C153",
+      "offset": 2343251,
+      "length": 19,
+      "terminator": "FF",
+      "english": "H0 so I\ncan't buy them! i\nthat throwing\nthings is more effective for damage.eyesthat throwing\nthings is more effective for damage.+6J−lk",
+      "japanese": "ホ0<J:0EF>\nギ\n<J:0F5>0転<J:0F5>0＋6こーよゆ",
+      "raw_hex": "7f01ef009a00f501fa03f5010d071b0e3736ff",
+      "jp_raw_hex": "7f01ef009a00f501fa03f5010d071b0e3736ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D24882A",
+      "offset": 2394154,
+      "length": 6,
+      "terminator": "FF",
+      "english": "\nGet a move on! T36",
+      "japanese": "物ラレ36",
+      "raw_hex": "f0888b0407ff",
+      "jp_raw_hex": "f0888b0407ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D248A19",
+      "offset": 2394649,
+      "length": 8,
+      "terminator": "FF",
+      "english": "'t need to come back. lI08q",
+      "japanese": "<J:0F1>ミよマ08ろ",
+      "raw_hex": "f181378001093cff",
+      "jp_raw_hex": "f181378001093cff",
+      "raw_identical": true
+    },
+    {
+      "id": "D24974D",
+      "offset": 2398029,
+      "length": 11,
+      "terminator": "FF",
+      "english": "? You don't have to go! Iit saying? FLtimes\nof my grandfather's grandfather.t",
+      "japanese": "物ホマ日＋フメ<J:0EF>石ん",
+      "raw_hex": "f07f80f20d7d83eff33fff",
+      "jp_raw_hex": "f07f80f20d7d83eff33fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D24A08E",
+      "offset": 2400398,
+      "length": 15,
+      "terminator": "FE",
+      "english": "I\nONNHHHE let's get going.GalgagaX",
+      "japanese": "マ\nそせせホホホヒ<J:0EF><J:0E9><J:3F9>ン",
+      "raw_hex": "8000201f1f7f7f7f7cefe9fbf98ffe",
+      "jp_raw_hex": "8000201f1f7f7f7f7cefe9fbf98ffe",
+      "raw_identical": true
+    },
+    {
+      "id": "D24ED8B",
+      "offset": 2420107,
+      "length": 19,
+      "terminator": "FF",
+      "english": "0OIB1,qL after me and chase me 7IN0QMRN",
+      "japanese": "0そマい1っろメ<J:0F1>07マせ0ちモつヤ",
+      "raw_hex": "0120801302483c83f10108801f0122842385ff",
+      "jp_raw_hex": "0120801302483c83f10108801f0122842385ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D250BDB",
+      "offset": 2427867,
+      "length": 8,
+      "terminator": "FF",
+      "english": "1\nSteals a lot of HP from the targett−6",
+      "japanese": "1\n復んー6",
+      "raw_hex": "0200f9803f0e07ff",
+      "jp_raw_hex": "0200f9803f0e07ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D254238",
+      "offset": 2441784,
+      "length": 13,
+      "terminator": "FE",
+      "english": "\n−I00WI0F{monster not\ntoo long ago. ",
+      "japanese": "\nーマ00ヲマ0かツ日ホ",
+      "raw_hex": "000e8001018e80011773f27ffe",
+      "jp_raw_hex": "000e8001018e80011773f27ffe",
+      "raw_identical": true
+    },
+    {
+      "id": "D254BA9",
+      "offset": 2444201,
+      "length": 7,
+      "terminator": "FF",
+      "english": "? You don't have to go! IIr1",
+      "japanese": "物ホママわ1",
+      "raw_hex": "f07f80803d02ff",
+      "jp_raw_hex": "f07f80803d02ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2567BA",
+      "offset": 2451386,
+      "length": 7,
+      "terminator": "FF",
+      "english": "m getting\nsleepy... sealed in crystals. it to me though, I'll\nhave her back in shape in no time\nflat.",
+      "japanese": "物じ物ほ物ソ",
+      "raw_hex": "f04ff02ff070ff",
+      "jp_raw_hex": "f04ff02ff070ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D257801",
+      "offset": 2455553,
+      "length": 10,
+      "terminator": "FF",
+      "english": "\nH=she was\nheadin' up to Rouen's place. UI\n2",
+      "japanese": "\nホソ国ヤロマ\n2",
+      "raw_hex": "007f70f6858c800003ff",
+      "jp_raw_hex": "007f70f6858c800003ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2612D2",
+      "offset": 2495186,
+      "length": 9,
+      "terminator": "FF",
+      "english": "de==ock\nbefore entering! too! ",
+      "japanese": "ほまソソ国ゆ国じ",
+      "raw_hex": "2f307070f636f64fff",
+      "jp_raw_hex": "2f307070f636f64fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D26B817",
+      "offset": 2537495,
+      "length": 19,
+      "terminator": "FF",
+      "english": "86422I%Huntil I fell off. experiments;0PSTE",
+      "japanese": "86422マコく<J:0F1>1<J:201>シ0たルレお",
+      "raw_hex": "0907050303806b19f102fa016d01218a8b16ff",
+      "jp_raw_hex": "0907050303806b19f102fa016d01218a8b16ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D281F55",
+      "offset": 2629461,
+      "length": 15,
+      "terminator": "FF",
+      "english": "RKD vendors ... Wy the money! 500 Giv\nas an advance. and sell it to the survivors. ",
+      "japanese": "リさえ<J:0F7>\n物\nぬ<J:0F7>ぬ<J:0F7>ら<J:0F7>み",
+      "raw_hex": "891c15f700f00028f728f738f731ff",
+      "jp_raw_hex": "891c15f700f00028f728f738f731ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D284128",
+      "offset": 2638120,
+      "length": 4,
+      "terminator": "FF",
+      "english": " to climb\nit. We should be happy.=",
+      "japanese": "物ンソ",
+      "raw_hex": "f08f70ff",
+      "jp_raw_hex": "f08f70ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D28F84A",
+      "offset": 2685002,
+      "length": 8,
+      "terminator": "FF",
+      "english": " \nI\nstill pounding!I",
+      "japanese": "　\nマ\n物ヘマ",
+      "raw_hex": "11008000f07e80ff",
+      "jp_raw_hex": "11008000f07e80ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2904B9",
+      "offset": 2688185,
+      "length": 8,
+      "terminator": "FF",
+      "english": "thing it was about, he'd give me a\ngood smack. Steals a lot of HP from the targetNOd",
+      "japanese": "<J:0F1>5復せそほ",
+      "raw_hex": "f106f9801f202fff",
+      "jp_raw_hex": "f106f9801f202fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D292A10",
+      "offset": 2697744,
+      "length": 17,
+      "terminator": "FF",
+      "english": "age\nfrom the fairies. age\nfrom the fairies. what!? gesty... . I guess I'll just have to go\nhome. t giving you any\nmore. P{HX",
+      "japanese": "<J:0F1><J:0E4><J:0F1><J:0E4>石思石声石行石リヨツホン",
+      "raw_hex": "f1e4f1e4f3e0f3edf3c9f38987737f8fff",
+      "jp_raw_hex": "f1e4f1e4f3e0f3edf3c9f38987737f8fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2959E8",
+      "offset": 2709992,
+      "length": 12,
+      "terminator": "FF",
+      "english": " want me to say?Queen\n<F8:1A0A>And theirEvenqueenDhere it is. ",
+      "japanese": "<J:0F7>ヴ<J:0F7>6<J:307>皮ハ<J:0EF>い",
+      "raw_hex": "f70ff707fb07fb877bef13ff",
+      "jp_raw_hex": "f70ff707fb07fb877bef13ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2A23A4",
+      "offset": 2761636,
+      "length": 12,
+      "terminator": "FF",
+      "english": "'s going to\neat us. whatFLnumber{X6",
+      "japanese": "命？ぁぁぁぁぁフメ山ツン6",
+      "raw_hex": "f40bfd037d83f907738f07ff",
+      "jp_raw_hex": "f40bfd037d83f907738f07ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2AB48D",
+      "offset": 2798733,
+      "length": 14,
+      "terminator": "FE",
+      "english": "\n−I8I−K\n!=Vdays could you lend us <F8:0C01>? ",
+      "japanese": "\nーマ8マーさ\n！ソワ日マ",
+      "raw_hex": "000e8009800e1c000c708df280fe",
+      "jp_raw_hex": "000e8009800e1c000c708df280fe",
+      "raw_identical": true
+    },
+    {
+      "id": "D2BCCCF",
+      "offset": 2870479,
+      "length": 5,
+      "terminator": "FF",
+      "english": " two. The forces\nof darkness are seeking them out\nas we speak... Dn",
+      "japanese": "物3ハジ",
+      "raw_hex": "f0047b9fff",
+      "jp_raw_hex": "f0047b9fff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2C26A9",
+      "offset": 2893481,
+      "length": 16,
+      "terminator": "FE",
+      "english": "I\n0's your prize. zP−0this time! Try\nagain! zM!?",
+      "japanese": "マ\n0命ムゃヨー0命ミゃモ！？",
+      "raw_hex": "800001f48245870e01f48145840c0bfe",
+      "jp_raw_hex": "800001f48245870e01f48145840c0bfe",
+      "raw_identical": true
+    },
+    {
+      "id": "D2D26B4",
+      "offset": 2959028,
+      "length": 5,
+      "terminator": "FF",
+      "english": "Gm\nhurry and find your grandfather! ",
+      "japanese": "きら<J:0F1>石",
+      "raw_hex": "1838f1f3ff",
+      "jp_raw_hex": "1838f1f3ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2D51C6",
+      "offset": 2970054,
+      "length": 31,
+      "terminator": "FF",
+      "english": "hCTDi3NO7e?eqrttWtYtZtOmtI\nL to me!",
+      "japanese": "めうとえも3せそ7ま？まろわんんぬんのんはんそらんマ\nし<J:0F7>ー",
+      "raw_hex": "3314251534041f2008300b303c3d3f3f283f2a3f2b3f20383f80001df70eff",
+      "jp_raw_hex": "3314251534041f2008300b303c3d3f3f283f2a3f2b3f20383f80001df70eff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2DA58E",
+      "offset": 2991502,
+      "length": 8,
+      "terminator": "FF",
+      "english": "dering minstrel? e you to\nthe World Tree! N40",
+      "japanese": "物ジ<J:0EF>ロせ40",
+      "raw_hex": "f09fef8c1f0501ff",
+      "jp_raw_hex": "f09fef8c1f0501ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2E151F",
+      "offset": 3020063,
+      "length": 22,
+      "terminator": "FF",
+      "english": "I\nP+ S=+hurt! don't you <F8:0C00>? dreadfulE0M\n6\n\n",
+      "japanese": "マ\nヨ＋　ルソ＋物！<J:0F1>6<J:202>ヒ0す\n6\n\n",
+      "raw_hex": "8000870d118a700df00cf107fa027c011e00070000ff",
+      "jp_raw_hex": "8000870d118a700df00cf107fa027c011e00070000ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2E4F9D",
+      "offset": 3035037,
+      "length": 11,
+      "terminator": "FF",
+      "english": "j− to me! your safety. tree04",
+      "japanese": "やー<J:0F7>ー石ヴ乙04",
+      "raw_hex": "350ef70ef30ffb800105ff",
+      "jp_raw_hex": "350ef70ef30ffb800105ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2F448C",
+      "offset": 3097740,
+      "length": 6,
+      "terminator": "FF",
+      "english": "OVYall the\nmonsters about these days, it'd be\nbetter if you took your time in ",
+      "japanese": "そにァ<J:0F7>マ",
+      "raw_hex": "202790f780ff",
+      "jp_raw_hex": "202790f780ff",
+      "raw_identical": true
+    },
+    {
+      "id": "D2FC1C0",
+      "offset": 3129792,
+      "length": 9,
+      "terminator": "FF",
+      "english": "rry anymore!\nJeez... 3W[−the sky like this at night? ",
+      "japanese": "物<J:304>ヲター<J:0F1>\n",
+      "raw_hex": "f0fb048e710ef100ff",
+      "jp_raw_hex": "f0fb048e710ef100ff",
+      "raw_identical": true
+    }
+  ],
+  "next": "Continue with a different extraction route: trace event-script references and FE roots, then validate candidates in Mesen. The 144 shared-byte offsets should remain excluded unless a real runtime pointer proves otherwise."
+}
