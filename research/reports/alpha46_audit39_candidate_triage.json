@@ -15,7 +15,7 @@
     "unindexed_with_identical_raw_bytes_in_both_roms": 141,
     "unindexed_with_different_raw_bytes": 3
   },
-  "finding": "The 144 offsets not present in projet_fr.json all have raw_hex identical to jp_raw_hex. These are not English-only strings missing from the French catalogue. The scan is finding shared bytes after 0F markers; the marker can occur in data/dictionary payloads. Do not import or translate them as dialogue without an event-script pointer or runtime trace.",
+  "finding": "Of the 144 offsets absent from projet_fr.json, 141 have raw_hex identical to jp_raw_hex. Three differ: D16C196 and D1CD111 decode as noisy/control-fragment data; D1EDD8E is a short F7:FC fragment expansion (« Shall I teach you how to hit ») and is the only plausible text-root lead, but it duplicates the opening of the already catalogued D0A30A0 tutorial and still needs runtime validation.",
   "validated": "Both supplied ROM archives were unpacked and their SHA-256 values match the expected project signatures. The audit JSON signatures match those ROMs.",
   "action": "No candidate from this set was added to the dialogue catalogue and no ROM bytes were changed.",
   "indexed_candidates": [
@@ -1220,7 +1220,8 @@
       "japanese": "<J:0F7><J:4FF>思<J:0EF>マホマホ<J:0C0>ん<J:0C0>んっせ66\n\nせ<J:0EF>マ",
       "raw_hex": "f7fcff",
       "jp_raw_hex": "f7fcffe0ef807f807fc03fc03f481f070700001fef80ff",
-      "raw_identical": false
+      "raw_identical": false,
+      "assessment": "potential_text_root_duplicate_of_D0A30A0; runtime_validation_required"
     },
     {
       "id": "D1F3A1C",
@@ -1806,5 +1807,22 @@
       "raw_identical": true
     }
   ],
-  "next": "Continue with a different extraction route: trace event-script references and FE roots, then validate candidates in Mesen. The 144 shared-byte offsets should remain excluded unless a real runtime pointer proves otherwise."
+  "next": "Prioritize a Mesen/event-script trace of D1EDD8E. Keep the 141 shared-byte candidates and the two noisy exceptions out of the translation catalogue. Continue scanning FE roots and pointer tables rather than bulk-importing 0F hits.",
+  "special_cases": [
+    {
+      "id": "D16C196",
+      "offset": 1491350,
+      "assessment": "False-positive/control-data candidate: mixed numeric/control bytes and incoherent English/Japanese decode."
+    },
+    {
+      "id": "D1CD111",
+      "offset": 1888529,
+      "assessment": "False-positive/fragment-data candidate: mixed numeric bytes and F8 command; not a coherent standalone line."
+    },
+    {
+      "id": "D1EDD8E",
+      "offset": 2022798,
+      "assessment": "Potential short text root: English expands to « Shall I teach you how to hit ». Similar opening already exists at D0A30A0 (« Shall I teach you how to hit enemies in their weak points? »). Needs event-script/runtime trace to determine whether it is a separate line, suffix, or false marker."
+    }
+  ]
 }
