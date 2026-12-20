@@ -13,10 +13,19 @@ def sources(rom=None):
     if hashlib.sha256(data).hexdigest()!=DIGEST:
         raise ValueError('Sources Alpha49 modifiées ou incompatibles.')
     rows=json.loads(data)
+    extra=Path(__file__).with_name('audit_choices50.json').read_bytes()
+    if hashlib.sha256(extra).hexdigest()!='5877836ba264104680f80cb235960a8e7e80db835b6b3b5c5b245f0af654c7e3':
+        raise ValueError('Sources Alpha50 modifiées ou incompatibles.')
+    rows.extend(json.loads(extra))
     for row in rows:row.update(record_id=None,game_id=None,pointer_offset=None)
     if rom is not None:
         for row in rows:
             p=row['offset']
+            if row['category']=='event_choices':
+                q=p+row['length']-1
+                if (rom[p-2:p]!=b'\x0e\x81' or rom[q:q+3]!=b'\xfe\x3b\x01'
+                    or (rom[q+3]&127)!=row['english'].count('<F8:00>')+1):
+                    raise ValueError('Structure de choix incompatible '+row['id'])
             if rom[p:p+row['length']].hex()!=row['raw_hex']:
                 raise ValueError('Signature incompatible '+row['id'])
     return rows
@@ -83,5 +92,3 @@ def battle_writes(rom,rows,compiled,allocator):
             yield target,body,row['id']
             for i in refs:
                 yield i,(target-0x18000).to_bytes(2,'little'),row['id']
-
-

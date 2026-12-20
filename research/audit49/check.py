@@ -10,11 +10,11 @@ rows=mod.sources(rom)
 root=tk.Tk();root.withdraw()
 edit=ui.Editor(root)
 original=json.loads((o/'projet_fr.json').read_bytes())
-assert len(edit.project['assets'])==len(original['assets'])+113
+assert len(edit.project['assets'])==len(original['assets'])+115
 with tempfile.TemporaryDirectory() as tmp:
     edit.path=Path(tmp)/'copy.json'
     edit.rom=rom;edit.font=font
-    for cat,n in zip(mod.LABELS,[26,13,74]):
+    for cat,n in zip(mod.LABELS,[26,15,74]):
         edit.category.set(mod.LABELS[cat]);edit.category_changed()
         ids=edit.tree.get_children()
         assert len(ids)==n,(cat,len(ids))
@@ -27,8 +27,8 @@ with tempfile.TemporaryDirectory() as tmp:
     assert edit.save()
     edit.open_project(edit.path)
     assert edit.project['entries']==original['entries']
-    assert edit.project['assets'][:-113]==original['assets']
-    assert sum(bool(x['french']) for x in edit.project['assets'][-113:])==2
+    assert edit.project['assets'][:-115]==original['assets']
+    assert sum(bool(x['french']) for x in edit.project['assets'][-115:])==2
 root.destroy()
 def reject(x,text):
     try:p.validate_asset(dict(x,french=text),rom,font)
@@ -48,7 +48,7 @@ for x in rows:
     if x['category']=='event_choices':x['french']=x['english']
     if x['category']=='battle_objectives':x['french']=x['english']+'!'
 result,report=p.build_project(rom,mini)
-assert report['translated']==39
+assert report['translated']==41
 for x in rows:
     if not x['active']:continue
     pc=x['offset'];end=pc+x['length']-1
@@ -63,4 +63,4 @@ for x in rows:
                 body=int.from_bytes(result[i:i+2],'little')+0x18000
                 raw=p.encode(x['french'])+b'\xff'
                 assert result[body:body+len(raw)]==raw
-print('OK 113 / 39',len(report['near_announcement_allocations']))
+print('OK 115 / 41',len(report['near_announcement_allocations']))

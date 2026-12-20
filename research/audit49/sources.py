@@ -24,4 +24,4 @@ for x in read('research/audit47/inventaire.json'):
         build_support='battle_table' if battle else 'choice_stream' if choice else 'inspection',
         active=battle or choice,french='',status='todo',note=note))
 assert len(rows)==len({x['id'] for x in rows})==113
-(out/'audit_sources49.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+(out/'audit_sources49.json').write_bytes((json.dumps(rows,ensure_ascii=False,indent=2)+'\n').replace('\n','\r\n').encode())
