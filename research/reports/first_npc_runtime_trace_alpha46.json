@@ -1,0 +1,36 @@
+{
+  "format": "thg-runtime-dialogue-trace-1",
+  "version": "alpha46-research",
+  "source_rom": {
+    "file": "Treasure Hunter G (Japan) (T-En by Metalhawk and Obsolete Translations v1.0b2)",
+    "sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+    "size_bytes": 4194304,
+    "mapper": "LoROM"
+  },
+  "savestate": "treasure(1).mss",
+  "method": "Load the supplied Mesen savestate, press A once to talk to the first NPC, capture screenshots and trace the game text-reader routine.",
+  "runtime_observation": {
+    "frame": 22,
+    "reader_pc": "84:E869",
+    "pointer_table_read_pc": "84:E852",
+    "pointer_table_address": "E1:8160",
+    "pointer_bytes": "12 93",
+    "resolved_text_address": "E1:9312",
+    "resolved_rom_offset": "0x309312",
+    "raw_bytes": "48 11 1A 46 38 11 32 3A 39 39 2C 00 30 43 3F 3D 2C 2E 3F 11 3A 40 3D 11 30 43 3B 30 39 3E 30 3E 11 3A 40 3F 11 3A 31 11 44 3A 40 47 FF",
+    "decoded_english": "I'm gonna\nextract our expenses out of you.",
+    "proposed_french": "Je vais te faire cracher toutes nos dépenses.",
+    "confidence": "high",
+    "evidence": [
+      "Mesen runtime trace records the pointer-table reads at E1:8160 and the text-reader reads beginning at E1:9312.",
+      "The decoded string matches the supplied in-game screenshot after pressing A.",
+      "The text ends with FF at the end of the captured byte sequence."
+    ]
+  },
+  "follow_up": {
+    "second_visible_line": "Of course!",
+    "status": "visible_in_screenshot_but_not_yet_mapped_to_a_source_pointer",
+    "note": "The next reply is visible in the supplied capture sequence; it must be traced separately before changing ROM data. Nearby bytes after the first line decode to other dialogue strings, so no address is guessed."
+  },
+  "safety": "Research record only. No ROM bytes changed and no unverified root was promoted to the translation catalog."
+}
