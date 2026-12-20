@@ -4,23 +4,32 @@
   "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
   "entries": [
     {
-      "id": "D09312",
-      "offset": 3183378,
-      "cpu_address": "E1:9312",
-      "pointer_table": "E1:8160",
-      "pointer_bytes": "12 93",
-      "english": "I'm gonna\nextract our expenses out of you.",
-      "french_draft": "Si tu mens, tu vas payer\npour toutes nos dépenses !",
-      "status": "runtime_confirmed_translation_draft",
-      "evidence": "First NPC conversation triggered from supplied Mesen savestate by pressing A. Reader routine 84:E869 read the bytes through FF at E1:933F."
-    }
-  ],
-  "pending": [
+      "id": "D0A20BC",
+      "offset": 663740,
+      "english": "If you're lying, I'm gonna\nextract our expenses out of you.",
+      "french_draft": "Si tu mens, je te ferai\ncracher toutes nos dépenses !",
+      "raw_hex": "0F 1A 31 11 44 3A 40 46 3D 30 11 37 44 34 39 32 F7 B0 FF",
+      "expansion": "F7:B0 expands to: I'm gonna\\nextract our expenses out of you.",
+      "status": "runtime_confirmed_source_root_translation_draft",
+      "evidence": "The supplied first-NPC savestate, after pressing A, displays this exact line. It is also present as an active 0F/FF event-text root immediately before the NPC reply."
+    },
     {
+      "id": "D0A20D1",
+      "offset": 663761,
       "english": "Of course!",
-      "status": "visible_in_game_screenshot_not_yet_mapped",
-      "note": "Do not insert into ROM until its source text or dictionary expansion is traced."
+      "french_draft": "Bien sûr !",
+      "raw_hex": "0F 20 31 11 FA 04 0C 11 11 FF",
+      "status": "runtime_confirmed_source_root_translation_draft",
+      "evidence": "This root immediately follows D0A20BC and matches the second visible speech box in the supplied first-NPC capture sequence."
     }
   ],
-  "note": "This is a research translation batch, not a compiled ROM patch. Original ROM bytes remain unchanged."
+  "runtime_staging_copy": {
+    "cpu_address": "E1:9312",
+    "rom_offset": "0x309312",
+    "pointer_table": "E1:8160",
+    "pointer_bytes": "12 93",
+    "decoded": "I'm gonna\nextract our expenses out of you.",
+    "note": "Runtime text-reader buffer/copy observed at 84:E869. The canonical event source is the compressed root D0A20BC, which references F7:B0."
+  },
+  "note": "Research translation draft only. No ROM bytes changed and no compiled patch produced. Japanese alignment and in-game French layout validation remain pending."
 }
