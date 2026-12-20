@@ -308,7 +308,9 @@
     663385,
     663430,
     663523,
+    663740,
     663741,
+    663761,
     663762,
     663884,
     663921,
@@ -3417,6 +3419,16 @@
       "id": "D1F7926",
       "offset": 2062630,
       "evidence": "Racine 0F/FE décodée dans les ROMs anglaise et japonaise exactes au même offset ; texte anglais lisible, japonais aligné au même offset, aucun chevauchement avec le catalogue Alpha 40. Traduction française ajoutée en brouillon ; déclencheur et affichage réel non vérifiés en émulateur. Réplique complète ; japonais aligné : « あんたたちも修行していくかね？ »."
+    },
+    {
+      "id": "D0A20BC",
+      "offset": 663740,
+      "evidence": "Première réplique du premier PNJ, confirmée dans la sauvegarde Mesen fournie après appui sur A. Racine 0F/FF ; F7:B0 développe « I'm gonna\\nextract our expenses out of you. ». Traduction française en brouillon ; alignement japonais et contrôle de mise en page encore à faire."
+    },
+    {
+      "id": "D0A20D1",
+      "offset": 663761,
+      "evidence": "Réponse « Of course! » du premier PNJ, confirmée dans la capture Mesen ; racine 0F/FF immédiatement consécutive à D0A20BC. Traduction française en brouillon ; alignement japonais et contrôle de mise en page encore à faire."
     }
   ],
   "manual_roots": [
@@ -3622,6 +3634,18 @@
       ],
       "classification": "promoted_pointer_verified_candidate",
       "reason": "Quatre racines 0F/texte jusque-là absentes du catalogue sont référencées par des descripteurs de dialogue de 7 octets (mode, flags, pointeur texte 16 bits, pointeur sprite 24 bits). Elles passent le filtre canonique alpha de thg_project.candidates et ne se chevauchent pas. D2DB3C7 est référencée quatre fois mais son décodage reste partiel ; les quatre entrées restent non traduites et le contexte de banque doit être confirmé par trace Mesen."
+    },
+    {
+      "version": "alpha46-first-npc-runtime-trace",
+      "source_sha256": "aa330a620d0091b82cccd22c2ac7580c8b78edae85a2f7076fafa918e697eb3b",
+      "japanese_sha256": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+      "candidate_count": 2,
+      "ids": [
+        "D0A20BC",
+        "D0A20D1"
+      ],
+      "classification": "runtime_confirmed_first_npc_roots",
+      "reason": "Les deux racines 0F/FF consécutives correspondent aux deux boîtes de dialogue affichées lors de l'interaction avec le premier PNJ dans la sauvegarde Mesen fournie. D0A20BC utilise F7:B0 pour développer la seconde partie de la phrase. Les traductions sont consignées en brouillon ; l'alignement japonais et le rendu français restent à valider."
     }
   ],
   "pointer_verified_roots": [
